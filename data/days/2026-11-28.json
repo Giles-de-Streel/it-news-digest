@@ -1,12 +1,12 @@
 {
  "date": "2026-11-28",
- "generated": "2026-11-28T23:15:52+00:00",
+ "generated": "2026-11-28T23:31:12+00:00",
  "window_hours": 36,
  "sources": [
   {
    "source": "BleepingComputer",
    "fetched": 15,
-   "recent": 9,
+   "recent": 8,
    "error": null
   },
   {
@@ -161,8 +161,8 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 17,
-   "recent": 17,
+   "fetched": 19,
+   "recent": 19,
    "error": null
   },
   {
@@ -198,7 +198,7 @@
   {
    "source": "Phoronix",
    "fetched": 32,
-   "recent": 16,
+   "recent": 15,
    "error": null
   },
   {
@@ -1584,14 +1584,14 @@
   {
    "source": "HTMD Blog (Anoop C Nair)",
    "fetched": 5,
-   "recent": 3,
+   "recent": 2,
    "error": null
   },
   {
    "source": "Prajwal Desai",
-   "fetched": 10,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "source": "Adrian Roselli",
@@ -1656,7 +1656,7 @@
   {
    "source": "heise online (English)",
    "fetched": 150,
-   "recent": 28,
+   "recent": 26,
    "error": null
   },
   {
@@ -1829,9 +1829,9 @@
   },
   {
    "source": "DigiCert Blog (TLS & PKI)",
-   "fetched": 290,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "ParseError: mismatched tag: line 1, column 8979"
   },
   {
    "source": "IETF Blog",
@@ -1889,7 +1889,7 @@
   },
   {
    "source": "Calcalist Tech",
-   "fetched": 100,
+   "fetched": 94,
    "recent": 8,
    "error": null
   },
@@ -2009,8 +2009,8 @@
   },
   {
    "source": "Accessibility news (Google News)",
-   "fetched": 8,
-   "recent": 1,
+   "fetched": 9,
+   "recent": 2,
    "error": null
   },
   {
@@ -2465,9 +2465,9 @@
   },
   {
    "source": "Google DeepMind blog",
-   "fetched": 0,
+   "fetched": 100,
    "recent": 0,
-   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+   "error": null
   },
   {
    "source": "SonicWall PSIRT",
@@ -2513,6 +2513,51 @@
   }
  ],
  "items": [
+  {
+   "id": "4c4984078844",
+   "title": "CVE-2026-138091: A vulnerability was identified in Tenda AC10U 15.03.06.48.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138091",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-11-28T23:16:57.900000+00:00",
+   "summary": "A vulnerability was identified in Tenda AC10U 15.03.06.48. This affects the function TendaTelnet of the file /goform/telnet of the component Web UI. The manipulation leads to missing authentication. The attack is possible to be carried out remotely. The exploit is publicly available and might be used.",
+   "kind": "cve",
+   "cve": "CVE-2026-138091",
+   "cvss": {
+    "score": 10.0,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-138091",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "e3c14fab4a73",
+   "title": "CVE-2026-138090: A vulnerability was determined in Tenda AC10U 15.03.06.48.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138090",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-11-28T23:16:57.713000+00:00",
+   "summary": "A vulnerability was determined in Tenda AC10U 15.03.06.48. Affected by this issue is the function ate_ifconfig_set of the file /bin/httpd of the component ATE Service. Executing a manipulation can lead to os command injection. The attack can be executed remotely.",
+   "kind": "cve",
+   "cve": "CVE-2026-138090",
+   "cvss": {
+    "score": 10.0,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-138090",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
   {
    "id": "57a178ecc6cd",
    "title": "You can choose what happens to your Google Account after you die",
