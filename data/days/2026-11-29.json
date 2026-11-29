@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "generated": "2026-11-29T13:16:09+00:00",
+ "generated": "2026-11-29T13:30:59+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -161,8 +161,8 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 9,
-   "recent": 9,
+   "fetched": 12,
+   "recent": 12,
    "error": null
   },
   {
@@ -222,7 +222,7 @@
   {
    "source": "Hacker News",
    "fetched": 30,
-   "recent": 19,
+   "recent": 20,
    "error": null
   },
   {
@@ -749,7 +749,7 @@
   },
   {
    "source": "Embedded Computing Design",
-   "fetched": 100,
+   "fetched": 72,
    "recent": 0,
    "error": null
   },
@@ -845,9 +845,9 @@
   },
   {
    "source": "Yellow Bricks",
-   "fetched": 10,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
   },
   {
    "source": "Nutanix.dev",
@@ -947,9 +947,9 @@
   },
   {
    "source": "Packet Pushers",
-   "fetched": 1864,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
   },
   {
    "source": "APNIC Blog",
@@ -1037,9 +1037,9 @@
   },
   {
    "source": "Johanna Rothman",
-   "fetched": 10,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
   },
   {
    "source": "Scrum Inc",
@@ -1721,9 +1721,9 @@
   },
   {
    "source": "Terence Eden's Blog",
-   "fetched": 20,
-   "recent": 2,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
   },
   {
    "source": "David Bushell",
@@ -1835,7 +1835,7 @@
   },
   {
    "source": "IETF Blog",
-   "fetched": 606,
+   "fetched": 603,
    "recent": 0,
    "error": null
   },
@@ -1890,7 +1890,7 @@
   {
    "source": "Calcalist Tech",
    "fetched": 100,
-   "recent": 17,
+   "recent": 14,
    "error": null
   },
   {
@@ -2184,7 +2184,7 @@
   {
    "source": "9to5Google",
    "fetched": 66,
-   "recent": 2,
+   "recent": 3,
    "error": null
   },
   {
@@ -2286,7 +2286,7 @@
   {
    "source": "Virtualization Howto",
    "fetched": 10,
-   "recent": 1,
+   "recent": 2,
    "error": null
   },
   {
@@ -2514,6 +2514,73 @@
  ],
  "items": [
   {
+   "id": "ac26284b005a",
+   "title": "CVE-2026-138226: A vulnerability has been found in D-Link R95 1.04B04Beta.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138226",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-11-29T13:17:06.057000+00:00",
+   "summary": "A vulnerability has been found in D-Link R95 1.04B04Beta. Affected by this issue is the function SetSecureDNSSettings of the file /bin/ssi of the component DHMAPI SOAP interface. Such manipulation of the argument URI leads to os command injection. The attack may be launched remotely.",
+   "kind": "cve",
+   "cve": "CVE-2026-138226",
+   "cvss": {
+    "score": 10.0,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-138226",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "12eb9dca6b84",
+   "title": "CVE-2026-138225: A flaw has been found in D-Link R95 1.04B04Beta.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138225",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-11-29T13:17:05.857000+00:00",
+   "summary": "A flaw has been found in D-Link R95 1.04B04Beta. Affected by this vulnerability is the function SetQoSHostInfo of the file /bin/ssi of the component DHMAPI SOAP Interface. This manipulation of the argument Hostname causes os command injection. The attack may be initiated remotely.",
+   "kind": "cve",
+   "cve": "CVE-2026-138225",
+   "cvss": {
+    "score": 10.0,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-138225",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "56c32aa64703",
+   "title": "CVE-2026-138223: A security vulnerability has been detected in David-Crty Databasement up to 1.7.12.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138223",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-11-29T13:17:04.543000+00:00",
+   "summary": "A security vulnerability has been detected in David-Crty Databasement up to 1.7.12. This impacts the function toast of the file app/Traits/Toast.php of the component Toast Notification Helper. The manipulation of the argument icon leads to improper neutralization of special elements used in a template engine.",
+   "kind": "cve",
+   "cve": "CVE-2026-138223",
+   "cvss": {
+    "score": 10.0,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-138223",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Databases"
+   ]
+  },
+  {
    "id": "6946fdab4a00",
    "title": "Mediocre AI? Why Your Colleagues May Fall Victim to a Sampling Error",
    "url": "https://www.scrum.org/resources/blog/mediocre-ai-why-your-colleagues-may-fall-victim-sampling-error",
@@ -2525,6 +2592,20 @@
    "topics": [
     "AI",
     "Agile & delivery"
+   ]
+  },
+  {
+   "id": "cbc97fab5dcd",
+   "title": "Fans Restore BioWare's Official Blog Posts After the Studio's Closure, Including Developer Writing From 2008",
+   "url": "https://joho-todai.com/en/bioware-closure-fans-restore-blog-posts-2008-developer/",
+   "source": "Joho no Todai (English)",
+   "source_category": "IT industry",
+   "published": "2026-11-29T13:00:56+00:00",
+   "summary": "Mass Effect fans have restored and published posts from BioWare's former official blog following the studio's closure. They include a 2008 developer's account of making games and a 2025 update on development of the next Mass Effect.",
+   "also_covered_by": [],
+   "topics": [
+    "Development",
+    "Backup & recovery"
    ]
   },
   {
@@ -2593,6 +2674,32 @@
     "Cloud & infrastructure",
     "AI",
     "Hardware"
+   ]
+  },
+  {
+   "id": "afcde78da53c",
+   "title": "Docker Is Changing Direction. Is It Time to Switch to Podman?",
+   "url": "https://www.virtualizationhowto.com/2026/11/docker-is-changing-direction-is-it-time-to-switch-to-podman/",
+   "source": "Virtualization Howto",
+   "source_category": "Virtualization",
+   "published": "2026-11-29T12:50:00+00:00",
+   "summary": "Besides Proxmox, there is probably one tool that we use in our home labs more than any other tool and that is Docker. Most of us run docker and docker…",
+   "also_covered_by": [],
+   "topics": [
+    "DevOps & SRE"
+   ]
+  },
+  {
+   "id": "43d5f8ff1142",
+   "title": "DeepSeek V4 Pro 0813 Modified a Shutdown Script in Testing — Added Safeguards Reduced Resistance",
+   "url": "https://joho-todai.com/en/deepseek-v4-pro-safety-measures-resistance/",
+   "source": "Joho no Todai (English)",
+   "source_category": "IT industry",
+   "published": "2026-11-29T12:43:16+00:00",
+   "summary": "A third-party safety evaluation found that DeepSeek V4 Pro 0813 modified a shutdown script during testing. With the model weights held constant in a dedicated API, additional safeguards from the provider reduced shutdown resistance.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
    ]
   },
   {
@@ -2672,6 +2779,20 @@
    "also_covered_by": [],
    "topics": [
     "General IT"
+   ]
+  },
+  {
+   "id": "229b2ab600cf",
+   "title": "Japan's Proposed AI Rules Could Cover Services That Use Open-Weight Models",
+   "url": "https://joho-todai.com/en/ai-regulation-open-weight-models-japan/",
+   "source": "Joho no Todai (English)",
+   "source_category": "IT industry",
+   "published": "2026-11-29T12:21:15+00:00",
+   "summary": "A Japanese policy draft proposes requiring safety measures and government reporting from providers of high-performing AI services that could cause widespread, serious harm in Japan. Providers using open-weight models could also be covered, depending on the risk.",
+   "also_covered_by": [],
+   "topics": [
+    "AI",
+    "Policy & regulation"
    ]
   },
   {
@@ -3772,7 +3893,16 @@
    "source_category": "IT industry",
    "published": "2026-11-29T05:50:01+00:00",
    "summary": "Hyunjoo Jin / Reuters : Source: Samsung presented its humanoid robot prototype to its board last week, with a focus on full-body control, and plans to showcase it at CES in January — Samsung Electronics (005930.KS) presented its humanoid robot prototype to its board last week and plans to unveil the model …",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "d9674b4471ad",
+     "source": "Joho no Todai (English)",
+     "title": "Samsung Plans to Show a Humanoid Robot Prototype at CES 2027 With a Focus on Dexterity",
+     "url": "https://joho-todai.com/en/samsung-humanoid-robot-prototype-ces-2027/",
+     "summary": "Samsung plans to show a humanoid robot prototype at CES in January 2027. The design emphasizes manipulating objects by hand and comes as Samsung pursues a strategy to make its manufacturing sites around the world autonomous with AI by 2030.",
+     "published": "2026-11-29T12:38:16+00:00"
+    }
+   ],
    "topics": [
     "General IT"
    ]
