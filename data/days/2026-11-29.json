@@ -1,12 +1,12 @@
 {
  "date": "2026-11-29",
- "generated": "2026-11-29T14:16:04+00:00",
+ "generated": "2026-11-29T14:31:42+00:00",
  "window_hours": 36,
  "sources": [
   {
    "source": "BleepingComputer",
    "fetched": 15,
-   "recent": 2,
+   "recent": 3,
    "error": null
   },
   {
@@ -161,14 +161,14 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 12,
-   "recent": 12,
+   "fetched": 15,
+   "recent": 15,
    "error": null
   },
   {
    "source": "Tom's Hardware",
    "fetched": 50,
-   "recent": 36,
+   "recent": 38,
    "error": null
   },
   {
@@ -1338,7 +1338,7 @@
   {
    "source": "Security Affairs",
    "fetched": 10,
-   "recent": 3,
+   "recent": 4,
    "error": null
   },
   {
@@ -1662,7 +1662,7 @@
   {
    "source": "Le Monde in English (Pixels)",
    "fetched": 20,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -2465,9 +2465,9 @@
   },
   {
    "source": "Google DeepMind blog",
-   "fetched": 100,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
   },
   {
    "source": "SonicWall PSIRT",
@@ -2514,6 +2514,113 @@
  ],
  "items": [
   {
+   "id": "4d1bda4de72d",
+   "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+   "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+   "source": "BleepingComputer",
+   "source_category": "Security",
+   "published": "2026-11-29T14:20:29+00:00",
+   "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]",
+   "also_covered_by": [],
+   "topics": [
+    "Ransomware & breaches"
+   ]
+  },
+  {
+   "id": "89c9727bf7c6",
+   "title": "Melting RTX 5090 cable sets off user’s air quality monitor alarm due to ‘hazardous airborne particles’",
+   "url": "https://www.tomshardware.com/pc-components/gpus/melting-rtx-5090-cable-sets-off-users-air-quality-monitor-alarm-due-to-hazardous-airborne-particles-alarm-came-too-late-to-save-the-gpu-but-potentially-prevented-a-house-fire",
+   "source": "Tom's Hardware",
+   "source_category": "Hardware",
+   "published": "2026-11-29T14:18:57+00:00",
+   "summary": "A PC DIYer's indoor air quality monitor alarm alerted them of their melting GPU power cables.",
+   "also_covered_by": [],
+   "topics": [
+    "Hardware"
+   ]
+  },
+  {
+   "id": "9b14268297a1",
+   "title": "CVE-2026-138378: react-native-pure-jwt before 3.1.1 on Android contains a signature verification bypass vulnerability that…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138378",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-11-29T14:17:04.280000+00:00",
+   "summary": "react-native-pure-jwt before 3.1.1 on Android contains a signature verification bypass vulnerability that allows unauthenticated attackers to forge tokens because RNPureJwtModule decode() calls JJWT parse() without algorithm pinning.",
+   "kind": "cve",
+   "cve": "CVE-2026-138378",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-138378",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "194e18408e58",
+   "title": "CVE-2026-138274: A weakness has been identified in Tenda W12 3.0.0.7.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138274",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-11-29T14:17:02.080000+00:00",
+   "summary": "A weakness has been identified in Tenda W12 3.0.0.7. The affected element is the function loginCheck of the file /bin/httpd of the component Web Management Interface. This manipulation causes improper authentication. It is possible to initiate the attack remotely.",
+   "kind": "cve",
+   "cve": "CVE-2026-138274",
+   "cvss": {
+    "score": 10.0,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-138274",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "db2583b55809",
+   "title": "CVE-2026-138227: A vulnerability was found in D-Link R95 1.04B04Beta.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138227",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-11-29T14:17:01.897000+00:00",
+   "summary": "A vulnerability was found in D-Link R95 1.04B04Beta. This affects the function SetTimeSettings of the file /bin/ssi of the component DHMAPI. Performing a manipulation of the argument TZLocation results in os command injection. Remote exploitation of the attack is possible.",
+   "kind": "cve",
+   "cve": "CVE-2026-138227",
+   "cvss": {
+    "score": 10.0,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-138227",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "33c1bbde7902",
+   "title": "It’s your last chance to score up to $1,650 off iBuyPower gaming PCs ahead of Cyber Monday",
+   "url": "https://www.tomshardware.com/desktops/gaming-pcs/its-your-last-chance-to-score-up-to-usd1-650-off-ibuypower-gaming-pcs-ahead-of-cyber-monday-beat-black-friday-week-prices-with-further-cuts-to-pre-built-rigs-with-top-spec-amd-and-nvidia-components",
+   "source": "Tom's Hardware",
+   "source_category": "Hardware",
+   "published": "2026-11-29T14:12:20+00:00",
+   "summary": "It's your last chance to pick up an iBuyPower gaming PC with a big discount for Cyber Monday.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
    "id": "df7354f9899b",
    "title": "Google account banned due to Gemini usage",
    "url": "https://twitter.com/complex_maths/status/2126864616538165581",
@@ -2539,6 +2646,22 @@
     "Cloud & infrastructure",
     "AI",
     "Hardware"
+   ]
+  },
+  {
+   "id": "3ebdb5bbaf7c",
+   "title": "NTFS-3G 2026.11.23 Fixes Privilege Escalation and Information Disclosure Flaws",
+   "url": "https://joho-todai.com/en/ntfs-3g-2026-11-23-vulnerability-fix/",
+   "source": "Joho no Todai (English)",
+   "source_category": "IT industry",
+   "published": "2026-11-29T14:00:18+00:00",
+   "summary": "A security update is available for NTFS-3G, which reads and writes Windows NTFS volumes on Linux and other systems. The fixes address an out-of-bounds read when mounting a crafted volume and cover disk cloning and recovery tools, making it worth checking which implementation you use and which fixes your distributor…",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Microsoft & Windows",
+    "Linux & open source",
+    "Pen testing & red team"
    ]
   },
   {
@@ -2594,6 +2717,32 @@
    ]
   },
   {
+   "id": "8d2bf58d50bc",
+   "title": "PHP 8.2 Support Is Set to End in 2026, and WordPress Core and Plugins Have Different Requirements",
+   "url": "https://joho-todai.com/en/php-8-2-support-ending-2026-wordpress-requirements/",
+   "source": "Joho no Todai (English)",
+   "source_category": "IT industry",
+   "published": "2026-11-29T13:38:17+00:00",
+   "summary": "Upstream security support for PHP 8.2 is scheduled to end on December 31, 2026. WordPress core still runs on PHP 7.4, but Contact Form 7 6.2.6 requires PHP 8.3 or later.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "057e2865a1d1",
+   "title": "Security Affairs newsletter Round 606 by Pierluigi Paganini – INTERNATIONAL EDITION",
+   "url": "https://securityaffairs.com/204231/security/security-affairs-newsletter-round-606-by-pierluigi-paganini-international-edition.html",
+   "source": "Security Affairs",
+   "source_category": "Security",
+   "published": "2026-11-29T13:33:48+00:00",
+   "summary": "A new round of the weekly Security Affairs newsletter has arrived! Every week, the best security articles from Security Affairs are free in your email box. Enjoy a new round of the weekly SecurityAffairs newsletter, including international press. U.S.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
    "id": "aedec4740f38",
    "title": "The cheapest Cyber Monday deals on RAM, SSDs, CPUs, and GPUs",
    "url": "https://www.tomshardware.com/gift-guides-seasonal-sales/the-cheapest-cyber-monday-deals-on-ram-ssds-cpus-and-gpus-the-lowest-price-on-chips-storage-and-ddr4-and-ddr5-memory-weve-found",
@@ -2604,6 +2753,19 @@
    "also_covered_by": [],
    "topics": [
     "Hardware"
+   ]
+  },
+  {
+   "id": "8d6d0e7ead95",
+   "title": "OpenRouter's Effective Token Price Fell, Driven by Better Caching and a Shift to Cheaper Models",
+   "url": "https://joho-todai.com/en/openrouter-token-prices-drop-cache-cheaper-models/",
+   "source": "Joho no Todai (English)",
+   "source_category": "IT industry",
+   "published": "2026-11-29T13:21:17+00:00",
+   "summary": "Improved caching and a shift to less expensive open-weight models lowered OpenRouter's average price per paid token in 2026. Through mid-November, token usage and spending also grew at different rates.",
+   "also_covered_by": [],
+   "topics": [
+    "Networking"
    ]
   },
   {
@@ -3228,7 +3390,16 @@
    "source_category": "Development",
    "published": "2026-11-29T10:46:31+00:00",
    "summary": "Comments",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "d0fdcdae7004",
+     "source": "Joho no Todai (English)",
+     "title": "Antigravity CLI 1.5.17 Custom Agents Used About 4x the Gemini Quota Rate in Tests",
+     "url": "https://joho-todai.com/en/antigravity-cli-1-5-17-gemini-usage-quadrupled/",
+     "summary": "Google's Antigravity CLI began counting custom-agent usage against quota at a higher rate. In Gemini 4 Neon tests on versions 1.5.17 through 1.5.19, the rate per dollar of equivalent API usage was about four times the default agent's.",
+     "published": "2026-11-29T13:49:17+00:00"
+    }
+   ],
    "topics": [
     "General IT"
    ]
