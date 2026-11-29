@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "generated": "2026-11-29T05:15:57+00:00",
+ "generated": "2026-11-29T05:31:17+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -161,14 +161,14 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 10,
-   "recent": 10,
+   "fetched": 11,
+   "recent": 11,
    "error": null
   },
   {
    "source": "Tom's Hardware",
    "fetched": 50,
-   "recent": 41,
+   "recent": 39,
    "error": null
   },
   {
@@ -186,7 +186,7 @@
   {
    "source": "Data Center Dynamics",
    "fetched": 20,
-   "recent": 7,
+   "recent": 6,
    "error": null
   },
   {
@@ -749,7 +749,7 @@
   },
   {
    "source": "Embedded Computing Design",
-   "fetched": 100,
+   "fetched": 73,
    "recent": 0,
    "error": null
   },
@@ -845,9 +845,9 @@
   },
   {
    "source": "Yellow Bricks",
-   "fetched": 10,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
   },
   {
    "source": "Nutanix.dev",
@@ -947,9 +947,9 @@
   },
   {
    "source": "Packet Pushers",
-   "fetched": 1864,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
   },
   {
    "source": "APNIC Blog",
@@ -1008,7 +1008,7 @@
   {
    "source": "InvGate blog",
    "fetched": 10,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -1037,9 +1037,9 @@
   },
   {
    "source": "Johanna Rothman",
-   "fetched": 10,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
   },
   {
    "source": "Scrum Inc",
@@ -1494,7 +1494,7 @@
   {
    "source": "Guardian Technology",
    "fetched": 36,
-   "recent": 8,
+   "recent": 7,
    "error": null
   },
   {
@@ -1721,9 +1721,9 @@
   },
   {
    "source": "Terence Eden's Blog",
-   "fetched": 20,
-   "recent": 1,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
   },
   {
    "source": "David Bushell",
@@ -1829,9 +1829,9 @@
   },
   {
    "source": "DigiCert Blog (TLS & PKI)",
-   "fetched": 290,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "ParseError: mismatched tag: line 1, column 8979"
   },
   {
    "source": "IETF Blog",
@@ -2514,6 +2514,42 @@
  ],
  "items": [
   {
+   "id": "94c9cc47f6ea",
+   "title": "CVE-2026-138165: A flaw has been found in D-Link R15 up to 1.22.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138165",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-11-29T05:18:07.430000+00:00",
+   "summary": "A flaw has been found in D-Link R15 up to 1.22. Affected is an unknown function of the file /flupl/nodered of the component Upload Handler. Executing a manipulation of the argument filename can lead to os command injection. The attack may be performed from remote. The exploit has been published and may be used.",
+   "kind": "cve",
+   "cve": "CVE-2026-138165",
+   "cvss": {
+    "score": 10.0,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-138165",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "58b9b4a4d5a9",
+   "title": "Linux SCSI Discards Can Report Success While Erasing Data in the Wrong Region",
+   "url": "https://joho-todai.com/en/linux-scsi-driver-memory-leak-bug/",
+   "source": "Joho no Todai (English)",
+   "source_category": "IT industry",
+   "published": "2026-11-29T05:15:04+00:00",
+   "summary": "A test with a simulated device showed that the Linux kernel's SCSI disk driver could discard a different region from the one requested. Proposed patches address the address and block count limits of WRITE SAME(10), which also affect zeroing.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
    "id": "7dc8d7b8fb97",
    "title": "Premium Sennheiser HD 650 headset gets massive 55% discount in Cyber Monday deal",
    "url": "https://www.neowin.net/deals/premium-sennheiser-hd-650-headset-gets-massive-55-discount-in-cyber-monday-deal/?utm_source=rss",
@@ -2521,6 +2557,71 @@
    "source_category": "Windows & M365 admin",
    "published": "2026-11-29T04:58:02+00:00",
    "summary": "Amazon has slashed the price of these premium Sennheiser headphones for Black Friday, making now a tempting time to upgrade your audio setup.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "7b54ab9a1c0c",
+   "title": "Card-Skimming Code Found on Samsonite and Other Retail Sites Abused WebRTC",
+   "url": "https://joho-todai.com/en/samsonite-card-theft-webrtc-exploit/",
+   "source": "Joho no Todai (English)",
+   "source_category": "IT industry",
+   "published": "2026-11-29T04:54:13+00:00",
+   "summary": "Researchers found card-skimming code on retail websites ahead of Black Friday. They confirmed that test card details entered at Lascana's checkout were sent to a third party. Card data could be exposed even if a payment did not go through.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "0222df00fcf5",
+   "title": "Sakana AI Plans to Manage Its Own Training Data for Japan-Built Foundation Model Sawara",
+   "url": "https://joho-todai.com/en/sakana-ai-sawara-domestic-model-data-management/",
+   "source": "Joho no Todai (English)",
+   "source_category": "IT industry",
+   "published": "2026-11-29T04:33:13+00:00",
+   "summary": "Alongside its work with models from overseas, Sakana AI plans to build its own foundation model from pretraining onward under the working name Sakana Sawara. Under the October plan, it would release a smaller version in spring 2027 if development goes well, broadening the options for running AI in-house.",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "id": "655fd5a5f08a",
+   "title": "Indian Opposition Youth Official Sues Meta and the Government Over Rules for Detecting Copies of Restricted Posts",
+   "url": "https://joho-todai.com/en/india-opposition-youth-leader-sues-meta-government/",
+   "source": "Joho no Todai (English)",
+   "source_category": "IT industry",
+   "published": "2026-11-29T04:04:13+00:00",
+   "summary": "The social media lead of the Indian National Congress's youth wing sued Meta and the Indian government over restrictions on political posts. The suit seeks to strike down a rule on detecting copies and to disclose how matches are determined.",
+   "also_covered_by": [],
+   "topics": [
+    "Policy & regulation"
+   ]
+  },
+  {
+   "id": "ec691164b8a0",
+   "title": "Hacker Laws",
+   "url": "https://github.com/dwmkerr/hacker-laws",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-11-29T03:42:13+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "6249704d3f4c",
+   "title": "Social Media Clickbait Hurt Trust in Accurate Information More Than Misinformation in an Experiment",
+   "url": "https://joho-todai.com/en/sns-clickbait-misinformation-accuracy-trust-decline/",
+   "source": "Joho no Todai (English)",
+   "source_category": "IT industry",
+   "published": "2026-11-29T03:38:39+00:00",
+   "summary": "In an experiment using simulated social media posts, young UK users rated clickbait as less truthful and less trustworthy. Across all posts, clickbait also reduced willingness to like, comment, and share. The measured declines were larger for accurate information than for misinformation.",
    "also_covered_by": [],
    "topics": [
     "General IT"
