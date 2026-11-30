@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "generated": "2026-11-30T22:46:26+00:00",
+ "generated": "2026-11-30T23:02:08+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -161,9 +161,9 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 55,
-   "recent": 55,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "TimeoutError: The read operation timed out"
   },
   {
    "source": "Tom's Hardware",
@@ -234,7 +234,7 @@
   {
    "source": "InfoQ",
    "fetched": 15,
-   "recent": 5,
+   "recent": 6,
    "error": null
   },
   {
@@ -702,7 +702,7 @@
   {
    "source": "Cybersecurity Dive",
    "fetched": 10,
-   "recent": 4,
+   "recent": 5,
    "error": null
   },
   {
@@ -1200,7 +1200,7 @@
   {
    "source": "Ubuntu security notices",
    "fetched": 10,
-   "recent": 6,
+   "recent": 8,
    "error": null
   },
   {
@@ -1506,7 +1506,7 @@
   {
    "source": "Neowin",
    "fetched": 40,
-   "recent": 39,
+   "recent": 40,
    "error": null
   },
   {
@@ -1889,8 +1889,8 @@
   },
   {
    "source": "Calcalist Tech",
-   "fetched": 97,
-   "recent": 28,
+   "fetched": 100,
+   "recent": 30,
    "error": null
   },
   {
@@ -2465,9 +2465,9 @@
   },
   {
    "source": "Google DeepMind blog",
-   "fetched": 100,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
   },
   {
    "source": "SonicWall PSIRT",
@@ -2502,7 +2502,7 @@
   {
    "source": "Anton Zhiyanov",
    "fetched": 10,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -2513,6 +2513,47 @@
   }
  ],
  "items": [
+  {
+   "id": "0e3bf56e0ae9",
+   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+   "url": "https://cirg.org/statements/1/?dedupe",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-11-30T22:55:32+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "TLS & PKI"
+   ]
+  },
+  {
+   "id": "ed6aa397ad91",
+   "title": "Valve cancels first Steam Next Fest of 2027 amid ongoing AI game surge",
+   "url": "https://www.neowin.net/news/valve-cancels-first-steam-next-fest-of-2027-amid-ongoing-ai-game-surge/?utm_source=rss",
+   "source": "Neowin",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-11-30T22:52:01+00:00",
+   "summary": "Valve has canceled February 2027's Steam Next Fest due to a surge in game submissions bogging down its manual review queue.",
+   "also_covered_by": [],
+   "topics": [
+    "AI",
+    "Game development"
+   ]
+  },
+  {
+   "id": "44dee1444321",
+   "title": "CNCF Accepts KubeRay as a Sandbox Project",
+   "url": "https://www.infoq.com/news/2026/11/kuberay-cncf-sandbox/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "source_category": "Development",
+   "published": "2026-11-30T22:51:00+00:00",
+   "summary": "CNCF has accepted KubeRay as a sandbox project, bringing governance of the Kubernetes operator under the foundation. KubeRay manages Ray clusters, batch jobs and serving workloads through Kubernetes resources. By Mark Silvester",
+   "also_covered_by": [],
+   "topics": [
+    "Cloud & infrastructure",
+    "DevOps & SRE"
+   ]
+  },
   {
    "id": "703811d4da42",
    "title": "Optimizing AI Infrastructure for Token Economics",
@@ -2843,6 +2884,19 @@
    "also_covered_by": [],
    "topics": [
     "Hardware"
+   ]
+  },
+  {
+   "id": "9f81947f973a",
+   "title": "John v Blankenbaker, the maker of the Kenbak-1 computer, has died",
+   "url": "https://www.kenbak.com/johnblankenbaker",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-11-30T22:01:06+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
    ]
   },
   {
@@ -14665,6 +14719,14 @@
      "url": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
      "summary": "The attackers accessed systems used for account creation and financial aid application submissions and initiated password resets in some cases.",
      "published": "2026-11-30T18:27:07+00:00"
+    },
+    {
+     "id": "61801c3febf7",
+     "source": "Cybersecurity Dive",
+     "title": "Cybersecurity incidents expose College Board, Turnitin user data",
+     "url": "https://www.cybersecuritydive.com/news/cybersecurity-incidents-college-board-turnitin-user-data/875935/",
+     "summary": "In separate incidents, unauthorized actors accessed College Board’s financial aid applications system and Turnitin’s plagiarism detectors.",
+     "published": "2026-11-30T22:50:00+00:00"
     }
    ],
    "topics": [
@@ -15951,6 +16013,37 @@
    ]
   },
   {
+   "id": "9ce6d8b7d066",
+   "title": "USN-9217-1: rsyslog vulnerabilities",
+   "url": "https://ubuntu.com/security/notices/USN-9217-1",
+   "source": "Ubuntu security notices",
+   "source_category": "Vendor advisories",
+   "published": "2026-11-30T00:37:20+00:00",
+   "summary": "It was discovered that rsyslog did not correctly handle displaying certain log messages. A remote unauthenticated attacker could possibly use this issue to cause a denial of service. (CVE-2026-129833) It was discovered that rsyslog did not correctly handle parsing certain log messages with unusual timestamps.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ],
+   "cves": [
+    {
+     "id": "CVE-2026-129833",
+     "score": 7.5,
+     "severity": "High",
+     "version": "3.1",
+     "scored_by": "redhat"
+    }
+   ],
+   "exploit": {
+    "epss": {
+     "id": "CVE-2026-129833",
+     "score": 0.01405,
+     "percentile": 0.72802,
+     "date": "2026-11-30"
+    }
+   }
+  },
+  {
    "id": "320c207185b7",
    "title": "Splunk SecOps on AWS brings AI agents to security operations",
    "url": "https://4sysops.com/archives/splunk-secops-on-aws-brings-ai-agents-to-security-operations/",
@@ -16350,6 +16443,19 @@
    "also_covered_by": [],
    "topics": [
     "Databases"
+   ]
+  },
+  {
+   "id": "4eeed653e09d",
+   "title": "USN-9216-1: GDCM vulnerabilities",
+   "url": "https://ubuntu.com/security/notices/USN-9216-1",
+   "source": "Ubuntu security notices",
+   "source_category": "Vendor advisories",
+   "published": "2026-11-29T23:44:47+00:00",
+   "summary": "Emmanuel Tacheau discovered that GDCM did not correctly handle parsing certain DICOM files. If a user or automated system were tricked into opening a specially crafted file, an attacker could possibly use this issue to execute arbitrary code.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
    ]
   },
   {
