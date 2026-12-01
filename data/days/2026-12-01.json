@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "generated": "2026-12-01T06:16:15+00:00",
+ "generated": "2026-12-01T06:31:40+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -12,7 +12,7 @@
   {
    "source": "The Hacker News",
    "fetched": 50,
-   "recent": 11,
+   "recent": 12,
    "error": null
   },
   {
@@ -161,8 +161,8 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 50,
-   "recent": 50,
+   "fetched": 65,
+   "recent": 65,
    "error": null
   },
   {
@@ -396,7 +396,7 @@
   {
    "source": "Microsoft Security Blog",
    "fetched": 10,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -858,7 +858,7 @@
   {
    "source": "AWS What's New",
    "fetched": 99,
-   "recent": 19,
+   "recent": 18,
    "error": null
   },
   {
@@ -1428,7 +1428,7 @@
   {
    "source": "Higher Ed Dive",
    "fetched": 10,
-   "recent": 4,
+   "recent": 5,
    "error": null
   },
   {
@@ -1626,7 +1626,7 @@
   {
    "source": "CNBC Technology",
    "fetched": 30,
-   "recent": 15,
+   "recent": 16,
    "error": null
   },
   {
@@ -1889,8 +1889,8 @@
   },
   {
    "source": "Calcalist Tech",
-   "fetched": 100,
-   "recent": 25,
+   "fetched": 93,
+   "recent": 21,
    "error": null
   },
   {
@@ -2190,7 +2190,7 @@
   {
    "source": "NPR Technology",
    "fetched": 10,
-   "recent": 3,
+   "recent": 4,
    "error": null
   },
   {
@@ -2315,8 +2315,8 @@
   },
   {
    "source": "Red Hat OpenShift blog",
-   "fetched": 8,
-   "recent": 1,
+   "fetched": 7,
+   "recent": 0,
    "error": null
   },
   {
@@ -2514,6 +2514,44 @@
  ],
  "items": [
   {
+   "id": "6efdae22763b",
+   "title": "CVE-2026-124997: The WP Remote Users Sync plugin for WordPress is vulnerable to Privilege Escalation via Account Takeover in…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124997",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-01T06:17:23.540000+00:00",
+   "summary": "The WP Remote Users Sync plugin for WordPress is vulnerable to Privilege Escalation via Account Takeover in versions up to, and including, 2.3.0. The `handle_notification()` function in the Password sync action resolves the target user exclusively by login string via `get_user_by('login', $data['username'])` and…",
+   "kind": "cve",
+   "cve": "CVE-2026-124997",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-124997",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Pen testing & red team",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "0fe388e22ab4",
+   "title": "Sources: Nscale has ~$3B in compute leasing deals with Chinese customers including ByteDance and Tencent; Tencent will access 6K Nvidia GB300 chips in Indonesia",
+   "url": "https://www.techmeme.com/261201/p2#a261201p2",
+   "source": "Techmeme",
+   "source_category": "IT industry",
+   "published": "2026-12-01T06:15:00+00:00",
+   "summary": "Financial Times : Sources: Nscale has ~$3B in compute leasing deals with Chinese customers including ByteDance and Tencent; Tencent will access 6K Nvidia GB300 chips in Indonesia — UK-based neocloud's lease agreements with Chinese customers are more extensive than previously understood",
+   "also_covered_by": [],
+   "topics": [
+    "Cloud & infrastructure",
+    "Hardware"
+   ]
+  },
+  {
    "id": "56ee76f18138",
    "title": "FBI Launches Countershift and Urges Organizations to Plan Emergency Authority and Recovery for AI-Accelerated Attacks",
    "url": "https://joho-todai.com/en/fbi-countershift-cyber-defense-ai-attacks/",
@@ -2535,7 +2573,16 @@
    "source_category": "IT industry",
    "published": "2026-12-01T06:04:00+00:00",
    "summary": "The Canadian government detected unauthorized activity on its networks over several weeks and suspects AI-assisted tools were involved. Its export permit system was taken offline and has since been restored. The government may temporarily suspend some public pages and services while applying security fixes.",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "36887d770b95",
+     "source": "NPR Technology",
+     "title": "Canadian government detects suspected AI-assisted cyberattack",
+     "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+     "summary": "The Canadian government said it had detected unauthorized activity in its networks apparently involving artificial intelligence tools, warning that some public websites and services may go offline.",
+     "published": "2026-12-01T06:21:51+00:00"
+    }
+   ],
    "topics": [
     "AI",
     "Backup & recovery",
@@ -2587,6 +2634,20 @@
    ]
   },
   {
+   "id": "4fb030aa537e",
+   "title": "Xpeng says its own chip now powers every car it sells — and eyes sales to rival robot, EV makers",
+   "url": "https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html",
+   "source": "CNBC Technology",
+   "source_category": "IT industry",
+   "published": "2026-12-01T06:00:01+00:00",
+   "summary": "Xpeng is opening its Turing chips, AI models and autonomous-driving systems to outside partners, including automakers and robotics companies.",
+   "also_covered_by": [],
+   "topics": [
+    "AI",
+    "Hardware"
+   ]
+  },
+  {
    "id": "fadf3d36c0a2",
    "title": "Raspberry Pi OS images get daily patches in a race against AI-assisted attackers",
    "url": "https://www.helpnetsecurity.com/2026/12/01/raspberry-pi-os-images-daily-patches/",
@@ -2631,7 +2692,16 @@
    "source_category": "Windows & M365 admin",
    "published": "2026-12-01T05:52:02+00:00",
    "summary": "Google is promising finer control over how your Search, Maps, and Shopping data is used to train generative AI, but the details are still unclear.",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "8efba2c14378",
+     "source": "The Hacker News",
+     "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+     "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+     "summary": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) models while keeping their search history enabled.",
+     "published": "2026-12-01T05:27:31+00:00"
+    }
+   ],
    "topics": [
     "AI"
    ]
@@ -2984,6 +3054,356 @@
     "Microsoft & Windows",
     "AI",
     "Cloud status"
+   ]
+  },
+  {
+   "id": "018754d7b344",
+   "title": "CVE-2026-99895: In the Linux kernel, the following vulnerability has been resolved: libceph: fix out-of-bounds reads from…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99895",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-11-30T14:20:24.763000+00:00",
+   "summary": "In the Linux kernel, the following vulnerability has been resolved: libceph: fix out-of-bounds reads from repeated CRUSH bucket entries decode_choose_arg() assumes that its destination is zero-initialized.",
+   "kind": "cve",
+   "cve": "CVE-2026-99895",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-99895",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
+   "id": "164640f4f9fa",
+   "title": "CVE-2026-99894: In the Linux kernel, the following vulnerability has been resolved: libceph: initialize CRUSH choose…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99894",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-11-30T14:20:24.620000+00:00",
+   "summary": "In the Linux kernel, the following vulnerability has been resolved: libceph: initialize CRUSH choose argument weights Initialize the CRUSH choose argument weight-set array before decoding so entries start in a defined state while the decoder fills them.",
+   "kind": "cve",
+   "cve": "CVE-2026-99894",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-99894",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
+   "id": "713171b2bf34",
+   "title": "CVE-2026-99891: In the Linux kernel, the following vulnerability has been resolved: ceph: bound name skips in…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99891",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-11-30T14:20:24.167000+00:00",
+   "summary": "In the Linux kernel, the following vulnerability has been resolved: ceph: bound name skips in ceph_mdsmap_decode() by the message end ceph_mdsmap_decode() reads two remote u32 name lengths and advances its parser cursor without checking that either string remains in the message.",
+   "kind": "cve",
+   "cve": "CVE-2026-99891",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-99891",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
+   "id": "102b48b643a1",
+   "title": "CVE-2026-99858: In the Linux kernel, the following vulnerability has been resolved: nvmet-rdma: fix out-of-bounds write in…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99858",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-11-30T14:20:19.493000+00:00",
+   "summary": "In the Linux kernel, the following vulnerability has been resolved: nvmet-rdma: fix out-of-bounds write in nvmet_rdma_map_sgl_inline() nvmet_rdma_map_sgl_inline() bounds the host-supplied in-capsule SGL offset with \"off + len > inline_data_size\", evaluated in 64-bit arithmetic.",
+   "kind": "cve",
+   "cve": "CVE-2026-99858",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-99858",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source",
+    "Hardware"
+   ]
+  },
+  {
+   "id": "a9a2e9461e29",
+   "title": "CVE-2026-139768: In the Linux kernel, the following vulnerability has been resolved: dlm: fix buffer overflow from negative…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139768",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-11-30T14:20:09.750000+00:00",
+   "summary": "In the Linux kernel, the following vulnerability has been resolved: dlm: fix buffer overflow from negative len in dlm_search_rsb_tree commit 080e5563f878c (\"dlm: validate length in dlm_search_rsb_tree\") only checks for len > DLM_RESNAME_MAXLEN, which does not catch negative values.",
+   "kind": "cve",
+   "cve": "CVE-2026-139768",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-139768",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
+   "id": "7c1205e7e751",
+   "title": "CVE-2026-139281: In the Linux kernel, the following vulnerability has been resolved: netfilter: nf_conntrack: avoid…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139281",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-11-30T14:18:51.293000+00:00",
+   "summary": "In the Linux kernel, the following vulnerability has been resolved: netfilter: nf_conntrack: avoid truncating IPv6 nexthdr offset find_prev_fhdr() returns the offset of the Next Header field before an IPv6 Fragment header through an int pointer, but stores the offset in a u8 local.",
+   "kind": "cve",
+   "cve": "CVE-2026-139281",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-139281",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
+   "id": "e10122064865",
+   "title": "CVE-2026-139121: In the Linux kernel, the following vulnerability has been resolved: blk-mq: exit the hctxs of a queue under…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139121",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-11-30T14:18:23.640000+00:00",
+   "summary": "In the Linux kernel, the following vulnerability has been resolved: blk-mq: exit the hctxs of a queue under tag_list_lock blk_mq_update_nr_hw_queues() exits and replaces the hctxs of every queue on set->tag_list under tag_list_lock.",
+   "kind": "cve",
+   "cve": "CVE-2026-139121",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-139121",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
+   "id": "8d28b65d79ac",
+   "title": "CVE-2026-139120: In the Linux kernel, the following vulnerability has been resolved: blk-mq: set up a queue under…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139120",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-11-30T14:18:23.227000+00:00",
+   "summary": "In the Linux kernel, the following vulnerability has been resolved: blk-mq: set up a queue under tag_list_lock blk_mq_init_allocated_queue() only takes tag_list_lock at the end, when it adds the queue to the set.",
+   "kind": "cve",
+   "cve": "CVE-2026-139120",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-139120",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
+   "id": "535fe7b85550",
+   "title": "CVE-2026-139115: In the Linux kernel, the following vulnerability has been resolved: block/rnbd-srv: don't free the device on…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139115",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-11-30T14:18:20.430000+00:00",
+   "summary": "In the Linux kernel, the following vulnerability has been resolved: block/rnbd-srv: don't free the device on a sysfs error rnbd_srv_create_dev_sysfs() drops the only kobject reference on its error paths, and the release function frees the rnbd_srv_dev.",
+   "kind": "cve",
+   "cve": "CVE-2026-139115",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-139115",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
+   "id": "becd851369f5",
+   "title": "CVE-2026-139113: In the Linux kernel, the following vulnerability has been resolved: rnbd-srv: fix use-after-free on two…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139113",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-11-30T14:18:20.167000+00:00",
+   "summary": "In the Linux kernel, the following vulnerability has been resolved: rnbd-srv: fix use-after-free on two CLOSE messages process_msg_close() looks the sess_dev up with a kref, drops it right away, and only then takes the session mutex for the teardown.",
+   "kind": "cve",
+   "cve": "CVE-2026-139113",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-139113",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
+   "id": "a13ce0ab2269",
+   "title": "CVE-2026-139112: In the Linux kernel, the following vulnerability has been resolved: rnbd-srv: publish the sess_dev at the…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139112",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-11-30T14:18:20.033000+00:00",
+   "summary": "In the Linux kernel, the following vulnerability has been resolved: rnbd-srv: publish the sess_dev at the end of OPEN rnbd_sess_dev_alloc() stores the empty sess_dev in the XArray as its first step.",
+   "kind": "cve",
+   "cve": "CVE-2026-139112",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-139112",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
+   "id": "701256f61500",
+   "title": "CVE-2026-138871: In the Linux kernel, the following vulnerability has been resolved: nilfs2: validate directory position…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138871",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-11-30T14:17:43.847000+00:00",
+   "summary": "In the Linux kernel, the following vulnerability has been resolved: nilfs2: validate directory position after llseek in readdir nilfs_readdir() uses ctx->pos, which userspace can set to an arbitrary value via llseek, as an offset into the directory folio and parses whatever bytes sit there as a directory entry.",
+   "kind": "cve",
+   "cve": "CVE-2026-138871",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-138871",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
+   "id": "fd7e1d40b84b",
+   "title": "CVE-2026-138816: In the Linux kernel, the following vulnerability has been resolved: nvme-rdma: don't complete a request…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138816",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-11-30T14:17:35.480000+00:00",
+   "summary": "In the Linux kernel, the following vulnerability has been resolved: nvme-rdma: don't complete a request after a bogus remote invalidation When a remote invalidation names an rkey that is not the one we handed out for this request, nvme_rdma_process_nvme_rsp() logs and schedules error recovery, then falls through to…",
+   "kind": "cve",
+   "cve": "CVE-2026-138816",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-138816",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source",
+    "Hardware"
+   ]
+  },
+  {
+   "id": "504de33515dd",
+   "title": "CVE-2026-100100: In the Linux kernel, the following vulnerability has been resolved: nvmet: require authentication before…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100100",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-11-30T14:17:28.693000+00:00",
+   "summary": "In the Linux kernel, the following vulnerability has been resolved: nvmet: require authentication before property set I/O queues do not perform independent DH-HMAC-CHAP authentication. They instead rely on authentication of the controller's admin queue.",
+   "kind": "cve",
+   "cve": "CVE-2026-100100",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-100100",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source",
+    "Hardware",
+    "System administration",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "1af5912568a4",
+   "title": "CVE-2026-100051: In the Linux kernel, the following vulnerability has been resolved: rds: fix out-of-bounds conn_path walks…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100051",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-11-30T14:17:23.007000+00:00",
+   "summary": "In the Linux kernel, the following vulnerability has been resolved: rds: fix out-of-bounds conn_path walks via handshake exthdrs Both the lane and the connection-generation negotiation are driven by extension headers in handshake packets, and both are processed unconditionally, even on transports that are not…",
+   "kind": "cve",
+   "cve": "CVE-2026-100051",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-100051",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
    ]
   },
   {
