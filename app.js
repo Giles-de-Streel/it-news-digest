@@ -6,8 +6,8 @@
   const LS_VIEW = "ind.view";
   const LS_LAYOUT = "ind.layout"; // "cards" or "list" (compact, one row per story)
   const LS_SCENE = "ind.scene"; // true = header animation on (sun by day, moon by night, local clock); off until then
-  const LS_THEME = "ind.theme"; // "dark", "medium", "light" or "chrome"; unset = chrome (the first-visit default)
-  const THEMES = ["dark", "medium", "light", "chrome"]; // the colour-mode match steps through these in order
+  const LS_THEME = "ind.theme"; // "dark", "medium", "light", "chrome" or "newspaper"; unset = chrome (the first-visit default)
+  const THEMES = ["dark", "medium", "light", "chrome", "newspaper"]; // the colour-mode match steps through these in order
   const LS_CLIPPY = "ind.clippy"; // true = paperclip on: only Microsoft/Windows stories, CVEs and sources are shown
   const LS_APPLE = "ind.apple"; // true = apple on: only Apple / Mac stories, CVEs and sources are shown
   const LS_TUX = "ind.tux"; // true = Tux on: only open-source stories, CVEs and sources are shown

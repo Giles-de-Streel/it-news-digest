@@ -41,9 +41,9 @@
   --radius: 10px;
   color-scheme: light;
 }
-/* Colour mode: html[data-theme] is light, medium or dark. A script in index.html's <head> sets it before
+/* Colour mode: html[data-theme] is dark, medium, light, chrome or newspaper. A script in index.html's <head> sets it before
    first paint from the saved choice (ind.theme) or, until one is picked, chrome.
-   The second match in the header cycles dark -> medium -> light. */
+   The second match in the header cycles dark -> medium -> light -> chrome -> newspaper. */
 :root[data-theme="medium"] {
   /* mid grey with dark text: dimmer than light, without going to a dark page */
   --bg: #c2c5ca;
@@ -181,6 +181,99 @@
 }
 /* keep the header content above the sheen */
 :root[data-theme="chrome"] .topbar-inner { position: relative; z-index: 1; }
+
+/* Newspaper: a traditional broadsheet. Newsprint page, black ink, serif type, a blackletter masthead over a
+   double rule, square corners, and stories split by thin ink rules instead of boxed cards. Spot colours stay
+   for meaning (source-count pills, CVSS, exploited badges) but are toned down to printed inks. */
+:root[data-theme="newspaper"] {
+  --bg: #f2ede0;
+  --surface: #f7f3e8;
+  --text: #171512;
+  --muted: #4d483f;
+  --border: #b9b1a0;
+  --ink-rule: #2b2721;
+  --accent: #7a1f12;
+  --accent-soft: #e7dcc6;
+  --good: #2f5b36;
+  --bad: #8e1b15;
+  --bad-strong: #8e1b15;
+  --warn-strong: #8a4a12;
+  --warn: #6e3a08;
+  --kev: #6b1a14;
+  --heat-1: #2f5b36; --heat-1-soft: #dfe2cc;
+  --heat-2: #5a4b10; --heat-2-soft: #ece2bf;
+  --heat-3: #6e3a08; --heat-3-soft: #ecd8c0;
+  --heat-4: #8e1b15; --heat-4-soft: #ecd0c8;
+  --heat-1-pill: #3d6b44; --heat-2-pill: #3b625d; --heat-3-pill: #3a5675; --heat-4-pill: #26365c;
+  --match-head: #8e1b15; --theme-match-head: #171512;
+  --radius: 0;
+  --serif: "Georgia", "Times New Roman", Times, serif;
+  color-scheme: light;
+}
+:root[data-theme="newspaper"] body { font-family: var(--serif); }
+:root[data-theme="newspaper"] a { color: var(--text); }
+:root[data-theme="newspaper"] a:hover { color: var(--accent); }
+/* masthead: plain newsprint bar with a double rule under it, the wordmark in blackletter where the font exists */
+:root[data-theme="newspaper"] .topbar {
+  background: var(--bg);
+  -webkit-backdrop-filter: none; backdrop-filter: none;
+  border-bottom: 4px double var(--ink-rule);
+  box-shadow: none;
+}
+:root[data-theme="newspaper"] .brand-name {
+  font-family: "Old English Text MT", "UnifrakturMaguntia", "Engravers Old English", "Times New Roman", serif;
+  font-size: 30px; font-weight: 400; letter-spacing: .01em;
+}
+:root[data-theme="newspaper"] .updated { font-style: italic; }
+/* section heads: small capitals between a heavy rule and a thin one */
+:root[data-theme="newspaper"] .section-head {
+  border-top: 3px solid var(--ink-rule); border-bottom: 1px solid var(--ink-rule);
+  padding: 5px 0 4px; margin-bottom: 12px;
+}
+:root[data-theme="newspaper"] .section-head h2 {
+  font-family: var(--serif); font-size: 17px; font-weight: 700; text-transform: uppercase; letter-spacing: .12em;
+}
+:root[data-theme="newspaper"] .section-head .muted { font-style: italic; }
+/* cards become unboxed columns under a thin ink rule (a heavy one for multi-source stories) */
+:root[data-theme="newspaper"] .cards { gap: 0 22px; }
+:root[data-theme="newspaper"] .card {
+  background: transparent; border: 0; border-top: 1px solid var(--ink-rule); border-radius: 0;
+  padding: 10px 0 14px;
+}
+:root[data-theme="newspaper"] .card.multi { border-top-width: 3px; }
+:root[data-theme="newspaper"] .card h3 { font-family: var(--serif); font-size: 21px; font-weight: 700; line-height: 1.2; }
+:root[data-theme="newspaper"] .card h3 a, :root[data-theme="newspaper"] .row-title { color: var(--text); }
+:root[data-theme="newspaper"] .card h3 a:hover, :root[data-theme="newspaper"] .row-title:hover { color: var(--accent); }
+:root[data-theme="newspaper"] .summary { text-align: justify; -webkit-hyphens: auto; hyphens: auto; }
+:root[data-theme="newspaper"] .meta .source { font-variant: small-caps; letter-spacing: .04em; font-size: 14px; }
+/* List layout: ruled lines on the page, no box */
+:root[data-theme="newspaper"] .rows {
+  background: transparent; border: 0; border-top: 2px solid var(--ink-rule); border-bottom: 1px solid var(--ink-rule); border-radius: 0;
+}
+:root[data-theme="newspaper"] .row { border-top-color: var(--border); padding-left: 2px; padding-right: 2px; }
+:root[data-theme="newspaper"] .row.multi { box-shadow: none; }
+:root[data-theme="newspaper"] .row.multi .row-title { font-weight: 700; }
+:root[data-theme="newspaper"] .row-title { font-family: var(--serif); font-size: 16.5px; font-weight: 600; }
+:root[data-theme="newspaper"] .cve, :root[data-theme="newspaper"] .src-table {
+  background: transparent; border-color: var(--ink-rule); border-radius: 0;
+}
+:root[data-theme="newspaper"] .filter-head {
+  background: transparent; border: 0; border-top: 3px solid var(--ink-rule); border-bottom: 1px solid var(--ink-rule); border-radius: 0;
+}
+:root[data-theme="newspaper"] .filter-kicker { color: var(--accent); }
+:root[data-theme="newspaper"] .filter-head h2 { font-family: var(--serif); }
+/* square, ink-outlined controls (the on/off switches keep their rounded track) */
+:root[data-theme="newspaper"] :is(button, select, input:not([type="checkbox"], [type="radio"]), .tabs, .tabs button, .seg, .seg button, .chip, .nav-item, .cve .score) {
+  border-radius: 0;
+}
+:root[data-theme="newspaper"] :is(button, select, input:not([type="checkbox"], [type="radio"])) { border-color: var(--ink-rule); }
+:root[data-theme="newspaper"] :is(.tabs, .seg) { background: transparent; border-color: var(--ink-rule); }
+:root[data-theme="newspaper"] .tabs button[aria-selected="true"], :root[data-theme="newspaper"] .seg button[aria-pressed="true"] {
+  background: var(--text); color: var(--bg); box-shadow: none;
+}
+:root[data-theme="newspaper"] .chip.on { background: var(--text); border-color: var(--text); color: var(--bg); }
+:root[data-theme="newspaper"] .meta .count { border-radius: 2px; }
+:root[data-theme="newspaper"] .switch:checked { background: var(--text); }
 
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
@@ -336,6 +429,10 @@ button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px s
 .theme-toggle[data-mode="chrome"] .flame-size { transform: scale(1.08); }
 .theme-toggle[data-mode="chrome"] .flame-out { fill: #c3cad2; }
 .theme-toggle[data-mode="chrome"] .flame-in { fill: #ffffff; }
+/* newspaper mode: full flame in printer's ink, black and red */
+.theme-toggle[data-mode="newspaper"] .flame-size { transform: scale(1.08); }
+.theme-toggle[data-mode="newspaper"] .flame-out { fill: #171512; }
+.theme-toggle[data-mode="newspaper"] .flame-in { fill: #b3261e; }
 @media (prefers-reduced-motion: reduce) { .theme-toggle .match-flame { animation: none; } .theme-toggle .flame-size { transition: none; } }
 /* paperclip toggle: on = every headline reads "It looks like you're ..." (ind.clippy) */
 .clippy-toggle { display: inline-flex; align-items: center; padding: 1px 2px; margin: 0 0 0 2px; border: 0; background: none; cursor: pointer; line-height: 0; }

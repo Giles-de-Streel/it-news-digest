@@ -9,13 +9,13 @@
   <link rel="icon" href="favicon.svg?v=2026102906" type="image/svg+xml">
   <link rel="icon" href="icon-192.png?v=2026102906" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="icon-192.png?v=2026102906">
-  <link rel="stylesheet" href="style.css?v=2026112325">
+  <link rel="stylesheet" href="style.css?v=2026120101">
   <script>
     // Before first paint: colour mode (saved ind.theme, else chrome on a first visit) and the header animation switch
     (function () {
       var d = document.documentElement, t = "";
       try { t = JSON.parse(localStorage.getItem("ind.theme") || '""'); } catch (e) {}
-      if (t !== "dark" && t !== "medium" && t !== "light" && t !== "chrome") {
+      if (t !== "dark" && t !== "medium" && t !== "light" && t !== "chrome" && t !== "newspaper") {
         t = "chrome";
       }
       d.setAttribute("data-theme", t);
@@ -243,6 +243,6 @@
     </section>
   </main>
 
-  <script src="app.js?v=2026112327"></script>
+  <script src="app.js?v=2026120101"></script>
 </body>
 </html>
