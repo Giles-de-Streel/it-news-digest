@@ -182,98 +182,113 @@
 /* keep the header content above the sheen */
 :root[data-theme="chrome"] .topbar-inner { position: relative; z-index: 1; }
 
-/* Newspaper: a traditional broadsheet. Newsprint page, black ink, serif type, a blackletter masthead over a
-   double rule, square corners, and stories split by thin ink rules instead of boxed cards. Spot colours stay
-   for meaning (source-count pills, CVSS, exploited badges) but are toned down to printed inks. */
+/* Newspaper: the page as a sheet of real newsprint. The paper is drawn in CSS with no image files: fine fibre
+   grain and uneven tone (SVG turbulence noise, fixed to the window so the sticky header and filter bar match it), a slight yellowing toward the edges, and a soft centre fold
+   plus a horizontal fold. Type is the usual newspaper pairing: Georgia (a serif) for headlines and body,
+   Franklin Gothic (a sans) for section heads, bylines and datelines, with ordinary fallbacks. */
 :root[data-theme="newspaper"] {
-  --bg: #f2ede0;
-  --surface: #f7f3e8;
-  --text: #171512;
-  --muted: #4d483f;
-  --border: #b9b1a0;
-  --ink-rule: #2b2721;
-  --accent: #7a1f12;
-  --accent-soft: #e7dcc6;
+  --bg: #ece6d6;
+  --surface: #f1ecdf;
+  --text: #1b1a17;
+  --muted: #55504a;
+  --border: #c3baa7;
+  --ink-rule: #2e2b26;
+  --accent: #1b1a17;
+  --accent-soft: #ddd5c2;
   --good: #2f5b36;
   --bad: #8e1b15;
   --bad-strong: #8e1b15;
   --warn-strong: #8a4a12;
   --warn: #6e3a08;
   --kev: #6b1a14;
-  --heat-1: #2f5b36; --heat-1-soft: #dfe2cc;
-  --heat-2: #5a4b10; --heat-2-soft: #ece2bf;
-  --heat-3: #6e3a08; --heat-3-soft: #ecd8c0;
-  --heat-4: #8e1b15; --heat-4-soft: #ecd0c8;
-  --heat-1-pill: #3d6b44; --heat-2-pill: #3b625d; --heat-3-pill: #3a5675; --heat-4-pill: #26365c;
-  --match-head: #8e1b15; --theme-match-head: #171512;
+  --heat-1: #2f5b36; --heat-1-soft: #dcdcc6;
+  --heat-2: #5a4b10; --heat-2-soft: #e6dcbc;
+  --heat-3: #6e3a08; --heat-3-soft: #e6d3bc;
+  --heat-4: #8e1b15; --heat-4-soft: #e6cdc4;
+  --heat-1-pill: #44604a; --heat-2-pill: #41605c; --heat-3-pill: #415670; --heat-4-pill: #2c3a58;
+  --match-head: #8e1b15; --theme-match-head: #1b1a17;
   --radius: 0;
-  --serif: "Georgia", "Times New Roman", Times, serif;
+  --np-serif: Georgia, Cambria, "Times New Roman", serif;
+  --np-sans: "Franklin Gothic Medium", "Franklin Gothic", "Libre Franklin", "Arial Narrow", Arial, sans-serif;
+  /* fine grain: high-frequency noise, greyed, laid over the paper colour at low strength */
+  --np-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)' opacity='.16'/%3E%3C/svg%3E");
+  /* uneven tone: large soft blotches, the way cheap paper takes up colour */
+  --np-tone: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='t'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.006' numOctaves='3' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .37 0 0 0 0 .22 0 0 0 .5 -.1'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23t)'/%3E%3C/svg%3E");
   color-scheme: light;
 }
-:root[data-theme="newspaper"] body { font-family: var(--serif); }
+:root[data-theme="newspaper"] body {
+  font-family: var(--np-serif);
+  background-color: var(--bg);
+  background-image: var(--np-grain), var(--np-tone);
+  background-size: 240px 240px, 900px 900px;
+  background-attachment: fixed;
+}
+/* folds and aged edges sit over everything, fixed like a sheet held in front of the reader; clicks pass through */
+:root[data-theme="newspaper"] body::after {
+  content: ""; position: fixed; inset: 0; z-index: 60; pointer-events: none;
+  background:
+    linear-gradient(90deg, transparent calc(50% - 46px), rgba(60, 45, 20, .045) calc(50% - 2px), rgba(255, 252, 240, .5) calc(50% - 1px), rgba(60, 45, 20, .09) calc(50% + 1px), rgba(60, 45, 20, .03) calc(50% + 14px), transparent calc(50% + 60px)),
+    linear-gradient(180deg, transparent calc(46% - 34px), rgba(60, 45, 20, .035) calc(46% - 1px), rgba(255, 252, 240, .4) 46%, rgba(60, 45, 20, .07) calc(46% + 1px), transparent calc(46% + 44px)),
+    radial-gradient(ellipse 75% 70% at 50% 45%, transparent 55%, rgba(150, 115, 55, .10) 85%, rgba(120, 88, 40, .2) 100%);
+}
+@media (max-width: 700px) { :root[data-theme="newspaper"] body::after { background: radial-gradient(ellipse at center, transparent 60%, rgba(120, 88, 40, .16) 100%); } }
 :root[data-theme="newspaper"] a { color: var(--text); }
-:root[data-theme="newspaper"] a:hover { color: var(--accent); }
-/* masthead: plain newsprint bar with a double rule under it, the wordmark in blackletter where the font exists */
+:root[data-theme="newspaper"] a:hover { color: var(--text); text-decoration: underline; }
+/* masthead: the same paper, a bold serif nameplate, and the classic thick-and-thin rule under it */
 :root[data-theme="newspaper"] .topbar {
-  background: var(--bg);
+  background-color: var(--bg);
+  background-image: var(--np-grain), var(--np-tone);
+  background-size: 240px 240px, 900px 900px;
+  background-attachment: fixed;
   -webkit-backdrop-filter: none; backdrop-filter: none;
-  border-bottom: 4px double var(--ink-rule);
-  box-shadow: none;
+  border-bottom: 1px solid var(--ink-rule);
+  box-shadow: 0 2px 0 var(--bg), 0 4px 0 var(--ink-rule);
 }
-:root[data-theme="newspaper"] .brand-name {
-  font-family: "Old English Text MT", "UnifrakturMaguntia", "Engravers Old English", "Times New Roman", serif;
-  font-size: 30px; font-weight: 400; letter-spacing: .01em;
-}
-:root[data-theme="newspaper"] .updated { font-style: italic; }
-/* section heads: small capitals between a heavy rule and a thin one */
-:root[data-theme="newspaper"] .section-head {
-  border-top: 3px solid var(--ink-rule); border-bottom: 1px solid var(--ink-rule);
-  padding: 5px 0 4px; margin-bottom: 12px;
-}
-:root[data-theme="newspaper"] .section-head h2 {
-  font-family: var(--serif); font-size: 17px; font-weight: 700; text-transform: uppercase; letter-spacing: .12em;
-}
-:root[data-theme="newspaper"] .section-head .muted { font-style: italic; }
-/* cards become unboxed columns under a thin ink rule (a heavy one for multi-source stories) */
-:root[data-theme="newspaper"] .cards { gap: 0 22px; }
-:root[data-theme="newspaper"] .card {
-  background: transparent; border: 0; border-top: 1px solid var(--ink-rule); border-radius: 0;
-  padding: 10px 0 14px;
-}
-:root[data-theme="newspaper"] .card.multi { border-top-width: 3px; }
-:root[data-theme="newspaper"] .card h3 { font-family: var(--serif); font-size: 21px; font-weight: 700; line-height: 1.2; }
+:root[data-theme="newspaper"] .brand-name { font-family: var(--np-serif); font-size: 26px; font-weight: 700; letter-spacing: .06em; }
+:root[data-theme="newspaper"] .updated { font-family: var(--np-sans); font-size: 12.5px; letter-spacing: .03em; text-transform: uppercase; }
+:root[data-theme="newspaper"] .tabs button { font-family: var(--np-sans); font-weight: 400; letter-spacing: .03em; }
+/* section heads: sans capitals over a heavy rule, the count line in the same sans */
+:root[data-theme="newspaper"] .section-head { border-top: 3px solid var(--ink-rule); padding-top: 6px; margin-bottom: 12px; }
+:root[data-theme="newspaper"] .section-head h2 { font-family: var(--np-sans); font-size: 15px; font-weight: 400; text-transform: uppercase; letter-spacing: .08em; }
+:root[data-theme="newspaper"] .section-head .muted { font-family: var(--np-sans); font-size: 12.5px; }
+/* cards become unboxed columns under a thin rule (heavier for stories several outlets carried) */
+:root[data-theme="newspaper"] .cards { gap: 0 24px; }
+:root[data-theme="newspaper"] .card { background: transparent; border: 0; border-top: 1px solid var(--ink-rule); border-radius: 0; padding: 10px 0 16px; }
+:root[data-theme="newspaper"] .card.multi { border-top-width: 2px; }
+:root[data-theme="newspaper"] .card h3 { font-family: var(--np-serif); font-size: 20px; font-weight: 700; line-height: 1.22; }
 :root[data-theme="newspaper"] .card h3 a, :root[data-theme="newspaper"] .row-title { color: var(--text); }
-:root[data-theme="newspaper"] .card h3 a:hover, :root[data-theme="newspaper"] .row-title:hover { color: var(--accent); }
-:root[data-theme="newspaper"] .summary { text-align: justify; -webkit-hyphens: auto; hyphens: auto; }
-:root[data-theme="newspaper"] .meta .source { font-variant: small-caps; letter-spacing: .04em; font-size: 14px; }
-/* List layout: ruled lines on the page, no box */
-:root[data-theme="newspaper"] .rows {
-  background: transparent; border: 0; border-top: 2px solid var(--ink-rule); border-bottom: 1px solid var(--ink-rule); border-radius: 0;
-}
+:root[data-theme="newspaper"] .summary { font-size: 15.5px; line-height: 1.55; text-align: justify; -webkit-hyphens: auto; hyphens: auto; }
+:root[data-theme="newspaper"] .meta { font-family: var(--np-sans); font-size: 12.5px; }
+:root[data-theme="newspaper"] .meta .source { font-weight: 400; text-transform: uppercase; letter-spacing: .04em; }
+/* List layout: ruled lines straight on the paper */
+:root[data-theme="newspaper"] .rows { background: transparent; border: 0; border-top: 2px solid var(--ink-rule); border-bottom: 1px solid var(--ink-rule); border-radius: 0; }
 :root[data-theme="newspaper"] .row { border-top-color: var(--border); padding-left: 2px; padding-right: 2px; }
 :root[data-theme="newspaper"] .row.multi { box-shadow: none; }
-:root[data-theme="newspaper"] .row.multi .row-title { font-weight: 700; }
-:root[data-theme="newspaper"] .row-title { font-family: var(--serif); font-size: 16.5px; font-weight: 600; }
-:root[data-theme="newspaper"] .cve, :root[data-theme="newspaper"] .src-table {
-  background: transparent; border-color: var(--ink-rule); border-radius: 0;
-}
-:root[data-theme="newspaper"] .filter-head {
-  background: transparent; border: 0; border-top: 3px solid var(--ink-rule); border-bottom: 1px solid var(--ink-rule); border-radius: 0;
-}
-:root[data-theme="newspaper"] .filter-kicker { color: var(--accent); }
-:root[data-theme="newspaper"] .filter-head h2 { font-family: var(--serif); }
-/* square, ink-outlined controls (the on/off switches keep their rounded track) */
-:root[data-theme="newspaper"] :is(button, select, input:not([type="checkbox"], [type="radio"]), .tabs, .tabs button, .seg, .seg button, .chip, .nav-item, .cve .score) {
-  border-radius: 0;
-}
-:root[data-theme="newspaper"] :is(button, select, input:not([type="checkbox"], [type="radio"])) { border-color: var(--ink-rule); }
-:root[data-theme="newspaper"] :is(.tabs, .seg) { background: transparent; border-color: var(--ink-rule); }
-:root[data-theme="newspaper"] .tabs button[aria-selected="true"], :root[data-theme="newspaper"] .seg button[aria-pressed="true"] {
-  background: var(--text); color: var(--bg); box-shadow: none;
-}
-:root[data-theme="newspaper"] .chip.on { background: var(--text); border-color: var(--text); color: var(--bg); }
+:root[data-theme="newspaper"] .row-title { font-family: var(--np-serif); font-size: 16px; font-weight: 700; }
+:root[data-theme="newspaper"] .row-meta { font-family: var(--np-sans); font-size: 12.5px; }
+:root[data-theme="newspaper"] .cve, :root[data-theme="newspaper"] .src-table { background: transparent; border-color: var(--ink-rule); border-radius: 0; }
+:root[data-theme="newspaper"] .filter-head { background: transparent; border: 0; border-top: 3px solid var(--ink-rule); border-bottom: 1px solid var(--ink-rule); border-radius: 0; }
+:root[data-theme="newspaper"] .filter-kicker { font-family: var(--np-sans); font-weight: 400; color: var(--muted); }
+:root[data-theme="newspaper"] .filter-head h2 { font-family: var(--np-serif); }
+/* sidebar topics and controls: plain sans, square, ink outlines, nothing glossy */
+:root[data-theme="newspaper"] .nav-item { font-family: var(--np-sans); }
+:root[data-theme="newspaper"] :is(button, select, input:not([type="checkbox"], [type="radio"]), .tabs, .tabs button, .seg, .seg button, .chip, .nav-item, .cve .score) { border-radius: 0; }
+/* :where keeps this at low specificity, so buttons with their own fill (source-count pills, selected items) keep it */
+:root[data-theme="newspaper"] :where(button, select, input:not([type="checkbox"], [type="radio"])) { border-color: #8f877a; background: transparent; }
+:root[data-theme="newspaper"] :is(.tabs, .seg) { background: transparent; border-color: #8f877a; }
+:root[data-theme="newspaper"] .seg button { font-family: var(--np-sans); font-weight: 400; }
+:root[data-theme="newspaper"] .tabs button[aria-selected="true"], :root[data-theme="newspaper"] .seg button[aria-pressed="true"] { background: var(--text); color: var(--surface); box-shadow: none; }
+:root[data-theme="newspaper"] .chip.on { background: var(--text); border-color: var(--text); color: var(--surface); }
 :root[data-theme="newspaper"] .meta .count { border-radius: 2px; }
 :root[data-theme="newspaper"] .switch:checked { background: var(--text); }
+/* the selected topic keeps its highlight (the rule above clears button backgrounds), and the topic list sits on the paper */
+:root[data-theme="newspaper"] .nav-item[aria-current="true"] { background: var(--text); }
+:root[data-theme="newspaper"] .nav-item[aria-current="true"] :is(.nav-label, .nav-n) { color: var(--surface); }
+:root[data-theme="newspaper"] .filters {
+  background-color: var(--bg); background-image: var(--np-grain), var(--np-tone);
+  background-size: 240px 240px, 900px 900px; background-attachment: fixed;
+}
+:root[data-theme="newspaper"] .topic-nav { background: transparent; border-color: var(--ink-rule); border-radius: 0; }
 
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
