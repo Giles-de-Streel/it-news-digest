@@ -1,12 +1,12 @@
 {
  "date": "2026-12-02",
- "generated": "2026-12-02T10:16:26+00:00",
+ "generated": "2026-12-02T10:31:26+00:00",
  "window_hours": 36,
  "sources": [
   {
    "source": "BleepingComputer",
    "fetched": 15,
-   "recent": 14,
+   "recent": 15,
    "error": null
   },
   {
@@ -161,14 +161,14 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 65,
-   "recent": 65,
+   "fetched": 64,
+   "recent": 64,
    "error": null
   },
   {
    "source": "Tom's Hardware",
    "fetched": 50,
-   "recent": 18,
+   "recent": 17,
    "error": null
   },
   {
@@ -684,7 +684,7 @@
   {
    "source": "Red Hat security advisories (Important/Critical)",
    "fetched": 245,
-   "recent": 135,
+   "recent": 132,
    "error": null
   },
   {
@@ -749,8 +749,8 @@
   },
   {
    "source": "Embedded Computing Design",
-   "fetched": 80,
-   "recent": 4,
+   "fetched": 100,
+   "recent": 0,
    "error": null
   },
   {
@@ -870,7 +870,7 @@
   {
    "source": "Azure Updates",
    "fetched": 200,
-   "recent": 2,
+   "recent": 1,
    "error": null
   },
   {
@@ -1248,7 +1248,7 @@
   {
    "source": "Octopus Deploy Blog",
    "fetched": 20,
-   "recent": 0,
+   "recent": 5,
    "error": null
   },
   {
@@ -1386,7 +1386,7 @@
   {
    "source": "Arctic Wolf",
    "fetched": 10,
-   "recent": 5,
+   "recent": 4,
    "error": null
   },
   {
@@ -1788,7 +1788,7 @@
   {
    "source": "Semafor Technology & Security",
    "fetched": 33,
-   "recent": 9,
+   "recent": 8,
    "error": null
   },
   {
@@ -2376,7 +2376,7 @@
   {
    "source": "Ortus Solutions blog (BoxLang, ColdBox)",
    "fetched": 15,
-   "recent": 3,
+   "recent": 2,
    "error": null
   },
   {
@@ -2436,7 +2436,7 @@
   {
    "source": "Palo Alto Networks blog",
    "fetched": 10,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -2465,9 +2465,9 @@
   },
   {
    "source": "Google DeepMind blog",
-   "fetched": 100,
-   "recent": 2,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
   },
   {
    "source": "SonicWall PSIRT",
@@ -2513,6 +2513,41 @@
   }
  ],
  "items": [
+  {
+   "id": "64d60f94db41",
+   "title": "CVE-2026-119231: The 3D Print Pricing Calculator plugin for WordPress is vulnerable to limited file deletion due to…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119231",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-02T10:17:12.220000+00:00",
+   "summary": "The 3D Print Pricing Calculator plugin for WordPress is vulnerable to limited file deletion due to insufficient file path validation in the ppc3d_handle_file_upload function in all versions up to, and including, 1.4.8.9.",
+   "kind": "cve",
+   "cve": "CVE-2026-119231",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-119231",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "035b6d1b0c62",
+   "title": "FBI warns of scammers impersonating European venture capitalists",
+   "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+   "source": "BleepingComputer",
+   "source_category": "Security",
+   "published": "2026-12-02T10:16:28+00:00",
+   "summary": "The FBI warned technology startups across the United States that criminals are targeting them by posing as European venture capitalists. [...]",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
   {
    "id": "4b00ef9383e4",
    "title": "RHSA-2026:106697: Important: libfontenc security update",
@@ -5129,6 +5164,72 @@
     "Hardware",
     "System administration",
     "DevOps & SRE"
+   ]
+  },
+  {
+   "id": "13237b705300",
+   "title": "Control which runbooks AI agents can run",
+   "url": "https://octopus.com/blog/control-runbooks-ai-agents-can-run",
+   "source": "Octopus Deploy Blog",
+   "source_category": "DevOps & automation",
+   "published": "2026-12-02T00:00:00+00:00",
+   "summary": "Block AI agents from sensitive runbooks, make agent runs wait for a person to act on them, and set rules across your spaces and projects with Platform Hub policies.",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "id": "012b2a276a2f",
+   "title": "Connect your AI assistant to Octopus with OAuth",
+   "url": "https://octopus.com/blog/octopus-mcp-oauth",
+   "source": "Octopus Deploy Blog",
+   "source_category": "DevOps & automation",
+   "published": "2026-12-02T00:00:00+00:00",
+   "summary": "The Octopus remote MCP now supports OAuth. Sign in with your Octopus account and approve access in your browser, with no API key to create, copy, or paste.",
+   "also_covered_by": [],
+   "topics": [
+    "AI",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "2ad63c755d5d",
+   "title": "Octopus pricing - no shelfware",
+   "url": "https://octopus.com/blog/octopus-pricing-no-shelfware",
+   "source": "Octopus Deploy Blog",
+   "source_category": "DevOps & automation",
+   "published": "2026-12-02T00:00:00+00:00",
+   "summary": "Octopus now has one Platform plan with every feature, a $4,000 first year, renewals based on actual usage, budget protection, and no sales commissions.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "feb9a3b16370",
+   "title": "18-month long-term support for Octopus Server",
+   "url": "https://octopus.com/blog/octopus-server-18-month-lts",
+   "source": "Octopus Deploy Blog",
+   "source_category": "DevOps & automation",
+   "published": "2026-12-02T00:00:00+00:00",
+   "summary": "From 2027.1, one Octopus Server release each year gets 18 months of long-term support. Here's what's covered, and why the LTS is the March release.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "1c62e14ad2b9",
+   "title": "Why your AI transformation needs a charter",
+   "url": "https://octopus.com/blog/why-your-ai-transformation-needs-a-charter",
+   "source": "Octopus Deploy Blog",
+   "source_category": "DevOps & automation",
+   "published": "2026-12-02T00:00:00+00:00",
+   "summary": "How an AI charter gave Octopus teams clear expectations for adopting AI, with principles to guide decisions and a fluency framework for growth.",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
    ]
   },
   {
