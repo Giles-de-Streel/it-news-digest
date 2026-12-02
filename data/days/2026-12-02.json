@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "generated": "2026-12-02T21:16:53+00:00",
+ "generated": "2026-12-02T21:31:27+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -60,7 +60,7 @@
   {
    "source": "The Register",
    "fetched": 50,
-   "recent": 36,
+   "recent": 35,
    "error": null
   },
   {
@@ -161,8 +161,8 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 90,
-   "recent": 90,
+   "fetched": 93,
+   "recent": 93,
    "error": null
   },
   {
@@ -179,9 +179,9 @@
   },
   {
    "source": "The Next Platform",
-   "fetched": 85,
-   "recent": 4,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "NotAFeed: Got a web page instead of the feed (page title \"Are we human?\"); likely a temporary error or bot-check page"
   },
   {
    "source": "Data Center Dynamics",
@@ -341,9 +341,9 @@
   },
   {
    "source": "Mike Dietrich (Oracle upgrades)",
-   "fetched": 25,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "NotAFeed: Got a web page instead of the feed; likely a temporary error or bot-check page"
   },
   {
    "source": "Oracle-Base",
@@ -372,7 +372,7 @@
   {
    "source": "Planet PostgreSQL",
    "fetched": 30,
-   "recent": 7,
+   "recent": 8,
    "error": null
   },
   {
@@ -876,7 +876,7 @@
   {
    "source": "Azure Blog",
    "fetched": 10,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -1433,9 +1433,9 @@
   },
   {
    "source": "EdTech Magazine Higher Ed",
-   "fetched": 0,
-   "recent": 0,
-   "error": "HTTPError: HTTP Error 401: Unauthorized"
+   "fetched": 10,
+   "recent": 1,
+   "error": null
   },
   {
    "source": "ipSpace.net",
@@ -1589,9 +1589,9 @@
   },
   {
    "source": "Prajwal Desai",
-   "fetched": 10,
-   "recent": 1,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "source": "Adrian Roselli",
@@ -1656,7 +1656,7 @@
   {
    "source": "heise online (English)",
    "fetched": 150,
-   "recent": 73,
+   "recent": 74,
    "error": null
   },
   {
@@ -1890,7 +1890,7 @@
   {
    "source": "Calcalist Tech",
    "fetched": 100,
-   "recent": 34,
+   "recent": 33,
    "error": null
   },
   {
@@ -1902,7 +1902,7 @@
   {
    "source": "GamesIndustry.biz",
    "fetched": 100,
-   "recent": 16,
+   "recent": 15,
    "error": null
   },
   {
@@ -2009,8 +2009,8 @@
   },
   {
    "source": "Accessibility news (Google News)",
-   "fetched": 8,
-   "recent": 3,
+   "fetched": 12,
+   "recent": 7,
    "error": null
   },
   {
@@ -2465,9 +2465,9 @@
   },
   {
    "source": "Google DeepMind blog",
-   "fetched": 100,
-   "recent": 2,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
   },
   {
    "source": "SonicWall PSIRT",
@@ -2513,6 +2513,139 @@
   }
  ],
  "items": [
+  {
+   "id": "cd9801a52dab",
+   "title": "Flock announces major staff reduction amid ongoing backlash",
+   "url": "https://therecord.media/flock-safety-cameras-layoffs",
+   "source": "The Record",
+   "source_category": "Security",
+   "published": "2026-12-02T21:30:00+00:00",
+   "summary": "Flock Safety on Wednesday said it is dismissing about 28% of its staff as it fights to stay afloat amid mounting public backlash against its automated license plate reader (ALPR) cameras.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "d1199417c3ac",
+   "title": "OpenVPN 2.7.10 Fixes Security Vulnerabilities and DCO Crashes",
+   "url": "https://linuxiac.com/openvpn-2-7-10-fixes-security-vulnerabilities-and-dco-crashes/",
+   "source": "Linuxiac",
+   "source_category": "Linux admin",
+   "published": "2026-12-02T21:27:38+00:00",
+   "summary": "OpenVPN 2.7.10 patches three security vulnerabilities and fixes networking, routing, and Data Channel Offload issues.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Networking"
+   ]
+  },
+  {
+   "id": "d82c2a3f3138",
+   "title": "CVE-2026-80326: Improper Preservation of Permissions vulnerability in PingIDM allows a lower privileged user to bypass…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-02T21:18:17.590000+00:00",
+   "summary": "Improper Preservation of Permissions vulnerability in PingIDM allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
+   "kind": "cve",
+   "cve": "CVE-2026-80326",
+   "cvss": {
+    "score": 9.3,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-80326",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "f03f9196b465",
+   "title": "CVE-2026-80325: Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-02T21:18:17.430000+00:00",
+   "summary": "Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.",
+   "kind": "cve",
+   "cve": "CVE-2026-80325",
+   "cvss": {
+    "score": 9.3,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-80325",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "0d0d54acc3b5",
+   "title": "CVE-2026-141353: NASA Trick Simulation Environment prior to version 25.1.0 enables the \"variable server\" function by default…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141353",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-02T21:18:08.280000+00:00",
+   "summary": "NASA Trick Simulation Environment prior to version 25.1.0 enables the \"variable server\" function by default with no authentication or IP allowlisting. A remote, unauthenticated attacker who can secure a connection to a simulation with variable server enabled can execute arbitrary python commands on the simulation host…",
+   "kind": "cve",
+   "cve": "CVE-2026-141353",
+   "cvss": {
+    "score": 10.0,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-141353",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Development",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "e32725e96c8f",
+   "title": "CVE-2026-138114: Improper authentication in the login feature in Devolutions Server 2026.3.15.0 and earlier allows an…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138114",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-02T21:18:06.900000+00:00",
+   "summary": "Improper authentication in the login feature in Devolutions Server 2026.3.15.0 and earlier allows an unauthenticated attacker to log in as a domain user via an invalid password.",
+   "kind": "cve",
+   "cve": "CVE-2026-138114",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-138114",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "System administration",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "117e2a1d1cf9",
+   "title": "Patent dispute: Anker barred from selling several wireless chargers",
+   "url": "https://www.heise.de/en/news/Patent-dispute-Anker-barred-from-selling-several-wireless-chargers-11546844.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
+   "source": "heise online (English)",
+   "source_category": "IT industry",
+   "published": "2026-12-02T21:15:00+00:00",
+   "summary": "A patent court has barred Anker from selling several wireless chargers in eight countries, including Germany.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
   {
    "id": "61299a45f078",
    "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
@@ -2733,6 +2866,19 @@
    "also_covered_by": [],
    "topics": [
     "Hardware"
+   ]
+  },
+  {
+   "id": "5f2d4c92d9ef",
+   "title": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
+   "url": "https://therightsmonster.org/",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-02T20:55:39+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
    ]
   },
   {
@@ -3560,6 +3706,19 @@
    "also_covered_by": [],
    "topics": [
     "General IT"
+   ]
+  },
+  {
+   "id": "007cdd337c0d",
+   "title": "Bernie Sanders declares AI ‘national emergency’ in US Senate speech",
+   "url": "https://www.theguardian.com/us-news/2026/dec/02/ai-national-emergency-bernie-sanders-senate-speech",
+   "source": "Guardian Technology",
+   "source_category": "IT industry",
+   "published": "2026-12-02T19:37:59+00:00",
+   "summary": "Independent senator urges pause on advanced AI systems as the industry’s own leaders call for safeguards on development Bernie Sanders declared AI to be a “national emergency” on the floor of the US Senate on Wednesday amid mounting fears over the potential effect of the technology’s rapid development.",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
    ]
   },
   {
@@ -12794,6 +12953,14 @@
      "url": "https://www.nbcnews.com/business/business-news/jensen-huang-gtc-tim-teter-house-testimony-rcna612374",
      "summary": "Jensen Huang made a surprise appearance Wednesday at Nvidia’s GTC conference as members of Congress interviewed the company’s top lawyer, Tim Teter.",
      "published": "2026-12-02T17:22:57+00:00"
+    },
+    {
+     "id": "356c95babd56",
+     "source": "SiliconANGLE",
+     "title": "Jensen Huang acknowledges some Nvidia chips were diverted to China",
+     "url": "https://siliconangle.com/2026/12/02/jensen-huang-acknowledges-some-nvidia-chips-were-diverted-to-china/",
+     "summary": "Nvidia Corp. chief executive Jensen Huang has admitted that some of the company’s artificial intelligence chips were smuggled to China. Huang acknowledged the issue on Tuesday during a nearly 12-hour congressional hearing.",
+     "published": "2026-12-02T21:17:09+00:00"
     }
    ],
    "topics": [
@@ -15256,6 +15423,20 @@
    "also_covered_by": [],
    "topics": [
     "General IT"
+   ]
+  },
+  {
+   "id": "6a0d61f620ef",
+   "title": "Richard Yen: PostgreSQL 19 GIN VACUUM: When the Index Outgrows the Cache",
+   "url": "https://postgr.es/p/9Fg",
+   "source": "Planet PostgreSQL",
+   "source_category": "Databases",
+   "published": "2026-12-02T06:00:00+00:00",
+   "summary": "Also posted in Microsoft Blog for PostgreSQL Trying Out GIN VACUUM in PostgreSQL 19 PostgreSQL 19 improves how VACUUM reads GIN indexes during cleanup, allowing that path to use streaming reads. I was curious how much of a difference that would make in practice, so I tried it out.",
+   "also_covered_by": [],
+   "topics": [
+    "Microsoft & Windows",
+    "Databases"
    ]
   },
   {
