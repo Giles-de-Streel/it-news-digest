@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "generated": "2026-12-03T01:16:26+00:00",
+ "generated": "2026-12-03T01:31:48+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -72,7 +72,7 @@
   {
    "source": "Computerworld",
    "fetched": 20,
-   "recent": 4,
+   "recent": 3,
    "error": null
   },
   {
@@ -114,7 +114,7 @@
   {
    "source": "Windows IT Pro Blog",
    "fetched": 20,
-   "recent": 2,
+   "recent": 0,
    "error": null
   },
   {
@@ -168,7 +168,7 @@
   {
    "source": "Tom's Hardware",
    "fetched": 50,
-   "recent": 21,
+   "recent": 20,
    "error": null
   },
   {
@@ -234,7 +234,7 @@
   {
    "source": "InfoQ",
    "fetched": 15,
-   "recent": 10,
+   "recent": 9,
    "error": null
   },
   {
@@ -246,7 +246,7 @@
   {
    "source": "LWN.net",
    "fetched": 15,
-   "recent": 7,
+   "recent": 5,
    "error": null
   },
   {
@@ -318,7 +318,7 @@
   {
    "source": "Brent Ozar",
    "fetched": 4,
-   "recent": 2,
+   "recent": 1,
    "error": null
   },
   {
@@ -750,7 +750,7 @@
   {
    "source": "Embedded Computing Design",
    "fetched": 81,
-   "recent": 8,
+   "recent": 7,
    "error": null
   },
   {
@@ -1152,7 +1152,7 @@
   {
    "source": "RHEL Blog",
    "fetched": 9,
-   "recent": 0,
+   "recent": 2,
    "error": null
   },
   {
@@ -1505,9 +1505,9 @@
   },
   {
    "source": "Neowin",
-   "fetched": 40,
-   "recent": 40,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "source": "NIST Cybersecurity Insights",
@@ -1542,7 +1542,7 @@
   {
    "source": "RIPE Labs",
    "fetched": 15,
-   "recent": 3,
+   "recent": 2,
    "error": null
   },
   {
@@ -1596,7 +1596,7 @@
   {
    "source": "Adrian Roselli",
    "fetched": 10,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -1631,8 +1631,8 @@
   },
   {
    "source": "OpenAI News",
-   "fetched": 1438,
-   "recent": 5,
+   "fetched": 1440,
+   "recent": 7,
    "error": null
   },
   {
@@ -1704,7 +1704,7 @@
   {
    "source": "9to5Mac",
    "fetched": 100,
-   "recent": 55,
+   "recent": 54,
    "error": null
   },
   {
@@ -1770,7 +1770,7 @@
   {
    "source": "Google Blog",
    "fetched": 20,
-   "recent": 13,
+   "recent": 12,
    "error": null
   },
   {
@@ -1835,7 +1835,7 @@
   },
   {
    "source": "IETF Blog",
-   "fetched": 608,
+   "fetched": 607,
    "recent": 0,
    "error": null
   },
@@ -2009,8 +2009,8 @@
   },
   {
    "source": "Accessibility news (Google News)",
-   "fetched": 14,
-   "recent": 8,
+   "fetched": 8,
+   "recent": 3,
    "error": null
   },
   {
@@ -2184,7 +2184,7 @@
   {
    "source": "9to5Google",
    "fetched": 68,
-   "recent": 35,
+   "recent": 34,
    "error": null
   },
   {
@@ -2436,7 +2436,7 @@
   {
    "source": "Palo Alto Networks blog",
    "fetched": 10,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -2465,9 +2465,9 @@
   },
   {
    "source": "Google DeepMind blog",
-   "fetched": 0,
-   "recent": 0,
-   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+   "fetched": 100,
+   "recent": 2,
+   "error": null
   },
   {
    "source": "SonicWall PSIRT",
@@ -2514,6 +2514,51 @@
  ],
  "items": [
   {
+   "id": "89bd73c8cdc5",
+   "title": "CVE-2026-142691: Dolibarr ERP CRM 8.0.0 through 24.0.4 contains an authentication bypass and path traversal vulnerability in…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142691",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-03T01:17:54.457000+00:00",
+   "summary": "Dolibarr ERP CRM 8.0.0 through 24.0.4 contains an authentication bypass and path traversal vulnerability in htdocs/dav/fileserver.php that allows unauthenticated attackers to write arbitrary files when DAV_ALLOW_PUBLIC_DIR is enabled.",
+   "kind": "cve",
+   "cve": "CVE-2026-142691",
+   "cvss": {
+    "score": 9.2,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-142691",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "a4f37d83fa01",
+   "title": "CVE-2026-142475: A vulnerability was determined in Shenzhen Hugsun Technology HS86Pro14 E1010.667.FE.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142475",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-03T01:17:53.490000+00:00",
+   "summary": "A vulnerability was determined in Shenzhen Hugsun Technology HS86Pro14 E1010.667.FE. This affects an unknown part of the file /vendor/etc/init/hw/init.rk30board.rc of the component flash_img vendor_init Service. Executing a manipulation can lead to improper privilege management. The attack can be launched remotely.",
+   "kind": "cve",
+   "cve": "CVE-2026-142475",
+   "cvss": {
+    "score": 9.9,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-142475",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
    "id": "d6afc63d09d0",
    "title": "Amazon triples its bet on Leo broadband network with hundreds of satellites waiting for launch",
    "url": "https://www.geekwire.com/2026/amazon-leo-triples-bet-satellites/",
@@ -2550,6 +2595,19 @@
    "also_covered_by": [],
    "topics": [
     "Policy & regulation"
+   ]
+  },
+  {
+   "id": "b90c5c3c0e0b",
+   "title": "Mistral AI Brings Digital Signatures to Vibe, Including Some Files Retrieved by Agents",
+   "url": "https://joho-todai.com/en/mistral-ai-vibe-digital-signatures-agents/",
+   "source": "Joho no Todai (English)",
+   "source_category": "IT industry",
+   "published": "2026-12-03T00:33:00+00:00",
+   "summary": "Mistral AI announced digital watermarks and digitally signed provenance information for generative AI output. Vibe signs supported Canvas exports and some files that agents retrieve and provide through chat.",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
    ]
   },
   {
@@ -9364,21 +9422,21 @@
    ]
   },
   {
-   "id": "2558a03a97cb",
-   "title": "Epic Games Brings Fortnite to Linux with Easy Anti-Cheat via Proton",
-   "url": "https://9to5linux.com/epic-games-brings-fortnite-to-linux-with-easy-anti-cheat-via-proton",
-   "source": "9to5Linux",
+   "id": "73f8d59f1165",
+   "title": "Fortnite for Linux is now in beta",
+   "url": "https://www.omgubuntu.co.uk/2026/12/fortnite-for-linux-is-now-in-beta",
+   "source": "OMG! Ubuntu",
    "source_category": "Linux admin",
    "published": "2026-12-02T15:22:20+00:00",
-   "summary": "Epic Games launches Fortnite on Linux with Easy Anti-Cheat via Valve's Proton compatibility layer for Steam Play, based on Wine.",
+   "summary": "Epic Game has announced that Fortnite for Linux is now in beta. We knew that Linux support for the popular online game was coming. Back in October, Epic shared details on a new version of its Easy Anti-Cheat (EAC) implementation for Linux that would enable the game finally run.",
    "also_covered_by": [
     {
-     "id": "73f8d59f1165",
-     "source": "OMG! Ubuntu",
-     "title": "Fortnite for Linux is now in beta",
-     "url": "https://www.omgubuntu.co.uk/2026/12/fortnite-for-linux-is-now-in-beta",
-     "summary": "Epic Game has announced that Fortnite for Linux is now in beta. We knew that Linux support for the popular online game was coming. Back in October, Epic shared details on a new version of its Easy Anti-Cheat (EAC) implementation for Linux that would enable the game finally run.",
-     "published": "2026-12-02T16:31:31+00:00"
+     "id": "2558a03a97cb",
+     "source": "9to5Linux",
+     "title": "Epic Games Brings Fortnite to Linux with Easy Anti-Cheat via Proton",
+     "url": "https://9to5linux.com/epic-games-brings-fortnite-to-linux-with-easy-anti-cheat-via-proton",
+     "summary": "Epic Games launches Fortnite on Linux with Easy Anti-Cheat via Valve's Proton compatibility layer for Steam Play, based on Wine.",
+     "published": "2026-12-02T15:22:20+00:00"
     },
     {
      "id": "f0e29306d65d",
@@ -9411,6 +9469,14 @@
      "url": "https://games.slashdot.org/story/26/12/02/2258223/fortnite-finally-comes-to-linux?utm_source=rss1.0mainlinkanon&utm_medium=feed",
      "summary": "BrianFagioli writes: Fortnite is officially playable on Linux in beta through Proton, thanks to Easy Anti-Cheat (EAC) for Linux v2. The new implementation does not install a kernel module, instead relying on existing Linux kernel security features, eBPF logic, and a system service.",
      "published": "2026-12-02T23:00:00+00:00"
+    },
+    {
+     "id": "6c1542c3c352",
+     "source": "Joho no Todai (English)",
+     "title": "Fortnite Enters Beta on Linux, and EAC Linux v2 Needs No Dedicated Kernel Driver",
+     "url": "https://joho-todai.com/en/fortnite-linux-beta-eac-linux-v2/",
+     "summary": "Epic Games has launched a Linux beta for Fortnite. The Windows game runs through Proton, while its anti-cheat system uses built-in Linux protections. The beta is playable on systems that meet its security requirements.",
+     "published": "2026-12-03T00:50:00+00:00"
     }
    ],
    "topics": [
@@ -18434,6 +18500,35 @@
    "topics": [
     "Vulnerabilities & patches",
     "Linux & open source"
+   ]
+  },
+  {
+   "id": "257bab04e1f6",
+   "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+   "url": "https://openai.com/business/customer-stories/godaddy",
+   "source": "OpenAI News",
+   "source_category": "IT industry",
+   "published": "2026-12-02T00:00:00+00:00",
+   "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "AI",
+    "Pen testing & red team"
+   ]
+  },
+  {
+   "id": "f9f78bf75028",
+   "title": "Momentic builds software tests that adapt as products change",
+   "url": "https://openai.com/business/customer-stories/momentic",
+   "source": "OpenAI News",
+   "source_category": "IT industry",
+   "published": "2026-12-02T00:00:00+00:00",
+   "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+   "also_covered_by": [],
+   "topics": [
+    "Threats & malware",
+    "System administration"
    ]
   },
   {
