@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "generated": "2026-12-04T17:16:21+00:00",
+ "generated": "2026-12-04T17:31:08+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -42,7 +42,7 @@
   {
    "source": "SANS ISC",
    "fetched": 10,
-   "recent": 2,
+   "recent": 3,
    "error": null
   },
   {
@@ -161,14 +161,14 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 58,
-   "recent": 58,
+   "fetched": 69,
+   "recent": 69,
    "error": null
   },
   {
    "source": "Tom's Hardware",
    "fetched": 50,
-   "recent": 25,
+   "recent": 26,
    "error": null
   },
   {
@@ -372,13 +372,13 @@
   {
    "source": "Planet PostgreSQL",
    "fetched": 30,
-   "recent": 11,
+   "recent": 10,
    "error": null
   },
   {
    "source": "Percona Blog",
    "fetched": 10,
-   "recent": 3,
+   "recent": 4,
    "error": null
   },
   {
@@ -780,7 +780,7 @@
   {
    "source": "Zephyr Project blog",
    "fetched": 10,
-   "recent": 1,
+   "recent": 2,
    "error": null
   },
   {
@@ -905,7 +905,7 @@
   },
   {
    "source": "Red Hat Ansible blog",
-   "fetched": 7,
+   "fetched": 8,
    "recent": 0,
    "error": null
   },
@@ -1476,7 +1476,7 @@
   {
    "source": "ZDNet",
    "fetched": 25,
-   "recent": 4,
+   "recent": 5,
    "error": null
   },
   {
@@ -1758,7 +1758,7 @@
   {
    "source": "Resilience Media",
    "fetched": 10,
-   "recent": 2,
+   "recent": 3,
    "error": null
   },
   {
@@ -1889,7 +1889,7 @@
   },
   {
    "source": "Calcalist Tech",
-   "fetched": 92,
+   "fetched": 93,
    "recent": 29,
    "error": null
   },
@@ -2009,8 +2009,8 @@
   },
   {
    "source": "Accessibility news (Google News)",
-   "fetched": 11,
-   "recent": 6,
+   "fetched": 23,
+   "recent": 13,
    "error": null
   },
   {
@@ -2315,7 +2315,7 @@
   },
   {
    "source": "Red Hat OpenShift blog",
-   "fetched": 10,
+   "fetched": 9,
    "recent": 0,
    "error": null
   },
@@ -2514,6 +2514,356 @@
  ],
  "items": [
   {
+   "id": "8d50f433820e",
+   "title": "Exposing a Vulnerable Keycloak Server to the Internet",
+   "url": "https://isc.sans.edu/diary/rss/33576",
+   "source": "SANS ISC",
+   "source_category": "Security",
+   "published": "2026-12-04T17:26:31+00:00",
+   "summary": "About two weeks ago, the \"Java4Shell\" vulnerability was announced and patched (CVE-2026-114938). This memory corruption vulnerability in Java&#;x26;#;39;s BASE64 decoder can be exploited by passing specially crafted BASE64 strings to a Java application.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Development"
+   ],
+   "cves": [
+    {
+     "id": "CVE-2026-114938",
+     "score": 8.1,
+     "severity": "High",
+     "version": "3.1",
+     "scored_by": "oracle"
+    }
+   ],
+   "exploit": {
+    "epss": {
+     "id": "CVE-2026-114938",
+     "score": 0.72539,
+     "percentile": 0.9945,
+     "date": "2026-12-04"
+    }
+   }
+  },
+  {
+   "id": "89bb98559253",
+   "title": "AWS reduces data center development timeline to 12 months",
+   "url": "https://www.datacenterdynamics.com/en/news/aws-reduces-data-center-development-timeline-to-12-months/",
+   "source": "Data Center Dynamics",
+   "source_category": "Hardware",
+   "published": "2026-12-04T17:20:36+00:00",
+   "summary": "Also claims to have eked out 750MW of capacity through optimization efforts",
+   "also_covered_by": [],
+   "topics": [
+    "Cloud & infrastructure",
+    "Hardware"
+   ]
+  },
+  {
+   "id": "86566f40bef5",
+   "title": "CVE-2026-77432: activity_notification provides integrated user activity notifications for Ruby on Rails.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77432",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-04T17:19:59.060000+00:00",
+   "summary": "activity_notification provides integrated user activity notifications for Ruby on Rails. Prior to version 2.7.0, the notifications_api_controller.rb bulk endpoints (open_all and destroy_all) pass unfiltered request parameters to filtered_by_options, which passes a custom_filter value directly to ActiveRecord's where()…",
+   "kind": "cve",
+   "cve": "CVE-2026-77432",
+   "cvss": {
+    "score": 9.3,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-77432",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "4627dbdbbf8f",
+   "title": "CVE-2026-47677: FacturaScripts is an open source accounting and invoicing software.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-47677",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-04T17:19:57.910000+00:00",
+   "summary": "FacturaScripts is an open source accounting and invoicing software. Prior to version 2026.3, there is an authentication bypass in FacturaScripts. /login?action=two-factor-validation accepts brute-forceable TOTP without password or CSRF protection. This issue has been patched in version 2026.3.",
+   "kind": "cve",
+   "cve": "CVE-2026-47677",
+   "cvss": {
+    "score": 9.3,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-47677",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "3525e7af4cce",
+   "title": "CVE-2026-45262: FacturaScripts is an open source accounting and invoicing software.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-45262",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-04T17:19:57.307000+00:00",
+   "summary": "FacturaScripts is an open source accounting and invoicing software. Prior to version 2026.2, Core/Where.php::sqlColumn() exempts any field name that contains both ( and ) from identifier escaping.",
+   "kind": "cve",
+   "cve": "CVE-2026-45262",
+   "cvss": {
+    "score": 9.9,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-45262",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
+   "id": "d08e0f60a0c9",
+   "title": "CVE-2026-145153: LangChain4j before 1.5.4-beta11, 1.11.12-beta19, 1.19.4-beta29, and 1.23.0-beta33 contains an injection…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145153",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-04T17:19:46.360000+00:00",
+   "summary": "LangChain4j before 1.5.4-beta11, 1.11.12-beta19, 1.19.4-beta29, and 1.23.0-beta33 contains an injection vulnerability in embedding store metadata filters that writes non-String values into queries via toString() without escaping.",
+   "kind": "cve",
+   "cve": "CVE-2026-145153",
+   "cvss": {
+    "score": 9.2,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-145153",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "57a8680203c7",
+   "title": "Artemis III Crew Inspects Orion",
+   "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+   "source": "NASA News Releases",
+   "source_category": "Science & space",
+   "published": "2026-12-04T17:19:39+00:00",
+   "summary": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "9972344c9762",
+   "title": "CVE-2026-145055: PraisonAI pip praisonai before 4.8.0, praisonaiagents and npm praisonai before 1.8.0, and praisonai-bot,…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145055",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-04T17:19:35.507000+00:00",
+   "summary": "PraisonAI pip praisonai before 4.8.0, praisonaiagents and npm praisonai before 1.8.0, and praisonai-bot, praisonai-browser, praisonai-code, praisonai-deploy, praisonai-mcp and praisonai-sandbox before 0.2.0 have insecure defaults: built-in servers may bind all interfaces or accept requests without a token, file and…",
+   "kind": "cve",
+   "cve": "CVE-2026-145055",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-145055",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Development",
+    "Supply chain security"
+   ]
+  },
+  {
+   "id": "a661ce60219d",
+   "title": "CVE-2026-145051: WWBN AVideo before 29.9.0 contains an authentication bypass vulnerability in the LoginWordPress plugin that…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145051",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-04T17:19:33.107000+00:00",
+   "summary": "WWBN AVideo before 29.9.0 contains an authentication bypass vulnerability in the LoginWordPress plugin that allows unauthenticated attackers to log in as any account by matching usernames on the configured WordPress site.",
+   "kind": "cve",
+   "cve": "CVE-2026-145051",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-145051",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "283707b82814",
+   "title": "CVE-2026-145040: WWBN AVideo before 29.9.0 contains a blind sql injection vulnerability that allows unauthenticated attackers…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145040",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-04T17:19:29.580000+00:00",
+   "summary": "WWBN AVideo before 29.9.0 contains a blind sql injection vulnerability that allows unauthenticated attackers to infer database contents by supplying unsafe sort keys to the public video listing ORDER BY clause.",
+   "kind": "cve",
+   "cve": "CVE-2026-145040",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-145040",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Databases",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "34b3c3276717",
+   "title": "CVE-2026-145039: SiYuan before 3.8.11 contains a stored cross-site scripting vulnerability in the protyle asset picker's…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145039",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-04T17:19:29.193000+00:00",
+   "summary": "SiYuan before 3.8.11 contains a stored cross-site scripting vulnerability in the protyle asset picker's renderAssetList, which inserts unescaped asset filenames via innerHTML.",
+   "kind": "cve",
+   "cve": "CVE-2026-145039",
+   "cvss": {
+    "score": 9.4,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-145039",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "a7c2ebd6dc6f",
+   "title": "CVE-2026-145038: SiYuan 3.8.8-alpha.4 before 3.8.11 contains a stored cross-site scripting vulnerability because the unused…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145038",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-04T17:19:28.890000+00:00",
+   "summary": "SiYuan 3.8.8-alpha.4 before 3.8.11 contains a stored cross-site scripting vulnerability because the unused asset cleanup dialog for encrypted notebooks does not treat imported asset names as plain text.",
+   "kind": "cve",
+   "cve": "CVE-2026-145038",
+   "cvss": {
+    "score": 9.0,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-145038",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "2d00e250a7da",
+   "title": "CVE-2026-145025: Grav API plugin before 1.1.21 validates the client-supplied admin_base_url or Origin header with PHP…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145025",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-04T17:19:26.177000+00:00",
+   "summary": "Grav API plugin before 1.1.21 validates the client-supplied admin_base_url or Origin header with PHP parse_url() but places the raw string in password reset links, so a backslash-containing URL passes the host check while browsers resolve it to an attacker host.",
+   "kind": "cve",
+   "cve": "CVE-2026-145025",
+   "cvss": {
+    "score": 9.6,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-145025",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "1ca940dd8498",
+   "title": "CVE-2026-129109: Calico installations managed by the Tigera Operator install a FlexVolume driver (nodeagent~uds/uds) on every…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129109",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-04T17:19:05.470000+00:00",
+   "summary": "Calico installations managed by the Tigera Operator install a FlexVolume driver (nodeagent~uds/uds) on every Linux node by default, and the kubelet runs this driver as root on the host whenever a pod mounts a volume that uses it.",
+   "kind": "cve",
+   "cve": "CVE-2026-129109",
+   "cvss": {
+    "score": 9.4,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-129109",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
+   "id": "4bf1b07598ab",
+   "title": "Harvest Now, Decrypt Later — Zephyr Podcast #061",
+   "url": "https://www.zephyrproject.org/harvest-now-decrypt-later-zephyr-podcast-061/",
+   "source": "Zephyr Project blog",
+   "source_category": "Embedded",
+   "published": "2026-12-04T17:18:00+00:00",
+   "summary": "OMRON’s electronic components business is now Aratas Helmut Lord on post-quantum cryptography and Bluetooth LE pairing PMBus support coming, for digital power converters SFF-8472 support coming, for SFP module identification and diagnostics More options for dedicated workqueues Compressed log messages , for the most…",
+   "also_covered_by": [],
+   "topics": [
+    "Embedded & IoT",
+    "TLS & PKI"
+   ]
+  },
+  {
+   "id": "d507b5bcad92",
+   "title": "Advantage in defence AI is decided after deployment",
+   "url": "https://resiliencemedia.co/advantage-in-defence-ai-is-decided-after-deployment/",
+   "source": "Resilience Media",
+   "source_category": "IT industry",
+   "published": "2026-12-04T17:15:15+00:00",
+   "summary": "How quickly a system can be changed after it is fielded matters as much as what it can do on delivery. Few lessons from Ukraine are clearer. Less settled are the two questions that follow from it. Who has the authority to change a system? And what kind of architecture makes change possible at all? […]",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "id": "4ea851bda62b",
+   "title": "Rockstar submits GTA 6 and previously unseen archive of game’s creation to National Library of France on a hard drive",
+   "url": "https://www.tomshardware.com/video-games/rockstar-submits-gta-6-and-previously-unseen-archive-of-games-creation-to-national-library-of-france-on-a-hard-drive-unprecedented-donation-sees-game-sketches-transcripts-internal-documents-immortalized-alongside-mozart-victor-hugo",
+   "source": "Tom's Hardware",
+   "source_category": "Hardware",
+   "published": "2026-12-04T17:15:00+00:00",
+   "summary": "Rockstar donated a hard drive containing the documentation of how it built GTA VI over eight years, including design files and unreleased working versions of the game.",
+   "also_covered_by": [],
+   "topics": [
+    "Hardware"
+   ]
+  },
+  {
    "id": "532dbb82caf9",
    "title": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
    "url": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/",
@@ -2524,6 +2874,19 @@
    "also_covered_by": [],
    "topics": [
     "General IT"
+   ]
+  },
+  {
+   "id": "46f7149e5a81",
+   "title": "Three Conferences, Three Countries, and one Raspberry Pi Cluster",
+   "url": "https://www.percona.com/blog/three-conferences-three-countries-and-one-raspberry-pi-cluster/",
+   "source": "Percona Blog",
+   "source_category": "Databases",
+   "published": "2026-12-04T17:11:35+00:00",
+   "summary": "While packing for three conferences in three countries, I decide to bring a Raspberry Pi cluster I’ve been using for demos. I’ll be meeting coworkers I usually only see online, and I want to show them what I’ve been building. That decision is about to snowball, but we’ll get to that later.",
+   "also_covered_by": [],
+   "topics": [
+    "Embedded & IoT"
    ]
   },
   {
@@ -2552,6 +2915,19 @@
     "Cloud & infrastructure",
     "AI",
     "Development"
+   ]
+  },
+  {
+   "id": "51bf7329a523",
+   "title": "Icewind Dale",
+   "url": "https://www.filfre.net/2026/12/icewind-dale/",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-04T17:08:25+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
    ]
   },
   {
@@ -2770,6 +3146,19 @@
    "also_covered_by": [],
    "topics": [
     "Cloud & infrastructure"
+   ]
+  },
+  {
+   "id": "d0dc4a106a17",
+   "title": "This new iPhone Photos feature will fix your biggest problem with Favorites",
+   "url": "https://www.zdnet.com/tech/iphone-photos-star-ratings-ios-27/",
+   "source": "ZDNet",
+   "source_category": "IT industry",
+   "published": "2026-12-04T16:59:31+00:00",
+   "summary": "Need a more effective way to organize your thousands of photos and videos? Try this new iOS 27 feature.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
    ]
   },
   {
