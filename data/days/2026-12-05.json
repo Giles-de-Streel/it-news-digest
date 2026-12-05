@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generated": "2026-12-05T17:30:59+00:00",
+ "generated": "2026-12-05T17:46:50+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -114,7 +114,7 @@
   {
    "source": "Windows IT Pro Blog",
    "fetched": 20,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -179,9 +179,9 @@
   },
   {
    "source": "The Next Platform",
-   "fetched": 85,
-   "recent": 2,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "NotAFeed: Got a web page instead of the feed (page title \"Are we human?\"); likely a temporary error or bot-check page"
   },
   {
    "source": "Data Center Dynamics",
@@ -228,7 +228,7 @@
   {
    "source": "Lobsters",
    "fetched": 25,
-   "recent": 15,
+   "recent": 16,
    "error": null
   },
   {
@@ -240,7 +240,7 @@
   {
    "source": "The New Stack",
    "fetched": 26,
-   "recent": 12,
+   "recent": 13,
    "error": null
   },
   {
@@ -341,9 +341,9 @@
   },
   {
    "source": "Mike Dietrich (Oracle upgrades)",
-   "fetched": 25,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "NotAFeed: Got a web page instead of the feed; likely a temporary error or bot-check page"
   },
   {
    "source": "Oracle-Base",
@@ -683,8 +683,8 @@
   },
   {
    "source": "Red Hat security advisories (Important/Critical)",
-   "fetched": 67,
-   "recent": 4,
+   "fetched": 68,
+   "recent": 5,
    "error": null
   },
   {
@@ -1589,9 +1589,9 @@
   },
   {
    "source": "Prajwal Desai",
-   "fetched": 10,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "source": "Adrian Roselli",
@@ -2514,6 +2514,89 @@
  ],
  "items": [
   {
+   "id": "c38bb1e5f38c",
+   "title": "systemd 263-rc2 Can Automatically Authorize Thunderbolt and USB4 Devices Early in Boot",
+   "url": "https://joho-todai.com/en/systemd-263-rc2-thunderbolt-usb4-auto-approval/",
+   "source": "Joho no Todai (English)",
+   "source_category": "IT industry",
+   "published": "2026-12-05T17:38:00+00:00",
+   "summary": "systemd 263-rc2 adds an automatic authorization rule for Thunderbolt and USB4 devices on Linux. Where IOMMU DMA protection is active and the security level is set to user, peripherals connected through a dock can become available earlier in the boot process.",
+   "also_covered_by": [],
+   "topics": [
+    "Linux & open source",
+    "System administration"
+   ]
+  },
+  {
+   "id": "d5d55480957c",
+   "title": "Cryptography changes in OpenSSH",
+   "url": "https://undeadly.org/cgi?action=article&sid=20261205121940",
+   "source": "Lobsters",
+   "source_category": "Development",
+   "published": "2026-12-05T17:37:31+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "TLS & PKI"
+   ]
+  },
+  {
+   "id": "b6324683fbe4",
+   "title": "Anthropic and OpenAI confirm their researchers found \"weaknesses in some of the cryptography that protects the internet\", but the findings don't affect NIST PQC",
+   "url": "https://www.techmeme.com/261205/p12#a261205p12",
+   "source": "Techmeme",
+   "source_category": "IT industry",
+   "published": "2026-12-05T17:35:01+00:00",
+   "summary": "Anthropic : Anthropic and OpenAI confirm their researchers found “weaknesses in some of the cryptography that protects the internet”, but the findings don't affect NIST PQC — In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses …",
+   "also_covered_by": [],
+   "topics": [
+    "AI",
+    "TLS & PKI"
+   ]
+  },
+  {
+   "id": "a7092ca33e6b",
+   "title": "Amazon Ergo vs. GPT-6.2 Astra: Nearly identical performance at 2x the cost and 280% slower",
+   "url": "https://thenewstack.io/amazon-ergo-vs-chatgpt-astra/",
+   "source": "The New Stack",
+   "source_category": "Development",
+   "published": "2026-12-05T17:30:00+00:00",
+   "summary": "AWS Ergo, which debuted on Tuesday at the annual AWS re:Invent conference, is an AI model built for coding work.",
+   "also_covered_by": [],
+   "topics": [
+    "Cloud & infrastructure",
+    "AI",
+    "Development"
+   ]
+  },
+  {
+   "id": "5f6fa07317af",
+   "title": "RHSA-2026:109165: Critical: kernel security, bug fix, and enhancement update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:109165",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-05T17:29:25+00:00",
+   "summary": "An update for kernel is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Critical.",
+   "also_covered_by": [],
+   "topics": [
+    "Linux & open source"
+   ]
+  },
+  {
+   "id": "819f28e69b8a",
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-05T17:24:50+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "AI",
+    "TLS & PKI"
+   ]
+  },
+  {
    "id": "c82bc784a277",
    "title": "RHSA-2026:109164: Critical: kernel security, bug fix, and enhancement update",
    "url": "https://access.redhat.com/errata/RHSA-2026:109164",
@@ -2525,6 +2608,19 @@
    "topics": [
     "Vulnerabilities & patches",
     "Linux & open source"
+   ]
+  },
+  {
+   "id": "50d592c1f1a4",
+   "title": "Thunderbird Bug Can Replace a Reply Recipient With an Autocomplete Suggestion: Fix Lands for 164",
+   "url": "https://joho-todai.com/en/thunderbird-reply-address-bug-fix-164/",
+   "source": "Joho no Todai (English)",
+   "source_category": "IT industry",
+   "published": "2026-12-05T17:18:00+00:00",
+   "summary": "A Thunderbird bug can let an autocomplete suggestion from another compose window overwrite a reply recipient. Suggestions from a different address field can also change an address during saving or sending. A fix for Thunderbird 164 has landed in the development branch.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
    ]
   },
   {
