@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "generated": "2026-12-06T19:15:55+00:00",
+ "generated": "2026-12-06T19:30:55+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -161,8 +161,8 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 30,
-   "recent": 30,
+   "fetched": 37,
+   "recent": 37,
    "error": null
   },
   {
@@ -228,7 +228,7 @@
   {
    "source": "Lobsters",
    "fetched": 25,
-   "recent": 20,
+   "recent": 19,
    "error": null
   },
   {
@@ -341,9 +341,9 @@
   },
   {
    "source": "Mike Dietrich (Oracle upgrades)",
-   "fetched": 0,
+   "fetched": 25,
    "recent": 0,
-   "error": "NotAFeed: Got a web page instead of the feed; likely a temporary error or bot-check page"
+   "error": null
   },
   {
    "source": "Oracle-Base",
@@ -1134,7 +1134,7 @@
   {
    "source": "Windows Admin Center Blog",
    "fetched": 20,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -1170,7 +1170,7 @@
   {
    "source": "It's FOSS",
    "fetched": 15,
-   "recent": 3,
+   "recent": 2,
    "error": null
   },
   {
@@ -1589,9 +1589,9 @@
   },
   {
    "source": "Prajwal Desai",
-   "fetched": 0,
+   "fetched": 10,
    "recent": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "error": null
   },
   {
    "source": "Adrian Roselli",
@@ -1656,7 +1656,7 @@
   {
    "source": "heise online (English)",
    "fetched": 150,
-   "recent": 8,
+   "recent": 10,
    "error": null
   },
   {
@@ -2009,7 +2009,7 @@
   },
   {
    "source": "Accessibility news (Google News)",
-   "fetched": 30,
+   "fetched": 31,
    "recent": 3,
    "error": null
   },
@@ -2465,9 +2465,9 @@
   },
   {
    "source": "Google DeepMind blog",
-   "fetched": 100,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
   },
   {
    "source": "SonicWall PSIRT",
@@ -2513,6 +2513,209 @@
   }
  ],
  "items": [
+  {
+   "id": "284b0e08a9a4",
+   "title": "CVE-2026-145831: Tbed through 20240319 contains a path traversal vulnerability in SetFiles.changeFile_new that allows…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145831",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-06T19:17:01.013000+00:00",
+   "summary": "Tbed through 20240319 contains a path traversal vulnerability in SetFiles.changeFile_new that allows unauthenticated attackers to overwrite and delete files by supplying crafted multipart filenames.",
+   "kind": "cve",
+   "cve": "CVE-2026-145831",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-145831",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "2d255c9899f5",
+   "title": "CVE-2026-145829: Edgeless Systems Contrast through 1.28.1 contains an attestation binding weakness in attested TLS that binds…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145829",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-06T19:17:00.600000+00:00",
+   "summary": "Edgeless Systems Contrast through 1.28.1 contains an attestation binding weakness in attested TLS that binds evidence to the TLS public key but not the handshake. Attackers who extract an enclave's TLS private key via side-channel or TEE flaws can reuse evidence to impersonate the attested workload to relying parties.",
+   "kind": "cve",
+   "cve": "CVE-2026-145829",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-145829",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "TLS & PKI"
+   ]
+  },
+  {
+   "id": "d60e2e0693fe",
+   "title": "CVE-2026-145826: Assinador Serpro before 4.6.0 contains an improper certificate validation vulnerability that allows…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145826",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-06T19:17:00.037000+00:00",
+   "summary": "Assinador Serpro before 4.6.0 contains an improper certificate validation vulnerability that allows network-positioned attackers to intercept HTTPS traffic by exploiting disabled TLS certificate and hostname checks.",
+   "kind": "cve",
+   "cve": "CVE-2026-145826",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-145826",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "TLS & PKI",
+    "Networking"
+   ]
+  },
+  {
+   "id": "7594e62acaba",
+   "title": "OpenSSH Adds ssh-mldsa87-p384 to Its Development Branch for Post-Quantum Authentication",
+   "url": "https://joho-todai.com/en/openssh-mldsap384-quantum-resistant-signatures/",
+   "source": "Joho no Todai (English)",
+   "source_category": "IT industry",
+   "published": "2026-12-06T19:17:00+00:00",
+   "summary": "The OpenSSH development branch has added a composite signature that combines the post-quantum ML-DSA-87 algorithm with the conventional elliptic-curve signature ECDSA P-384. It accepts the composite only if both signatures verify, preserving existing protections as users transition to the new algorithm.",
+   "also_covered_by": [],
+   "topics": [
+    "System administration",
+    "TLS & PKI",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "24b43a7193e8",
+   "title": "Musk blames “third party” for Tesla’s HW3 debacle",
+   "url": "https://www.heise.de/en/news/Musk-blames-third-party-for-Tesla-s-HW3-debacle-11550975.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
+   "source": "heise online (English)",
+   "source_category": "IT industry",
+   "published": "2026-12-06T19:17:00+00:00",
+   "summary": "Older models’ driver-assistance problems are supposedly the fault of a “third party” — affected owners are offered a discount on a new Tesla.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "3580fe9dc911",
+   "title": "CVE-2026-145825: Memphis through 1.4.4 contains a hardcoded default root password vulnerability that allows unauthenticated…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145825",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-06T19:16:59.817000+00:00",
+   "summary": "Memphis through 1.4.4 contains a hardcoded default root password vulnerability that allows unauthenticated attackers to gain administrative access when ROOT_PASSWORD is unset.",
+   "kind": "cve",
+   "cve": "CVE-2026-145825",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-145825",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "e8f16d5f0aef",
+   "title": "CVE-2026-145814: MeterSphere 3.6.4-lts through 3.6.10-lts contains an authentication bypass vulnerability in…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145814",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-06T19:16:57.723000+00:00",
+   "summary": "MeterSphere 3.6.4-lts through 3.6.10-lts contains an authentication bypass vulnerability in ApiKeyHandler.getUser that allows unauthenticated attackers to log in using only a valid accessKey.",
+   "kind": "cve",
+   "cve": "CVE-2026-145814",
+   "cvss": {
+    "score": 9.2,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-145814",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "cb7e51481d0b",
+   "title": "CVE-2026-145811: Mycodo before 8.18.0 contains a missing authentication vulnerability in the Pyro5 RPC server of…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145811",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-06T19:16:57.167000+00:00",
+   "summary": "Mycodo before 8.18.0 contains a missing authentication vulnerability in the Pyro5 RPC server of mycodo_daemon.py, which listens on all interfaces on TCP port 9080.",
+   "kind": "cve",
+   "cve": "CVE-2026-145811",
+   "cvss": {
+    "score": 9.4,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-145811",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "312ab74505b0",
+   "title": "CVE-2026-145810: NebulaGraph through 3.8.0 contains a missing authentication vulnerability in the metad Thrift MetaService…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145810",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-06T19:16:56.987000+00:00",
+   "summary": "NebulaGraph through 3.8.0 contains a missing authentication vulnerability in the metad Thrift MetaService that allows unauthenticated attackers to invoke user and role management RPCs.",
+   "kind": "cve",
+   "cve": "CVE-2026-145810",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-145810",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "e76d586f1833",
+   "title": "AI to reshape jobs: 89 million net new roles, but training gap looms",
+   "url": "https://www.heise.de/en/news/AI-to-reshape-jobs-89-million-net-new-roles-but-training-gap-looms-11550923.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
+   "source": "heise online (English)",
+   "source_category": "IT industry",
+   "published": "2026-12-06T19:16:00+00:00",
+   "summary": "A World Economic Forum study says AI is reshaping the labor market. But one in seven workers is likely to miss out on the training they need.",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
   {
    "id": "d2f36eb4d30d",
    "title": "China’s Moore Threads Says It Delivered 20,000 MTT S5000 GPUs for a Single AI Cluster",
