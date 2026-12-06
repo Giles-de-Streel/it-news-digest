@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generated": "2026-12-06T03:31:27+00:00",
+ "generated": "2026-12-06T03:46:10+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -60,7 +60,7 @@
   {
    "source": "The Register",
    "fetched": 50,
-   "recent": 11,
+   "recent": 10,
    "error": null
   },
   {
@@ -101,14 +101,14 @@
   },
   {
    "source": "Slashdot",
-   "fetched": 15,
-   "recent": 15,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "ParseError: no element found: line 1, column 0"
   },
   {
    "source": "CircleID",
    "fetched": 15,
-   "recent": 6,
+   "recent": 4,
    "error": null
   },
   {
@@ -168,7 +168,7 @@
   {
    "source": "Tom's Hardware",
    "fetched": 50,
-   "recent": 17,
+   "recent": 16,
    "error": null
   },
   {
@@ -222,7 +222,7 @@
   {
    "source": "Hacker News",
    "fetched": 30,
-   "recent": 26,
+   "recent": 25,
    "error": null
   },
   {
@@ -234,7 +234,7 @@
   {
    "source": "InfoQ",
    "fetched": 15,
-   "recent": 3,
+   "recent": 2,
    "error": null
   },
   {
@@ -606,7 +606,7 @@
   {
    "source": "TechRepublic",
    "fetched": 20,
-   "recent": 11,
+   "recent": 10,
    "error": null
   },
   {
@@ -683,8 +683,8 @@
   },
   {
    "source": "Red Hat security advisories (Important/Critical)",
-   "fetched": 49,
-   "recent": 6,
+   "fetched": 50,
+   "recent": 7,
    "error": null
   },
   {
@@ -702,7 +702,7 @@
   {
    "source": "Cybersecurity Dive",
    "fetched": 10,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -749,9 +749,9 @@
   },
   {
    "source": "Embedded Computing Design",
-   "fetched": 0,
+   "fetched": 100,
    "recent": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "error": null
   },
   {
    "source": "Electronic Design",
@@ -1554,7 +1554,7 @@
   {
    "source": "Rapid7 Blog",
    "fetched": 20,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -1680,7 +1680,7 @@
   {
    "source": "VnExpress International (Tech)",
    "fetched": 60,
-   "recent": 8,
+   "recent": 7,
    "error": null
   },
   {
@@ -1871,9 +1871,9 @@
   },
   {
    "source": "Sectigo",
-   "fetched": 0,
+   "fetched": 4,
    "recent": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "error": null
   },
   {
    "source": "Terence Tao",
@@ -1884,14 +1884,14 @@
   {
    "source": "CBS News Tech",
    "fetched": 30,
-   "recent": 10,
+   "recent": 9,
    "error": null
   },
   {
    "source": "Calcalist Tech",
-   "fetched": 0,
-   "recent": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "fetched": 100,
+   "recent": 10,
+   "error": null
   },
   {
    "source": "Game Developer",
@@ -2009,9 +2009,9 @@
   },
   {
    "source": "Accessibility news (Google News)",
-   "fetched": 0,
-   "recent": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "fetched": 26,
+   "recent": 2,
+   "error": null
   },
   {
    "source": "Microsoft 365 status",
@@ -2376,7 +2376,7 @@
   {
    "source": "Ortus Solutions blog (BoxLang, ColdBox)",
    "fetched": 15,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -2465,9 +2465,9 @@
   },
   {
    "source": "Google DeepMind blog",
-   "fetched": 100,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
   },
   {
    "source": "SonicWall PSIRT",
@@ -2514,6 +2514,20 @@
  ],
  "items": [
   {
+   "id": "2083ccb24a5f",
+   "title": "RHSA-2026:109179: Critical: kernel security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:109179",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-06T03:30:09+00:00",
+   "summary": "An update for kernel is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Critical.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
    "id": "7f60e3d0eed4",
    "title": "Radxa CM-A7 – An Allwinner A733 Compute Module compatible with Raspberry Pi CM5 carrier boards",
    "url": "https://www.cnx-software.com/2026/12/06/radxa-cm-a7-an-allwinner-a733-compute-module-compatible-with-raspberry-pi-cm5-carrier-boards/",
@@ -2525,6 +2539,19 @@
    "topics": [
     "Hardware",
     "Embedded & IoT"
+   ]
+  },
+  {
+   "id": "37bb3177f460",
+   "title": "Practical Quantum Safe Bitcoin",
+   "url": "https://github.com/EspressoSystems/PQSB",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-06T03:01:19+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "TLS & PKI"
    ]
   },
   {
