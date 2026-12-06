@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generated": "2026-12-06T01:16:22+00:00",
+ "generated": "2026-12-06T01:30:56+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -18,7 +18,7 @@
   {
    "source": "SecurityWeek",
    "fetched": 10,
-   "recent": 3,
+   "recent": 2,
    "error": null
   },
   {
@@ -36,7 +36,7 @@
   {
    "source": "Help Net Security",
    "fetched": 10,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -161,8 +161,8 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 49,
-   "recent": 49,
+   "fetched": 56,
+   "recent": 56,
    "error": null
   },
   {
@@ -198,7 +198,7 @@
   {
    "source": "Phoronix",
    "fetched": 32,
-   "recent": 18,
+   "recent": 17,
    "error": null
   },
   {
@@ -606,7 +606,7 @@
   {
    "source": "TechRepublic",
    "fetched": 20,
-   "recent": 15,
+   "recent": 14,
    "error": null
   },
   {
@@ -1505,9 +1505,9 @@
   },
   {
    "source": "Neowin",
-   "fetched": 0,
-   "recent": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "fetched": 40,
+   "recent": 25,
+   "error": null
   },
   {
    "source": "NIST Cybersecurity Insights",
@@ -1656,7 +1656,7 @@
   {
    "source": "heise online (English)",
    "fetched": 150,
-   "recent": 25,
+   "recent": 23,
    "error": null
   },
   {
@@ -1704,7 +1704,7 @@
   {
    "source": "9to5Mac",
    "fetched": 100,
-   "recent": 25,
+   "recent": 24,
    "error": null
   },
   {
@@ -1776,7 +1776,7 @@
   {
    "source": "ManageEngine blogs",
    "fetched": 10,
-   "recent": 4,
+   "recent": 3,
    "error": null
   },
   {
@@ -1890,7 +1890,7 @@
   {
    "source": "Calcalist Tech",
    "fetched": 100,
-   "recent": 9,
+   "recent": 10,
    "error": null
   },
   {
@@ -2009,8 +2009,8 @@
   },
   {
    "source": "Accessibility news (Google News)",
-   "fetched": 27,
-   "recent": 3,
+   "fetched": 26,
+   "recent": 2,
    "error": null
   },
   {
@@ -2514,6 +2514,188 @@
  ],
  "items": [
   {
+   "id": "39f81acfeb24",
+   "title": "CVE-2026-145672: BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106.x before 1.106.5…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145672",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-06T01:18:30.943000+00:00",
+   "summary": "BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106.x before 1.106.5 contains an unauthenticated file read vulnerability on Enterprise-licensed proxies, where callback parameters such as gcs_path_service_account in requests to LLM routes control a local file path that the proxy…",
+   "kind": "cve",
+   "cve": "CVE-2026-145672",
+   "cvss": {
+    "score": 10.0,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-145672",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "AI",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "9dd6960039bc",
+   "title": "CVE-2026-145659: ARTEX from 0.6.0 before 0.7.0 contains an IP pinning bypass vulnerability that lets proxy-routed requests…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145659",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-06T01:18:28.877000+00:00",
+   "summary": "ARTEX from 0.6.0 before 0.7.0 contains an IP pinning bypass vulnerability that lets proxy-routed requests skip the target gate's approved-address check. Requests routed through the recording proxy or a per-tool proxy bypass intercept.PinnedDialer, so DNS rebinding or a misdirecting proxy can reach unapproved addresses.",
+   "kind": "cve",
+   "cve": "CVE-2026-145659",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-145659",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Networking"
+   ]
+  },
+  {
+   "id": "7822b693818f",
+   "title": "CVE-2026-145654: Obot from 0.21.1 before 0.28.2 contains an authorization bypass vulnerability that allows authenticated users…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145654",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-06T01:18:27.903000+00:00",
+   "summary": "Obot from 0.21.1 before 0.28.2 contains an authorization bypass vulnerability that allows authenticated users to skip MCP server access checks by renaming themselves to anonymous.",
+   "kind": "cve",
+   "cve": "CVE-2026-145654",
+   "cvss": {
+    "score": 9.6,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-145654",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "d4341f9adab6",
+   "title": "CVE-2026-145653: Obot 0.8.0 before 0.28.2 does not verify that the user completing an OAuth sign-in to a remote MCP server is…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145653",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-06T01:18:27.697000+00:00",
+   "summary": "Obot 0.8.0 before 0.28.2 does not verify that the user completing an OAuth sign-in to a remote MCP server is the user who started it, so the upstream token is stored for the initiator.",
+   "kind": "cve",
+   "cve": "CVE-2026-145653",
+   "cvss": {
+    "score": 9.3,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-145653",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "50e76770f758",
+   "title": "CVE-2026-145650: pnpm from 12.0.0 before 12.10.0 contains a path traversal vulnerability that allows malicious dependencies to…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145650",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-06T01:18:27.100000+00:00",
+   "summary": "pnpm from 12.0.0 before 12.10.0 contains a path traversal vulnerability that allows malicious dependencies to write files outside the store via a crafted manifest version string.",
+   "kind": "cve",
+   "cve": "CVE-2026-145650",
+   "cvss": {
+    "score": 10.0,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-145650",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "8515e8926b5b",
+   "title": "CVE-2026-145627: Snipe-IT from 8.7.0 before 8.8.0 contains a CSS injection vulnerability that allows superusers to bypass the…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145627",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-06T01:18:19.123000+00:00",
+   "summary": "Snipe-IT from 8.7.0 before 8.8.0 contains a CSS injection vulnerability that allows superusers to bypass the Custom CSS sanitizer by using CSS-escaped at-keywords.",
+   "kind": "cve",
+   "cve": "CVE-2026-145627",
+   "cvss": {
+    "score": 9.3,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-145627",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "8b7d243f4abb",
+   "title": "CVE-2026-145620: Snipe-IT before 8.8.0 contains a stored cross-site scripting vulnerability because uploaded-file notes are…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145620",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-06T01:18:17.767000+00:00",
+   "summary": "Snipe-IT before 8.8.0 contains a stored cross-site scripting vulnerability because uploaded-file notes are HTML-encoded once but parsed twice, via the gallery lightbox anchor's data-footer attribute and the ekko-lightbox modal footer.",
+   "kind": "cve",
+   "cve": "CVE-2026-145620",
+   "cvss": {
+    "score": 9.3,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-145620",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "2b698a7eaf59",
+   "title": "CVE-2026-145606: Contrast before 1.26.2 ships guest images with systemd-gpt-auto-generator enabled, which at boot mounts or…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145606",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-06T01:18:15+00:00",
+   "summary": "Contrast before 1.26.2 ships guest images with systemd-gpt-auto-generator enabled, which at boot mounts or activates plaintext, unverified swap, home, srv, var, and var/tmp partitions found on the root disk.",
+   "kind": "cve",
+   "cve": "CVE-2026-145606",
+   "cvss": {
+    "score": 9.2,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-145606",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "System administration"
+   ]
+  },
+  {
    "id": "3faf348dfacc",
    "title": "Photo Provenance Labels Increased Trust in News Outlets: What a C2PA Experiment Found",
    "url": "https://joho-todai.com/en/photo-provenance-transparency-c2pa-news-trust/",
@@ -2579,6 +2761,19 @@
    "also_covered_by": [],
    "topics": [
     "Linux & open source"
+   ]
+  },
+  {
+   "id": "5a1323ef5636",
+   "title": "Why did DoorDash Win (2025)?",
+   "url": "https://www.danhock.co/p/why-did-doordash-win",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-06T00:22:52+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
    ]
   },
   {
