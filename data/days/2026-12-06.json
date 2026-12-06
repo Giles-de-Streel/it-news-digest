@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "generated": "2026-12-06T23:15:59+00:00",
+ "generated": "2026-12-06T23:30:59+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -12,7 +12,7 @@
   {
    "source": "The Hacker News",
    "fetched": 50,
-   "recent": 4,
+   "recent": 2,
    "error": null
   },
   {
@@ -36,7 +36,7 @@
   {
    "source": "Help Net Security",
    "fetched": 10,
-   "recent": 1,
+   "recent": 2,
    "error": null
   },
   {
@@ -168,7 +168,7 @@
   {
    "source": "Tom's Hardware",
    "fetched": 50,
-   "recent": 20,
+   "recent": 19,
    "error": null
   },
   {
@@ -228,7 +228,7 @@
   {
    "source": "Lobsters",
    "fetched": 25,
-   "recent": 20,
+   "recent": 21,
    "error": null
   },
   {
@@ -2010,7 +2010,7 @@
   {
    "source": "Accessibility news (Google News)",
    "fetched": 31,
-   "recent": 2,
+   "recent": 1,
    "error": null
   },
   {
@@ -2454,7 +2454,7 @@
   {
    "source": "Der Flounder (Mac admin)",
    "fetched": 10,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -2465,9 +2465,9 @@
   },
   {
    "source": "Google DeepMind blog",
-   "fetched": 0,
+   "fetched": 100,
    "recent": 0,
-   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+   "error": null
   },
   {
    "source": "SonicWall PSIRT",
@@ -2514,6 +2514,49 @@
  ],
  "items": [
   {
+   "id": "d42b7c5ff5ec",
+   "title": "Create your own TLA+ tools",
+   "url": "https://ahelwer.ca/post/2026-12-06-tla-tutorial/",
+   "source": "Lobsters",
+   "source_category": "Development",
+   "published": "2026-12-06T23:25:42+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "2d17f2774434",
+   "title": "ParrotOS 7.5 updates Metasploit, Burp Suite and the GVM scanner stack",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/parrotos-7-5-released/",
+   "source": "Help Net Security",
+   "source_category": "Security",
+   "published": "2026-12-06T23:15:50+00:00",
+   "summary": "ParrotOS 7.5 moves the distribution’s APT repository settings into a new file, fixes OpenVAS/GVM packages that failed to install on Echo, and adds a tiling Hyprland desktop. Users on 7.4 can upgrade in place with sudo parrot-upgrade, without reinstalling.",
+   "also_covered_by": [],
+   "topics": [
+    "Threats & malware",
+    "Pen testing & red team"
+   ]
+  },
+  {
+   "id": "5f4e98114fa8",
+   "title": "NVIDIA Linux Driver 620.85.02 Can Freeze Entire PCs: A GPU Memory Management Bug",
+   "url": "https://joho-todai.com/en/nvidia-linux-driver-620-85-02-gpu-memory-freeze/",
+   "source": "Joho no Todai (English)",
+   "source_category": "IT industry",
+   "published": "2026-12-06T23:02:00+00:00",
+   "summary": "The open kernel modules in NVIDIA's 620.85.02 Linux driver still have a GPU memory management bug. With a proposed patch applied, a system with an RTX 3080 Ti went about 12 hours of gaming without freezing.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source",
+    "Hardware",
+    "Game development"
+   ]
+  },
+  {
    "id": "4f40585c3936",
    "title": "DeaDBeef brings",
    "url": "https://www.omgubuntu.co.uk/2026/12/deadbeef-1104-update-album-artwork",
@@ -2525,6 +2568,19 @@
    "topics": [
     "Linux & open source",
     "Networking"
+   ]
+  },
+  {
+   "id": "597141b7e5cc",
+   "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+   "url": "https://twitter.com/game00dev/status/2129709935953076495",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-06T22:53:09+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
    ]
   },
   {
@@ -2568,6 +2624,20 @@
    ]
   },
   {
+   "id": "b8f810e84bbb",
+   "title": "Firefox’s Favicon Database Bloats and Freezes the Browser on Some Systems",
+   "url": "https://joho-todai.com/en/firefox-favicons-sqlite-bloat-browser-freeze/",
+   "source": "Joho no Todai (English)",
+   "source_category": "IT industry",
+   "published": "2026-12-06T22:32:00+00:00",
+   "summary": "On some systems running Firefox 161.0 for Linux, the browser logged more than 15 million associations between web pages and icons. A proposed fix would stop Firefox from copying old associations when navigating without a full page reload.",
+   "also_covered_by": [],
+   "topics": [
+    "Linux & open source",
+    "Databases"
+   ]
+  },
+  {
    "id": "cb7881c90aa6",
    "title": "Chris van Eijk: HikariCP: Connection is not available, request timed out",
    "url": "https://postgr.es/p/9G9",
@@ -2604,6 +2674,19 @@
    "also_covered_by": [],
    "topics": [
     "Cloud & infrastructure"
+   ]
+  },
+  {
+   "id": "0ef3955fc6d9",
+   "title": "AI Watermarks Found in 29% of Manhattan Rental Listings Studied, Leaving Renters to Verify What They See",
+   "url": "https://joho-todai.com/en/ai-watermark-rental-ads-manhattan-29-percent/",
+   "source": "Joho no Todai (English)",
+   "source_category": "IT industry",
+   "published": "2026-12-06T22:04:00+00:00",
+   "summary": "A study of 4,902 Manhattan rental listings on StreetEasy found AI watermarks in 29%. When the listing differs from the actual apartment, renters bear the cost in time and travel of finding out.",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
    ]
   },
   {
@@ -2674,6 +2757,19 @@
     "Hardware",
     "Embedded & IoT",
     "Networking"
+   ]
+  },
+  {
+   "id": "2b028853fbbb",
+   "title": "South Africa’s Transnet Declares Force Majeure After Cyberattack Disrupts Port Operations",
+   "url": "https://joho-todai.com/en/transnet-cyberattack-force-majeure-south-africa/",
+   "source": "Joho no Todai (English)",
+   "source_category": "IT industry",
+   "published": "2026-12-06T21:33:00+00:00",
+   "summary": "The port operating division of South African state-owned logistics company Transnet declared force majeure after a cyberattack. Isolating the NAVIS terminal operating system affected several container terminals. Transnet is prioritizing refrigerated cargo while it works to restore the system.",
+   "also_covered_by": [],
+   "topics": [
+    "Backup & recovery"
    ]
   },
   {
@@ -5867,7 +5963,16 @@
    "source_category": "Embedded",
    "published": "2026-12-06T06:00:00+00:00",
    "summary": "Content delivery networks are notoriously complex and finicky systems. So no one at CDN77 was terribly surprised when customers started complaining about degraded performance on their edge servers. For a …read more",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "5a753671bcc0",
+     "source": "Phoronix",
+     "title": "Linux 7.4-rc6 Released With Plenty More AI Bug Fixes",
+     "url": "https://www.phoronix.com/news/Linux-7.4-rc6",
+     "summary": "While the Linux 7.4 kernel cycle should be slowing down with the \"-rc6\" now released, changes continue to flow heavy in this AI/LLM driven world. Linux 7.4 is still working toward the stable release before the end of December but patch activity remains high and hopefully will not interfere with Linus Torvalds'…",
+     "published": "2026-12-06T23:19:44+00:00"
+    }
+   ],
    "topics": [
     "Linux & open source",
     "Cloud status",
