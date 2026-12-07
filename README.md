@@ -1,6 +1,6 @@
 # IT News
 
-A daily list of IT and security news from 418 sources, refreshed every 15 minutes, with the same story from different outlets merged into one entry. Stories reported by the most sources appear at the top.
+A daily list of IT and security news from 435 sources, refreshed every 15 minutes, with the same story from different outlets merged into one entry. Stories reported by the most sources appear at the top.
 
 Live page: https://giles-de-streel.github.io/it-news-digest/
 
