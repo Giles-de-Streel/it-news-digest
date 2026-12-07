@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "generated": "2026-12-07T21:16:27+00:00",
+ "generated": "2026-12-07T21:31:52+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -161,8 +161,8 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 51,
-   "recent": 51,
+   "fetched": 53,
+   "recent": 53,
    "error": null
   },
   {
@@ -600,7 +600,7 @@
   {
    "source": "TechRepublic",
    "fetched": 20,
-   "recent": 1,
+   "recent": 14,
    "error": null
   },
   {
@@ -1098,7 +1098,7 @@
   {
    "source": "Exchange Team Blog",
    "fetched": 20,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -1698,7 +1698,7 @@
   {
    "source": "9to5Mac",
    "fetched": 100,
-   "recent": 23,
+   "recent": 24,
    "error": null
   },
   {
@@ -1884,7 +1884,7 @@
   {
    "source": "Calcalist Tech",
    "fetched": 100,
-   "recent": 26,
+   "recent": 27,
    "error": null
   },
   {
@@ -1944,7 +1944,7 @@
   {
    "source": "AMD GPUOpen",
    "fetched": 10,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -2309,8 +2309,8 @@
   },
   {
    "source": "Red Hat OpenShift blog",
-   "fetched": 10,
-   "recent": 0,
+   "fetched": 7,
+   "recent": 1,
    "error": null
   },
   {
@@ -2459,9 +2459,9 @@
   },
   {
    "source": "Google DeepMind blog",
-   "fetched": 0,
+   "fetched": 100,
    "recent": 0,
-   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+   "error": null
   },
   {
    "source": "SonicWall PSIRT",
@@ -2604,6 +2604,83 @@
  ],
  "items": [
   {
+   "id": "071d136db216",
+   "title": "CarPlay’s growing AI app lineup now includes Muse",
+   "url": "https://9to5mac.com/2026/12/07/carplays-growing-ai-app-lineup-now-includes-muse/",
+   "source": "9to5Mac",
+   "source_category": "IT industry",
+   "published": "2026-12-07T21:25:31+00:00",
+   "summary": "In addition to launching in the EU today, Meta’s Muse AI assistant now works with Apple CarPlay. This brings another option for voice conversations to your car’s built-in display. more…",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "id": "70f523d22d62",
+   "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
+   "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-07T21:20:41+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "Linux & open source",
+    "Networking"
+   ]
+  },
+  {
+   "id": "3ebfbb9b54d6",
+   "title": "CVE-2026-82401: Gogs is an open source self-hosted Git service.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82401",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-07T21:17:51.883000+00:00",
+   "summary": "Gogs is an open source self-hosted Git service. Prior to 0.14.4-rc.1, an authenticated user with repository write access can push a crafted branch and create a pull request through /:owner/:repo/compare, where ParseCompareInfo obtains the branch reference.",
+   "kind": "cve",
+   "cve": "CVE-2026-82401",
+   "cvss": {
+    "score": 9.6,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-82401",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source",
+    "Development",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "1be4cd3e29c8",
+   "title": "CVE-2026-119327: uv is a Python package and project manager written in Rust.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119327",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-07T21:17:42.520000+00:00",
+   "summary": "uv is a Python package and project manager written in Rust. Prior to 0.13.4, the default bundled certificate store trusts emSign ECC Root CA - G3, which issued intermediate CA certificates whose private keys are compromised.",
+   "kind": "cve",
+   "cve": "CVE-2026-119327",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-119327",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Ransomware & breaches",
+    "Development",
+    "TLS & PKI"
+   ]
+  },
+  {
    "id": "bf87da64512f",
    "title": "Kwi 0.2 Released As KDE's New & Very Promising Terminal Emulator",
    "url": "https://www.phoronix.com/news/Kwi-0.2-Released",
@@ -2666,6 +2743,19 @@
    "also_covered_by": [],
    "topics": [
     "General IT"
+   ]
+  },
+  {
+   "id": "9219945cd198",
+   "title": "Turning a frozen diffusion transformer into a high-fidelity, controllable renderer",
+   "url": "https://gpuopen.com/learn/dags-generative-rendering-research/",
+   "source": "AMD GPUOpen",
+   "source_category": "Game development",
+   "published": "2026-12-07T21:00:00+00:00",
+   "summary": "Read how DAGS, presented at SIGGRAPH Asia 2026, turns a frozen image diffusion model into a controllable renderer, steering geometry and appearance independently to produce stable, high-fidelity frames from noisy path-traced input.",
+   "also_covered_by": [],
+   "topics": [
+    "Game development"
    ]
   },
   {
@@ -3459,6 +3549,30 @@
    "also_covered_by": [],
    "topics": [
     "Development",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "30b847db3e19",
+   "title": "CVE-2026-58922: In multiple locations, there is a possible way to bypass mTLS authentication due to a parser asymmetry.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58922",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-07T19:17:43.387000+00:00",
+   "summary": "In multiple locations, there is a possible way to bypass mTLS authentication due to a parser asymmetry. This could lead to remote escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation.",
+   "kind": "cve",
+   "cve": "CVE-2026-58922",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-58922",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "TLS & PKI",
     "Identity & access"
    ]
   },
@@ -5591,7 +5705,16 @@
    "source_category": "IT industry",
    "published": "2026-12-07T16:40:02+00:00",
    "summary": "Josh Boswell / CBS News : Chinese filings detail Nvidia's 2020 “secret agreement” with China's government to secure its Mellanox acquisition, including supplying Nvidia chips to China — Nvidia made a “secret agreement” in 2020 with the Chinese government that helped state-controlled companies circumvent …",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "d996845ec654",
+     "source": "Calcalist Tech",
+     "title": "Nvidia’s Mellanox acquisition came with a secret pledge to China involving Israeli technology",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XUEJhVHVMb1ZUbnJES1lQeUJHWGdqYnEzTno3Y2RtOFktTjBDZG5qQU5TV2JaOXRjQWpXN1VncHNtOFBCWkZYTVNQLUE5R21BZUFQa243TUkwbTQ2ZjFoR1JuR0NrUWs?oc=5",
+     "summary": "Nvidia’s Mellanox acquisition came with a secret pledge to China involving Israeli technology www.calcalistech.com",
+     "published": "2026-12-07T21:15:00+00:00"
+    }
+   ],
    "topics": [
     "Hardware",
     "Policy & regulation"
@@ -7058,6 +7181,19 @@
    "source_category": "Cloud",
    "published": "2026-12-07T15:11:00+00:00",
    "summary": "Today, Web Search on Amazon Bedrock is available on the bedrock-runtime endpoint for all OpenAI GPT frontier models supported on Bedrock. Web Search on Amazon Bedrock already works with the bedrock-mantle endpoint.",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "id": "a457f1235bba",
+   "title": "\"AI has made our company 100 times more efficient. What used to take 100 hours now takes just one hour.\"",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xRGUxMUtCMXZ5Y05xMndZX0lDQ3c1UXBwNnJhU1BWaXBObGpfS2JtcWx1VGlPbFUzbEVPSU11a0FjVGNpR3VTOHUxMUhLQTFncTJDRkZqQzZnQkFvQUx4cy1wZmFLeWc?oc=5",
+   "source": "Calcalist Tech",
+   "source_category": "IT industry",
+   "published": "2026-12-07T15:11:00+00:00",
+   "summary": "\"AI has made our company 100 times more efficient. What used to take 100 hours now takes just one hour.\" CTech",
    "also_covered_by": [],
    "topics": [
     "AI"
