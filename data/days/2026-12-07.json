@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "generated": "2026-12-07T05:16:11+00:00",
+ "generated": "2026-12-07T05:30:56+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -12,7 +12,7 @@
   {
    "source": "The Hacker News",
    "fetched": 50,
-   "recent": 2,
+   "recent": 1,
    "error": null
   },
   {
@@ -60,7 +60,7 @@
   {
    "source": "The Register",
    "fetched": 50,
-   "recent": 2,
+   "recent": 4,
    "error": null
   },
   {
@@ -240,7 +240,7 @@
   {
    "source": "The New Stack",
    "fetched": 26,
-   "recent": 4,
+   "recent": 3,
    "error": null
   },
   {
@@ -684,7 +684,7 @@
   {
    "source": "Red Hat security advisories (Important/Critical)",
    "fetched": 28,
-   "recent": 25,
+   "recent": 23,
    "error": null
   },
   {
@@ -954,7 +954,7 @@
   {
    "source": "APNIC Blog",
    "fetched": 30,
-   "recent": 1,
+   "recent": 2,
    "error": null
   },
   {
@@ -2465,9 +2465,9 @@
   },
   {
    "source": "Google DeepMind blog",
-   "fetched": 100,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
   },
   {
    "source": "SonicWall PSIRT",
@@ -2513,6 +2513,64 @@
   }
  ],
  "items": [
+  {
+   "id": "0e46e75a794c",
+   "title": "Claude’s Browser Tools Are Blocking Amazon and AWS, Disrupting Work for Japanese Businesses",
+   "url": "https://joho-todai.com/en/claude-browser-automation-amazon-aws-access-denied/",
+   "source": "Joho no Todai (English)",
+   "source_category": "IT industry",
+   "published": "2026-12-07T05:24:00+00:00",
+   "summary": "Since around December 5, 2026, users have reported that Anthropic's Claude browser tools block access to Amazon and AWS. Some Japanese e-commerce businesses say they can no longer use Claude for everyday work such as comparing prices and preparing purchases.",
+   "also_covered_by": [],
+   "topics": [
+    "Cloud & infrastructure",
+    "AI"
+   ]
+  },
+  {
+   "id": "c78b5e1653eb",
+   "title": "CVE-2026-145861: A vulnerability was determined in Edimax BR-6288ACL 1.12.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145861",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-07T05:19:03.430000+00:00",
+   "summary": "A vulnerability was determined in Edimax BR-6288ACL 1.12. This issue affects some unknown processing of the file /goform/formWlSiteSurvey5G. This manipulation of the argument ifname causes buffer overflow. The attack may be initiated remotely. The exploit has been publicly disclosed and may be utilized.",
+   "kind": "cve",
+   "cve": "CVE-2026-145861",
+   "cvss": {
+    "score": 9.9,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-145861",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "24fe5d2bff7d",
+   "title": "CVE-2026-145860: A vulnerability was found in Edimax BR-6288ACL 1.12.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145860",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-07T05:19:02.830000+00:00",
+   "summary": "A vulnerability was found in Edimax BR-6288ACL 1.12. This vulnerability affects the function formWlSiteSurvey of the file /goform/formWlSiteSurvey. The manipulation of the argument ifname results in buffer overflow. The attack can be launched remotely. The exploit has been made public and could be used.",
+   "kind": "cve",
+   "cve": "CVE-2026-145860",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-145860",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
   {
    "id": "02956074f810",
    "title": "Michael Saylor says Bitcoin remains secure, but lost coins should stay out of circulation if a practical threat emerges; Strategy's stock fell ~20% in a week",
@@ -2569,6 +2627,19 @@
    ]
   },
   {
+   "id": "3e6ec373b796",
+   "title": "What would it really mean if RSA and ECC were ‘broken’",
+   "url": "https://blog.apnic.net/2026/12/07/what-would-it-really-mean-if-rsa-and-ecc-were-broken/",
+   "source": "APNIC Blog",
+   "source_category": "Networking",
+   "published": "2026-12-07T05:00:00+00:00",
+   "summary": "RSA underpins the security of the modern Internet and a lot of non-Internet technology systems. What happens if it breaks?",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
    "id": "424cbe4f8c84",
    "title": "SRE Weekly Issue #546",
    "url": "https://sreweekly.com/sre-weekly-issue-546/",
@@ -2594,6 +2665,34 @@
    "topics": [
     "Microsoft & Windows",
     "AI"
+   ]
+  },
+  {
+   "id": "2da2b3aeef3a",
+   "title": "Linus Torvalds plans to ‘drag my feet’ on next kernel, due to ‘holiday food coma hibernation mode’",
+   "url": "https://www.theregister.com/os-platforms/2026/12/07/linus-torvalds-plans-to-drag-my-feet-on-next-kernel-due-to-holiday-food-coma-hibernation-mode/5314887",
+   "source": "The Register",
+   "source_category": "IT industry",
+   "published": "2026-12-07T04:40:39+00:00",
+   "summary": "Kernel devs get a pre-Christmas deadline and a reminder that it may not be worth rushing to hit it",
+   "also_covered_by": [],
+   "topics": [
+    "Linux & open source"
+   ]
+  },
+  {
+   "id": "6c219a304f32",
+   "title": "VMware sues Rimini Street for alleged license breaches",
+   "url": "https://www.theregister.com/virtualization/2026/12/07/vmware-sues-rimini-street-for-alleged-license-breaches/5314878",
+   "source": "The Register",
+   "source_category": "IT industry",
+   "published": "2026-12-07T03:04:15+00:00",
+   "summary": "With vSphere 8 EOL coming next October, making third-party support harder to find makes sense for Virtzilla",
+   "also_covered_by": [],
+   "topics": [
+    "Ransomware & breaches",
+    "Cloud & infrastructure",
+    "System administration"
    ]
   },
   {
