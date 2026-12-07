@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "generated": "2026-12-07T02:15:56+00:00",
+ "generated": "2026-12-07T02:31:00+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -161,8 +161,8 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 31,
-   "recent": 31,
+   "fetched": 30,
+   "recent": 30,
    "error": null
   },
   {
@@ -222,7 +222,7 @@
   {
    "source": "Hacker News",
    "fetched": 30,
-   "recent": 23,
+   "recent": 24,
    "error": null
   },
   {
@@ -570,7 +570,7 @@
   {
    "source": "SiliconANGLE",
    "fetched": 30,
-   "recent": 4,
+   "recent": 3,
    "error": null
   },
   {
@@ -683,8 +683,8 @@
   },
   {
    "source": "Red Hat security advisories (Important/Critical)",
-   "fetched": 10,
-   "recent": 7,
+   "fetched": 14,
+   "recent": 11,
    "error": null
   },
   {
@@ -954,7 +954,7 @@
   {
    "source": "APNIC Blog",
    "fetched": 30,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -1343,9 +1343,9 @@
   },
   {
    "source": "Graham Cluley",
-   "fetched": 20,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "NotAFeed: Got a web page instead of the feed (page title \"Bot Verification\"); likely a temporary error or bot-check page"
   },
   {
    "source": "Have I Been Pwned breaches",
@@ -1506,7 +1506,7 @@
   {
    "source": "Neowin",
    "fetched": 40,
-   "recent": 16,
+   "recent": 17,
    "error": null
   },
   {
@@ -2009,7 +2009,7 @@
   },
   {
    "source": "Accessibility news (Google News)",
-   "fetched": 29,
+   "fetched": 28,
    "recent": 1,
    "error": null
   },
@@ -2465,9 +2465,9 @@
   },
   {
    "source": "Google DeepMind blog",
-   "fetched": 100,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
   },
   {
    "source": "SonicWall PSIRT",
@@ -2514,6 +2514,71 @@
  ],
  "items": [
   {
+   "id": "44de747031c8",
+   "title": "RHSA-2026:109214: Important: xorg-x11-server-Xwayland security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:109214",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-07T02:19:26+00:00",
+   "summary": "An update for xorg-x11-server-Xwayland is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
+   "id": "a386d8f89a62",
+   "title": "CVE-2026-103639: Improper input validation vulnerability in Genians Genian ZTNA V6.0 allows Authentication Bypass and…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103639",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-07T02:18:13.197000+00:00",
+   "summary": "Improper input validation vulnerability in Genians Genian ZTNA V6.0 allows Authentication Bypass and Privilege Escalation. This issue affects Genian ZTNA V6.0: from Genian ZTNA 6.0.26 LTS Release(Revision 129270) before Genian ZTNA 6.0.26 LTS Release(Revision 151669), from Genian ZTNA 6.0.35 LTS Release(Revision…",
+   "kind": "cve",
+   "cve": "CVE-2026-103639",
+   "cvss": {
+    "score": 9.3,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-103639",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Pen testing & red team",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "7f93d687b760",
+   "title": "RHSA-2026:109218: Important: gstreamer1-plugins-base security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:109218",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-07T02:17:01+00:00",
+   "summary": "An update for gstreamer1-plugins-base is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
+   "id": "a7cb83c4939a",
+   "title": "RHSA-2026:109209: Important: krb5 security, bug fix, and enhancement update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:109209",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-07T02:15:53+00:00",
+   "summary": "An update for krb5 is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Linux & open source"
+   ]
+  },
+  {
    "id": "31471b95732d",
    "title": "ISC Stormcast For Monday, December 7th, 2026",
    "url": "https://isc.sans.edu/diary/rss/33580",
@@ -2524,6 +2589,20 @@
    "also_covered_by": [],
    "topics": [
     "General IT"
+   ]
+  },
+  {
+   "id": "87935dbca900",
+   "title": "RHSA-2026:109204: Important: freerdp security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:109204",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-07T02:15:03+00:00",
+   "summary": "An update for freerdp is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
    ]
   },
   {
@@ -2559,6 +2638,19 @@
    "source": "Lobsters",
    "source_category": "Development",
    "published": "2026-12-07T02:04:23+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "6eb8e0738965",
+   "title": "Anonymous Lean proof of resolution of singularities",
+   "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-07T01:58:58+00:00",
    "summary": "Comments",
    "also_covered_by": [],
    "topics": [
@@ -2604,6 +2696,19 @@
    "topics": [
     "AI",
     "TLS & PKI"
+   ]
+  },
+  {
+   "id": "7714222ace17",
+   "title": "APNIC EC appoints Bertrand Cherrier to NRO NC and Seluvaia Kauvaka to IANA RC",
+   "url": "https://blog.apnic.net/2026/12/07/apnic-ec-appoints-bertrand-cherrier-to-nro-nc-and-seluvaia-kauvaka-to-iana-rc/",
+   "source": "APNIC Blog",
+   "source_category": "Networking",
+   "published": "2026-12-07T01:44:17+00:00",
+   "summary": "The APNIC Executive Council has appointed Bertrand Cherrier to the NRO NC for 2027 and Seluvaia Kauvaka to the IANA RC for 2027–2028. Both will represent the APNIC region in their respective roles.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
    ]
   },
   {
@@ -3525,6 +3630,14 @@
      "url": "https://joho-todai.com/en/nsa-considers-ai-encryption-research-restrictions/",
      "summary": "The U.S. National Security Agency is reportedly weighing restrictions on AI companies' cryptography research. Options include requiring clearances for sensitive work, limiting commercial AI use, and giving the NSA the first look at significant findings.",
      "published": "2026-12-07T02:11:00+00:00"
+    },
+    {
+     "id": "a8b70c8666e5",
+     "source": "Slashdot",
+     "title": "America's NSA Considers Requiring Security Clearances For AI-powered Cryptography Work",
+     "url": "https://it.slashdot.org/story/26/12/07/0221239/americas-nsa-considers-requiring-security-clearances-for-ai-powered-cryptography-work?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+     "summary": "America's National Security Agency \"is weighing sweeping restrictions on AI-powered cryptography research by AI companies,\" reports Reuters, citing two people \"familiar with the matter\".",
+     "published": "2026-12-07T02:23:00+00:00"
     }
    ],
    "topics": [
@@ -3569,6 +3682,19 @@
    "also_covered_by": [],
    "topics": [
     "Hardware"
+   ]
+  },
+  {
+   "id": "246ff9847d47",
+   "title": "John Scalzi – Five Years a Church Owner",
+   "url": "https://whatever.scalzi.com/2026/12/06/five-years-a-church-owner/",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-06T20:16:22+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
    ]
   },
   {
@@ -4254,7 +4380,16 @@
    "source_category": "Security",
    "published": "2026-12-06T17:23:14+00:00",
    "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "31ec77bbecb4",
+     "source": "Neowin",
+     "title": "FBI: Orgs must automate defenses as cyberattacks continue leveraging AI",
+     "url": "https://www.neowin.net/news/fbi-orgs-must-automate-defenses-as-cyberattacks-continue-leveraging-ai/?utm_source=rss",
+     "summary": "The FBI recently published a public service advisory urging organizations to improve their defenses against AI-powered cyberattacks by automating their incident response.",
+     "published": "2026-12-07T02:18:01+00:00"
+    }
+   ],
    "topics": [
     "AI",
     "Forensics & IR",
