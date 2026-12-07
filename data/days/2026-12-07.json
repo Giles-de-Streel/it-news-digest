@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "generated": "2026-12-07T20:16:02+00:00",
+ "generated": "2026-12-07T20:31:21+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -161,8 +161,8 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 47,
-   "recent": 47,
+   "fetched": 51,
+   "recent": 51,
    "error": null
   },
   {
@@ -600,7 +600,7 @@
   {
    "source": "TechRepublic",
    "fetched": 20,
-   "recent": 14,
+   "recent": 1,
    "error": null
   },
   {
@@ -1098,7 +1098,7 @@
   {
    "source": "Exchange Team Blog",
    "fetched": 20,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -1500,7 +1500,7 @@
   {
    "source": "Neowin",
    "fetched": 40,
-   "recent": 24,
+   "recent": 25,
    "error": null
   },
   {
@@ -1698,7 +1698,7 @@
   {
    "source": "9to5Mac",
    "fetched": 100,
-   "recent": 21,
+   "recent": 22,
    "error": null
   },
   {
@@ -2309,8 +2309,8 @@
   },
   {
    "source": "Red Hat OpenShift blog",
-   "fetched": 7,
-   "recent": 1,
+   "fetched": 10,
+   "recent": 0,
    "error": null
   },
   {
@@ -2501,8 +2501,8 @@
   },
   {
    "source": "Antithesis blog",
-   "fetched": 70,
-   "recent": 0,
+   "fetched": 71,
+   "recent": 1,
    "error": null
   },
   {
@@ -2603,6 +2603,139 @@
   }
  ],
  "items": [
+  {
+   "id": "44a46df966f5",
+   "title": "Modern cryptography is fast, so you have no excuse for continuing to use C and Assembly",
+   "url": "https://kerkour.com/rust-fast-cryptography",
+   "source": "Lobsters",
+   "source_category": "Development",
+   "published": "2026-12-07T20:22:45+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "TLS & PKI"
+   ]
+  },
+  {
+   "id": "5da5ea65e1af",
+   "title": "Apple reportedly looking into touchscreen MacBook Pro eye discomfort complaints",
+   "url": "https://9to5mac.com/2026/12/07/apple-reportedly-looking-into-touchscreen-macbook-pro-eye-discomfort-complaints/",
+   "source": "9to5Mac",
+   "source_category": "IT industry",
+   "published": "2026-12-07T20:20:47+00:00",
+   "summary": "Apple is reportedly reaching out to owners of the new MacBook Pro with PROLED XDR Display following complaints of eye strain and other symptoms experienced while using the device. Here are the details. more…",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "7b65b88c57f7",
+   "title": "CVE-2026-64854: Versity Gateway is an S3 object storage server for filesystems.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-64854",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-07T20:18:11.063000+00:00",
+   "summary": "Versity Gateway is an S3 object storage server for filesystems. Prior to 1.7.0, when LDAP IAM is configured through --iam-ldap-*, LdapIAMService.buildSearchFilter() in auth/iam_ldap.go interpolates an unescaped access-key ID into an LDAP filter before the request signature is verified.",
+   "kind": "cve",
+   "cve": "CVE-2026-64854",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-64854",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "db580e9baf35",
+   "title": "CVE-2026-137399: Joomla Extension - joomboost.com - SQL injection via synchronized Google event titles in Easy Services…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137399",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-07T20:17:58.733000+00:00",
+   "summary": "Joomla Extension - joomboost.com - SQL injection via synchronized Google event titles in Easy Services Booking extension 1.0.0-6.2.3 - Titles of events from a linked Google calendar were used in SQL queries without proper escaping, leading to SQL injection.",
+   "kind": "cve",
+   "cve": "CVE-2026-137399",
+   "cvss": {
+    "score": 9.2,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-137399",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Databases"
+   ]
+  },
+  {
+   "id": "7f61666c0f87",
+   "title": "CVE-2026-136384: Joomla Extension - joomboost.com - Unrestricted file upload in site form in JoomMap extension 1.0.0-6.0.1 -…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136384",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-07T20:17:54.950000+00:00",
+   "summary": "Joomla Extension - joomboost.com - Unrestricted file upload in site form in JoomMap extension 1.0.0-6.0.1 - Image uploads from the site form did not validate file type, size and content, allowing upload of files with dangerous types.",
+   "kind": "cve",
+   "cve": "CVE-2026-136384",
+   "cvss": {
+    "score": 9.0,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-136384",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "367916f30b35",
+   "title": "CVE-2026-136379: Joomla Extension - joomboost.com - Unauthenticated SQL injection in JoomMap extension 1.0.0-6.0.1 - SEF URL…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136379",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-07T20:17:54.363000+00:00",
+   "summary": "Joomla Extension - joomboost.com - Unauthenticated SQL injection in JoomMap extension 1.0.0-6.0.1 - SEF URL segments and the location type list were not properly validated before being used in SQL queries, allowing unauthenticated SQL injection.",
+   "kind": "cve",
+   "cve": "CVE-2026-136379",
+   "cvss": {
+    "score": 9.3,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-136379",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Databases",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "3b4f98f47657",
+   "title": "Trump signs BAAJA, putting new power costs on data centers",
+   "url": "https://www.techtarget.com/news/trump-signs-baaja-putting-new-power-costs-on-data-centers/876606/",
+   "source": "TechTarget News",
+   "source_category": "IT industry",
+   "published": "2026-12-07T20:10:45+00:00",
+   "summary": "The law makes developers back their power plans financially and sets new deadlines for federal grid reforms.",
+   "also_covered_by": [],
+   "topics": [
+    "Cloud & infrastructure",
+    "Hardware",
+    "Development",
+    "Policy & regulation"
+   ]
+  },
   {
    "id": "ea1e6a89dfe2",
    "title": "One Does Not Simply Panic About Agentic AI",
@@ -2743,6 +2876,19 @@
    "also_covered_by": [],
    "topics": [
     "General IT"
+   ]
+  },
+  {
+   "id": "cc12dca0f6d0",
+   "title": "USN-9584-1: ICU vulnerability",
+   "url": "https://ubuntu.com/security/notices/USN-9584-1",
+   "source": "Ubuntu security notices",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-07T19:47:56+00:00",
+   "summary": "It was discovered that the genrb tool in ICU incorrectly handled fixed-size buffers when parsing certain resource bundle files, leading to a stack buffer overflow. An attacker could possibly use this issue to cause ICU to crash, resulting in a denial of service, or possibly execute arbitrary code.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
    ]
   },
   {
@@ -3243,6 +3389,33 @@
    }
   },
   {
+   "id": "4a9c43678d70",
+   "title": "USN-9720-1: Expat vulnerabilities",
+   "url": "https://ubuntu.com/security/notices/USN-9720-1",
+   "source": "Ubuntu security notices",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-07T19:07:08+00:00",
+   "summary": "It was discovered that Expat could use insufficient entropy when generating hash salt values if it received fewer random bytes than requested from the system. An attacker could possibly use this issue with a crafted XML document to trigger hash flooding and cause Expat to consume resources, leading to a denial of…",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "920e7fb7fffc",
+   "title": "USN-9718-1: ncurses vulnerability",
+   "url": "https://ubuntu.com/security/notices/USN-9718-1",
+   "source": "Ubuntu security notices",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-07T19:04:31+00:00",
+   "summary": "USN-6684-1 fixed a vulnerability in ncurses for Ubuntu 14.04 LTS, Ubuntu 16.04 LTS, and Ubuntu 18.04 LTS. This update provides the corresponding update for Ubuntu 22.04 LTS. Ziqiao Kong discovered that ncurses incorrectly handled extended capabilities when parsing certain terminfo entries.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
    "id": "659850b4df39",
    "title": "Blizzard skips BlizzCon 2027, but game showcases are returning",
    "url": "https://www.neowin.net/news/blizzard-skips-blizzcon-2027-but-game-showcases-are-returning/?utm_source=rss",
@@ -3478,6 +3651,20 @@
    ]
   },
   {
+   "id": "de6ff279a7ef",
+   "title": "USN-9649-1: OpenSSH vulnerabilities",
+   "url": "https://ubuntu.com/security/notices/USN-9649-1",
+   "source": "Ubuntu security notices",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-07T18:48:21+00:00",
+   "summary": "It was discovered that OpenSSH incorrectly handled supplemental groups when running helper programs for AuthorizedKeysCommand and AuthorizedPrincipalsCommand as a different user. An attacker could possibly use this issue to escalate privileges. This issue only affected Ubuntu 14.04 LTS and Ubuntu 18.04 LTS.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
    "id": "bc65b5c06e5f",
    "title": "Academic and Industry Researchers Join Forces to Advise on AI Security",
    "url": "https://campustechnology.com/articles/2026/12/07/academic-and-industry-researchers-join-forces-to-advise-on-ai-security.aspx",
@@ -3555,6 +3742,19 @@
    "topics": [
     "Microsoft & Windows",
     "Game development"
+   ]
+  },
+  {
+   "id": "429d0510ae8e",
+   "title": "USN-9669-1: polkit vulnerability",
+   "url": "https://ubuntu.com/security/notices/USN-9669-1",
+   "source": "Ubuntu security notices",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-07T18:36:16+00:00",
+   "summary": "Pavel Kohout discovered that the polkit-agent-helper-1 utility incorrectly handled long input. A local attacker could possibly use this issue to cause polkit to crash, resulting in a denial of service.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
    ]
   },
   {
@@ -4342,6 +4542,19 @@
    ]
   },
   {
+   "id": "4c7d491c4b4a",
+   "title": "USN-9554-1: Eye of GNOME vulnerabilities",
+   "url": "https://ubuntu.com/security/notices/USN-9554-1",
+   "source": "Ubuntu security notices",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-07T17:32:08+00:00",
+   "summary": "It was discovered that Eye of GNOME did not properly track its parser state when reading metadata split across several chunks in PNG images. If a user were tricked into opening a specially crafted PNG image, an attacker could possibly use this issue to cause Eye of GNOME to crash, resulting in a denial of service, or…",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
    "id": "3f55e1f63833",
    "title": "Android Auto’s massive overhaul is coming soon: 3 long-awaited upgrades",
    "url": "https://www.zdnet.com/tech/android-auto-cielo-redesign-2027-new-features/",
@@ -4580,6 +4793,19 @@
    "also_covered_by": [],
    "topics": [
     "General IT"
+   ]
+  },
+  {
+   "id": "ff790f85d3bc",
+   "title": "USN-9596-1: mod_perl vulnerabilities",
+   "url": "https://ubuntu.com/security/notices/USN-9596-1",
+   "source": "Ubuntu security notices",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-07T17:01:04+00:00",
+   "summary": "It was discovered that mod_perl did not properly handle failures when creating Perl interpreters, which could lead to a NULL pointer dereference. An attacker could possibly use this issue to cause the Apache HTTP Server to crash, resulting in a denial of service.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
    ]
   },
   {
@@ -4824,6 +5050,19 @@
    ]
   },
   {
+   "id": "06c85d1b5234",
+   "title": "USN-9564-1: FreeCAD vulnerabilities",
+   "url": "https://ubuntu.com/security/notices/USN-9564-1",
+   "source": "Ubuntu security notices",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-07T16:52:03+00:00",
+   "summary": "It was discovered that FreeCAD did not properly sanitize file names when invoking the ODA File Converter to import DWG files. If a user were tricked into opening a file with a specially crafted name, an attacker could possibly use this issue to execute arbitrary commands.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
    "id": "9b6061cc7899",
    "title": "Nvidia shares fall further as Huang's affair delays financial filing",
    "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
@@ -4831,7 +5070,16 @@
    "source_category": "IT industry",
    "published": "2026-12-07T16:46:39+00:00",
    "summary": "The chipmaker said those weaknesses related to Huang's affair and other policy violations.",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "f2679648965f",
+     "source": "Neowin",
+     "title": "Nvidia's troubles are far from over as shares fall further",
+     "url": "https://www.neowin.net/news/nvidias-troubles-are-far-from-over-as-shares-fall-further/?utm_source=rss",
+     "summary": "Nvidia's shares have fallen further as the company faces mounting troubles and CEO Jensen Huang prepares to face lawmakers this week.",
+     "published": "2026-12-07T20:22:01+00:00"
+    }
+   ],
    "topics": [
     "Hardware"
    ]
@@ -8923,6 +9171,19 @@
      }
     ]
    }
+  },
+  {
+   "id": "873c00a33110",
+   "title": "Can we finally make user interfaces reliable?",
+   "url": "https://antithesis.com/blog/2026/reliable-ui/",
+   "source": "Antithesis blog",
+   "source_category": "Development",
+   "published": "2026-12-07T12:00:00+00:00",
+   "summary": "Generating scenarios to find the UI component bugs that hand-written tests miss.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
   },
   {
    "id": "7a396b5d96fe",
