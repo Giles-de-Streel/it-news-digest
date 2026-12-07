@@ -72,6 +72,7 @@ DECLINED = {
     "pwn.ai": "vulnerability research, no feed (posts reach the digest via Hacker News and Lobsters)",
     "thinkingmachines.ai": "AI lab news, no feed (releases reach the digest via Techmeme and Hacker News)",
     # Reviewed 2026-12-07
+    "horizon3.ai": "was a source until 2026-12-07; feed returns 403 to GitHub runners since 2026-12-04",
     "tech.eu": "European startup and funding news; feed works from a workstation but returns 403 to GitHub runners",
     "micjm.com": "personal commentary on AI models, opinion more than news",
     "geohot.github.io": "personal opinion blog, no feed found",

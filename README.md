@@ -1,6 +1,6 @@
 # IT News
 
-A daily list of IT and security news from 434 sources, refreshed every 15 minutes, with the same story from different outlets merged into one entry. Stories reported by the most sources appear at the top.
+A daily list of IT and security news from 433 sources, refreshed every 15 minutes, with the same story from different outlets merged into one entry. Stories reported by the most sources appear at the top.
 
 Live page: https://giles-de-streel.github.io/it-news-digest/
 
@@ -122,7 +122,7 @@ Security research sources feed three extra topics, **Reverse engineering**, **Fo
 - Threat research: Cisco Talos, Unit 42, Microsoft Security Blog, Check Point Research, ESET WeLiveSecurity, Securelist, Sophos X-Ops, Huntress, Malwarebytes Labs, Volexity, Schneier on Security.
 - Reverse engineering: Google Project Zero, Hex-Rays (IDA), Binary Ninja, Objective-See, Elastic Security Labs, Trail of Bits, Zero Day Initiative.
 - Forensics & IR: The DFIR Report, This Week in 4n6, Forensic Focus, Magnet Forensics.
-- Pen testing: PortSwigger Research, SpecterOps, Horizon3.ai, Bishop Fox, TrustedSec, Black Hills InfoSec, watchTowr Labs, Exploit-DB.
+- Pen testing: PortSwigger Research, SpecterOps, Bishop Fox, TrustedSec, Black Hills InfoSec, watchTowr Labs, Exploit-DB.
 
 Vendor advisories: Cisco PSIRT, Fortinet PSIRT, Palo Alto Networks, Ivanti, CERT-EU, NCSC UK, Red Hat security advisories and Adobe ColdFusion bulletins. More security news: Infosecurity Magazine, Cybersecurity Dive, Risky Business News, Troy Hunt, Wiz Research.
 
