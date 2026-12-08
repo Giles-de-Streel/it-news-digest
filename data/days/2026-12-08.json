@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "generated": "2026-12-08T07:15:59+00:00",
+ "generated": "2026-12-08T07:31:07+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -161,8 +161,8 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 88,
-   "recent": 88,
+   "fetched": 90,
+   "recent": 90,
    "error": null
   },
   {
@@ -222,7 +222,7 @@
   {
    "source": "Hacker News",
    "fetched": 30,
-   "recent": 23,
+   "recent": 24,
    "error": null
   },
   {
@@ -372,7 +372,7 @@
   {
    "source": "Planet PostgreSQL",
    "fetched": 30,
-   "recent": 12,
+   "recent": 11,
    "error": null
   },
   {
@@ -1488,7 +1488,7 @@
   {
    "source": "Guardian Technology",
    "fetched": 36,
-   "recent": 2,
+   "recent": 3,
    "error": null
   },
   {
@@ -1631,9 +1631,9 @@
   },
   {
    "source": "NASA News Releases",
-   "fetched": 10,
-   "recent": 10,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "source": "ScienceDaily Computers & Math",
@@ -1650,7 +1650,7 @@
   {
    "source": "heise online (English)",
    "fetched": 150,
-   "recent": 34,
+   "recent": 32,
    "error": null
   },
   {
@@ -1884,7 +1884,7 @@
   {
    "source": "Calcalist Tech",
    "fetched": 100,
-   "recent": 21,
+   "recent": 23,
    "error": null
   },
   {
@@ -2003,7 +2003,7 @@
   },
   {
    "source": "Accessibility news (Google News)",
-   "fetched": 28,
+   "fetched": 27,
    "recent": 1,
    "error": null
   },
@@ -2459,9 +2459,9 @@
   },
   {
    "source": "Google DeepMind blog",
-   "fetched": 100,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
   },
   {
    "source": "SonicWall PSIRT",
@@ -2598,11 +2598,240 @@
   {
    "source": "ESA Top News",
    "fetched": 15,
-   "recent": 0,
+   "recent": 1,
    "error": null
   }
  ],
  "items": [
+  {
+   "id": "757bd71e7b76",
+   "title": "CVE-2026-129608: Missing Authentication Vulnerability in JP1/IT Desktop Management 2.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129608",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-08T07:17:39.733000+00:00",
+   "summary": "Missing Authentication Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop Management 2 - Manager: from 10-50 before 13-50-07; JP1/IT Desktop Management 2 - Operations Director: from 11-01 before 13-50-07; Job Management Partner 1/IT Desktop Management 2 - Manager: from 10-50 through…",
+   "kind": "cve",
+   "cve": "CVE-2026-129608",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-129608",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "cda2167f9711",
+   "title": "CVE-2026-120164: SAP Kyma API Gateway does not correctly enforce authorization rules when certain routing configurations…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120164",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-08T07:17:38.337000+00:00",
+   "summary": "SAP Kyma API Gateway does not correctly enforce authorization rules when certain routing configurations overlap. An unauthenticated attacker could send specially crafted requests to reach protected functionality that should otherwise require authentication.",
+   "kind": "cve",
+   "cve": "CVE-2026-120164",
+   "cvss": {
+    "score": 10.0,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-120164",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "29b8c5dac605",
+   "title": "CVE-2026-110389: Stack-based Buffer Overflow Vulnerability in JP1/SNMP System Observer.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110389",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-08T07:17:38.073000+00:00",
+   "summary": "Stack-based Buffer Overflow Vulnerability in JP1/SNMP System Observer. This issue affects JP1/SNMP System Observer: from 11-00 before 13-00-03.",
+   "kind": "cve",
+   "cve": "CVE-2026-110389",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-110389",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "65746625147e",
+   "title": "CVE-2026-110388: Path Traversal Vulnerability in JP1/File Transmission Server/FTP.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110388",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-08T07:17:37.823000+00:00",
+   "summary": "Path Traversal Vulnerability in JP1/File Transmission Server/FTP. This issue affects JP1/File Transmission Server/FTP: from 11-00 before 13-00-06.",
+   "kind": "cve",
+   "cve": "CVE-2026-110388",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-110388",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "ef2036555737",
+   "title": "CVE-2026-110387: Improper Validation of Specified Quantity in Input Vulnerability in JP1/File Transmission Server/FTP.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110387",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-08T07:17:37.520000+00:00",
+   "summary": "Improper Validation of Specified Quantity in Input Vulnerability in JP1/File Transmission Server/FTP. This issue affects JP1/File Transmission Server/FTP: from 11-00 before 13-00-06.",
+   "kind": "cve",
+   "cve": "CVE-2026-110387",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-110387",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "7f0cbdb5e35b",
+   "title": "CVE-2026-110386: Heap-based Buffer Overflow Vulnerability in JP1/SNMP System Observer - Agent for Process.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110386",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-08T07:17:37.247000+00:00",
+   "summary": "Heap-based Buffer Overflow Vulnerability in JP1/SNMP System Observer - Agent for Process. This issue affects JP1/SNMP System Observer - Agent for Process: from 11-00 before 12-00-03.",
+   "kind": "cve",
+   "cve": "CVE-2026-110386",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-110386",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "b4562bef23bc",
+   "title": "CVE-2026-107440: Path Traversal Vulnerability in JP1/Integrated Management 3 - Manager, JP1/Integrated Management 2 - Manager…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107440",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-08T07:17:35.460000+00:00",
+   "summary": "Path Traversal Vulnerability in JP1/Integrated Management 3 - Manager, JP1/Integrated Management 2 - Manager and JP1/Integrated Management - Manager. This issue affects JP1/Integrated Management 3 - Manager: from 13-00 before 13-50-32; JP1/Integrated Management 2 - Manager: from 12-00 before 12-50-71; JP1/Integrated…",
+   "kind": "cve",
+   "cve": "CVE-2026-107440",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-107440",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "bc88c295f733",
+   "title": "CVE-2026-107439: Path Traversal Vulnerability in JP1/Integrated Management 3 - Manager, JP1/Integrated Management 2 - Manager…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107439",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-08T07:17:35.207000+00:00",
+   "summary": "Path Traversal Vulnerability in JP1/Integrated Management 3 - Manager, JP1/Integrated Management 2 - Manager and JP1/Integrated Management - Manager. This issue affects JP1/Integrated Management 3 - Manager: from 13-00 before 13-50-32; JP1/Integrated Management 2 - Manager: from 12-00 before 12-50-71; JP1/Integrated…",
+   "kind": "cve",
+   "cve": "CVE-2026-107439",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-107439",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "f8332f853ab5",
+   "title": "CVE-2026-107438: OS Command Injection Vulnerability in JP1/Integrated Management 3 - Manager, JP1/Integrated Management 2 -…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107438",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-08T07:17:34.933000+00:00",
+   "summary": "OS Command Injection Vulnerability in JP1/Integrated Management 3 - Manager, JP1/Integrated Management 2 - Manager and JP1/Integrated Management - Manager. This issue affects JP1/Integrated Management 3 - Manager: from 13-00 before 13-50-32; JP1/Integrated Management 2 - Manager: from 12-00 before 12-50-71;…",
+   "kind": "cve",
+   "cve": "CVE-2026-107438",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-107438",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "e31f2ebaf6ca",
+   "title": "Leading US data center developers are increasingly turning to \"behind-the-meter\" power supplies, requiring complex negotiations that create lucrative legal work",
+   "url": "https://www.techmeme.com/261208/p8#a261208p8",
+   "source": "Techmeme",
+   "source_category": "IT industry",
+   "published": "2026-12-08T07:15:01+00:00",
+   "summary": "Martha Muir / Financial Times : Leading US data center developers are increasingly turning to “behind-the-meter” power supplies, requiring complex negotiations that create lucrative legal work — Bottlenecks in grid supplies require complex negotiations to secure power for AI projects",
+   "also_covered_by": [],
+   "topics": [
+    "Cloud & infrastructure",
+    "AI",
+    "Hardware",
+    "Development"
+   ]
+  },
+  {
+   "id": "20f776d40283",
+   "title": "\"Israel has never been in a better position to benefit from the ongoing technological and economic changes\"",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44U04zNEduajBvRW4xcnNQd3dhSzA5aTNjbm5kNVA4aUh1aXhPQUgyc3MwekRPc3oyQ0JzWW9kZ1VJZ2hjMEc0Zk1GWkc2dGFIS2RKNGJTWUJGc2lrb2ZiLWtERXlBZU0?oc=5",
+   "source": "Calcalist Tech",
+   "source_category": "IT industry",
+   "published": "2026-12-08T07:15:00+00:00",
+   "summary": "\"Israel has never been in a better position to benefit from the ongoing technological and economic changes\" www.calcalistech.com",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
   {
    "id": "3c2ce0e133a3",
    "title": "Mozilla Firefox 162 Improves Privacy, Adds Arc Browser Data Import",
@@ -2683,6 +2912,19 @@
    ]
   },
   {
+   "id": "d31610b6bb1d",
+   "title": "‘British FBI’ may fall outside freedom of information laws, rights groups warn",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/08/national-police-service-british-fbi-freedom-of-information-rights-groups",
+   "source": "Guardian Technology",
+   "source_category": "IT industry",
+   "published": "2026-12-08T07:00:53+00:00",
+   "summary": "The planned National Police Service will oversee counter-terrorism policing and the use of AI to identify suspects A planned national police body with sweeping powers over counter-terrorism and policing algorithms may be shielded from freedom of information (FoI) laws, civil liberties groups have warned.",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
    "id": "aef20cff86f6",
    "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
    "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
@@ -2693,6 +2935,28 @@
    "also_covered_by": [],
    "topics": [
     "AI"
+   ]
+  },
+  {
+   "id": "120f8d8fa5ad",
+   "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+   "url": "https://science.slashdot.org/story/26/12/08/0647216/nasa-releases-first-images-from-nancy-grace-roman-space-telescope?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "source": "Slashdot",
+   "source_category": "IT industry",
+   "published": "2026-12-08T07:00:00+00:00",
+   "summary": "NASA released the first seven images from the Nancy Grace Roman Space Telescope. They include a 10-billion-pixel mosaic, sweeping views of the Carina and Orion nebulae, the Milky Way's core and Fornax A, plus a coronagraph test that blotted out the light of nearby star Beta Carinae.",
+   "also_covered_by": [
+    {
+     "id": "e7cbc4cc7459",
+     "source": "ESA Top News",
+     "title": "First images from Roman space telescope unveiled",
+     "url": "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled",
+     "summary": "Seven new views from the Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the Universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our Solar System.",
+     "published": "2026-12-08T07:31:04+00:00"
+    }
+   ],
+   "topics": [
+    "General IT"
    ]
   },
   {
@@ -2719,19 +2983,6 @@
      }
     ]
    }
-  },
-  {
-   "id": "120f8d8fa5ad",
-   "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-   "url": "https://science.slashdot.org/story/26/12/08/0647216/nasa-releases-first-images-from-nancy-grace-roman-space-telescope?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-   "source": "Slashdot",
-   "source_category": "IT industry",
-   "published": "2026-12-08T07:00:00+00:00",
-   "summary": "NASA released the first seven images from the Nancy Grace Roman Space Telescope. They include a 10-billion-pixel mosaic, sweeping views of the Carina and Orion nebulae, the Milky Way's core and Fornax A, plus a coronagraph test that blotted out the light of nearby star Beta Carinae.",
-   "also_covered_by": [],
-   "topics": [
-    "General IT"
-   ]
   },
   {
    "id": "8972f386ac8a",
