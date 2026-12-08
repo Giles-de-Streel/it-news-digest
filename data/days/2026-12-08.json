@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "generated": "2026-12-08T21:17:15+00:00",
+ "generated": "2026-12-08T21:31:11+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -161,8 +161,8 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 168,
-   "recent": 168,
+   "fetched": 172,
+   "recent": 172,
    "error": null
   },
   {
@@ -222,7 +222,7 @@
   {
    "source": "Hacker News",
    "fetched": 30,
-   "recent": 25,
+   "recent": 24,
    "error": null
   },
   {
@@ -582,7 +582,7 @@
   {
    "source": "CRN",
    "fetched": 20,
-   "recent": 9,
+   "recent": 10,
    "error": null
   },
   {
@@ -624,7 +624,7 @@
   {
    "source": "Data Center Knowledge",
    "fetched": 50,
-   "recent": 3,
+   "recent": 4,
    "error": null
   },
   {
@@ -677,8 +677,8 @@
   },
   {
    "source": "Red Hat security advisories (Important/Critical)",
-   "fetched": 78,
-   "recent": 40,
+   "fetched": 82,
+   "recent": 45,
    "error": null
   },
   {
@@ -696,7 +696,7 @@
   {
    "source": "Cybersecurity Dive",
    "fetched": 10,
-   "recent": 5,
+   "recent": 6,
    "error": null
   },
   {
@@ -852,7 +852,7 @@
   {
    "source": "AWS What's New",
    "fetched": 99,
-   "recent": 9,
+   "recent": 16,
    "error": null
   },
   {
@@ -1098,7 +1098,7 @@
   {
    "source": "Exchange Team Blog",
    "fetched": 20,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -1272,7 +1272,7 @@
   {
    "source": "Datadog Blog",
    "fetched": 100,
-   "recent": 3,
+   "recent": 4,
    "error": null
   },
   {
@@ -1902,7 +1902,7 @@
   {
    "source": "GamesIndustry.biz",
    "fetched": 100,
-   "recent": 10,
+   "recent": 9,
    "error": null
   },
   {
@@ -1980,7 +1980,7 @@
   {
    "source": "Level Access blog",
    "fetched": 379,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -2009,7 +2009,7 @@
   },
   {
    "source": "Accessibility news (Google News)",
-   "fetched": 23,
+   "fetched": 22,
    "recent": 3,
    "error": null
   },
@@ -2465,9 +2465,9 @@
   },
   {
    "source": "Google DeepMind blog",
-   "fetched": 100,
-   "recent": 1,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
   },
   {
    "source": "SonicWall PSIRT",
@@ -2610,6 +2610,254 @@
  ],
  "items": [
   {
+   "id": "0d40535835bf",
+   "title": "Alt Text for Accessibility",
+   "url": "https://www.levelaccess.com/blog/alt-text-for-accessibility/",
+   "source": "Level Access blog",
+   "source_category": "Accessibility",
+   "published": "2026-12-08T21:24:06+00:00",
+   "summary": "Alt text is a text alternative that serves the equivalent purpose of an image, giving people who are blind or have low vision",
+   "also_covered_by": [],
+   "topics": [
+    "Accessibility"
+   ]
+  },
+  {
+   "id": "06d4d4835103",
+   "title": "CVE-2026-147357: A weakness has been identified in Edimax BR-6478AC 1.23.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147357",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-08T21:22:19.713000+00:00",
+   "summary": "A weakness has been identified in Edimax BR-6478AC 1.23. This vulnerability affects the function formWlbasic of the file /goform/formWlbasic of the component POST Request Handler. Executing a manipulation of the argument pskValue can lead to stack-based buffer overflow. The attack can be launched remotely.",
+   "kind": "cve",
+   "cve": "CVE-2026-147357",
+   "cvss": {
+    "score": 9.9,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-147357",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "e4b913811f2d",
+   "title": "CVE-2026-147356: A security flaw has been discovered in Edimax BR-6478AC 1.23.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147356",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-08T21:22:19.417000+00:00",
+   "summary": "A security flaw has been discovered in Edimax BR-6478AC 1.23. This affects the function setWAN of the file /bin/webs of the component goform. Performing a manipulation of the argument pptpIPAddr/pptpIPMaskAddr/pptpDfGateway/L2TPIPAddr/L2TPMaskAddr/L2TPDefGateway/dns1/dns2 results in stack-based buffer overflow.",
+   "kind": "cve",
+   "cve": "CVE-2026-147356",
+   "cvss": {
+    "score": 9.9,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-147356",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "40e5e5d14ebd",
+   "title": "CVE-2026-136809: The vulnerability affects both CloudVision Portal (CVP) on-premises and CloudVision Sensor.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136809",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-08T21:21:23.380000+00:00",
+   "summary": "The vulnerability affects both CloudVision Portal (CVP) on-premises and CloudVision Sensor. On affected products, Transport Layer Security (TLS) server certificate verification may not be enforced for some connections between the affected product and a subset of endpoints it communicates with.",
+   "kind": "cve",
+   "cve": "CVE-2026-136809",
+   "cvss": {
+    "score": 9.0,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-136809",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Cloud & infrastructure",
+    "TLS & PKI"
+   ]
+  },
+  {
+   "id": "f813e6bb4bfc",
+   "title": "CVE-2026-136807: The filter string input in the Floodlight (FL) RPCs for querying recorded packets directly on a recording…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136807",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-08T21:21:22.983000+00:00",
+   "summary": "The filter string input in the Floodlight (FL) RPCs for querying recorded packets directly on a recording device is not handled correctly by FL before the request is submitted to the query server.",
+   "kind": "cve",
+   "cve": "CVE-2026-136807",
+   "cvss": {
+    "score": 9.9,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-136807",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "56f90c39c1af",
+   "title": "CVE-2026-136805: On affected versions of DANZ Monitoring Fabric (DMF) using any vendor integration (vCenter, CloudVision, NSX,…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136805",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-08T21:21:22.603000+00:00",
+   "summary": "On affected versions of DANZ Monitoring Fabric (DMF) using any vendor integration (vCenter, CloudVision, NSX, or Nutanix), exposed internal API endpoints allow unauthorized access that can modify mirroring session configuration on the integrated vendor instance, or expose details about the network inventory and…",
+   "kind": "cve",
+   "cve": "CVE-2026-136805",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-136805",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Cloud & infrastructure",
+    "Networking"
+   ]
+  },
+  {
+   "id": "f0384175c036",
+   "title": "CVE-2026-136774: On affected versions of DANZ Monitoring Fabric (DMF) Analytics Node, an unauthenticated remote attacker with…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136774",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-08T21:21:22.413000+00:00",
+   "summary": "On affected versions of DANZ Monitoring Fabric (DMF) Analytics Node, an unauthenticated remote attacker with network access to the appliance could abuse the ElasticSearch alert feature to trigger actions from pre-configured Kibana webhooks which sends emails, HTTP requests or syslog messages to any internal service or…",
+   "kind": "cve",
+   "cve": "CVE-2026-136774",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-136774",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Networking",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "a5a0a23aca42",
+   "title": "CVE-2026-129245: GeoServer is an open source server that allows users to share and edit geospatial data.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129245",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-08T21:20:15.570000+00:00",
+   "summary": "GeoServer is an open source server that allows users to share and edit geospatial data. Prior to versions 2.27.7, 2.28.6, and 3.0.2, GeoServer's remember-me cookie signature used the key from the rememberMeService section of security/config.xml, and the release data directory supplied the predictable value geoserver.",
+   "kind": "cve",
+   "cve": "CVE-2026-129245",
+   "cvss": {
+    "score": 9.2,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-129245",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
+   "id": "0c4e9fc40117",
+   "title": "Dell Chief AI Officer John Roese: Crypto Agility Is Key To Combating Data Encryption Threat From New AI Algorithms",
+   "url": "https://www.crn.com/news/ai/2026/dell-chief-ai-officer-john-roese-crypto-agility-is-key-to-combating-data-encryption-threat-from-new-ai-algorithms",
+   "source": "CRN",
+   "source_category": "IT industry",
+   "published": "2026-12-08T21:20:00+00:00",
+   "summary": "Dell Chief AI Officer John Roese explains why crypto agility is critical for channel partners as AI and quantum computing threaten encryption standards.",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "id": "0320a0213507",
+   "title": "CVE-2025-3274: An improper session invalidation vulnerability in OpenText Advanced Authentication allows a previously…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-3274",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-08T21:18:09.767000+00:00",
+   "summary": "An improper session invalidation vulnerability in OpenText Advanced Authentication allows a previously authenticated session cookie to remain valid after the user logs out until the cookie's administrator-configured expiration time.",
+   "kind": "cve",
+   "cve": "CVE-2025-3274",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2025-3274",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "System administration",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "4417d2283dee",
+   "title": "CVE-2024-35233: GeoServer is an open source server that allows users to share and edit geospatial data.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-35233",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-08T21:18:08.243000+00:00",
+   "summary": "GeoServer is an open source server that allows users to share and edit geospatial data. Prior to versions 2.27.6 and 2.28.5, an administrator could create an ImageMosaic coverage store in any directory writable by the GeoServer process and use POST…",
+   "kind": "cve",
+   "cve": "CVE-2024-35233",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2024-35233",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source",
+    "System administration"
+   ]
+  },
+  {
+   "id": "915323663635",
+   "title": "The life of a composer",
+   "url": "https://composer.pablostanley.com/",
+   "source": "Lobsters",
+   "source_category": "Development",
+   "published": "2026-12-08T21:16:15+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
    "id": "3f00e1d6d90f",
    "title": "Marvell is Now Selling Its Own Active Electrical Cables",
    "url": "https://www.servethehome.com/marvell-is-now-selling-its-own-active-electrical-cables/",
@@ -2633,6 +2881,34 @@
    "also_covered_by": [],
    "topics": [
     "AI"
+   ]
+  },
+  {
+   "id": "7b4662c2df94",
+   "title": "5 Ways to Verify a Transformer Meets IEEE Standards",
+   "url": "https://www.datacenterknowledge.com/energy-power-supply/5-ways-to-verify-a-transformer-meets-ieee-standards",
+   "source": "Data Center Knowledge",
+   "source_category": "Hardware",
+   "published": "2026-12-08T21:11:09+00:00",
+   "summary": "Transformer quality is hard to judge by appearance, so data center buyers should verify test reports, quality certifications, and warranty terms.",
+   "also_covered_by": [],
+   "topics": [
+    "Cloud & infrastructure",
+    "Hardware"
+   ]
+  },
+  {
+   "id": "95099d8fac86",
+   "title": "RHSA-2026:110592: Important: qemu-kvm security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:110592",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-08T21:03:17+00:00",
+   "summary": "An update for qemu-kvm is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in…",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
    ]
   },
   {
@@ -2715,6 +2991,20 @@
    ]
   },
   {
+   "id": "adbdb8799356",
+   "title": "RHSA-2026:110596: Important: maven:3.8 security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:110596",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-08T20:59:46+00:00",
+   "summary": "An update for the maven:3.8 module is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
    "id": "822d43672cad",
    "title": "After the Lead Detonation in Iowa",
    "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
@@ -2753,6 +3043,20 @@
     "Development",
     "Supply chain security",
     "System administration"
+   ]
+  },
+  {
+   "id": "a7b6291c01ab",
+   "title": "RHSA-2026:110597: Important: maven:3.9 security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:110597",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-08T20:55:08+00:00",
+   "summary": "An update for the maven:3.9 module is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
    ]
   },
   {
@@ -3292,6 +3596,19 @@
    ]
   },
   {
+   "id": "2bb0ccee2e87",
+   "title": "20% of Japanese Consumers Abandoned an AI Support Interaction When It Lacked Basic Customer Information, Survey Finds",
+   "url": "https://joho-todai.com/en/ai-customer-info-gaps-20-percent-abandon-interactions/",
+   "source": "Joho no Todai (English)",
+   "source_category": "IT industry",
+   "published": "2026-12-08T20:19:00+00:00",
+   "summary": "Twilio published its findings for Japan from a survey of AI customer service. When the AI lacked basic information about them or their account, 16% of Japanese consumers said they switched to a human agent, compared with 20% who abandoned the interaction.",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
    "id": "10c192b10f76",
    "title": "CVE-2026-79765: Termix is a web-based server management platform with SSH, RDP, and VNC connectivity.",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-79765",
@@ -3390,6 +3707,19 @@
    "source_category": "IT industry",
    "published": "2026-12-08T20:15:00+00:00",
    "summary": "Nomad, maker of our favorite leather Pixel Watch band, just launched its first Android cases in years with new Galaxy S26 Ultra options, and says that this is “only the beginning.” more…",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "1d5b78fdcef8",
+   "title": "Amazon Connect Customer supports information extraction for customer emails",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-email-extraction/",
+   "source": "AWS What's New",
+   "source_category": "Cloud",
+   "published": "2026-12-08T20:15:00+00:00",
+   "summary": "Amazon Connect Customer automatically extracts key details from customer emails and their attachments so you can prioritize urgent requests, route emails to the right team, and resolve customer issues faster.",
    "also_covered_by": [],
    "topics": [
     "General IT"
@@ -3523,6 +3853,34 @@
    ]
   },
   {
+   "id": "c4d12c020c93",
+   "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+   "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-08T19:57:30+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "AI",
+    "TLS & PKI"
+   ]
+  },
+  {
+   "id": "3ae0952395bc",
+   "title": "RHSA-2026:110690: Important: flatpak security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:110690",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-08T19:56:44+00:00",
+   "summary": "An update for flatpak is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in…",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
    "id": "f4a13c4b1154",
    "title": "Memo: ByteDance CEO Rubo Liang takes direct control of AI unit Seed, as the company tries to catch up to DeepSeek after ByteDance's founder forbade distillation",
    "url": "https://www.techmeme.com/261208/p45#a261208p45",
@@ -3533,6 +3891,20 @@
    "also_covered_by": [],
    "topics": [
     "AI"
+   ]
+  },
+  {
+   "id": "60c46be827a0",
+   "title": "RHSA-2026:110677: Important: netpbm security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:110677",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-08T19:55:09+00:00",
+   "summary": "An update for netpbm is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the…",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
    ]
   },
   {
@@ -5050,21 +5422,6 @@
    "also_covered_by": [],
    "topics": [
     "Vulnerabilities & patches"
-   ]
-  },
-  {
-   "id": "f60abada33ad",
-   "title": "Windows 10 KB5134642 December 2026 Patch Tuesday now available to download",
-   "url": "https://www.neowin.net/news/windows-10-kb5134642-december-2026-patch-tuesday-now-available-to-download/?utm_source=rss",
-   "source": "Neowin",
-   "source_category": "Windows & M365 admin",
-   "published": "2026-12-08T18:22:06+00:00",
-   "summary": "Microsoft has released the December 2026 Patch Tuesday cumulative updates for Windows 10 under KB5134642.",
-   "also_covered_by": [],
-   "topics": [
-    "Vulnerabilities & patches",
-    "Microsoft & Windows",
-    "System administration"
    ]
   },
   {
@@ -7240,6 +7597,32 @@
     "General IT"
    ],
    "follow_up_of": "babec62046a1"
+  },
+  {
+   "id": "4c8a110f47d8",
+   "title": "Amazon RDS for MySQL announces Amazon RDS Extended Support minor versions 5.7.44-rds.20261202 and 8.0.46-rds.20261202",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mysql-extended-support-minor-5744-8046-rds/",
+   "source": "AWS What's New",
+   "source_category": "Cloud",
+   "published": "2026-12-08T17:00:00+00:00",
+   "summary": "Amazon Relational Database Service (RDS) for MySQL announces Amazon RDS Extended Support minor versions 5.7.44-rds.20261202 and 8.0.46-rds.20261202. For more details, refer to the Amazon RDS for MySQL release notes .",
+   "also_covered_by": [],
+   "topics": [
+    "Databases"
+   ]
+  },
+  {
+   "id": "6e92a1c77b58",
+   "title": "Amazon Aurora now supports PostgreSQL 19.0 in the Amazon RDS Database Preview Environment",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-19-rds-database-preview/",
+   "source": "AWS What's New",
+   "source_category": "Cloud",
+   "published": "2026-12-08T17:00:00+00:00",
+   "summary": "Starting today, Amazon Aurora PostgreSQL-Compatible Edition 19.0 is available in the Amazon RDS Database Preview Environment , allowing you to evaluate PostgreSQL 19.0 on Amazon Aurora PostgreSQL-Compatible Edition. This preview supports the open-source pg_textsearch extension and data groups .",
+   "also_covered_by": [],
+   "topics": [
+    "Databases"
+   ]
   },
   {
    "id": "c35d5278e12b",
@@ -9587,6 +9970,14 @@
      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
      "summary": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]",
      "published": "2026-12-08T19:55:16+00:00"
+    },
+    {
+     "id": "f60abada33ad",
+     "source": "Neowin",
+     "title": "Windows 10 KB5134642 December 2026 Patch Tuesday now available to download",
+     "url": "https://www.neowin.net/news/windows-10-kb5134642-december-2026-patch-tuesday-now-available-to-download/?utm_source=rss",
+     "summary": "Microsoft has released the December 2026 Patch Tuesday cumulative updates for Windows 10 under KB5134642.",
+     "published": "2026-12-08T18:22:06+00:00"
     }
    ],
    "topics": [
@@ -12693,6 +13084,14 @@
      "url": "https://lwn.net/Articles/1112323/",
      "summary": "Version 162.0 of the Firefox web browser has been released, along with corresponding ESR versions . Interesting changes include the ability to support streaming uploads, declarative push notifications, and the --start-maximized command-line flag, which does what it sounds like it does.",
      "published": "2026-12-08T19:13:12+00:00"
+    },
+    {
+     "id": "33de3010c70a",
+     "source": "Joho no Todai (English)",
+     "title": "Firefox 162.0 Downloads Are Out, Restoring Window Positions on GNOME 51 and Later",
+     "url": "https://joho-todai.com/en/firefox-162-0-gnome-51-window-position-restore/",
+     "summary": "Firefox 162.0 is available to download. It restores window positioning on compatible GNOME 51 and later systems, enables streaming uploads by default, and adds support for animated transitions between pages.",
+     "published": "2026-12-08T20:50:00+00:00"
     }
    ],
    "topics": [
@@ -12809,13 +13208,13 @@
    ]
   },
   {
-   "id": "edcb57a0f6ac",
-   "title": "EU gives AWS and Azure six months to meet DMA gatekeeper rules",
-   "url": "https://4sysops.com/archives/eu-gives-aws-and-azure-six-months-to-meet-dma-gatekeeper-rules/",
-   "source": "4sysops",
-   "source_category": "Windows & M365 admin",
+   "id": "6ea172a871d7",
+   "title": "EU Names AWS and Azure the First Cloud Gatekeepers Under the DMA, Giving Them Six Months to Comply",
+   "url": "https://joho-todai.com/en/eu-aws-azure-cloud-dma-gatekeepers-6-months/",
+   "source": "Joho no Todai (English)",
+   "source_category": "IT industry",
    "published": "2026-12-08T10:35:51+00:00",
-   "summary": "The European Commission has designated Amazon Web Services (AWS) and Microsoft Azure as the first cloud computing gatekeepers under the Digital Markets Act (DMA), giving both providers six months to comply with its rules.",
+   "summary": "The European Commission formally designated Amazon and Microsoft as Digital Markets Act gatekeepers for AWS and Azure. The companies have six months to comply, and Amazon plans to challenge the decision in EU court.",
    "also_covered_by": [
     {
      "id": "e380305c4f28",
@@ -12848,6 +13247,14 @@
      "url": "https://www.techtarget.com/news/how-to-enforce-consistent-security-across-aws-azure-and-google-cloud/876667/",
      "summary": "Multi-cloud security means consistent outcomes, not identical controls. Learn how to set security policies across AWS, Azure and Google Cloud.",
      "published": "2026-12-08T14:29:05+00:00"
+    },
+    {
+     "id": "edcb57a0f6ac",
+     "source": "4sysops",
+     "title": "EU gives AWS and Azure six months to meet DMA gatekeeper rules",
+     "url": "https://4sysops.com/archives/eu-gives-aws-and-azure-six-months-to-meet-dma-gatekeeper-rules/",
+     "summary": "The European Commission has designated Amazon Web Services (AWS) and Microsoft Azure as the first cloud computing gatekeepers under the Digital Markets Act (DMA), giving both providers six months to comply with its rules.",
+     "published": "2026-12-08T10:35:51+00:00"
     }
    ],
    "topics": [
@@ -14712,6 +15119,59 @@
    "also_covered_by": [],
    "topics": [
     "AI"
+   ]
+  },
+  {
+   "id": "3c152ec2fc63",
+   "title": "AWS Organizations introduces one-time passcode verification for accepting account invitations",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-orgs-one-time-passcode-verification/",
+   "source": "AWS What's New",
+   "source_category": "Cloud",
+   "published": "2026-12-08T08:00:00+00:00",
+   "summary": "AWS Organizations now supports one-time passcode (OTP) verification for accepting account invitations. With OTP verification, an account joins an organization only after someone with access to the account's primary email address approves the invitation.",
+   "also_covered_by": [],
+   "topics": [
+    "Cloud & infrastructure"
+   ]
+  },
+  {
+   "id": "695926b1e04c",
+   "title": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/",
+   "source": "AWS What's New",
+   "source_category": "Cloud",
+   "published": "2026-12-08T08:00:00+00:00",
+   "summary": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API. With these controls, your identity provider (IdP) can control which IAM roles a federated principal can assume, and set the name and maximum duration of the resulting role…",
+   "also_covered_by": [],
+   "topics": [
+    "Cloud & infrastructure",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "41e60e58e4af",
+   "title": "Amazon S3 Tables now support CloudWatch metrics for table replication",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-cloudwatch-metrics/",
+   "source": "AWS What's New",
+   "source_category": "Cloud",
+   "published": "2026-12-08T08:00:00+00:00",
+   "summary": "Amazon S3 Tables now support Amazon CloudWatch metrics for table replication, so you can track how up to date each replica table is, with metrics updated every minute.",
+   "also_covered_by": [],
+   "topics": [
+    "Cloud & infrastructure"
+   ]
+  },
+  {
+   "id": "7efd7f547a11",
+   "title": "AWS HealthOmics now supports flexible accelerator selection",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/healthomics-flexible-accelerator-selection/",
+   "source": "AWS What's New",
+   "source_category": "Cloud",
+   "published": "2026-12-08T08:00:00+00:00",
+   "summary": "AWS HealthOmics private workflows now support flexible accelerator selection, allowing you to specify multiple accelerator types and a range of resource requirements for a task, rather than a single accelerator type and size.",
+   "also_covered_by": [],
+   "topics": [
+    "Cloud & infrastructure"
    ]
   },
   {
@@ -18000,6 +18460,19 @@
    "also_covered_by": [],
    "topics": [
     "General IT"
+   ]
+  },
+  {
+   "id": "fddab491eff7",
+   "title": "Troubleshoot with AI-powered investigations and search in Datadog RUM",
+   "url": "https://www.datadoghq.com/blog/rum-bits-ai/",
+   "source": "Datadog Blog",
+   "source_category": "DevOps & automation",
+   "published": "2026-12-08T00:00:00+00:00",
+   "summary": "Bits AI in RUM helps teams diagnose frontend performance issues, identify the root causes of sudden regressions, and ask plain-language questions about their data.",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
    ]
   },
   {
