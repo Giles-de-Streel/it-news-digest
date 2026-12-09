@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "generated": "2026-12-09T20:31:23+00:00",
+ "generated": "2026-12-09T20:46:03+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -131,8 +131,8 @@
   },
   {
    "source": "CISA KEV",
-   "fetched": 1819,
-   "recent": 4,
+   "fetched": 1821,
+   "recent": 6,
    "error": null
   },
   {
@@ -161,8 +161,8 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 262,
-   "recent": 262,
+   "fetched": 264,
+   "recent": 264,
    "error": null
   },
   {
@@ -210,7 +210,7 @@
   {
    "source": "Stack Overflow Blog",
    "fetched": 40,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -306,7 +306,7 @@
   {
    "source": "SQL Server Tech Community",
    "fetched": 20,
-   "recent": 0,
+   "recent": 8,
    "error": null
   },
   {
@@ -677,8 +677,8 @@
   },
   {
    "source": "Red Hat security advisories (Important/Critical)",
-   "fetched": 124,
-   "recent": 64,
+   "fetched": 147,
+   "recent": 87,
    "error": null
   },
   {
@@ -978,7 +978,7 @@
   {
    "source": "Socket",
    "fetched": 10,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -1476,7 +1476,7 @@
   {
    "source": "GeekWire",
    "fetched": 35,
-   "recent": 12,
+   "recent": 13,
    "error": null
   },
   {
@@ -1584,7 +1584,7 @@
   {
    "source": "HTMD Blog (Anoop C Nair)",
    "fetched": 5,
-   "recent": 4,
+   "recent": 3,
    "error": null
   },
   {
@@ -1631,8 +1631,8 @@
   },
   {
    "source": "OpenAI News",
-   "fetched": 1451,
-   "recent": 2,
+   "fetched": 1452,
+   "recent": 3,
    "error": null
   },
   {
@@ -1656,7 +1656,7 @@
   {
    "source": "heise online (English)",
    "fetched": 150,
-   "recent": 73,
+   "recent": 74,
    "error": null
   },
   {
@@ -2465,9 +2465,9 @@
   },
   {
    "source": "Google DeepMind blog",
-   "fetched": 100,
-   "recent": 1,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
   },
   {
    "source": "SonicWall PSIRT",
@@ -2610,6 +2610,68 @@
  ],
  "items": [
   {
+   "id": "28f18a4be5de",
+   "title": "Welcome to the all new Bluefin",
+   "url": "https://docs.projectbluefin.io/blog/welcome-to-the-all-new-bluefin/",
+   "source": "Lobsters",
+   "source_category": "Development",
+   "published": "2026-12-09T20:44:26+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "Hardware"
+   ]
+  },
+  {
+   "id": "f06c6ae2c890",
+   "title": "CVE-2026-86402: An out-of-bounds write vulnerability in Forcepoint NGFW Security Engine allows an unauthenticated remote…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86402",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-09T20:31:38.223000+00:00",
+   "summary": "An out-of-bounds write vulnerability in Forcepoint NGFW Security Engine allows an unauthenticated remote attacker to cause a denial of service or potentially execute arbitrary code by sending crafted network traffic through the engine.",
+   "kind": "cve",
+   "cve": "CVE-2026-86402",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-86402",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Networking",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "1ed14da5a146",
+   "title": "CVE-2026-84454: PicPeak is an open-source, self-hosted photo and video gallery platform for photographers and events.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-84454",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-09T20:30:47.707000+00:00",
+   "summary": "PicPeak is an open-source, self-hosted photo and video gallery platform for photographers and events. Prior to 3.45.1 and 3.89.0-beta.0, an authenticated administrator with backup.restore permission can restore a crafted .picpeak backup through /api/admin/picpeak/import to replace all administrator accounts.",
+   "kind": "cve",
+   "cve": "CVE-2026-84454",
+   "cvss": {
+    "score": 9.9,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-84454",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Backup & recovery",
+    "System administration",
+    "Identity & access"
+   ]
+  },
+  {
    "id": "f3b879e9031b",
    "title": "The Agentic Enterprise is Here. Is Your Infrastructure Ready to Keep Up?",
    "url": "https://blogs.cisco.com/datacenter/the-agentic-enterprise-is-here-is-your-infrastructure-ready-to-keep-up",
@@ -2742,6 +2804,19 @@
    ]
   },
   {
+   "id": "a1ac1d500978",
+   "title": "OpenAI's ChatGPT text watermark is too unreliable for everyday use",
+   "url": "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/",
+   "source": "The Decoder",
+   "source_category": "IT industry",
+   "published": "2026-12-09T20:27:00+00:00",
+   "summary": "OpenAI’s textGrain detects its watermark in about 90 percent of unedited, watermarked GPT-5.4 samples. Randomly deleting 20 percent of the words drops detection to 47 percent. Replacing about 6 percent with synonyms drops it to 80 percent.",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
    "id": "93e96a5bb765",
    "title": "CVE-2026-52881: MantisBT is an open source bug tracker.",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52881",
@@ -2789,6 +2864,19 @@
     "Linux & open source",
     "System administration",
     "Identity & access"
+   ]
+  },
+  {
+   "id": "47ef71623e2c",
+   "title": "Seattle founder gets his just desserts with PastryPass, an app for the city’s daily bakery drops",
+   "url": "https://www.geekwire.com/2026/seattle-founder-gets-his-just-desserts-with-pastrypass-an-app-for-the-citys-daily-bakery-drops/",
+   "source": "GeekWire",
+   "source_category": "IT industry",
+   "published": "2026-12-09T20:25:14+00:00",
+   "summary": "PastryPass rounds up limited-time specials from more than 300 Seattle bakeries, ice cream shops and dessert spots, and nudges you when you're near a treat you've saved. Read More",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
    ]
   },
   {
@@ -3102,6 +3190,20 @@
    ]
   },
   {
+   "id": "527c2407359e",
+   "title": "RHSA-2026:111497: Important: redis:7 security, bug fix, and enhancement update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:111497",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-09T19:54:33+00:00",
+   "summary": "An update for the redis:7 module is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Linux & open source",
+    "Databases"
+   ]
+  },
+  {
    "id": "0a6270066e57",
    "title": "CVE-2026-146624 - Local Privilege Escalation in RES ssh_keygen PAM Module",
    "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-211-aws/",
@@ -3149,6 +3251,20 @@
    "also_covered_by": [],
    "topics": [
     "AI"
+   ]
+  },
+  {
+   "id": "cb9b41e9b5bb",
+   "title": "RHSA-2026:111662: Important: kernel security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:111662",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-09T19:45:44+00:00",
+   "summary": "An update for kernel is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
    ]
   },
   {
@@ -4014,6 +4130,20 @@
    ]
   },
   {
+   "id": "1b930fdd5a43",
+   "title": "RHSA-2026:111663: Important: kernel-rt security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:111663",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-09T18:49:31+00:00",
+   "summary": "An update for kernel-rt is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
    "id": "1393aa6e897b",
    "title": "CIOs draw the line on when AI is ready to scale",
    "url": "https://www.techtarget.com/news/cios-draw-the-line-on-when-ai-is-ready-to-scale/876860/",
@@ -4135,6 +4265,19 @@
    "topics": [
     "AI",
     "Hardware"
+   ]
+  },
+  {
+   "id": "5f4091683812",
+   "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
+   "url": "https://twitter.com/i/trending/2130681329087906197",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-09T18:43:50+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
    ]
   },
   {
@@ -4530,6 +4673,20 @@
    ]
   },
   {
+   "id": "55a4741dde87",
+   "title": "RHSA-2026:111580: Important: resource-agents security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:111580",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-09T18:11:06+00:00",
+   "summary": "An update for resource-agents is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
    "id": "2d1a0024a423",
    "title": "‘Twin Peaks’ Video Game Made in Partnership With David Lynch Estate in Development at PM Studios, Paramount",
    "url": "https://variety.com/2026/gaming/news/twin-peaks-video-game-david-lynch-estate-1236969375/",
@@ -4553,6 +4710,47 @@
    "also_covered_by": [],
    "topics": [
     "Hardware"
+   ]
+  },
+  {
+   "id": "d8461b5b8a63",
+   "title": "RHSA-2026:111509: Important: kernel security, bug fix, and enhancement update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:111509",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-09T18:09:54+00:00",
+   "summary": "An update for kernel is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Linux & open source"
+   ]
+  },
+  {
+   "id": "1023f2be3269",
+   "title": "RHSA-2026:111466: Important: openssl security, bug fix, and enhancement update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:111466",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-09T18:07:54+00:00",
+   "summary": "An update for openssl is now available for Red Hat Enterprise Linux 9. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in…",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source",
+    "TLS & PKI"
+   ]
+  },
+  {
+   "id": "730ad1719059",
+   "title": "Ask HN: Is there is any open source Hacker News alternative?",
+   "url": "https://news.ycombinator.com/item?id=50826155",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-09T18:07:15+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "Linux & open source"
    ]
   },
   {
@@ -4610,6 +4808,20 @@
     "AI",
     "Hardware",
     "Development"
+   ]
+  },
+  {
+   "id": "f842a1024e2d",
+   "title": "RHSA-2026:111579: Important: resource-agents security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:111579",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-09T18:01:39+00:00",
+   "summary": "An update for resource-agents is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
    ]
   },
   {
@@ -4706,6 +4918,19 @@
    ]
   },
   {
+   "id": "550e879ddd76",
+   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "source": "OpenAI News",
+   "source_category": "IT industry",
+   "published": "2026-12-09T18:00:00+00:00",
+   "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
    "id": "10bfef493950",
    "title": "Hargreaves Lansdown breach exposes investor details and holdings balances",
    "url": "https://www.theregister.com/security/2026/12/09/hargreaves-lansdown-breach-exposes-investor-details-and-holdings-balances/5315649",
@@ -4742,6 +4967,20 @@
    "also_covered_by": [],
    "topics": [
     "General IT"
+   ]
+  },
+  {
+   "id": "b4b30b582e55",
+   "title": "RHSA-2026:111487: Important: gstreamer1-plugins-base security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:111487",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-09T17:52:11+00:00",
+   "summary": "An update for gstreamer1-plugins-base is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
    ]
   },
   {
@@ -4842,6 +5081,20 @@
    ]
   },
   {
+   "id": "6514646cf0c6",
+   "title": "npm Adds Batch Approval for Staged Packages, but Large Monorepos Hit Limits",
+   "url": "https://socket.dev/blog/npm-batch-approval?utm_medium=feed",
+   "source": "Socket",
+   "source_category": "Supply chain security",
+   "published": "2026-12-09T17:40:49.993000+00:00",
+   "summary": "Babel and thi.ng maintainers report release problems with npm's new batch approval workflow, raising concerns about package limits and non-atomic publishing.",
+   "also_covered_by": [],
+   "topics": [
+    "Development",
+    "Supply chain security"
+   ]
+  },
+  {
    "id": "cc115cf491d1",
    "title": "Reflection Robotics launches with new model to revolutionize electronics manufacturing",
    "url": "https://siliconangle.com/2026/12/09/reflection-robotics-launches-with-new-model-to-revolutionize-electronics-manufacturing/",
@@ -4894,6 +5147,20 @@
    ]
   },
   {
+   "id": "67d79e6915fc",
+   "title": "RHSA-2026:111506: Important: gegl04 security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:111506",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-09T17:36:26+00:00",
+   "summary": "An update for gegl04 is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
    "id": "21ff6ceba69f",
    "title": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
    "url": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/",
@@ -4904,6 +5171,21 @@
    "also_covered_by": [],
    "topics": [
     "General IT"
+   ]
+  },
+  {
+   "id": "d624d7bb2ce8",
+   "title": "RHSA-2026:111514: Important: postgresql16 security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:111514",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-09T17:32:31+00:00",
+   "summary": "An update for postgresql16 is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source",
+    "Databases"
    ]
   },
   {
@@ -5118,6 +5400,34 @@
    ]
   },
   {
+   "id": "f3741bdfb165",
+   "title": "RHSA-2026:111503: Important: iperf3 security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:111503",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-09T17:17:03+00:00",
+   "summary": "An update for iperf3 is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
+   "id": "ffc855cab1a5",
+   "title": "RHSA-2026:111508: Important: gegl04 security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:111508",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-09T17:16:06+00:00",
+   "summary": "An update for gegl04 is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
    "id": "e54f434c4ce7",
    "title": "NAN141: Open Data Center Network Automation Framework",
    "url": "https://packetpushers.net/podcasts/network-automation-nerds/nan141-open-data-center-network-automation-framework/",
@@ -5161,6 +5471,20 @@
    ]
   },
   {
+   "id": "d2ff5adb1f04",
+   "title": "RHSA-2026:111499: Important: gegl security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:111499",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-09T17:08:31+00:00",
+   "summary": "An update for gegl is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
    "id": "355f8e03af18",
    "title": "EU’s New Product Liability Directive Covers AI and Software, With an Exemption for Noncommercial Open Source",
    "url": "https://joho-todai.com/en/eu-product-liability-directive-ai-software-open-source-exempt/",
@@ -5185,6 +5509,34 @@
    "also_covered_by": [],
    "topics": [
     "General IT"
+   ]
+  },
+  {
+   "id": "3601700a1830",
+   "title": "RHSA-2026:111500: Important: gegl security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:111500",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-09T17:03:06+00:00",
+   "summary": "An update for gegl is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
+   "id": "17a950b6258b",
+   "title": "RHSA-2026:111502: Important: iperf3 security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:111502",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-09T17:02:58+00:00",
+   "summary": "An update for iperf3 is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
    ]
   },
   {
@@ -5225,6 +5577,20 @@
    "topics": [
     "Development",
     "Pen testing & red team"
+   ]
+  },
+  {
+   "id": "1232d19d4830",
+   "title": "RHSA-2026:111501: Important: gegl security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:111501",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-09T17:01:21+00:00",
+   "summary": "An update for gegl is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
    ]
   },
   {
@@ -5467,6 +5833,20 @@
    ]
   },
   {
+   "id": "f6c6309e8353",
+   "title": "RHSA-2026:111507: Important: gegl04 security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:111507",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-09T16:59:26+00:00",
+   "summary": "An update for gegl04 is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
    "id": "c80671ee59ea",
    "title": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
    "url": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
@@ -5490,6 +5870,20 @@
    "also_covered_by": [],
    "topics": [
     "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "7dbda89b6ad6",
+   "title": "RHSA-2026:111504: Important: iperf3 security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:111504",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-09T16:52:16+00:00",
+   "summary": "An update for iperf3 is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
    ]
   },
   {
@@ -5857,6 +6251,21 @@
    ]
   },
   {
+   "id": "012af3f2695d",
+   "title": "RHSA-2026:111468: Important: openssl security, bug fix, and enhancement update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:111468",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-09T16:25:15+00:00",
+   "summary": "An update for openssl is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in…",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source",
+    "TLS & PKI"
+   ]
+  },
+  {
    "id": "e48324596e7d",
    "title": "One object, multiple perspectives",
    "url": "https://www.dbi-services.com/blog/one-object-multiple-perspectives/",
@@ -5922,6 +6331,20 @@
    ]
   },
   {
+   "id": "af856b614538",
+   "title": "RHSA-2026:111387: Important: gstreamer1-plugins-base security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:111387",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-09T16:16:50+00:00",
+   "summary": "An update for gstreamer1-plugins-base is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
    "id": "7b86c510eda6",
    "title": "Everyone’s Using AI. Why Isn’t It Showing Up in the Results?",
    "url": "https://www.scrum.org/resources/blog/everyones-using-ai-why-isnt-it-showing-results",
@@ -5933,6 +6356,20 @@
    "topics": [
     "AI",
     "Agile & delivery"
+   ]
+  },
+  {
+   "id": "0630b067ddd5",
+   "title": "RHSA-2026:111322: Important: libimobiledevice security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:111322",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-09T16:13:48+00:00",
+   "summary": "An update for libimobiledevice is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
    ]
   },
   {
@@ -5958,6 +6395,20 @@
     "Forensics & IR",
     "DevOps & SRE",
     "Cloud status"
+   ]
+  },
+  {
+   "id": "ea68861e8b70",
+   "title": "RHSA-2026:111321: Important: libimobiledevice security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:111321",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-09T16:10:00+00:00",
+   "summary": "An update for libimobiledevice is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
    ]
   },
   {
@@ -7507,6 +7958,20 @@
    "topics": [
     "Cloud & infrastructure",
     "Hardware"
+   ]
+  },
+  {
+   "id": "2b62e42e7573",
+   "title": "RHSA-2026:111478: Important: dovecot security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:111478",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-09T14:38:53+00:00",
+   "summary": "An update for dovecot is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
    ]
   },
   {
@@ -9943,6 +10408,48 @@
    ]
   },
   {
+   "id": "680ea01dc101",
+   "title": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
+   "url": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
+   "source": "NCSC UK",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-09T12:00:00+00:00",
+   "summary": "The NCSC is urging UK organisations to take immediate action to mitigate CVE-2026-142748, a critical vulnerability affecting Microsoft .NET Framework ASP.NET.",
+   "also_covered_by": [
+    {
+     "id": "f430751f73ca",
+     "source": "TechTarget News",
+     "title": "Admins urged to patch critical ASP.NET flaw amid active exploitation",
+     "url": "https://www.techtarget.com/news/admins-urged-to-patch-critical-aspnet-flaw-amid-active-exploitation/876865/",
+     "summary": "NemesIIS is under active exploitation. Related Windows flaw IIS2Bleed can expose secrets that compromise vulnerable apps.",
+     "published": "2026-12-09T19:38:09+00:00"
+    }
+   ],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Microsoft & Windows",
+    "Development"
+   ],
+   "cves": [
+    {
+     "id": "CVE-2026-142748",
+     "score": 9.8,
+     "severity": "Critical",
+     "version": "3.1",
+     "scored_by": "microsoft"
+    }
+   ],
+   "exploit": {
+    "kev": [
+     {
+      "id": "CVE-2026-142748",
+      "added": "2026-12-09",
+      "ransomware": false
+     }
+    ]
+   }
+  },
+  {
    "id": "37b0acbd3a76",
    "title": "Turn NASA’s stunning Roman images into your own Vision Pro Environments",
    "url": "https://9to5mac.com/2026/12/09/nasa-roman-vision-pro-environments-visionos-27/",
@@ -9980,39 +10487,6 @@
    "topics": [
     "AI"
    ]
-  },
-  {
-   "id": "680ea01dc101",
-   "title": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
-   "url": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
-   "source": "NCSC UK",
-   "source_category": "Vendor advisories",
-   "published": "2026-12-09T12:00:00+00:00",
-   "summary": "The NCSC is urging UK organisations to take immediate action to mitigate CVE-2026-142748, a critical vulnerability affecting Microsoft .NET Framework ASP.NET.",
-   "also_covered_by": [],
-   "topics": [
-    "Vulnerabilities & patches",
-    "Microsoft & Windows",
-    "Development"
-   ],
-   "cves": [
-    {
-     "id": "CVE-2026-142748",
-     "score": 9.8,
-     "severity": "Critical",
-     "version": "3.1",
-     "scored_by": "microsoft"
-    }
-   ],
-   "exploit": {
-    "kev": [
-     {
-      "id": "CVE-2026-142748",
-      "added": "2026-12-09",
-      "ransomware": false
-     }
-    ]
-   }
   },
   {
    "id": "871b42cefa77",
@@ -10080,6 +10554,69 @@
       "ransomware": false
      }
     ]
+   }
+  },
+  {
+   "id": "88edd262170e",
+   "title": "CISA KEV adds CVE-2026-23871: Meta Platforms WhatsApp Improper Input Validation Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
+   "source": "CISA KEV",
+   "source_category": "Security",
+   "published": "2026-12-09T12:00:00+00:00",
+   "summary": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Policy & regulation"
+   ],
+   "cves": [
+    {
+     "id": "CVE-2026-23871",
+     "score": 3.5,
+     "severity": "Low",
+     "version": "3.1",
+     "scored_by": "Meta"
+    }
+   ],
+   "exploit": {
+    "epss": {
+     "id": "CVE-2026-23871",
+     "score": 0.0048,
+     "percentile": 0.43144,
+     "date": "2026-12-09"
+    }
+   }
+  },
+  {
+   "id": "e332fd43c5e4",
+   "title": "CISA KEV adds CVE-2026-52910: Linux Kernel BPF Reuseport Race Condition Vulnerability",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
+   "source": "CISA KEV",
+   "source_category": "Security",
+   "published": "2026-12-09T12:00:00+00:00",
+   "summary": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source",
+    "Policy & regulation"
+   ],
+   "cves": [
+    {
+     "id": "CVE-2026-52910",
+     "score": 7.8,
+     "severity": "High",
+     "version": "3.1",
+     "scored_by": "Linux"
+    }
+   ],
+   "exploit": {
+    "epss": {
+     "id": "CVE-2026-52910",
+     "score": 0.00157,
+     "percentile": 0.04979,
+     "date": "2026-12-09"
+    }
    }
   },
   {
@@ -11055,6 +11592,14 @@
      "url": "https://www.rfc-editor.org/rfc/rfc9958.html",
      "summary": "Comments",
      "published": "2026-12-09T16:15:47+00:00"
+    },
+    {
+     "id": "1185069ef65d",
+     "source": "heise online (English)",
+     "title": "Post-quantum cryptography: BaFin urges financial sector to make the switch",
+     "url": "https://www.heise.de/en/news/Post-quantum-cryptography-BaFin-urges-financial-sector-to-make-the-switch-11555268.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
+     "summary": "BaFin is urging financial companies to switch to quantum-resistant cryptography. It expects an initial migration plan by mid-2027.",
+     "published": "2026-12-09T20:34:00+00:00"
     }
    ],
    "topics": [
