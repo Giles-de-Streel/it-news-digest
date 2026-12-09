@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "generated": "2026-12-09T21:31:01+00:00",
+ "generated": "2026-12-09T21:46:03+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -60,7 +60,7 @@
   {
    "source": "The Register",
    "fetched": 50,
-   "recent": 37,
+   "recent": 38,
    "error": null
   },
   {
@@ -161,14 +161,14 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 257,
-   "recent": 257,
+   "fetched": 259,
+   "recent": 259,
    "error": null
   },
   {
    "source": "Tom's Hardware",
    "fetched": 50,
-   "recent": 35,
+   "recent": 36,
    "error": null
   },
   {
@@ -306,7 +306,7 @@
   {
    "source": "SQL Server Tech Community",
    "fetched": 20,
-   "recent": 0,
+   "recent": 8,
    "error": null
   },
   {
@@ -588,7 +588,7 @@
   {
    "source": "MIT Technology Review",
    "fetched": 10,
-   "recent": 7,
+   "recent": 6,
    "error": null
   },
   {
@@ -678,7 +678,7 @@
   {
    "source": "Red Hat security advisories (Important/Critical)",
    "fetched": 147,
-   "recent": 84,
+   "recent": 83,
    "error": null
   },
   {
@@ -1487,8 +1487,8 @@
   },
   {
    "source": "Guardian Technology",
-   "fetched": 36,
-   "recent": 18,
+   "fetched": 35,
+   "recent": 17,
    "error": null
   },
   {
@@ -1656,7 +1656,7 @@
   {
    "source": "heise online (English)",
    "fetched": 150,
-   "recent": 74,
+   "recent": 76,
    "error": null
   },
   {
@@ -2081,8 +2081,8 @@
   },
   {
    "source": "Zoom status",
-   "fetched": 12,
-   "recent": 1,
+   "fetched": 13,
+   "recent": 2,
    "error": null
   },
   {
@@ -2465,9 +2465,9 @@
   },
   {
    "source": "Google DeepMind blog",
-   "fetched": 100,
-   "recent": 1,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
   },
   {
    "source": "SonicWall PSIRT",
@@ -2609,6 +2609,144 @@
   }
  ],
  "items": [
+  {
+   "id": "d23b93892967",
+   "title": "Service degradation affecting Number Feature changes for a subset of North American telephone numbers",
+   "url": "https://www.zoomstatus.com/incidents/qk87c6g0q94f",
+   "source": "Zoom status",
+   "source_category": "Cloud status",
+   "published": "2026-12-09T21:43:42+00:00",
+   "summary": "Dec 9 , 13:43 PST Identified - We have successfully identified the root cause affecting Number feature changes for a subset of telephone numbers due to an underlying carrier issue in North America Our team is actively working with our underlying carrier on a resolution.",
+   "also_covered_by": [],
+   "topics": [
+    "Cloud status"
+   ]
+  },
+  {
+   "id": "a6460308d0e3",
+   "title": "CVE-2026-77402: Spiral Framework is a PHP framework.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77402",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-09T21:41:50.633000+00:00",
+   "summary": "Spiral Framework is a PHP framework. Prior to 3.13.1 and 3.17.1, the HTTP session component accepts an attacker-controlled sid cookie because Spiral\\Session\\Session::validID() compares the preg_match() result with !== false, accepting both a match and a non-match.",
+   "kind": "cve",
+   "cve": "CVE-2026-77402",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-77402",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "d49476ebd5c3",
+   "title": "CVE-2026-122257: PicPeak is an open-source, self-hosted photo and video gallery platform for photographers and events.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122257",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-09T21:41:21.040000+00:00",
+   "summary": "PicPeak is an open-source, self-hosted photo and video gallery platform for photographers and events. Prior to 3.133.3 and 3.135.2-beta.0, startup validation accepts the public JWT_SECRET assignment shipped in backend/.env.example.",
+   "kind": "cve",
+   "cve": "CVE-2026-122257",
+   "cvss": {
+    "score": 9.2,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-122257",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "839b50e24681",
+   "title": "A week of uncertainty in tech after NSA and AI companies warn about internet encryption",
+   "url": "https://www.npr.org/2026/12/09/nx-s1-6069845/a-week-of-uncertainty-in-tech-after-nsa-and-ai-companies-warn-about-internet-encryption",
+   "source": "NPR Technology",
+   "source_category": "IT industry",
+   "published": "2026-12-09T21:38:31+00:00",
+   "summary": "Machine Gods hosts Kevin Roose and Casey Newton recap a week of uncertainty in tech after the NSA and leading AI companies issued warnings that conventional internet encryption may soon be vulnerable.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "AI"
+   ]
+  },
+  {
+   "id": "478b1abc74f1",
+   "title": "Microsoft may have accidentally leaked upcoming Windows 11 dynamic themes",
+   "url": "https://www.neowin.net/news/microsoft-may-have-accidentally-leaked-upcoming-windows-11-dynamic-themes/?utm_source=rss",
+   "source": "Neowin",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-09T21:36:02+00:00",
+   "summary": "Microsoft may have accidentally spilled the beans on the return of dynamic themes on Windows 11, an interesting visual feature that first debuted in Windows 7.",
+   "also_covered_by": [],
+   "topics": [
+    "Ransomware & breaches",
+    "Microsoft & Windows"
+   ]
+  },
+  {
+   "id": "9ab41be40dae",
+   "title": "European patents: Germany leads, Asia rapidly catches up",
+   "url": "https://www.heise.de/en/news/European-patents-Germany-leads-Asia-rapidly-catches-up-11555377.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
+   "source": "heise online (English)",
+   "source_category": "IT industry",
+   "published": "2026-12-09T21:34:00+00:00",
+   "summary": "An IFA analysis finds Germany ranks second worldwide behind the U.S. for granted European patents, but is losing ground in new applications.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "adc3903af75a",
+   "title": "1988 VHS rental privacy law can apply to online video consumers, high court rules",
+   "url": "https://therecord.media/supreme-court-1988-vppa-online-video-ruling",
+   "source": "The Record",
+   "source_category": "Security",
+   "published": "2026-12-09T21:32:00+00:00",
+   "summary": "The 1988 Video Privacy Protection Act still has legs, the Supreme Court ruled in a decision that could carry significant implications for targeted advertising and data brokers.",
+   "also_covered_by": [],
+   "topics": [
+    "Policy & regulation"
+   ]
+  },
+  {
+   "id": "8368c57bf5aa",
+   "title": "Nvidia admits company didn’t follow policy reporting relationships as Ajay Puri marriage to Supermicro executive scrutinized",
+   "url": "https://www.tomshardware.com/tech-industry/policy/nvidia-admits-company-didnt-follow-policy-reporting-relationships-as-ajay-puri-marriage-to-supermicro-executive-scrutinized-company-has-delayed-its-quarterly-filing-over-material-weaknesses-in-its-internal-control-over-financial-reporting",
+   "source": "Tom's Hardware",
+   "source_category": "Hardware",
+   "published": "2026-12-09T21:30:00+00:00",
+   "summary": "Nvidia also delayed the filing of its December quarterly financial report because of 'material weaknesses in its internal control over financial reporting.'",
+   "also_covered_by": [],
+   "topics": [
+    "Hardware"
+   ]
+  },
+  {
+   "id": "93a66a1da8e9",
+   "title": "Samsung’s biggest acquisition target is a cooling specialist",
+   "url": "https://www.heise.de/en/news/Samsung-s-biggest-acquisition-target-is-a-cooling-specialist-11555369.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
+   "source": "heise online (English)",
+   "source_category": "IT industry",
+   "published": "2026-12-09T21:28:00+00:00",
+   "summary": "Samsung is paying $14.5 billion to acquire Modexus. The deal could help the company earn more from data center construction.",
+   "also_covered_by": [],
+   "topics": [
+    "Cloud & infrastructure",
+    "Hardware"
+   ]
+  },
   {
    "id": "e7eafcdb7876",
    "title": "How the new Jobs Act will impact future data center development",
@@ -11565,6 +11703,14 @@
      "url": "https://www.techtarget.com/news/admins-urged-to-patch-critical-aspnet-flaw-amid-active-exploitation/876865/",
      "summary": "NemesIIS is under active exploitation. Related Windows flaw IIS2Bleed can expose secrets that compromise vulnerable apps.",
      "published": "2026-12-09T19:38:09+00:00"
+    },
+    {
+     "id": "fbf7a79a7770",
+     "source": "The Register",
+     "title": "Critical Microsoft NemesIIS bug under widespread attack just hours after disclosure",
+     "url": "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704",
+     "summary": "Thanks, AI",
+     "published": "2026-12-09T20:52:52+00:00"
     }
    ],
    "topics": [
