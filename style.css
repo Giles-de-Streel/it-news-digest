@@ -1173,3 +1173,22 @@ button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px s
 @keyframes toggle-match-taken { 0% { opacity: 1; } 69% { opacity: 0; } 73% { opacity: 1; } }
 .scene-off .runner .match-pose { display: none; }
 .scene-off .theme-toggle svg { animation: none; opacity: 1; }
+
+/* KEV tab: CISA Known Exploited Vulnerabilities, grouped by the day CISA added them */
+.kev-count { margin: 4px 0 0; }
+.kev-day { margin-top: 18px; }
+.kev-row .meta { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: center; }
+.kev-row .meta .kev { cursor: default; }
+.kev-vendor { color: var(--muted); }
+.kev-due { color: var(--muted); font-size: 13px; }
+.kev-due.soon { color: var(--warn); font-weight: 600; }
+.meta .kev-news { font-weight: 600; color: var(--accent); }
+.kev-name { margin: 4px 0 0; font-weight: 600; }
+.kev-detail { margin-top: 6px; font-size: 14px; }
+.kev-detail summary { cursor: pointer; color: var(--muted); font-size: 13px; }
+.kev-detail p { margin: 6px 0 0; overflow-wrap: anywhere; }
+.kev-notes a { color: var(--muted); }
+.kev-notes a:hover { color: var(--accent); }
+.kev-check { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; white-space: nowrap; }
+.kev-more { display: block; margin: 18px auto 0; }
+#view-kev .cve-list { grid-template-columns: repeat(auto-fill, minmax(min(100%, 640px), 1fr)); }

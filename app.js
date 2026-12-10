@@ -12,7 +12,7 @@
   const LS_APPLE = "ind.apple"; // true = apple on: only Apple / Mac stories, CVEs and sources are shown
   const LS_TUX = "ind.tux"; // true = Tux on: only open-source stories, CVEs and sources are shown
   const LS_OFF = "ind.sourcesOff"; // sources switched off on the Sources tab (hidden here, still fetched)
-  const VIEWS = ["news", "cves", "sources", "history"];
+  const VIEWS = ["news", "cves", "kev", "sources", "history"];
   const HIGH_CVSS = 7.0; // badge stories that mention a CVE scored High (7.0+) or Critical (9.0+)
   const SOURCE_CAP = 8; // single-source stories shown per source before the rest fold away
   const SECTION_CAP = 7; // stories shown per News section before the rest fold into "N more stories"
@@ -31,6 +31,7 @@
     tux: false, // Tux toggle (ind.tux): hide everything that isn't about open-source software
     dayData: null,
     hist: { range: WEEK, query: "", topic: "", kind: "news" }, // History tab picks
+    kev: { data: null, loading: false, range: "30", query: "", vendor: "", ransomware: false, showAll: false }, // KEV tab
     view: "news",
     topic: "",
     source: "",
@@ -238,6 +239,7 @@
     $("#updated").title = generated ? `Last fetch for this day: ${new Date(generated).toLocaleString()}` : "";
     if (state.view === "news") renderNews();
     else if (state.view === "cves") renderCves();
+    else if (state.view === "kev") renderKev();
     else if (state.view === "sources") renderSources();
     else renderHistory();
   }
@@ -530,6 +532,143 @@
       ...(rest.length ? [el("details", { class: "more", ontoggle: (e) => addMoreToggles(e.target) },
         el("summary", { text: `${rest.length} more matching CVEs` }),
         el("ul", { class: "cve-list" }, ...rest.map(cveRow)))] : []));
+  }
+
+  // ---------- KEV tab ----------
+  // CISA's Known Exploited Vulnerabilities catalog (data/kev_catalog.json, written by the fetch when the
+  // catalog changes), newest additions first, grouped by the day CISA added them. Loaded the first time
+  // the tab opens. Filters: time range, search, vendor, ransomware only.
+  const KEV_CAP = 150; // rows built at first; the rest wait behind a "Show N more" button
+  async function loadKev() {
+    if (state.kev.data || state.kev.loading) return;
+    state.kev.loading = true;
+    try {
+      const res = await fetch(`data/kev_catalog.json?t=${Date.now()}`, { cache: "no-store" });
+      state.kev.data = res.ok ? await res.json() : { vulns: [], error: `HTTP ${res.status}` };
+    } catch (err) {
+      state.kev.data = { vulns: [], error: String(err) };
+    }
+    state.kev.loading = false;
+    const sel = $("#kev-vendor");
+    const counts = new Map();
+    for (const v of state.kev.data.vulns) counts.set(v.vendor, (counts.get(v.vendor) || 0) + 1);
+    sel.replaceChildren(el("option", { value: "", text: "All vendors" }),
+      ...[...counts].sort((a, b) => a[0].localeCompare(b[0])).map(([name, n]) => el("option", { value: name, text: `${name} (${n})` })));
+    sel.value = state.kev.vendor;
+    if (state.view === "kev") renderKev();
+    syncKevTabCount();
+  }
+  const daysAgoIso = (n) => { const d = new Date(); d.setDate(d.getDate() - n); return d.toLocaleDateString("en-CA"); };
+  // The tab shows how many entries CISA added in the last 7 days, once the catalog has loaded
+  function syncKevTabCount() {
+    const vulns = state.kev.data?.vulns || [];
+    const since = daysAgoIso(7);
+    const n = vulns.filter((v) => v.added >= since).length;
+    $("#kev-tab-count").textContent = n ? String(n) : "";
+    $("#kev-tab-count").title = n ? `${n} added in the last 7 days` : "";
+  }
+  // CVE IDs mentioned in the current News stories, so a KEV row can link to the coverage
+  function newsCveIds() {
+    const ids = new Set();
+    for (const it of state.dayData?.items || []) {
+      if (it.cve) continue;
+      for (const c of it.cves || []) ids.add(c.id);
+      for (const k of it.exploit?.kev || []) ids.add(k.id);
+    }
+    return ids;
+  }
+  function kevMatches(v) {
+    const k = state.kev;
+    if (k.range !== "all" && v.added < daysAgoIso(Number(k.range))) return false;
+    if (k.ransomware && !v.ransomware) return false;
+    if (k.vendor && v.vendor !== k.vendor) return false;
+    const q = k.query.trim().toLowerCase();
+    if (!q) return true;
+    return q.split(/\s+/).every((w) => [v.id, v.vendor, v.product, v.name, v.desc, ...(v.cwes || [])].some((f) => (f || "").toLowerCase().includes(w)));
+  }
+  function renderKev() {
+    const k = state.kev;
+    for (const b of document.querySelectorAll("[data-kevrange]")) b.setAttribute("aria-pressed", String(b.dataset.kevrange === k.range));
+    $("#kev-ransomware").checked = k.ransomware;
+    if (!k.data) {
+      $("#kev-meta").textContent = "Loading the CISA catalog…";
+      $("#kev-list").replaceChildren();
+      loadKev();
+      return;
+    }
+    const all = k.data.vulns;
+    const since7 = daysAgoIso(7), since30 = daysAgoIso(30);
+    $("#kev-meta").replaceChildren(k.data.error
+      ? `The KEV catalog couldn't be loaded: ${k.data.error}`
+      : `${all.length} vulnerabilities CISA knows are being exploited (catalog ${k.data.catalog_version || "?"}); ${all.filter((v) => v.added >= since7).length} added in the last 7 days, ${all.filter((v) => v.added >= since30).length} in the last 30. Newest first, grouped by the day CISA added them. The due date is the deadline for US federal civilian agencies; `,
+      k.data.error ? "" : link("https://www.cisa.gov/known-exploited-vulnerabilities-catalog", "CISA's catalog"), k.data.error ? "" : ".");
+    const shown = all.filter(kevMatches);
+    if (!shown.length) {
+      $("#kev-list").replaceChildren(el("p", { class: "empty", text: "Nothing in the catalog matches these filters." }));
+      return;
+    }
+    const inNews = newsCveIds();
+    const limit = k.showAll ? shown.length : KEV_CAP;
+    const groups = new Map();
+    for (const v of shown.slice(0, limit)) groups.set(v.added, [...(groups.get(v.added) || []), v]);
+    const total = new Map();
+    for (const v of shown) total.set(v.added, (total.get(v.added) || 0) + 1);
+    const parts = [el("p", { class: "muted kev-count", text: `${plural(shown.length, "entry", "entries")} match${shown.length === 1 ? "es" : ""}${shown.filter((v) => v.ransomware).length ? `, ${shown.filter((v) => v.ransomware).length} used in ransomware campaigns` : ""}` })];
+    for (const [day, vulns] of groups) {
+      parts.push(el("section", { class: "news-section kev-day" },
+        el("div", { class: "section-head" },
+          el("h2", { text: fmtDay(day, { weekday: "short", month: "short", day: "numeric", year: "numeric" }) }),
+          el("span", { class: "muted", text: `${plural(total.get(day), "added", "added")}` })),
+        el("ul", { class: "cve-list" }, ...vulns.map((v) => kevRow(v, inNews.has(v.id))))));
+    }
+    if (shown.length > limit) {
+      parts.push(el("button", { type: "button", class: "kev-more", text: `Show ${shown.length - limit} more`, onclick: () => { k.showAll = true; renderKev(); } }));
+    }
+    $("#kev-list").replaceChildren(...parts);
+    addMoreToggles($("#kev-list"));
+  }
+  // "Label: https://..." or a bare URL, separated by " ; "
+  function kevNoteLinks(notes) {
+    return (notes || "").split(/\s*;\s*/).map((n) => {
+      const m = n.match(/^(.*?):?\s*(https?:\/\/\S+)$/);
+      if (!m) return null;
+      let label = m[1].trim();
+      if (!label) { try { label = new URL(m[2]).hostname.replace(/^www\./, ""); } catch { label = "link"; } }
+      return link(m[2], label);
+    }).filter(Boolean);
+  }
+  function kevRow(v, inNews) {
+    const today = new Date().toLocaleDateString("en-CA");
+    const daysLeft = v.due ? Math.round((new Date(`${v.due}T12:00:00`) - new Date(`${today}T12:00:00`)) / 86400000) : null;
+    const due = !v.due ? null : el("span", {
+      class: daysLeft !== null && daysLeft >= 0 && daysLeft <= 7 ? "kev-due soon" : "kev-due",
+      title: "Deadline for US federal civilian agencies to remediate (CISA binding operational directive)",
+      text: daysLeft !== null && daysLeft >= 0 ? `Due ${v.due} (${daysLeft === 0 ? "today" : plural(daysLeft, "day", "days")})` : `Due ${v.due}`,
+    });
+    const notes = kevNoteLinks(v.notes);
+    return el("li", { class: "cve kev-row" },
+      el("div", { class: "cve-body" },
+        el("div", { class: "meta" },
+          link(`https://nvd.nist.gov/vuln/detail/${encodeURIComponent(v.id)}`, v.id),
+          link(`https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=${encodeURIComponent(v.id)}`, "CISA"),
+          v.ransomware ? el("span", { class: "kev", title: "CISA lists known use in ransomware campaigns", text: "Ransomware" }) : null,
+          el("span", { class: "kev-vendor", text: `${v.vendor} · ${v.product}` }),
+          due,
+          inNews ? el("a", {
+            href: `?q=${encodeURIComponent(v.id)}`, class: "kev-news", title: "Stories in today's news that mention this CVE",
+            onclick: (e) => { e.preventDefault(); state.query = v.id; $("#search").value = v.id; syncSearchClear(); syncUrl(true); setView("news"); },
+            text: "In the news",
+          }) : null,
+        ),
+        el("p", { class: "kev-name", text: v.name }),
+        el("p", { class: "summary clamp", text: v.desc }),
+        el("details", { class: "kev-detail" },
+          el("summary", { text: "Required action and references" }),
+          el("p", { text: v.action }),
+          v.cwes?.length ? el("p", { class: "muted", text: v.cwes.join(", ") }) : null,
+          notes.length ? el("p", { class: "kev-notes" }, ...notes.flatMap((a, i) => (i ? [" · ", a] : [a]))) : null),
+      ),
+    );
   }
 
   // ---------- History tab ----------
@@ -1139,6 +1278,7 @@
         // On the Sources tab it searches the sources; everywhere else it jumps to the News search
         if (state.view === "sources") { $("#src-search").focus(); return; }
         if (state.view === "history") { $("#hist-search").focus(); return; }
+        if (state.view === "kev") { $("#kev-search").focus(); return; }
         if (state.view !== "news") setView("news");
         $("#search").focus();
       } else if (e.key === "Escape") {
@@ -1151,6 +1291,14 @@
       render();
     }));
     $("#hist-search").addEventListener("input", (e) => { state.hist.query = e.target.value; renderHistory(); });
+    $("#kev-search").addEventListener("input", (e) => { state.kev.query = e.target.value; state.kev.showAll = false; renderKev(); });
+    $("#kev-vendor").addEventListener("change", (e) => { state.kev.vendor = e.target.value; state.kev.showAll = false; renderKev(); });
+    $("#kev-ransomware").addEventListener("change", (e) => { state.kev.ransomware = e.target.checked; state.kev.showAll = false; renderKev(); });
+    document.querySelectorAll("[data-kevrange]").forEach((b) => b.addEventListener("click", () => {
+      state.kev.range = b.dataset.kevrange;
+      state.kev.showAll = false;
+      renderKev();
+    }));
     $("#hist-topic").addEventListener("change", (e) => { state.hist.topic = e.target.value; renderHistory(); });
     document.querySelectorAll("[data-hkind]").forEach((b) => b.addEventListener("click", () => {
       state.hist.kind = b.dataset.hkind;

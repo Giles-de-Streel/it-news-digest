@@ -9,7 +9,7 @@
   <link rel="icon" href="favicon.svg?v=2026102906" type="image/svg+xml">
   <link rel="icon" href="icon-192.png?v=2026102906" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="icon-192.png?v=2026102906">
-  <link rel="stylesheet" href="style.css?v=2026120103">
+  <link rel="stylesheet" href="style.css?v=2026121001">
   <script>
     // Before first paint: colour mode (saved ind.theme, else chrome on a first visit) and the header animation switch
     (function () {
@@ -165,6 +165,7 @@
         <nav class="tabs" role="tablist">
           <button role="tab" data-view="news" aria-selected="true">News</button>
           <button role="tab" data-view="cves" aria-selected="false">CVEs <span id="cve-tab-count" class="tab-count"></span></button>
+          <button role="tab" data-view="kev" aria-selected="false" title="CISA Known Exploited Vulnerabilities">KEV <span id="kev-tab-count" class="tab-count"></span></button>
           <button role="tab" data-view="sources" aria-selected="false">Sources</button>
           <button role="tab" data-view="history" aria-selected="false">History</button>
         </nav>
@@ -199,6 +200,26 @@
         <span class="search-wrap"><button class="search-clear" type="button" title="Clear search" aria-label="Clear search" hidden><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 2.5l7 7M9.5 2.5l-7 7"/></svg></button><input id="cve-search" type="search" placeholder="Search CVE IDs, products and descriptions"></span>
       </div>
       <div id="cves-list"></div>
+    </section>
+
+    <section id="view-kev" class="view" hidden>
+      <div class="section-head page-head">
+        <h2>Known exploited vulnerabilities</h2>
+        <span id="kev-meta" class="muted"></span>
+      </div>
+      <div class="filters">
+        <span class="search-wrap"><button class="search-clear" type="button" title="Clear search" aria-label="Clear search" hidden><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 2.5l7 7M9.5 2.5l-7 7"/></svg></button><input id="kev-search" type="search" placeholder="Search CVE IDs, vendors, products and descriptions  ( / )" aria-label="Search the KEV catalog" aria-keyshortcuts="/"></span>
+        <select id="kev-vendor" aria-label="Vendor"><option value="">All vendors</option></select>
+        <div class="seg" role="group" aria-label="Added in the last">
+          <button type="button" data-kevrange="7" aria-pressed="false">7 days</button>
+          <button type="button" data-kevrange="30" aria-pressed="true">30 days</button>
+          <button type="button" data-kevrange="90" aria-pressed="false">90 days</button>
+          <button type="button" data-kevrange="365" aria-pressed="false">1 year</button>
+          <button type="button" data-kevrange="all" aria-pressed="false">All</button>
+        </div>
+        <label class="kev-check"><input id="kev-ransomware" type="checkbox"> Ransomware only</label>
+      </div>
+      <div id="kev-list"></div>
     </section>
 
     <section id="view-sources" class="view" hidden>
@@ -243,6 +264,6 @@
     </section>
   </main>
 
-  <script src="app.js?v=2026121001"></script>
+  <script src="app.js?v=2026121002"></script>
 </body>
 </html>
