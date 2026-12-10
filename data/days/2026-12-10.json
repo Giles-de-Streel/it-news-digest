@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "generated": "2026-12-10T13:31:05+00:00",
+ "generated": "2026-12-10T13:46:04+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -60,7 +60,7 @@
   {
    "source": "The Register",
    "fetched": 50,
-   "recent": 31,
+   "recent": 32,
    "error": null
   },
   {
@@ -222,13 +222,13 @@
   {
    "source": "Hacker News",
    "fetched": 30,
-   "recent": 23,
+   "recent": 22,
    "error": null
   },
   {
    "source": "Lobsters",
    "fetched": 25,
-   "recent": 23,
+   "recent": 24,
    "error": null
   },
   {
@@ -641,8 +641,8 @@
   },
   {
    "source": "Proxmox Security Advisories",
-   "fetched": 101,
-   "recent": 0,
+   "fetched": 103,
+   "recent": 2,
    "error": null
   },
   {
@@ -666,7 +666,7 @@
   {
    "source": "CERT-EU advisories",
    "fetched": 10,
-   "recent": 1,
+   "recent": 3,
    "error": null
   },
   {
@@ -1098,7 +1098,7 @@
   {
    "source": "Exchange Team Blog",
    "fetched": 20,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -1122,7 +1122,7 @@
   {
    "source": "Sysinternals Blog",
    "fetched": 20,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -1392,7 +1392,7 @@
   {
    "source": "Chrome Releases",
    "fetched": 25,
-   "recent": 7,
+   "recent": 6,
    "error": null
   },
   {
@@ -1499,9 +1499,9 @@
   },
   {
    "source": "Neowin",
-   "fetched": 0,
-   "recent": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "fetched": 40,
+   "recent": 34,
+   "error": null
   },
   {
    "source": "NIST Cybersecurity Insights",
@@ -1644,7 +1644,7 @@
   {
    "source": "ScienceDaily Computers & Math",
    "fetched": 60,
-   "recent": 1,
+   "recent": 3,
    "error": null
   },
   {
@@ -1871,7 +1871,7 @@
   },
   {
    "source": "Sectigo",
-   "fetched": 8,
+   "fetched": 9,
    "recent": 4,
    "error": null
   },
@@ -1884,7 +1884,7 @@
   {
    "source": "CBS News Tech",
    "fetched": 30,
-   "recent": 5,
+   "recent": 7,
    "error": null
   },
   {
@@ -2610,6 +2610,114 @@
  ],
  "items": [
   {
+   "id": "ca202dd2697f",
+   "title": "Proxmox VE PSA-2026-00120-1: Incomplete XSS mitigation in consent-text datacenter option",
+   "url": "https://forum.proxmox.com/posts/878101/",
+   "source": "Proxmox Security Advisories",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-10T13:42:25+00:00",
+   "summary": "Packages: pve-manager, libpve-cluster-api-perl. The XSS fix in PSA-2026-00078-1 was incomplete. The consent-text field is now required to be base64-encoded. Fixed in : - libpve-cluster-perl >= 9.1.12",
+   "also_covered_by": [],
+   "topics": [
+    "Cloud & infrastructure",
+    "Hardware"
+   ]
+  },
+  {
+   "id": "542ae9b91884",
+   "title": "Proxmox Mail Gateway PSA-2026-00119-1: PMG: XSS through consent-text admin option",
+   "url": "https://forum.proxmox.com/posts/878100/",
+   "source": "Proxmox Security Advisories",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-10T13:41:41+00:00",
+   "summary": "Packages: pmg-gui, pmg-api. The consent-text setting in the admin section of pmg.conf (settable by users with the Administrator role) was vulnerable to crafted values allowing a stored XSS attack. Fixed in : - pmg-gui (>= 5.2.4) - pmg-api (>= 9.1.8)",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "System administration"
+   ]
+  },
+  {
+   "id": "8737b47ccee2",
+   "title": "Inflation cooled a little in November due to a decline in energy prices",
+   "url": "https://www.nbcnews.com/business/economy/november-cpi-inflation-cooled-slightly-rcna613373",
+   "source": "NBC News Tech",
+   "source_category": "IT industry",
+   "published": "2026-12-10T13:39:48+00:00",
+   "summary": "Inflation cooled slightly as expected last month, as falling gas prices helped ease price pressures, the Bureau of Labor Statistics reported Thursday morning.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "7cf5dfbce11b",
+   "title": "ITRS adds conversational incident investigation to Agentic SRE",
+   "url": "https://www.helpnetsecurity.com/2026/12/10/itrs-agentic-sre-insights/",
+   "source": "Help Net Security",
+   "source_category": "Security",
+   "published": "2026-12-10T13:39:08+00:00",
+   "summary": "ITRS has expanded its Agentic SRE capabilities with Insights, a conversational investigation capability that lets teams question live telemetry in plain language, and a new MCP server that brings Agentic SRE into the AI tools they already use. Both are available in beta.",
+   "also_covered_by": [],
+   "topics": [
+    "AI",
+    "DevOps & SRE"
+   ]
+  },
+  {
+   "id": "c05ffa40276e",
+   "title": "Panmnesia taps One Stop Systems to offer relief from RAMpocalypse with network-attached memory",
+   "url": "https://www.theregister.com/systems/2026/12/10/panmnesia-taps-one-stop-systems-to-offer-relief-from-rampocalypse-with-network-attached-memory/5315726",
+   "source": "The Register",
+   "source_category": "IT industry",
+   "published": "2026-12-10T13:37:00+00:00",
+   "summary": "South Korean startup taps One Stop Systems to bring CXL switches to market",
+   "also_covered_by": [],
+   "topics": [
+    "Networking"
+   ]
+  },
+  {
+   "id": "d450efe39c4e",
+   "title": "How to watch The Game Awards 2026 and what announcements to expect",
+   "url": "https://www.neowin.net/news/how-to-watch-the-game-awards-2026-and-what-announcements-to-expect/?utm_source=rss",
+   "source": "Neowin",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-10T13:36:01+00:00",
+   "summary": "The Game Awards 2026 airs tonight, so here is how to watch live for free, plus all the rumored reveals it could have.",
+   "also_covered_by": [],
+   "topics": [
+    "Game development"
+   ]
+  },
+  {
+   "id": "90a66a3f2c84",
+   "title": "Sources: Nvidia B300 server prices on the Chinese black market jumped ~30% to $2.7M in early December, requiring minimum orders of 32 units, after new US curbs",
+   "url": "https://www.techmeme.com/261210/p23#a261210p23",
+   "source": "Techmeme",
+   "source_category": "IT industry",
+   "published": "2026-12-10T13:35:04+00:00",
+   "summary": "Kari Soo Lindberg / Bloomberg : Sources: Nvidia B300 server prices on the Chinese black market jumped ~30% to $2.7M in early December, requiring minimum orders of 32 units, after new US curbs — The Trump administration's latest push to prevent Chinese companies from accessing Nvidia Corp.'s advanced AI hardware has…",
+   "also_covered_by": [],
+   "topics": [
+    "AI",
+    "Hardware"
+   ]
+  },
+  {
+   "id": "b2a5c455d67a",
+   "title": "AI startup HarmonEyes debuts new age verification tool that works by tracking eye movements",
+   "url": "https://siliconangle.com/2026/12/10/ai-startup-harmoneyes-debuts-new-age-verification-tool-that-works-by-tracking-eye-movements/",
+   "source": "SiliconANGLE",
+   "source_category": "IT industry",
+   "published": "2026-12-10T13:30:53+00:00",
+   "summary": "Many countries are getting tough about the need for age verification as they impose strict rules on who can and cannot access internet services such as social media, but if a startup called HarmonEyes gets its way, the process will soon become invisible.",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
    "id": "8a35b4384e47",
    "title": "Microsoft Fixes 1541 Flaws Security Vulnerabilities and 4 Zero-Day Vulnerabilities in December 2026 Patch Tuesday",
    "url": "https://www.anoopcnair.com/ms-fixes-1541-flaws-security-vulnerabilities/",
@@ -2622,6 +2730,46 @@
     "Vulnerabilities & patches",
     "Microsoft & Windows",
     "System administration"
+   ]
+  },
+  {
+   "id": "c464d79f0221",
+   "title": "Eye Opener: Cyberattacks hit 17 states",
+   "url": "https://www.cbsnews.com/video/eye-opener-cyberattacks-hit-17-states/",
+   "source": "CBS News Tech",
+   "source_category": "IT industry",
+   "published": "2026-12-10T13:30:05+00:00",
+   "summary": "Cyberattacks hit 17 states, forcing the shutdown of government websites. All that and all that matters in today's Eye Opener.",
+   "also_covered_by": [],
+   "topics": [
+    "Policy & regulation"
+   ]
+  },
+  {
+   "id": "e8a306d3c5fd",
+   "title": "GCHQ’s recruitment problem is getting worse, watchdog figures show",
+   "url": "https://therecord.media/gchq-recruitment-problem-getting-worse",
+   "source": "The Record",
+   "source_category": "Security",
+   "published": "2026-12-10T13:30:00+00:00",
+   "summary": "The data marks the third consecutive year GCHQ has lowered its recruitment target due to challenges, according to previous Intelligence and Security Committee of Parliament reports.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "f6bf0aa00d33",
+   "title": "German police dismantle Chaos ransomware network, four arrested in Ukraine",
+   "url": "https://therecord.media/germany-ransomware-blacksuit-chaos",
+   "source": "The Record",
+   "source_category": "Security",
+   "published": "2026-12-10T13:30:00+00:00",
+   "summary": "Ukrainian cyber police arrested four suspected members of the notorious Chaos ransomware gang as part of an international operation that also saw German police take down the group's infrastructure.",
+   "also_covered_by": [],
+   "topics": [
+    "Ransomware & breaches",
+    "Networking"
    ]
   },
   {
@@ -2662,6 +2810,19 @@
    "also_covered_by": [],
    "topics": [
     "AI"
+   ]
+  },
+  {
+   "id": "c0c3016a6e93",
+   "title": "Microsoft seemingly ignores Windows 11 KB5135566 download & install issues",
+   "url": "https://www.neowin.net/news/microsoft-seemingly-ignores-windows-11-kb5135566-download--install-issues/?utm_source=rss",
+   "source": "Neowin",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-10T13:20:01+00:00",
+   "summary": "Once more, a Windows 11 update is failing to install with error codes 0x800f081f or 0x800f0989, but Microsoft has seemingly tuned a blind eye to it.",
+   "also_covered_by": [],
+   "topics": [
+    "Microsoft & Windows"
    ]
   },
   {
@@ -3128,7 +3289,16 @@
    "source_category": "Security",
    "published": "2026-12-10T12:30:00+00:00",
    "summary": "HashiCorp suspended HCP Terraform while it investigates unauthorized access inside the service",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "c719d8693ba9",
+     "source": "Help Net Security",
+     "title": "HCP Terraform breached, HashiCorp suspends service to contain intrusion",
+     "url": "https://www.helpnetsecurity.com/2026/12/10/hashicorp-hcp-terraform-breach-service-suspended/",
+     "summary": "Unauthorized access inside HCP Terraform has led IBM subsidiary HashiCorp to suspend the cloud service, days after the company disclosed malicious activity in its build systems.",
+     "published": "2026-12-10T13:32:38+00:00"
+    }
+   ],
    "topics": [
     "DevOps & SRE"
    ]
@@ -3341,7 +3511,16 @@
    "source_category": "IT industry",
    "published": "2026-12-10T12:11:30+00:00",
    "summary": "A hacking wave in multiple states is prompting new fears about cybersecurity as sites offering unemployment benefits experience significant outages. NBC’s Brian Cheung reports for TODAY.",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "00d2a50f1435",
+     "source": "CBS News Tech",
+     "title": "Cyberattacks impact at least 17 states, force shutdowns of unemployment sites",
+     "url": "https://www.cbsnews.com/video/cyberattacks-impact-at-least-17-states-force-shutdowns-of-unemployment-sites/",
+     "summary": "Cyberattacks have impacted at least 17 states across the U.S. so far, forcing shutdowns of unemployment sites. Officials are still unclear who's behind the attacks. Jo Ling Kent reports.",
+     "published": "2026-12-10T13:36:23+00:00"
+    }
+   ],
    "topics": [
     "General IT"
    ]
@@ -7097,6 +7276,14 @@
      "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
      "summary": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday.",
      "published": "2026-12-10T06:25:53+00:00"
+    },
+    {
+     "id": "6e5f3e3be2b2",
+     "source": "CERT-EU advisories",
+     "title": "2026-025: Critical Vulnerability in F5 BIG-IP Access Policy Manager",
+     "url": "https://cert.europa.eu/publications/security-advisories/2026-025/",
+     "summary": "On 9 December 2026, F5 published a security advisory and an out-of-band security notification addressing a critical vulnerability affecting BIG-IP Access Policy Manager (APM) with a configured Virtual Desktop Infrastructure (VDI) profile. An unauthenticated remote attacker can exploit the flaw to run arbitrary code.",
+     "published": "2026-12-10T13:45:38+00:00"
     }
    ],
    "topics": [
@@ -7189,6 +7376,14 @@
      "url": "https://www.heise.de/en/news/F5-BIG-IP-Cisco-Secure-Email-NET-and-WhatsApp-flaws-exploited-11555972.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
      "summary": "The U.S. agency CISA added six actively exploited vulnerabilities to its KEV catalog, including a root flaw in Cisco’s email gateway.",
      "published": "2026-12-10T11:43:00+00:00"
+    },
+    {
+     "id": "234ecbeeae19",
+     "source": "CERT-EU advisories",
+     "title": "2026-026: Critical Code Injection Vulnerability in Cisco Secure Email Gateway",
+     "url": "https://cert.europa.eu/publications/security-advisories/2026-026/",
+     "summary": "On 9 December 2026, Cisco published a security advisory addressing a code injection vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway.",
+     "published": "2026-12-10T13:45:38+00:00"
     }
    ],
    "topics": [
@@ -7846,6 +8041,19 @@
    ]
   },
   {
+   "id": "40eb74e37fef",
+   "title": "The next big weight-loss drug is already raising unexpected safety questions",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261209060250.htm",
+   "source": "ScienceDaily Computers & Math",
+   "source_category": "Science & space",
+   "published": "2026-12-10T04:49:17+00:00",
+   "summary": "Retatrutide, an experimental next-generation weight-loss drug, has yet to receive FDA approval, but thousands of people are already obtaining unapproved versions through the gray market.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
    "id": "c90ae25b73dd",
    "title": "Run iOS 27 as an App on Android",
    "url": "https://github.com/tiann/iDroid",
@@ -7882,6 +8090,19 @@
    "also_covered_by": [],
    "topics": [
     "Networking"
+   ]
+  },
+  {
+   "id": "cd42c470f970",
+   "title": "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261209015451.htm",
+   "source": "ScienceDaily Computers & Math",
+   "source_category": "Science & space",
+   "published": "2026-12-10T01:15:44+00:00",
+   "summary": "Scientists used AI to analyze more than 400,000 Reddit posts, uncovering potentially overlooked symptoms among users of popular weight-loss and diabetes drugs such as Ozempic, Wegovy, Mounjaro, and Zepbound.",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
    ]
   },
   {
