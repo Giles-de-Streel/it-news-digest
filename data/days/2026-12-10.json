@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "generated": "2026-12-10T05:17:05+00:00",
+ "generated": "2026-12-10T05:31:00+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -60,7 +60,7 @@
   {
    "source": "The Register",
    "fetched": 50,
-   "recent": 32,
+   "recent": 31,
    "error": null
   },
   {
@@ -161,8 +161,8 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 252,
-   "recent": 252,
+   "fetched": 238,
+   "recent": 238,
    "error": null
   },
   {
@@ -222,7 +222,7 @@
   {
    "source": "Hacker News",
    "fetched": 30,
-   "recent": 25,
+   "recent": 26,
    "error": null
   },
   {
@@ -240,7 +240,7 @@
   {
    "source": "The New Stack",
    "fetched": 26,
-   "recent": 12,
+   "recent": 11,
    "error": null
   },
   {
@@ -678,7 +678,7 @@
   {
    "source": "Red Hat security advisories (Important/Critical)",
    "fetched": 129,
-   "recent": 66,
+   "recent": 64,
    "error": null
   },
   {
@@ -774,7 +774,7 @@
   {
    "source": "Zephyr Project blog",
    "fetched": 10,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -1098,7 +1098,7 @@
   {
    "source": "Exchange Team Blog",
    "fetched": 20,
-   "recent": 0,
+   "recent": 2,
    "error": null
   },
   {
@@ -1152,7 +1152,7 @@
   {
    "source": "9to5Linux",
    "fetched": 10,
-   "recent": 6,
+   "recent": 5,
    "error": null
   },
   {
@@ -1595,9 +1595,9 @@
   },
   {
    "source": "Adrian Roselli",
-   "fetched": 0,
+   "fetched": 10,
    "recent": 0,
-   "error": "URLError: <urlopen error timed out>"
+   "error": null
   },
   {
    "source": "OpenSSL News",
@@ -1776,7 +1776,7 @@
   {
    "source": "ManageEngine blogs",
    "fetched": 10,
-   "recent": 2,
+   "recent": 1,
    "error": null
   },
   {
@@ -1890,7 +1890,7 @@
   {
    "source": "Calcalist Tech",
    "fetched": 100,
-   "recent": 19,
+   "recent": 18,
    "error": null
   },
   {
@@ -1902,7 +1902,7 @@
   {
    "source": "GamesIndustry.biz",
    "fetched": 100,
-   "recent": 7,
+   "recent": 6,
    "error": null
   },
   {
@@ -1973,9 +1973,9 @@
   },
   {
    "source": "Aras Pranckevičius",
-   "fetched": 0,
+   "fetched": 50,
    "recent": 0,
-   "error": "URLError: <urlopen error timed out>"
+   "error": null
   },
   {
    "source": "Level Access blog",
@@ -2184,7 +2184,7 @@
   {
    "source": "9to5Google",
    "fetched": 80,
-   "recent": 21,
+   "recent": 20,
    "error": null
   },
   {
@@ -2411,9 +2411,9 @@
   },
   {
    "source": "Zscaler ThreatLabz",
-   "fetched": 0,
+   "fetched": 50,
    "recent": 0,
-   "error": "HTTPError: HTTP Error 500: Internal Server Error"
+   "error": null
   },
   {
    "source": "Recorded Future",
@@ -2610,6 +2610,98 @@
  ],
  "items": [
   {
+   "id": "6718629d9a0c",
+   "title": "CVE-2026-94182: A weak authentication vulnerability exists in PaperCut NG/MF’s XML-RPC system.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-10T05:20:13.563000+00:00",
+   "summary": "A weak authentication vulnerability exists in PaperCut NG/MF’s XML-RPC system. Under some circumstances an attacker can obtain a valid token which may then be used to abuse restricted functionality.",
+   "kind": "cve",
+   "cve": "CVE-2026-94182",
+   "cvss": {
+    "score": 9.3,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-94182",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "af94297da5d1",
+   "title": "CVE-2026-85099: An authentication bypass vulnerability exists in PaperCut NG/MF multi-server synchronization components.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85099",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-10T05:20:11.437000+00:00",
+   "summary": "An authentication bypass vulnerability exists in PaperCut NG/MF multi-server synchronization components. Under specific multi-server configurations, an unauthenticated remote attacker with network access to both a Site Server and an Application Server can obtain internal server identifiers and impersonate a Site…",
+   "kind": "cve",
+   "cve": "CVE-2026-85099",
+   "cvss": {
+    "score": 9.2,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-85099",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Networking",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "5325333639d4",
+   "title": "CVE-2026-6894: An issue was identified in the update synchronization mechanism of the Print Deploy component of PaperCut…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-6894",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-10T05:20:10.690000+00:00",
+   "summary": "An issue was identified in the update synchronization mechanism of the Print Deploy component of PaperCut NG/MF. The application’s update service automatically retrieves and processes update manifests from the management server to maintain software currency.",
+   "kind": "cve",
+   "cve": "CVE-2026-6894",
+   "cvss": {
+    "score": 9.0,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-6894",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "5be4a5f4673e",
+   "title": "CVE-2026-131840: The ProfilePress – Paid Membership, Online Courses (LMS), Ecommerce, User Registration & Login Form, User…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131840",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-10T05:19:35.590000+00:00",
+   "summary": "The ProfilePress – Paid Membership, Online Courses (LMS), Ecommerce, User Registration & Login Form, User Profile & Restrict Content plugin for WordPress is vulnerable to authorization bypass in all versions up to, and including, 4.18.1.",
+   "kind": "cve",
+   "cve": "CVE-2026-131840",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-131840",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Higher education"
+   ]
+  },
+  {
    "id": "f69036043d60",
    "title": "Australian eSafety Commissioner survey: more children aged 10 to 15 reported accessing eight of the 10 restricted platforms after the under-16 social media ban",
    "url": "https://www.techmeme.com/261210/p1#a261210p1",
@@ -2633,6 +2725,19 @@
    "also_covered_by": [],
    "topics": [
     "AI"
+   ]
+  },
+  {
+   "id": "17dea52156a3",
+   "title": "Improvements to Antmicro’s Renode Zephyr and U-Boot Dashboards: 1000 supported platforms and updated UI",
+   "url": "https://www.zephyrproject.org/improvements-to-antmicros-renode-zephyr-and-u-boot-dashboards-1000-supported-platforms-and-updated-ui/",
+   "source": "Zephyr Project blog",
+   "source_category": "Embedded",
+   "published": "2026-12-10T05:00:03+00:00",
+   "summary": "This blog was contributed by Antmicro, an ecosystem member of the Zephyr Project. Antmicro’s Renode simulation framework , on top of its broad support for various platforms and architectures, provides advanced capabilities for repeatable and scalable testing in an automated CI environment.",
+   "also_covered_by": [],
+   "topics": [
+    "Embedded & IoT"
    ]
   },
   {
