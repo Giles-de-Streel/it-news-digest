@@ -409,7 +409,11 @@
     // Keep busy sources from crowding the list: show each source's newest few, fold the rest.
     // Picking that source or searching shows everything.
     const capped = !state.source && !state.query;
-    const single = main.filter((it) => !isTop(it) && !hasCvssBadge(it));
+    // Stories about an organization being breached or attacked, newest first. Like vulnerabilities,
+    // single-source ones move here from "Other stories"; multi-source ones also stay in "Most reported".
+    const incidents = main.filter(isIncident)
+      .sort((a, b) => (b.published || "").localeCompare(a.published || ""));
+    const single = main.filter((it) => !isTop(it) && !hasCvssBadge(it) && !isIncident(it));
     // Update streams go to their own collapsed block unless a topic, source or search is picked
     const streamed = capped && !state.topic ? single.filter(isFirehose) : [];
     const rest = streamed.length ? single.filter((it) => !isFirehose(it)) : single;
@@ -438,7 +442,9 @@
         : `${top.length} ${top.length === 1 ? "story" : "stories"} covered by more than one source`, top, [], capped) : null,
       vulns.length ? section("Current vulnerabilities",
         `${vulns.length} ${vulns.length === 1 ? "story mentions" : "stories mention"} a CVE scored High (7.0+) or Critical (9.0+), highest score first`, vulns, [], capped) : null,
-      rest.length ? section(top.length || vulns.length ? "Other stories" : "Stories",
+      incidents.length ? section("Breaches & attacks",
+        `${incidents.length} ${incidents.length === 1 ? "story" : "stories"} about an organization being breached, hacked or hit by a cyberattack, newest first`, incidents, [], capped) : null,
+      rest.length ? section(top.length || vulns.length || incidents.length ? "Other stories" : "Stories",
         `${rest.length} from a single outlet${state.dayData?.front_page ? " (or one outlet and a link aggregator)" : ""}, newest first${folded.size ? `; at most ${SOURCE_CAP} per source shown, the rest are folded below` : ""}`,
         shown, more, capped) : null,
       streams.length ? el("section", { class: "news-section" },
@@ -729,6 +735,33 @@
   }
 
   const hasCvssBadge = (it) => ((it.cves || [])[0]?.score || 0) >= HIGH_CVSS;
+
+  // "Breaches & attacks": a headline about a real organization being breached, hacked or hit by a
+  // cyberattack. INCIDENT_NOT_RE drops research, advisories, explainers, stats, court cases and policy.
+  // Any headline of a story counts (lead or another outlet's), so one clear headline is enough.
+  const INCIDENT_RE = new RegExp("\\b(" + [
+    "cyber ?attack\\b", "cyber[- ]?incidents?", "ransomware (attack|gang|group|hit|strike)s?",
+    "data breach(es)?", "security breach(es)?", "breach(ed|es)?",
+    "hack(ed|ers?) (into|stole|steal|breach|hit|leak)", "(was|got|been) hacked", "compromised",
+    "data (theft|leak|stolen|exposed)", "stolen data", "leaked data", "exposes? (data|records|customer|personal)",
+    "extort(ion|s|ed)", "claims? (attack|breach|responsibility)", "systems? (offline|down) (after|amid|following)",
+    "(attacks?|incidents?|breach(es)?) (hits?|disrupts?|knocks?|takes? down|forces?|affects?|impacts?)",
+    "hit by (a |an )?(cyber|ransomware|attack|breach|hack)", "confirms? (cyber|breach|attack|incident|hack|data)",
+    "discloses? (breach|attack|incident|hack)", "notif(y|ies|ying) .{0,30}(breach|customers|patients|victims)",
+  ].join("|") + ")\\b", "i");
+  const INCIDENT_NOT_RE = new RegExp("\\b(" + [
+    "vulnerabilit(y|ies)", "cve-\\d", "patch(es|ed)?", "flaws?", "exploit (kit|chain)", "proof[- ]of[- ]concept", "poc",
+    "how", "what is", "guide", "tips", "webinar", "podcast", "report finds", "survey", "study",
+    "research(ers)? (find|show|warn)", "predictions?", "trends?", "could be", "may be", "might", "ways to",
+    "best practices", "lessons", "sentenced", "pleads? guilty", "arrested", "charged", "indicted", "extradited",
+    "fined", "settle(s|ment)", "lawsuit", "class action", "sues", "awareness", "tabletop", "training", "framework",
+    "action plan", "strategy", "(license|licence|contract|policy|terms) breach(es)?", "breach of (contract|trust|duty)",
+    "drives?", "advisory", "what to test", "likens", "buy this", "stocks?", "shares", "bans?", "paying",
+    "newsbites", "uses new", "fake records", "protect (yourself|your)", "prevent", "week in", "weekly",
+    "roundup", "recap", "newsletter", "this week",
+  ].join("|") + ")\\b|\\d+%|^[A-Z]{2,6}\\d+:", "i");
+  const incidentTitle = (t) => INCIDENT_RE.test(t || "") && !INCIDENT_NOT_RE.test(t || "");
+  const isIncident = (it) => !it.cve && [it.title, ...(it.also_covered_by || []).map((c) => c.title)].some(incidentTitle);
   function cvssBadge(it) {
     if (!hasCvssBadge(it)) return null;
     const top = it.cves[0];
