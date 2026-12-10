@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "generated": "2026-12-10T22:16:09+00:00",
+ "generated": "2026-12-10T22:31:04+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -60,7 +60,7 @@
   {
    "source": "The Register",
    "fetched": 50,
-   "recent": 30,
+   "recent": 29,
    "error": null
   },
   {
@@ -161,14 +161,14 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 110,
-   "recent": 110,
+   "fetched": 112,
+   "recent": 112,
    "error": null
   },
   {
    "source": "Tom's Hardware",
    "fetched": 50,
-   "recent": 35,
+   "recent": 34,
    "error": null
   },
   {
@@ -654,7 +654,7 @@
   {
    "source": "Palo Alto Networks advisories",
    "fetched": 25,
-   "recent": 13,
+   "recent": 12,
    "error": null
   },
   {
@@ -666,7 +666,7 @@
   {
    "source": "CERT-EU advisories",
    "fetched": 10,
-   "recent": 3,
+   "recent": 4,
    "error": null
   },
   {
@@ -750,7 +750,7 @@
   {
    "source": "Electronic Design",
    "fetched": 25,
-   "recent": 7,
+   "recent": 8,
    "error": null
   },
   {
@@ -822,7 +822,7 @@
   {
    "source": "Patch My PC",
    "fetched": 10,
-   "recent": 2,
+   "recent": 1,
    "error": null
   },
   {
@@ -840,7 +840,7 @@
   {
    "source": "Yellow Bricks",
    "fetched": 10,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -899,8 +899,8 @@
   },
   {
    "source": "Red Hat Ansible blog",
-   "fetched": 9,
-   "recent": 1,
+   "fetched": 8,
+   "recent": 0,
    "error": null
   },
   {
@@ -1122,7 +1122,7 @@
   {
    "source": "Sysinternals Blog",
    "fetched": 20,
-   "recent": 1,
+   "recent": 2,
    "error": null
   },
   {
@@ -1145,8 +1145,8 @@
   },
   {
    "source": "RHEL Blog",
-   "fetched": 8,
-   "recent": 1,
+   "fetched": 9,
+   "recent": 0,
    "error": null
   },
   {
@@ -1536,7 +1536,7 @@
   {
    "source": "Palo Alto Identity Security",
    "fetched": 10,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -1656,7 +1656,7 @@
   {
    "source": "heise online (English)",
    "fetched": 150,
-   "recent": 65,
+   "recent": 64,
    "error": null
   },
   {
@@ -1704,7 +1704,7 @@
   {
    "source": "9to5Mac",
    "fetched": 100,
-   "recent": 51,
+   "recent": 52,
    "error": null
   },
   {
@@ -1787,7 +1787,7 @@
   },
   {
    "source": "Semafor Technology & Security",
-   "fetched": 51,
+   "fetched": 50,
    "recent": 8,
    "error": null
   },
@@ -2009,7 +2009,7 @@
   },
   {
    "source": "Accessibility news (Google News)",
-   "fetched": 21,
+   "fetched": 22,
    "recent": 4,
    "error": null
   },
@@ -2436,7 +2436,7 @@
   {
    "source": "Palo Alto Networks blog",
    "fetched": 10,
-   "recent": 2,
+   "recent": 1,
    "error": null
   },
   {
@@ -2465,9 +2465,9 @@
   },
   {
    "source": "Google DeepMind blog",
-   "fetched": 0,
-   "recent": 0,
-   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+   "fetched": 100,
+   "recent": 2,
+   "error": null
   },
   {
    "source": "SonicWall PSIRT",
@@ -2609,6 +2609,94 @@
   }
  ],
  "items": [
+  {
+   "id": "752c07527f27",
+   "title": "2026-027: Critical Vulnerabilities in Citrix NetScaler Products",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-027/",
+   "source": "CERT-EU advisories",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-10T22:30:43+00:00",
+   "summary": "On 10 December 2026, Citrix published a security bulletin addressing 12 vulnerabilities affecting NetScaler ADC, NetScaler Gateway and NetScaler SVM, among which 4 are critical.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Networking"
+   ]
+  },
+  {
+   "id": "a16472f98112",
+   "title": "CVE-2026-149920: If you have a Craft site with a public GraphQL endpoint that allows anonymous queries, you should update…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149920",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-10T22:21:03.830000+00:00",
+   "summary": "If you have a Craft site with a public GraphQL endpoint that allows anonymous queries, you should update immediately. If you can’t update right away, disable the public GraphQL schema or block anonymous access to the GraphQL API.",
+   "kind": "cve",
+   "cve": "CVE-2026-149920",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-149920",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "bee968ac882b",
+   "title": "Apple should bring the actual iPhone Duo experience to iPhone Mirroring",
+   "url": "https://9to5mac.com/2026/12/10/apple-should-bring-the-actual-iphone-duo-experience-to-iphone-mirroring/",
+   "source": "9to5Mac",
+   "source_category": "IT industry",
+   "published": "2026-12-10T22:20:48+00:00",
+   "summary": "As a frequent iPhone Mirroring user who’s not quite ready to stomach the hardware trade-offs of the iPhone Duo (nor its nearly $3,900 starting price tag in Brazil), I’d love for Apple to bring one particular aspect of the foldable iPhone experience to the Mac. more…",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "b2b3419ebe62",
+   "title": "CVE-2026-139933: Improper verification of cryptographic signature in Microsoft Teams SDK allows an unauthorized attacker to…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139933",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-10T22:20:31.810000+00:00",
+   "summary": "Improper verification of cryptographic signature in Microsoft Teams SDK allows an unauthorized attacker to perform spoofing over a network.",
+   "kind": "cve",
+   "cve": "CVE-2026-139933",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-139933",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Microsoft & Windows",
+    "Development",
+    "TLS & PKI",
+    "Networking"
+   ]
+  },
+  {
+   "id": "b90edf29fdec",
+   "title": "Databricks launches Genie for Financial Services to tie AI agents to a firm’s own data",
+   "url": "https://siliconangle.com/2026/12/10/databricks-launches-genie-for-financial-services-to-tie-ai-agents-to-a-firms-own-data/",
+   "source": "SiliconANGLE",
+   "source_category": "IT industry",
+   "published": "2026-12-10T22:19:55+00:00",
+   "summary": "Data and artificial intelligence company Databricks Inc. today launched Genie for Financial Services, a new offering for banks, insurers and capital markets firms that want AI agents to answer from their own data and definitions.",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
   {
    "id": "c422df6b0ca7",
    "title": "Rogo, which makes AI tools for investment banks, raised a $400M Series E at a $3.75B valuation, says annual recurring revenue grew ~6x since January to $100M+",
@@ -2874,6 +2962,19 @@
    "topics": [
     "AI",
     "Development"
+   ]
+  },
+  {
+   "id": "8f0e6d4b6465",
+   "title": "Closing the Circuit to Sustainability: A Guide for Greener Electronics",
+   "url": "https://www.electronicdesign.com/technologies/industrial/news/55424507/electronic-design-closing-the-circuit-to-sustainability-a-guide-for-greener-electronics",
+   "source": "Electronic Design",
+   "source_category": "Embedded",
+   "published": "2026-12-10T21:26:59+00:00",
+   "summary": "The book presents future technology trends that support circular innovation, and spotlights proven tools and methodology to help usher in greener, safer electronics.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
    ]
   },
   {
@@ -5219,6 +5320,19 @@
    "also_covered_by": [],
    "topics": [
     "Microsoft & Windows"
+   ]
+  },
+  {
+   "id": "c1eacbf1d6de",
+   "title": "Process Monitor v4.21",
+   "url": "https://techcommunity.microsoft.com/t5/sysinternals-blog/process-monitor-v4-21/ba-p/4581107",
+   "source": "Sysinternals Blog",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-10T18:50:37+00:00",
+   "summary": "Process Monitor v4.21 This update to Process Monitor, a utility for observing file system, Registry, and process and thread activity in real time, fixes missing driver signatures.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
    ]
   },
   {
