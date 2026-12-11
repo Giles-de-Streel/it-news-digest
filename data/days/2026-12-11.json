@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "generated": "2026-12-11T23:17:09+00:00",
+ "generated": "2026-12-11T23:31:09+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -12,7 +12,7 @@
   {
    "source": "The Hacker News",
    "fetched": 50,
-   "recent": 17,
+   "recent": 16,
    "error": null
   },
   {
@@ -24,7 +24,7 @@
   {
    "source": "Dark Reading",
    "fetched": 50,
-   "recent": 8,
+   "recent": 7,
    "error": null
   },
   {
@@ -60,7 +60,7 @@
   {
    "source": "The Register",
    "fetched": 50,
-   "recent": 28,
+   "recent": 27,
    "error": null
   },
   {
@@ -114,7 +114,7 @@
   {
    "source": "Windows IT Pro Blog",
    "fetched": 20,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -161,8 +161,8 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 107,
-   "recent": 107,
+   "fetched": 108,
+   "recent": 108,
    "error": null
   },
   {
@@ -198,7 +198,7 @@
   {
    "source": "Phoronix",
    "fetched": 32,
-   "recent": 20,
+   "recent": 18,
    "error": null
   },
   {
@@ -222,7 +222,7 @@
   {
    "source": "Hacker News",
    "fetched": 30,
-   "recent": 28,
+   "recent": 27,
    "error": null
   },
   {
@@ -288,7 +288,7 @@
   {
    "source": "JetBrains Blog",
    "fetched": 12,
-   "recent": 3,
+   "recent": 2,
    "error": null
   },
   {
@@ -341,9 +341,9 @@
   },
   {
    "source": "Mike Dietrich (Oracle upgrades)",
-   "fetched": 0,
+   "fetched": 25,
    "recent": 0,
-   "error": "NotAFeed: Got a web page instead of the feed; likely a temporary error or bot-check page"
+   "error": null
   },
   {
    "source": "Oracle-Base",
@@ -396,7 +396,7 @@
   {
    "source": "Microsoft Security Blog",
    "fetched": 10,
-   "recent": 2,
+   "recent": 3,
    "error": null
   },
   {
@@ -899,8 +899,8 @@
   },
   {
    "source": "Red Hat Ansible blog",
-   "fetched": 8,
-   "recent": 0,
+   "fetched": 7,
+   "recent": 1,
    "error": null
   },
   {
@@ -1098,7 +1098,7 @@
   {
    "source": "Exchange Team Blog",
    "fetched": 20,
-   "recent": 3,
+   "recent": 0,
    "error": null
   },
   {
@@ -1482,7 +1482,7 @@
   {
    "source": "BBC Technology",
    "fetched": 21,
-   "recent": 13,
+   "recent": 12,
    "error": null
   },
   {
@@ -1595,9 +1595,9 @@
   },
   {
    "source": "Adrian Roselli",
-   "fetched": 0,
+   "fetched": 10,
    "recent": 0,
-   "error": "URLError: <urlopen error timed out>"
+   "error": null
   },
   {
    "source": "OpenSSL News",
@@ -1637,9 +1637,9 @@
   },
   {
    "source": "NASA News Releases",
-   "fetched": 10,
-   "recent": 10,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "source": "ScienceDaily Computers & Math",
@@ -1907,9 +1907,9 @@
   },
   {
    "source": "GameFromScratch",
-   "fetched": 0,
-   "recent": 0,
-   "error": "NotAFeed: Got a web page instead of the feed (page title \"One moment, please...\"); likely a temporary error or bot-check page"
+   "fetched": 10,
+   "recent": 3,
+   "error": null
   },
   {
    "source": "GameDev.net",
@@ -1973,9 +1973,9 @@
   },
   {
    "source": "Aras Pranckevičius",
-   "fetched": 0,
+   "fetched": 50,
    "recent": 0,
-   "error": "URLError: <urlopen error timed out>"
+   "error": null
   },
   {
    "source": "Level Access blog",
@@ -2465,9 +2465,9 @@
   },
   {
    "source": "Google DeepMind blog",
-   "fetched": 0,
-   "recent": 0,
-   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+   "fetched": 100,
+   "recent": 3,
+   "error": null
   },
   {
    "source": "SonicWall PSIRT",
@@ -2609,6 +2609,51 @@
   }
  ],
  "items": [
+  {
+   "id": "90c972ad4207",
+   "title": "CVE-2026-62261: Open Access Management (OpenAM) is an access management solution.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62261",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-11T23:17:53.947000+00:00",
+   "summary": "Open Access Management (OpenAM) is an access management solution. Prior to 16.1.2, server-side Groovy script compilation permits compile-time transformations such as @groovy.transform.ASTTest and @Grab to execute arbitrary code before the runtime-only org.kohsuke.groovy.sandbox controls apply.",
+   "kind": "cve",
+   "cve": "CVE-2026-62261",
+   "cvss": {
+    "score": 9.9,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-62261",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "a0c31e321c25",
+   "title": "CVE-2026-102348: NextCRM is open-source customer relationship management (CRM) software.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102348",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-11T23:17:48.247000+00:00",
+   "summary": "NextCRM is open-source customer relationship management (CRM) software. Prior to 0.18.0, the /api/invoice/rossum/get-rossum-embedded-url POST endpoint insufficiently validates the rossum_annotation_url request parameter before using the supplied URL for a backend HTTP request.",
+   "kind": "cve",
+   "cve": "CVE-2026-102348",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-102348",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Embedded & IoT"
+   ]
+  },
   {
    "id": "1eddf125fd45",
    "title": "Formally Verifying Authorization Decisions with Verus",
