@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "generated": "2026-12-11T18:16:03+00:00",
+ "generated": "2026-12-11T18:31:12+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -12,7 +12,7 @@
   {
    "source": "The Hacker News",
    "fetched": 50,
-   "recent": 22,
+   "recent": 20,
    "error": null
   },
   {
@@ -108,7 +108,7 @@
   {
    "source": "CircleID",
    "fetched": 15,
-   "recent": 3,
+   "recent": 4,
    "error": null
   },
   {
@@ -161,8 +161,8 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 85,
-   "recent": 85,
+   "fetched": 91,
+   "recent": 91,
    "error": null
   },
   {
@@ -372,7 +372,7 @@
   {
    "source": "Planet PostgreSQL",
    "fetched": 30,
-   "recent": 10,
+   "recent": 11,
    "error": null
   },
   {
@@ -876,7 +876,7 @@
   {
    "source": "Google Cloud Blog",
    "fetched": 20,
-   "recent": 13,
+   "recent": 14,
    "error": null
   },
   {
@@ -899,7 +899,7 @@
   },
   {
    "source": "Red Hat Ansible blog",
-   "fetched": 8,
+   "fetched": 9,
    "recent": 0,
    "error": null
   },
@@ -1145,7 +1145,7 @@
   },
   {
    "source": "RHEL Blog",
-   "fetched": 9,
+   "fetched": 8,
    "recent": 0,
    "error": null
   },
@@ -1470,7 +1470,7 @@
   {
    "source": "ZDNet",
    "fetched": 25,
-   "recent": 7,
+   "recent": 8,
    "error": null
   },
   {
@@ -1499,9 +1499,9 @@
   },
   {
    "source": "Neowin",
-   "fetched": 40,
-   "recent": 40,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "source": "NIST Cybersecurity Insights",
@@ -2424,7 +2424,7 @@
   {
    "source": "Censys blog",
    "fetched": 10,
-   "recent": 1,
+   "recent": 2,
    "error": null
   },
   {
@@ -2454,7 +2454,7 @@
   {
    "source": "Der Flounder (Mac admin)",
    "fetched": 10,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -2465,9 +2465,9 @@
   },
   {
    "source": "Google DeepMind blog",
-   "fetched": 100,
-   "recent": 3,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
   },
   {
    "source": "SonicWall PSIRT",
@@ -2610,6 +2610,226 @@
  ],
  "items": [
   {
+   "id": "17377ae1afa9",
+   "title": "IPv4 at $13 an Address: What the Price Collapse Changes for IP Leasing",
+   "url": "https://circleid.com/posts/ipv4-at-13-an-address-what-the-price-collapse-changes-for-ip-leasing",
+   "source": "CircleID",
+   "source_category": "Internet infrastructure",
+   "published": "2026-12-11T18:27:00+00:00",
+   "summary": "IPv4 sale prices have fallen substantially faster than lease rates, reshaping the economics of address ownership and leasing, influencing network operators' purchasing decisions and raising questions about IPv6 adoption and market transparency.",
+   "also_covered_by": [],
+   "topics": [
+    "Networking"
+   ]
+  },
+  {
+   "id": "3a1331a0f30a",
+   "title": "CVE-2026-136498: PostgreSQL Anonymizer provides SECURITY DEFINER functions, owned by the role that installed the extension and…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136498",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-11T18:23:12.307000+00:00",
+   "summary": "PostgreSQL Anonymizer provides SECURITY DEFINER functions, owned by the role that installed the extension and executable by PUBLIC, that use unqualified type casts: anon.hash() and anon.random_hash() cast to BYTEA in anon.digest(), and the anon.pseudo_*() functions cast to TEXT in anon.projection_to_oid().",
+   "kind": "cve",
+   "cve": "CVE-2026-136498",
+   "cvss": {
+    "score": 9.9,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-136498",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Databases"
+   ]
+  },
+  {
+   "id": "8eb0350b85a7",
+   "title": "CVE-2026-136494: PostgreSQL Anonymizer contains a vulnerability that allows any login role to execute arbitrary code with the…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136494",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-11T18:23:11.807000+00:00",
+   "summary": "PostgreSQL Anonymizer contains a vulnerability that allows any login role to execute arbitrary code with the privileges of the PostgreSQL superuser who installed the extension.",
+   "kind": "cve",
+   "cve": "CVE-2026-136494",
+   "cvss": {
+    "score": 9.9,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-136494",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Databases"
+   ]
+  },
+  {
+   "id": "5fff01be091c",
+   "title": "CVE-2026-126930: Dynon SkyView applies no software interlock on the autopilot servo command path, which could allow an…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126930",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-11T18:22:10.790000+00:00",
+   "summary": "Dynon SkyView applies no software interlock on the autopilot servo command path, which could allow an attacker who has gained code or script execution on the display to issue pitch, roll, and yaw servo commands the pilot did not initiate, which may present a physical safety risk.",
+   "kind": "cve",
+   "cve": "CVE-2026-126930",
+   "cvss": {
+    "score": 9.3,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-126930",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Endpoint management"
+   ]
+  },
+  {
+   "id": "30126e4f3c9d",
+   "title": "CVE-2026-125938: In Sungrow Logger1000A, the password recovery mechanism relies on hardcoded cryptographic material and…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125938",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-11T18:22:07.573000+00:00",
+   "summary": "In Sungrow Logger1000A, the password recovery mechanism relies on hardcoded cryptographic material and predictable inputs. An attacker with knowledge of device-specific information may be able to generate valid password reset credentials and gain unauthorized access to privileged accounts.",
+   "kind": "cve",
+   "cve": "CVE-2026-125938",
+   "cvss": {
+    "score": 9.9,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-125938",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "TLS & PKI",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "aa5293ffe1eb",
+   "title": "CVE-2026-125937: In Sungrow Logger1000A, an authenticated attacker may be able to upload and install a malicious firmware…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125937",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-11T18:22:07.390000+00:00",
+   "summary": "In Sungrow Logger1000A, an authenticated attacker may be able to upload and install a malicious firmware package, resulting in arbitrary code execution with elevated privileges.",
+   "kind": "cve",
+   "cve": "CVE-2026-125937",
+   "cvss": {
+    "score": 9.3,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-125937",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Hardware",
+    "Embedded & IoT",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "2f3675ff7693",
+   "title": "CVE-2026-125936: In Sungrow Logger1000A, a privileged service account uses a predictable password-generation mechanism.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125936",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-11T18:22:07.210000+00:00",
+   "summary": "In Sungrow Logger1000A, a privileged service account uses a predictable password-generation mechanism. If the account is enabled, an attacker may be able to derive valid credentials and obtain unauthorized access to the device with elevated privileges.",
+   "kind": "cve",
+   "cve": "CVE-2026-125936",
+   "cvss": {
+    "score": 9.9,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-125936",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "be7ab466e832",
+   "title": "What to expect during ‘The AI Cloud Built for Human Discovery’ event: Join theCUBE Dec. 17",
+   "url": "https://siliconangle.com/2026/12/11/what-expect-ai-cloud-built-human-discovery-join-thecube-dec-17-coreweavecloud/",
+   "source": "SiliconANGLE",
+   "source_category": "IT industry",
+   "published": "2026-12-11T18:21:32+00:00",
+   "summary": "AI cloud infrastructure is taking on a broader role as enterprises move beyond experimentation and confront the demands of production-scale workloads. Delivering reliable, scalable applications increasingly depends on how effectively organizations connect computing resources, data and development environments.",
+   "also_covered_by": [],
+   "topics": [
+    "Cloud & infrastructure",
+    "AI"
+   ]
+  },
+  {
+   "id": "bfe8e9b0ffd0",
+   "title": "Czech government shuts down IT systems to contain cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+   "source": "BleepingComputer",
+   "source_category": "Security",
+   "published": "2026-12-11T18:20:25+00:00",
+   "summary": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
+   "also_covered_by": [],
+   "topics": [
+    "Policy & regulation"
+   ]
+  },
+  {
+   "id": "786cc413259c",
+   "title": "Practical steps to harden your cloud against machine-speed account takeover",
+   "url": "https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover/",
+   "source": "Google Cloud Blog",
+   "source_category": "Cloud",
+   "published": "2026-12-11T18:20:00+00:00",
+   "summary": "Autonomous systems are changing threat economics and reshaping cloud defense. Nowhere is that shift clearer today than in the account takeover (ATO) events happening to enterprises across their cloud and SaaS environments.",
+   "also_covered_by": [],
+   "topics": [
+    "Cloud & infrastructure"
+   ]
+  },
+  {
+   "id": "03c75653b810",
+   "title": "Deploying Jamf App Catalog apps on macOS Golden Gate using Blueprints in Jamf Pro",
+   "url": "https://derflounder.wordpress.com/2026/12/11/deploying-jamf-app-catalog-apps-on-macos-golden-gate-using-blueprints-in-jamf-pro/",
+   "source": "Der Flounder (Mac admin)",
+   "source_category": "Endpoint management",
+   "published": "2026-12-11T18:18:45+00:00",
+   "summary": "One of the management options Jamf Pro now provides with Blueprints is using DDM declarations to deploy both apps from Jamf’s Jamf App Catalog or from Apple’s App Store.",
+   "also_covered_by": [],
+   "topics": [
+    "Endpoint management"
+   ]
+  },
+  {
+   "id": "d1a51437d0f1",
+   "title": "TURNTAG by the Numbers: Internet Scan Data Versus Attacker Logs",
+   "url": "https://censys.com/blog/turntag-by-the-numbers-internet-scan-data-versus-attacker-logs/",
+   "source": "Censys blog",
+   "source_category": "Threat research",
+   "published": "2026-12-11T18:16:02+00:00",
+   "summary": "Executive Summary Introduction On July 28, 2026, IT services for the state of Minnesota released a statement disclosing a “coordinated cyberattack” on over 30 Minnesota water systems during July 26 and 27. Over the following days, additional U.S.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
    "id": "4a6754c660cc",
    "title": "‘ToeJam & Earl’ Movie: Rudy Mancuso to Direct Video Game Adaptation From Amazon, Stephen Curry (EXCLUSIVE)",
    "url": "https://variety.com/2026/film/news/toejam-and-earl-movie-rudy-mancuso-direct-amazon-1236972621/",
@@ -2659,6 +2879,19 @@
    "also_covered_by": [],
    "topics": [
     "General IT"
+   ]
+  },
+  {
+   "id": "800e415ed846",
+   "title": "iPhone Duo just survived 1 million folds – and it’s back in stock with 400K apps",
+   "url": "https://www.zdnet.com/tech/iphone-duo-inventory-folds-app-optimization/",
+   "source": "ZDNet",
+   "source_category": "IT industry",
+   "published": "2026-12-11T18:06:41+00:00",
+   "summary": "Your chances of getting an iPhone Duo before Christmas don’t look as bleak anymore.",
+   "also_covered_by": [],
+   "topics": [
+    "Ransomware & breaches"
    ]
   },
   {
@@ -2766,6 +2999,19 @@
    "topics": [
     "Vulnerabilities & patches",
     "Development"
+   ]
+  },
+  {
+   "id": "7bbadd5c9777",
+   "title": "India Eases WhatsApp SIM Rules: What Changes for Existing Users",
+   "url": "https://www.techrepublic.com/article/news-whatsapp-sim-binding-apac-india/",
+   "source": "TechRepublic",
+   "source_category": "IT industry",
+   "published": "2026-12-11T17:53:01+00:00",
+   "summary": "India will phase in SIM binding for existing WhatsApp and Telegram users. See what changes and how businesses can prepare for possible access disruptions.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
    ]
   },
   {
@@ -8999,6 +9245,19 @@
    ]
   },
   {
+   "id": "11547e8cb1c1",
+   "title": "Nvidia is giving CFO Colette Kress $15 million, but she'll have to stay for two more years to get it",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FQ3BFTGh5US1YVy1CWms5UU15ZjJmcmdOaFlxNmJXbWlIMW42T0RVdDE3N3MzWVBfSVJIQVFET19TQ3dCczdXRlNQNE9qOVNCcnBPcHp5UmhtbnhrOFV5aExGdVNnZ1U?oc=5",
+   "source": "Calcalist Tech",
+   "source_category": "IT industry",
+   "published": "2026-12-11T12:12:00+00:00",
+   "summary": "Nvidia is giving CFO Colette Kress $15 million, but she'll have to stay for two more years to get it CTech",
+   "also_covered_by": [],
+   "topics": [
+    "Hardware"
+   ]
+  },
+  {
    "id": "860882da82cf",
    "title": "Global colocation revenues surpass $20bn in Q3 2026",
    "url": "https://www.datacenterdynamics.com/en/news/global-colocation-revenues-surpass-20bn-in-q3-2026/",
@@ -9487,7 +9746,16 @@
    "source_category": "Hardware",
    "published": "2026-12-11T11:23:15+00:00",
    "summary": "The latest embrace of AI/LLMs for kernel development are ready to be introduced in Linux 7.5: AI agent skills...",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "5efd481b3fb4",
+     "source": "Joho no Todai (English)",
+     "title": "AI Agent Development Skills Submitted for Mainline Linux 7.5",
+     "url": "https://joho-todai.com/en/linux-7-5-ai-agent-development-skills/",
+     "summary": "Development skills for AI agents have been submitted for Linux 7.5. The version in the pre-integration tree clarifies which fixes should go to stable releases and what commit messages should say about user impact.",
+     "published": "2026-12-11T18:26:00+00:00"
+    }
+   ],
    "topics": [
     "Linux & open source",
     "AI"
@@ -10292,6 +10560,19 @@
    "also_covered_by": [],
    "topics": [
     "AI"
+   ]
+  },
+  {
+   "id": "05c3262ea9f3",
+   "title": "Pavlo Golub: DOAG 2026 [UNLOGGED]",
+   "url": "https://postgr.es/p/9Hi",
+   "source": "Planet PostgreSQL",
+   "source_category": "Databases",
+   "published": "2026-12-11T10:00:00+00:00",
+   "summary": "The official logs are still processing, but the raw data is ready. This #UNLOGGED drop comes from DOAG 2026 in Nuremberg, an Oracle conference that keeps making room for Postgres.",
+   "also_covered_by": [],
+   "topics": [
+    "Databases"
    ]
   },
   {
