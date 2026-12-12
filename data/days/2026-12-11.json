@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "generated": "2026-12-12T04:16:07+00:00",
+ "generated": "2026-12-12T04:31:15+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -12,7 +12,7 @@
   {
    "source": "The Hacker News",
    "fetched": 50,
-   "recent": 15,
+   "recent": 14,
    "error": null
   },
   {
@@ -114,7 +114,7 @@
   {
    "source": "Windows IT Pro Blog",
    "fetched": 20,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -161,14 +161,14 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 89,
-   "recent": 89,
+   "fetched": 83,
+   "recent": 83,
    "error": null
   },
   {
    "source": "Tom's Hardware",
    "fetched": 50,
-   "recent": 18,
+   "recent": 16,
    "error": null
   },
   {
@@ -240,7 +240,7 @@
   {
    "source": "The New Stack",
    "fetched": 26,
-   "recent": 17,
+   "recent": 16,
    "error": null
   },
   {
@@ -564,7 +564,7 @@
   {
    "source": "SiliconANGLE",
    "fetched": 30,
-   "recent": 18,
+   "recent": 17,
    "error": null
   },
   {
@@ -576,13 +576,13 @@
   {
    "source": "ITPro",
    "fetched": 50,
-   "recent": 13,
+   "recent": 12,
    "error": null
   },
   {
    "source": "CRN",
    "fetched": 20,
-   "recent": 11,
+   "recent": 10,
    "error": null
   },
   {
@@ -677,7 +677,7 @@
   },
   {
    "source": "Red Hat security advisories (Important/Critical)",
-   "fetched": 110,
+   "fetched": 109,
    "recent": 43,
    "error": null
   },
@@ -888,7 +888,7 @@
   {
    "source": "Veeam Blog",
    "fetched": 5,
-   "recent": 3,
+   "recent": 2,
    "error": null
   },
   {
@@ -899,7 +899,7 @@
   },
   {
    "source": "Red Hat Ansible blog",
-   "fetched": 8,
+   "fetched": 9,
    "recent": 0,
    "error": null
   },
@@ -1145,7 +1145,7 @@
   },
   {
    "source": "RHEL Blog",
-   "fetched": 9,
+   "fetched": 8,
    "recent": 0,
    "error": null
   },
@@ -1194,7 +1194,7 @@
   {
    "source": "Ubuntu security notices",
    "fetched": 10,
-   "recent": 8,
+   "recent": 7,
    "error": null
   },
   {
@@ -1637,9 +1637,9 @@
   },
   {
    "source": "NASA News Releases",
-   "fetched": 10,
-   "recent": 10,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "source": "ScienceDaily Computers & Math",
@@ -2316,7 +2316,7 @@
   {
    "source": "Red Hat OpenShift blog",
    "fetched": 7,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -2609,6 +2609,33 @@
   }
  ],
  "items": [
+  {
+   "id": "b66e083107de",
+   "title": "AWS Greenlight writes and verifies AI agent tool policies",
+   "url": "https://4sysops.com/archives/aws-greenlight-writes-and-verifies-ai-agent-tool-policies/",
+   "source": "4sysops",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-12T04:25:17+00:00",
+   "summary": "AWS Greenlight, a preview tool for defining and checking which tools an AI agent can use, can block refund requests routed through Amazon Bedrock AgentCore Gateway or Strands Box. But stopping an unauthorized refund does not ensure the agent accurately tells customers whether their money was sent.",
+   "also_covered_by": [],
+   "topics": [
+    "Cloud & infrastructure",
+    "AI"
+   ]
+  },
+  {
+   "id": "46d9e591be37",
+   "title": "OpenAI Astra 6.3 review: Marginally smarter than Claude, at a fraction of the price, and with a sense of humor",
+   "url": "https://4sysops.com/archives/openai-astra-6-3-review-marginally-smarter-than-claude-at-a-fraction-of-the-price-and-with-a-sense-of-humor/",
+   "source": "4sysops",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-12T04:25:10+00:00",
+   "summary": "OpenAI’s Astra 6.3 is marginally smarter than Claude, edging it out slightly on benchmarks while costing a fraction of the price — and, in Berman’s testing, it is the first model with a genuine sense of humor.",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
   {
    "id": "86ee1300dcae",
    "title": "RHSA-2026:113830: Important: kernel security, bug fix, and enhancement update",
@@ -3961,7 +3988,16 @@
    "source_category": "IT industry",
    "published": "2026-12-11T21:56:04+00:00",
    "summary": "Tech titans claim up to 2x uplift in performance through software optimization alone. Up to 4x the perf on latest gen Vera Rubin GPUs",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "eb302942ee18",
+     "source": "4sysops",
+     "title": "Meta and Nvidia claim up to 4x faster PyTorch training for Muse Spark",
+     "url": "https://4sysops.com/archives/meta-and-nvidia-claim-up-to-4x-faster-pytorch-training-for-muse-spark/",
+     "summary": "PyTorch, the open-source framework used to train machine-learning models, is getting a performance boost for Meta’s open-weight Muse Spark Open model. Meta and Nvidia say optimizations to TorchTitan, an open-source PyTorch training library, delivered 2x to 4x the baseline performance on Nvidia GB300 NVL72 and Vera…",
+     "published": "2026-12-12T04:25:14+00:00"
+    }
+   ],
    "topics": [
     "Hardware"
    ]
@@ -4572,7 +4608,16 @@
    "source_category": "Windows & M365 admin",
    "published": "2026-12-11T20:54:01+00:00",
    "summary": "A beloved Windows 11 PE tool called Hiren's BootCD PE gets a major upgrade after nearly a decade. Find out what it brings.",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "5e2c4dd29edb",
+     "source": "4sysops",
+     "title": "Hiren’s BootCD PE 2.0.0 adds tools and runs on unsupported PCs",
+     "url": "https://4sysops.com/archives/hirens-bootcd-pe-2-0-0-adds-tools-and-runs-on-unsupported-pcs/",
+     "summary": "Hiren's BootCD PE is a bootable Windows recovery environment for troubleshooting and repairing PCs when their installed operating system will not start. Version 2.0.0 is a major rebuild with a redesigned desktop, broader hardware support, and new diagnostic and recovery tools.",
+     "published": "2026-12-12T04:25:15+00:00"
+    }
+   ],
    "topics": [
     "Microsoft & Windows",
     "System administration"
@@ -6009,6 +6054,14 @@
      "url": "https://siliconangle.com/2026/12/11/openai-launches-flagship-gpt-6-3-model-with-efficiency-video-processing-improvements/",
      "summary": "OpenAI Group PBC today started rolling out GPT-6.3 Astra, its new flagship large language model. The company compared the LLM against Anthropic PBC’s Fable 5.2 across nine benchmarks. The tests spanned fields such as programming, data science and legal work.",
      "published": "2026-12-12T01:31:16+00:00"
+    },
+    {
+     "id": "f0c3419297f4",
+     "source": "4sysops",
+     "title": "GPT-6.3 Astra brings 24-hour reasoning and native audio-video understanding",
+     "url": "https://4sysops.com/archives/gpt-6-3-astra-brings-24-hour-reasoning-and-native-audio-video-understanding/",
+     "summary": "OpenAI’s GPT-6.3 Astra, a flagship model for coding, creative work, and professional tasks, is rolling out in ChatGPT and Codex, with API access also available. It can process sound and motion directly, while a new persistent mode lets it work on a request for up to 24 hours.",
+     "published": "2026-12-12T04:25:09+00:00"
     }
    ],
    "topics": [
@@ -6398,28 +6451,72 @@
    ]
   },
   {
-   "id": "cd1b6540d11a",
-   "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
-   "url": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
-   "source": "Dark Reading",
-   "source_category": "Security",
+   "id": "a890a22b18be",
+   "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft Defender guidance",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+   "source": "Microsoft Security Blog",
+   "source_category": "Threat research",
    "published": "2026-12-11T18:26:41+00:00",
-   "summary": "The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat.",
+   "summary": "Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender.",
    "also_covered_by": [
     {
-     "id": "a890a22b18be",
-     "source": "Microsoft Security Blog",
-     "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft Defender guidance",
-     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
-     "summary": "Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender.",
-     "published": "2026-12-11T21:40:18+00:00"
+     "id": "cd1b6540d11a",
+     "source": "Dark Reading",
+     "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
+     "url": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
+     "summary": "The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat.",
+     "published": "2026-12-11T18:26:41+00:00"
+    },
+    {
+     "id": "25a5694d915d",
+     "source": "4sysops",
+     "title": "ARTEX attacks target critical ASP.NET flaw as Microsoft urges IIS server reboots",
+     "url": "https://4sysops.com/archives/artex-attacks-target-critical-asp-net-flaw-as-microsoft-urges-iis-server-reboots/",
+     "summary": "Microsoft says attackers are using the ARTEX agentic offensive framework in many observed attacks exploiting critical ASP.NET flaw CVE-2026-142748, then conducting reconnaissance and searching for secrets.",
+     "published": "2026-12-12T04:25:11+00:00"
     }
    ],
    "topics": [
     "Vulnerabilities & patches",
     "Microsoft & Windows",
     "Development"
-   ]
+   ],
+   "cves": [
+    {
+     "id": "CVE-2026-142748",
+     "score": 9.8,
+     "severity": "Critical",
+     "version": "3.1",
+     "scored_by": "microsoft"
+    },
+    {
+     "id": "CVE-2026-105519",
+     "score": 8.1,
+     "severity": "High",
+     "version": "3.1",
+     "scored_by": "microsoft"
+    }
+   ],
+   "exploit": {
+    "kev": [
+     {
+      "id": "CVE-2026-105519",
+      "added": "2026-12-10",
+      "ransomware": false
+     },
+     {
+      "id": "CVE-2026-142748",
+      "added": "2026-12-09",
+      "ransomware": true
+     }
+    ],
+    "epss": {
+     "id": "CVE-2026-142748",
+     "score": 0.9999,
+     "percentile": 0.99987,
+     "date": "2026-12-11"
+    }
+   }
   },
   {
    "id": "38b70c3cb66c",
@@ -7568,7 +7665,16 @@
    "source_category": "Windows & M365 admin",
    "published": "2026-12-11T17:12:02+00:00",
    "summary": "Microsoft 365 users face unexpected “unlicensed” sign-outs, but a potential fix has been found that could put an end to the frustration.",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "1219d92d3579",
+     "source": "4sysops",
+     "title": "Microsoft 365 Office sign-outs trigger “Unlicensed Product” errors, workaround emerges",
+     "url": "https://4sysops.com/archives/microsoft-365-office-sign-outs-trigger-unlicensed-product-errors-workaround-emerges/",
+     "summary": "Microsoft 365 Office users are reporting unexpected sign-outs and license errors, including on installations running build 16.0.20625.20206. A workaround involving Office’s local sign-in cache has reportedly restored activation for some users, though Microsoft has not confirmed a widespread issue or the fix’s…",
+     "published": "2026-12-12T04:25:16+00:00"
+    }
+   ],
    "topics": [
     "Microsoft & Windows"
    ]
@@ -9378,7 +9484,16 @@
    "source_category": "Networking",
    "published": "2026-12-11T15:59:41+00:00",
    "summary": "Newly disclosed cryptographic weaknesses are driving an urgent migration to post-quantum cryptography, and browsers will start rejecting P-256 CA keys starting in March 2027. Here is how Cloudflare is protecting your domains today and steps you can take for better security.",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "a27e71124614",
+     "source": "4sysops",
+     "title": "Cloudflare to reissue 100 million certificates ahead of 2027 deadline",
+     "url": "https://4sysops.com/archives/cloudflare-to-reissue-100-million-certificates-ahead-of-2027-deadline/",
+     "summary": "Cloudflare’s web proxy protects and accelerates customer sites, and it is now replacing more than 100 million certificates used between visitors and Cloudflare. After bringing its broader post-quantum transition forward to 2027 , the company says it will finish moving these certificates to P-384 chains by January 15,…",
+     "published": "2026-12-12T04:25:18+00:00"
+    }
+   ],
    "topics": [
     "Cloud & infrastructure",
     "TLS & PKI"
@@ -10289,7 +10404,16 @@
    "source_category": "DevOps & automation",
    "published": "2026-12-11T15:19:49+00:00",
    "summary": "Refreshed guidance: This post updates Reducing personal access token (PAT) usage across Azure DevOps from January 2025. Since then, the organization policy previewed in that post has shipped, so administrators can now block PAT creation for everyone outside an allowlist.",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "6d43a8fd2301",
+     "source": "4sysops",
+     "title": "Azure DevOps adds PAT controls ahead of 2027 global token shutdown",
+     "url": "https://4sysops.com/archives/azure-devops-adds-pat-controls-ahead-of-2027-global-token-shutdown/",
+     "summary": "Azure DevOps Services hosts code repositories, pipelines, and related development tools, and integrations often use personal access tokens (PATs) to authenticate.",
+     "published": "2026-12-12T04:25:12+00:00"
+    }
+   ],
    "topics": [
     "Microsoft & Windows",
     "Development",
@@ -16015,6 +16139,14 @@
      "url": "https://www.neowin.net/news/microsoft-releases-out-of-band-updates-kb5143899-and-kb5143901-for-windows-11/?utm_source=rss",
      "summary": "Microsoft released a new set of out-of-band (OOB) updates for Windows 11, for the second day in a row. See what's included:",
      "published": "2026-12-11T23:40:01+00:00"
+    },
+    {
+     "id": "8a8b75cd0fe1",
+     "source": "4sysops",
+     "title": "Windows 11 OOB updates KB5143899 and KB5143901 fix Bluetooth calling",
+     "url": "https://4sysops.com/archives/windows-11-oob-updates-kb5143899-and-kb5143901-fix-bluetooth-calling/",
+     "summary": "Microsoft has released Windows 11 out-of-band updates KB5143899 and KB5143901 to restore Bluetooth hands-free calling after December’s Patch Tuesday updates. The fix covers versions 24H2, 25H2, and 26H2, plus 26H1. A separate Autodesk Desktop Connector file-sync problem remains unresolved. Source",
+     "published": "2026-12-12T04:25:13+00:00"
     }
    ],
    "topics": [
