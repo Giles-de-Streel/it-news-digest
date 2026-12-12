@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "generated": "2026-12-12T19:16:00+00:00",
+ "generated": "2026-12-12T19:32:18+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -12,7 +12,7 @@
   {
    "source": "The Hacker News",
    "fetched": 50,
-   "recent": 11,
+   "recent": 10,
    "error": null
   },
   {
@@ -36,7 +36,7 @@
   {
    "source": "Help Net Security",
    "fetched": 10,
-   "recent": 7,
+   "recent": 6,
    "error": null
   },
   {
@@ -161,8 +161,8 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 59,
-   "recent": 59,
+   "fetched": 63,
+   "recent": 63,
    "error": null
   },
   {
@@ -341,9 +341,9 @@
   },
   {
    "source": "Mike Dietrich (Oracle upgrades)",
-   "fetched": 25,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "NotAFeed: Got a web page instead of the feed; likely a temporary error or bot-check page"
   },
   {
    "source": "Oracle-Base",
@@ -899,7 +899,7 @@
   },
   {
    "source": "Red Hat Ansible blog",
-   "fetched": 7,
+   "fetched": 9,
    "recent": 0,
    "error": null
   },
@@ -1338,7 +1338,7 @@
   {
    "source": "Graham Cluley",
    "fetched": 20,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -1499,9 +1499,9 @@
   },
   {
    "source": "Neowin",
-   "fetched": 40,
-   "recent": 23,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "source": "NIST Cybersecurity Insights",
@@ -1595,9 +1595,9 @@
   },
   {
    "source": "Adrian Roselli",
-   "fetched": 10,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "URLError: <urlopen error timed out>"
   },
   {
    "source": "OpenSSL News",
@@ -1656,7 +1656,7 @@
   {
    "source": "heise online (English)",
    "fetched": 150,
-   "recent": 35,
+   "recent": 29,
    "error": null
   },
   {
@@ -1890,7 +1890,7 @@
   {
    "source": "Calcalist Tech",
    "fetched": 100,
-   "recent": 16,
+   "recent": 13,
    "error": null
   },
   {
@@ -1973,9 +1973,9 @@
   },
   {
    "source": "Aras Pranckevičius",
-   "fetched": 50,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "URLError: <urlopen error timed out>"
   },
   {
    "source": "Level Access blog",
@@ -2009,9 +2009,9 @@
   },
   {
    "source": "Accessibility news (Google News)",
-   "fetched": 13,
-   "recent": 2,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "source": "Microsoft 365 status",
@@ -2610,6 +2610,113 @@
  ],
  "items": [
   {
+   "id": "318bee6c5900",
+   "title": "CVE-2026-150703: The Postiz support bot serves the Postiz community server on Discord.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150703",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-12T19:19:47.927000+00:00",
+   "summary": "The Postiz support bot serves the Postiz community server on Discord. Its administrator commands, its web configuration panel and its billing commands decided who may use them only by asking whether the person held the Administrator permission in the server where the command was run.",
+   "kind": "cve",
+   "cve": "CVE-2026-150703",
+   "cvss": {
+    "score": 9.9,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-150703",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "System administration"
+   ]
+  },
+  {
+   "id": "6f9a70911f11",
+   "title": "CVE-2026-150428: A vulnerability has been found in ADSLR HV MB4P up to 20261112.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150428",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-12T19:19:46.650000+00:00",
+   "summary": "A vulnerability has been found in ADSLR HV MB4P up to 20261112. The affected element is an unknown function of the file /var/html/webserver of the component Firmware Upload Handler. Such manipulation leads to os command injection. The attack may be launched remotely.",
+   "kind": "cve",
+   "cve": "CVE-2026-150428",
+   "cvss": {
+    "score": 9.4,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-150428",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Hardware",
+    "Embedded & IoT"
+   ]
+  },
+  {
+   "id": "e8bb2aabc147",
+   "title": "CVE-2026-144982: Improper certificate validation vulnerability in elixir-mint mint allows a network attacker to impersonate…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144982",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-12T19:19:46.163000+00:00",
+   "summary": "Improper certificate validation vulnerability in elixir-mint mint allows a network attacker to impersonate any host to a client whose trust store contains an end-entity certificate, and read and modify its traffic.",
+   "kind": "cve",
+   "cve": "CVE-2026-144982",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-144982",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Networking"
+   ]
+  },
+  {
+   "id": "b688a00418e3",
+   "title": "CVE-2026-130877: A flaw was found in external-secrets-operator.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130877",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-12T19:19:44.563000+00:00",
+   "summary": "A flaw was found in external-secrets-operator. This issue allows privilege escalation when an authenticated user with permissions to manage secret resources configures provider settings that force the controller to send its internal service account token to an attacker-controlled destination.",
+   "kind": "cve",
+   "cve": "CVE-2026-130877",
+   "cvss": {
+    "score": 9.9,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-130877",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Pen testing & red team",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "f325630bec02",
+   "title": "We can do better than realloc",
+   "url": "https://belkadan.com/blog/2026/12/realloc/",
+   "source": "Lobsters",
+   "source_category": "Development",
+   "published": "2026-12-12T19:18:59+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
    "id": "f8751a7a0729",
    "title": "Gemini Live redesign now lets you talk and type in real time",
    "url": "https://9to5google.com/2026/12/12/gemini-live-redesign-type-talk/",
@@ -2665,6 +2772,19 @@
    "id": "1af07e11f6e4",
    "title": "Tesla Megapack: Large-Scale Energy Storage",
    "url": "https://www.tesla.com/megapack",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-12T18:53:49+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "77c211f3984a",
+   "title": "Introducing Powercore | Tesla Megapack",
+   "url": "https://www.youtube.com/watch?v=ttP8a-bwyMs",
    "source": "Hacker News",
    "source_category": "Development",
    "published": "2026-12-12T18:53:49+00:00",
