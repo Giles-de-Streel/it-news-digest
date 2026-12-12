@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "generated": "2026-12-12T01:17:20+00:00",
+ "generated": "2026-12-12T01:31:07+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -114,7 +114,7 @@
   {
    "source": "Windows IT Pro Blog",
    "fetched": 20,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -161,14 +161,14 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 108,
-   "recent": 108,
+   "fetched": 105,
+   "recent": 105,
    "error": null
   },
   {
    "source": "Tom's Hardware",
    "fetched": 50,
-   "recent": 24,
+   "recent": 23,
    "error": null
   },
   {
@@ -234,7 +234,7 @@
   {
    "source": "InfoQ",
    "fetched": 15,
-   "recent": 9,
+   "recent": 8,
    "error": null
   },
   {
@@ -341,9 +341,9 @@
   },
   {
    "source": "Mike Dietrich (Oracle upgrades)",
-   "fetched": 0,
+   "fetched": 25,
    "recent": 0,
-   "error": "NotAFeed: Got a web page instead of the feed; likely a temporary error or bot-check page"
+   "error": null
   },
   {
    "source": "Oracle-Base",
@@ -677,7 +677,7 @@
   },
   {
    "source": "Red Hat security advisories (Important/Critical)",
-   "fetched": 109,
+   "fetched": 108,
    "recent": 42,
    "error": null
   },
@@ -714,7 +714,7 @@
   {
    "source": "Wiz Research",
    "fetched": 749,
-   "recent": 3,
+   "recent": 2,
    "error": null
   },
   {
@@ -899,8 +899,8 @@
   },
   {
    "source": "Red Hat Ansible blog",
-   "fetched": 9,
-   "recent": 0,
+   "fetched": 7,
+   "recent": 1,
    "error": null
   },
   {
@@ -1122,7 +1122,7 @@
   {
    "source": "Sysinternals Blog",
    "fetched": 20,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -1482,7 +1482,7 @@
   {
    "source": "BBC Technology",
    "fetched": 21,
-   "recent": 13,
+   "recent": 12,
    "error": null
   },
   {
@@ -1499,9 +1499,9 @@
   },
   {
    "source": "Neowin",
-   "fetched": 0,
-   "recent": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "fetched": 40,
+   "recent": 40,
+   "error": null
   },
   {
    "source": "NIST Cybersecurity Insights",
@@ -1584,7 +1584,7 @@
   {
    "source": "HTMD Blog (Anoop C Nair)",
    "fetched": 5,
-   "recent": 2,
+   "recent": 1,
    "error": null
   },
   {
@@ -1595,9 +1595,9 @@
   },
   {
    "source": "Adrian Roselli",
-   "fetched": 0,
+   "fetched": 10,
    "recent": 0,
-   "error": "URLError: <urlopen error timed out>"
+   "error": null
   },
   {
    "source": "OpenSSL News",
@@ -1626,7 +1626,7 @@
   {
    "source": "CNBC Technology",
    "fetched": 30,
-   "recent": 22,
+   "recent": 20,
    "error": null
   },
   {
@@ -1973,9 +1973,9 @@
   },
   {
    "source": "Aras Pranckevičius",
-   "fetched": 0,
+   "fetched": 50,
    "recent": 0,
-   "error": "URLError: <urlopen error timed out>"
+   "error": null
   },
   {
    "source": "Level Access blog",
@@ -2328,7 +2328,7 @@
   {
    "source": "Aqua Security Blog",
    "fetched": 10,
-   "recent": 2,
+   "recent": 1,
    "error": null
   },
   {
@@ -2609,6 +2609,53 @@
   }
  ],
  "items": [
+  {
+   "id": "63d2f12c054c",
+   "title": "CVE-2026-150514: Wollomatic socket-proxy 1.8.0 before 1.13.0 contains an incorrect authorization vulnerability that allows…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150514",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-12T01:17:12.117000+00:00",
+   "summary": "Wollomatic socket-proxy 1.8.0 before 1.13.0 contains an incorrect authorization vulnerability that allows permitted clients to bypass the -allowbindmountfrom restriction because checkBindMountRestrictions inspects only versioned Docker API paths.",
+   "kind": "cve",
+   "cve": "CVE-2026-150514",
+   "cvss": {
+    "score": 9.6,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-150514",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "DevOps & SRE"
+   ]
+  },
+  {
+   "id": "df10d900d41d",
+   "title": "CVE-2026-150504: Wizarr 2025.7.5 before 2026.12.0 contains an authentication bypass vulnerability that allows attackers…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150504",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-12T01:17:10.210000+00:00",
+   "summary": "Wizarr 2025.7.5 before 2026.12.0 contains an authentication bypass vulnerability that allows attackers knowing an admin password to skip the passkey second factor via /complete-2fa.",
+   "kind": "cve",
+   "cve": "CVE-2026-150504",
+   "cvss": {
+    "score": 9.2,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-150504",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "System administration",
+    "Identity & access"
+   ]
+  },
   {
    "id": "1659036c5f8c",
    "title": "Shanghai II Datacenter Issue - zscalerthree.net",
