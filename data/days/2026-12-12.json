@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "generated": "2026-12-12T17:15:58+00:00",
+ "generated": "2026-12-12T17:31:37+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -161,8 +161,8 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 51,
-   "recent": 51,
+   "fetched": 59,
+   "recent": 59,
    "error": null
   },
   {
@@ -600,7 +600,7 @@
   {
    "source": "TechRepublic",
    "fetched": 20,
-   "recent": 15,
+   "recent": 16,
    "error": null
   },
   {
@@ -677,7 +677,7 @@
   },
   {
    "source": "Red Hat security advisories (Important/Critical)",
-   "fetched": 84,
+   "fetched": 82,
    "recent": 30,
    "error": null
   },
@@ -1344,7 +1344,7 @@
   {
    "source": "Have I Been Pwned breaches",
    "fetched": 20,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -1511,9 +1511,9 @@
   },
   {
    "source": "NIST CSRC Drafts",
-   "fetched": 10,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "TimeoutError: The read operation timed out"
   },
   {
    "source": "EFF Deeplinks",
@@ -1716,7 +1716,7 @@
   {
    "source": "NBC News Tech",
    "fetched": 25,
-   "recent": 8,
+   "recent": 7,
    "error": null
   },
   {
@@ -2184,7 +2184,7 @@
   {
    "source": "9to5Google",
    "fetched": 78,
-   "recent": 10,
+   "recent": 11,
    "error": null
   },
   {
@@ -2610,6 +2610,231 @@
  ],
  "items": [
   {
+   "id": "0d82fbcf3135",
+   "title": "Humans Verify AI-Written Code: The Draft Human-Led AI Standard",
+   "url": "https://joho-todai.com/en/human-led-ai-code-verification-standard/",
+   "source": "Joho no Todai (English)",
+   "source_category": "IT industry",
+   "published": "2026-12-12T17:21:00+00:00",
+   "summary": "The draft Human-Led AI standard sets out the responsibilities people should retain when using AI in software development. It calls for understanding the implementation, testing it manually, and even putting bug fixes ahead of new features.",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "id": "fcfcb5aa7a2e",
+   "title": "CVE-2026-150684: Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted CA-issued clients to…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150684",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-12T17:19:30.303000+00:00",
+   "summary": "Incus before 7.7.0 contains a privilege escalation vulnerability that allows restricted CA-issued clients to bypass project restrictions when core.trust_ca_certificates is enabled.",
+   "kind": "cve",
+   "cve": "CVE-2026-150684",
+   "cvss": {
+    "score": 9.9,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-150684",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Pen testing & red team"
+   ]
+  },
+  {
+   "id": "4a44f565c154",
+   "title": "CVE-2026-150683: Incus before 7.7.0 contains an authentication bypass vulnerability that allows restricted TLS certificate…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150683",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-12T17:19:30.110000+00:00",
+   "summary": "Incus before 7.7.0 contains an authentication bypass vulnerability that allows restricted TLS certificate holders to impersonate other users by supplying X-Incus-forwarded-* headers on forwarded cluster requests.",
+   "kind": "cve",
+   "cve": "CVE-2026-150683",
+   "cvss": {
+    "score": 9.9,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-150683",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "TLS & PKI",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "c3bf170e0ad3",
+   "title": "CVE-2026-150682: Incus from 7.3.0 before 7.7.0 contains an authorization bypass vulnerability in Router.isRestrictedTLS that…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150682",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-12T17:19:29.920000+00:00",
+   "summary": "Incus from 7.3.0 before 7.7.0 contains an authorization bypass vulnerability in Router.isRestrictedTLS that treats client certificate fingerprints missing from the certificate cache as unrestricted.",
+   "kind": "cve",
+   "cve": "CVE-2026-150682",
+   "cvss": {
+    "score": 9.0,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-150682",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Networking"
+   ]
+  },
+  {
+   "id": "06532a1d7a2b",
+   "title": "CVE-2026-150681: Incus before 7.7.0 contains a project restriction bypass vulnerability in AllowProfileUpdate and…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150681",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-12T17:19:29.733000+00:00",
+   "summary": "Incus before 7.7.0 contains a project restriction bypass vulnerability in AllowProfileUpdate and allowInstanceUpdate that allows restricted project users to store blocked configuration by exploiting a rename race.",
+   "kind": "cve",
+   "cve": "CVE-2026-150681",
+   "cvss": {
+    "score": 9.0,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-150681",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "340282d2e7df",
+   "title": "CVE-2026-150675: @better-auth/electron 1.5.0-beta.12 before 1.7.16 and 1.8.0-beta.0 before 1.8.0-beta.5 contains an…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150675",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-12T17:19:28.610000+00:00",
+   "summary": "@better-auth/electron 1.5.0-beta.12 before 1.7.16 and 1.8.0-beta.0 before 1.8.0-beta.5 contains an authentication bypass vulnerability that lets attackers skip two-factor authentication using desktop authorization codes issued before the second factor.",
+   "kind": "cve",
+   "cve": "CVE-2026-150675",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-150675",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "3143b65e2d84",
+   "title": "CVE-2026-150674: better-auth 1.3.7 before 1.7.16 and 1.8.0-beta.0 before 1.8.0-beta.5 contains an authentication bypass…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150674",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-12T17:19:28.417000+00:00",
+   "summary": "better-auth 1.3.7 before 1.7.16 and 1.8.0-beta.0 before 1.8.0-beta.5 contains an authentication bypass vulnerability in the emailOTP plugin that allows unauthenticated attackers to reset victims' passwords.",
+   "kind": "cve",
+   "cve": "CVE-2026-150674",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-150674",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "83412691f959",
+   "title": "CVE-2026-150649: Letta through 0.16.8 contains an insecure default configuration in compose.yaml that exposes the letta_db…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150649",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-12T17:19:23.550000+00:00",
+   "summary": "Letta through 0.16.8 contains an insecure default configuration in compose.yaml that exposes the letta_db PostgreSQL superuser on port 5432 with default letta/letta credentials.",
+   "kind": "cve",
+   "cve": "CVE-2026-150649",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-150649",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Databases",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "34e05d20eff8",
+   "title": "CVE-2026-150421: A vulnerability was found in WAVLINK WL-WN570HA1-B and WL-WN570HA2 M_V260622.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150421",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-12T17:19:19.910000+00:00",
+   "summary": "A vulnerability was found in WAVLINK WL-WN570HA1-B and WL-WN570HA2 M_V260622. This impacts an unknown function of the file /protocol.csp of the component Login Handler. The manipulation results in missing authentication. The attack can be executed remotely. The exploit has been made public and could be used.",
+   "kind": "cve",
+   "cve": "CVE-2026-150421",
+   "cvss": {
+    "score": 10.0,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-150421",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "8080ec5b8765",
+   "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+   "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+   "source": "The Decoder",
+   "source_category": "IT industry",
+   "published": "2026-12-12T17:18:55+00:00",
+   "summary": "The UK's AI Security Institute has released its first three technical guidelines, outlining how frontier AI developers should monitor their systems, report on their research, and document risks.",
+   "also_covered_by": [],
+   "topics": [
+    "AI",
+    "Development"
+   ]
+  },
+  {
+   "id": "38c3e7909492",
+   "title": "Miser: an economical Common Lisp",
+   "url": "https://www.stylewarning.com/posts/miser/",
+   "source": "Lobsters",
+   "source_category": "Development",
+   "published": "2026-12-12T17:16:35+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
    "id": "6b668d39e351",
    "title": "amazon.aws 11.5.2 patch release",
    "url": "https://forum.ansible.com/t/amazon-aws-11-5-2-patch-release/46951",
@@ -2880,6 +3105,21 @@
    ]
   },
   {
+   "id": "2cad4c152a5e",
+   "title": "Fnatic - 269,727 breached accounts",
+   "url": "https://haveibeenpwned.com/Breach/Fnatic",
+   "source": "Have I Been Pwned breaches",
+   "source_category": "Security",
+   "published": "2026-12-12T15:59:56+00:00",
+   "summary": "In December 2026, the esports organisation Fnatic suffered a data breach that exposed 270k unique email addresses. The compromised data also included usernames, countries, dates of birth, linked social media profiles, membership purchases and, for some accounts, hashed passwords.",
+   "also_covered_by": [],
+   "topics": [
+    "Ransomware & breaches",
+    "Game development",
+    "Identity & access"
+   ]
+  },
+  {
    "id": "7c6e60e8f9ac",
    "title": "DLSS 4.5 Tested on Radeon: Near-GeForce Image Quality and the Cost of Upscaling",
    "url": "https://joho-todai.com/en/radeon-dlss-4-5-performance-geforce-comparison/",
@@ -2916,6 +3156,19 @@
    "also_covered_by": [],
    "topics": [
     "Ransomware & breaches"
+   ]
+  },
+  {
+   "id": "fe9dd5c6605f",
+   "title": "Southern Ocean nears ominous shell-dissolving threshold",
+   "url": "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-12T15:44:21+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
    ]
   },
   {
