@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "generated": "2026-12-13T02:17:10+00:00",
+ "generated": "2026-12-13T02:32:12+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -78,7 +78,7 @@
   {
    "source": "eWeek",
    "fetched": 10,
-   "recent": 7,
+   "recent": 6,
    "error": null
   },
   {
@@ -114,7 +114,7 @@
   {
    "source": "Windows IT Pro Blog",
    "fetched": 20,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -161,14 +161,14 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 55,
-   "recent": 55,
+   "fetched": 57,
+   "recent": 57,
    "error": null
   },
   {
    "source": "Tom's Hardware",
    "fetched": 50,
-   "recent": 23,
+   "recent": 22,
    "error": null
   },
   {
@@ -240,7 +240,7 @@
   {
    "source": "The New Stack",
    "fetched": 26,
-   "recent": 10,
+   "recent": 9,
    "error": null
   },
   {
@@ -323,9 +323,9 @@
   },
   {
    "source": "Erik Darling",
-   "fetched": 10,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "source": "SQLServerCentral",
@@ -432,7 +432,7 @@
   {
    "source": "Malwarebytes Labs",
    "fetched": 20,
-   "recent": 2,
+   "recent": 1,
    "error": null
   },
   {
@@ -576,7 +576,7 @@
   {
    "source": "ITPro",
    "fetched": 50,
-   "recent": 3,
+   "recent": 2,
    "error": null
   },
   {
@@ -600,7 +600,7 @@
   {
    "source": "TechRepublic",
    "fetched": 20,
-   "recent": 18,
+   "recent": 17,
    "error": null
   },
   {
@@ -678,7 +678,7 @@
   {
    "source": "Red Hat security advisories (Important/Critical)",
    "fetched": 67,
-   "recent": 22,
+   "recent": 21,
    "error": null
   },
   {
@@ -1548,7 +1548,7 @@
   {
    "source": "TechTarget News",
    "fetched": 10,
-   "recent": 9,
+   "recent": 8,
    "error": null
   },
   {
@@ -1589,9 +1589,9 @@
   },
   {
    "source": "Prajwal Desai",
-   "fetched": 0,
+   "fetched": 10,
    "recent": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "error": null
   },
   {
    "source": "Adrian Roselli",
@@ -1637,9 +1637,9 @@
   },
   {
    "source": "NASA News Releases",
-   "fetched": 10,
-   "recent": 10,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "source": "ScienceDaily Computers & Math",
@@ -1704,7 +1704,7 @@
   {
    "source": "9to5Mac",
    "fetched": 100,
-   "recent": 34,
+   "recent": 33,
    "error": null
   },
   {
@@ -1890,7 +1890,7 @@
   {
    "source": "Calcalist Tech",
    "fetched": 100,
-   "recent": 9,
+   "recent": 10,
    "error": null
   },
   {
@@ -1943,9 +1943,9 @@
   },
   {
    "source": "Steam news",
-   "fetched": 0,
+   "fetched": 10,
    "recent": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "error": null
   },
   {
    "source": "AMD GPUOpen",
@@ -2009,7 +2009,7 @@
   },
   {
    "source": "Accessibility news (Google News)",
-   "fetched": 13,
+   "fetched": 14,
    "recent": 1,
    "error": null
   },
@@ -2087,7 +2087,7 @@
   },
   {
    "source": "Slack status",
-   "fetched": 19,
+   "fetched": 18,
    "recent": 1,
    "error": null
   },
@@ -2328,7 +2328,7 @@
   {
    "source": "Aqua Security Blog",
    "fetched": 10,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -2465,9 +2465,9 @@
   },
   {
    "source": "Google DeepMind blog",
-   "fetched": 100,
-   "recent": 1,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
   },
   {
    "source": "SonicWall PSIRT",
@@ -2609,6 +2609,50 @@
   }
  ],
  "items": [
+  {
+   "id": "e1b232f8d03e",
+   "title": "CVE-2026-150458: A security flaw has been discovered in BlackVue K970X Plus 1.003.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150458",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-13T02:18:03.613000+00:00",
+   "summary": "A security flaw has been discovered in BlackVue K970X Plus 1.003. Impacted is the function main of the file /res/System/www/blackvue_gps.cgi. The manipulation of the argument del results in stack-based buffer overflow. It is possible to launch the attack remotely.",
+   "kind": "cve",
+   "cve": "CVE-2026-150458",
+   "cvss": {
+    "score": 10.0,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-150458",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "5513b19357b1",
+   "title": "CVE-2026-150454: A vulnerability has been found in NASA Core Flight System up to 7.0.2-rc2-oss.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150454",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-13T02:18:02.543000+00:00",
+   "summary": "A vulnerability has been found in NASA Core Flight System up to 7.0.2-rc2-oss. Affected by this issue is the function TO_LAB_ProcessGroundCommand of the file apps/to_lab/fsw/src/to_lab_dispatch.c. Such manipulation leads to improper input validation. The attack can be executed remotely.",
+   "kind": "cve",
+   "cve": "CVE-2026-150454",
+   "cvss": {
+    "score": 10.0,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-150454",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
   {
    "id": "8522cac5ced9",
    "title": "Ant Group Backs Hong Kong’s AI Ambitions as ATEC2026 Takes Robotics into the Wild",
@@ -4725,21 +4769,29 @@
    ]
   },
   {
-   "id": "eb5992b33d75",
-   "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-   "source": "BleepingComputer",
-   "source_category": "Security",
+   "id": "ca51cf7ad8b6",
+   "title": "AI-powered Cyberattacks Can Be Disrupted with Tetris, Pong, and NetHack",
+   "url": "https://games.slashdot.org/story/26/12/12/2127227/ai-powered-cyberattacks-can-be-disrupted-with-tetris-pong-and-nethack?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "source": "Slashdot",
+   "source_category": "IT industry",
    "published": "2026-12-12T15:16:54+00:00",
-   "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
+   "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, reports BleepingComputer. Cybersecurity threat deception company Tracebit lured the agents into spending \"significant time and resources,\" discovering AI agents \"could become so fixated on completing the games that they…",
    "also_covered_by": [
     {
-     "id": "ca51cf7ad8b6",
-     "source": "Slashdot",
-     "title": "AI-powered Cyberattacks Can Be Disrupted with Tetris, Pong, and NetHack",
-     "url": "https://games.slashdot.org/story/26/12/12/2127227/ai-powered-cyberattacks-can-be-disrupted-with-tetris-pong-and-nethack?utm_source=rss1.0mainlinkanon&utm_medium=feed",
-     "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, reports BleepingComputer. Cybersecurity threat deception company Tracebit lured the agents into spending \"significant time and resources,\" discovering AI agents \"could become so fixated on completing the games that they…",
-     "published": "2026-12-12T21:29:00+00:00"
+     "id": "eb5992b33d75",
+     "source": "BleepingComputer",
+     "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+     "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+     "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
+     "published": "2026-12-12T15:16:54+00:00"
+    },
+    {
+     "id": "50e00af0a73f",
+     "source": "Joho no Todai (English)",
+     "title": "Can Games Slow AI Cyberattacks? An Experiment With Tetris and NetHack",
+     "url": "https://joho-todai.com/en/ai-cybersecurity-game-tetris-nethack/",
+     "summary": "Researchers ran AI agents through a simulated cloud security assessment with games along the way. In a comparison using an unwinnable version of NetHack, agents reached 21% fewer confirmed objectives and took about 2.7 times as long to finish the assessment.",
+     "published": "2026-12-13T02:26:00+00:00"
     }
    ],
    "topics": [
@@ -6415,6 +6467,19 @@
    "also_covered_by": [],
    "topics": [
     "AI"
+   ]
+  },
+  {
+   "id": "aa0c1ce233c7",
+   "title": "\"I believe Israeli founders need to spend less time proving how brilliant their technology is and more time understanding the markets they're building for.\"",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TanlYZ1dCT0lxdTJXVE5GOTZKOHU4SFkxN1NIbUh4Nno2cFA3a2YwN1JMWG9qV2FoWmNxeVpZZ3BhdkRLcXh6R0pDMmxtNHpidlRGZFZER2FQSkhtMzZqemNRaHV3NVk?oc=5",
+   "source": "Calcalist Tech",
+   "source_category": "IT industry",
+   "published": "2026-12-12T07:12:00+00:00",
+   "summary": "\"I believe Israeli founders need to spend less time proving how brilliant their technology is and more time understanding the markets they're building for.\" CTech",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
    ]
   },
   {
