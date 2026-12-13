@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "generated": "2026-12-13T16:15:59+00:00",
+ "generated": "2026-12-13T16:31:17+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -161,8 +161,8 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 15,
-   "recent": 15,
+   "fetched": 19,
+   "recent": 19,
    "error": null
   },
   {
@@ -228,7 +228,7 @@
   {
    "source": "Lobsters",
    "fetched": 25,
-   "recent": 20,
+   "recent": 21,
    "error": null
   },
   {
@@ -899,7 +899,7 @@
   },
   {
    "source": "Red Hat Ansible blog",
-   "fetched": 7,
+   "fetched": 9,
    "recent": 0,
    "error": null
   },
@@ -1074,7 +1074,7 @@
   {
    "source": "4sysops",
    "fetched": 20,
-   "recent": 18,
+   "recent": 8,
    "error": null
   },
   {
@@ -1716,7 +1716,7 @@
   {
    "source": "NBC News Tech",
    "fetched": 25,
-   "recent": 1,
+   "recent": 2,
    "error": null
   },
   {
@@ -1829,7 +1829,7 @@
   },
   {
    "source": "DigiCert Blog (TLS & PKI)",
-   "fetched": 293,
+   "fetched": 292,
    "recent": 0,
    "error": null
   },
@@ -1890,7 +1890,7 @@
   {
    "source": "Calcalist Tech",
    "fetched": 100,
-   "recent": 22,
+   "recent": 23,
    "error": null
   },
   {
@@ -2183,8 +2183,8 @@
   },
   {
    "source": "9to5Google",
-   "fetched": 78,
-   "recent": 3,
+   "fetched": 79,
+   "recent": 4,
    "error": null
   },
   {
@@ -2465,9 +2465,9 @@
   },
   {
    "source": "Google DeepMind blog",
-   "fetched": 0,
+   "fetched": 100,
    "recent": 0,
-   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+   "error": null
   },
   {
    "source": "SonicWall PSIRT",
@@ -2591,9 +2591,9 @@
   },
   {
    "source": "Anil Madhavapeddy",
-   "fetched": 52,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 502: Bad Gateway"
   },
   {
    "source": "Scott Aaronson",
@@ -2609,6 +2609,127 @@
   }
  ],
  "items": [
+  {
+   "id": "4ccd819e02d5",
+   "title": "CVE-2026-151073: D-Link DIR-820LW rev A1 firmware through 1.01ALB12 contains an os command injection vulnerability in the ncc2…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151073",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-13T16:17:49.277000+00:00",
+   "summary": "D-Link DIR-820LW rev A1 firmware through 1.01ALB12 contains an os command injection vulnerability in the ncc2 mydlink dispatcher via the api_page parameter. Unauthenticated attackers can send a crafted request with api_name=login and an api_page value containing shell metacharacters to execute arbitrary commands as…",
+   "kind": "cve",
+   "cve": "CVE-2026-151073",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-151073",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Hardware",
+    "Embedded & IoT",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "742a193e8d54",
+   "title": "CVE-2026-151066: D-Link DIR-820L rev B1 firmware 2.02B04 through 2.03B01 contains a path traversal vulnerability in the…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151066",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-13T16:17:48.680000+00:00",
+   "summary": "D-Link DIR-820L rev B1 firmware 2.02B04 through 2.03B01 contains a path traversal vulnerability in the jjhttpd multipart upload handler serving cfg_op.ccp, fwupgrade.ccp and lang_upgrade.ccp.",
+   "kind": "cve",
+   "cve": "CVE-2026-151066",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-151066",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Hardware",
+    "Embedded & IoT"
+   ]
+  },
+  {
+   "id": "ff8e05607c4f",
+   "title": "CVE-2026-151064: Question2Answer through 1.8.8 contains a weak password recovery vulnerability that allows unauthenticated…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151064",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-13T16:17:48.297000+00:00",
+   "summary": "Question2Answer through 1.8.8 contains a weak password recovery vulnerability that allows unauthenticated attackers to take over accounts by reusing the emailcode embedded in mailing unsubscribe links.",
+   "kind": "cve",
+   "cve": "CVE-2026-151064",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-151064",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Embedded & IoT",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "fb88b8db3924",
+   "title": "CVE-2026-150724: A vulnerability was determined in D-Link E15 1.20.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150724",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-13T16:17:47.020000+00:00",
+   "summary": "A vulnerability was determined in D-Link E15 1.20. This vulnerability affects the function nf_handle_time of the file /bin/httpd of the component DHMAPI. This manipulation of the argument NTPServer causes os command injection. Remote exploitation of the attack is possible.",
+   "kind": "cve",
+   "cve": "CVE-2026-150724",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-150724",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "dbee53bbbf1b",
+   "title": "Setting the DHCP DNS server on a Funbox (SoftAtHome) router",
+   "url": "https://joshua.hu/setting-dhcp-dns-server-funbox-softathome-router",
+   "source": "Lobsters",
+   "source_category": "Development",
+   "published": "2026-12-13T16:16:35+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "Networking"
+   ]
+  },
+  {
+   "id": "e36e569fd1f8",
+   "title": "Shop Holiday Steals & Deals for Everyone on Your List",
+   "url": "https://www.today.com/video/holiday-steals-deals-up-to-81-off-hair-care-speaker-more-275194949822",
+   "source": "NBC News Tech",
+   "source_category": "IT industry",
+   "published": "2026-12-13T16:16:32+00:00",
+   "summary": "If you’re still looking for the perfect holiday gifts, TODAY’s Jill Martin joins Studio 1A to share Steals & Deals on beauty, tech and home items for up to 81% off. Products include an Airflex multi-styler, a Phunkee Tree clip-on speaker and more.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
   {
    "id": "98e876f7e0ac",
    "title": "Week in Review: Most popular stories on GeekWire for the week of Dec. 6, 2026",
@@ -2782,7 +2903,16 @@
    "source_category": "IT industry",
    "published": "2026-12-13T15:24:39+00:00",
    "summary": "Apple last redesigned the Apple Watch in 2024 with the Apple Watch Series 10, introducing the new thinner design language we have today. The other Apple Watches in the lineup, the SE and Ultra, have gone quite some time with no redesign.",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "6bf5f90e3b58",
+     "source": "Techmeme",
+     "title": "A look at Apple's 2027 roadmap: a record number of new products, a focus on Siri AI, a major Watch and watchOS redesign, a multitasking rethink for iOS 28, more",
+     "url": "https://www.techmeme.com/261213/p15#a261213p15",
+     "summary": "Mark Gurman / Bloomberg : A look at Apple's 2027 roadmap: a record number of new products, a focus on Siri AI, a major Watch and watchOS redesign, a multitasking rethink for iOS 28, more — Also: The company is working on a multitasking rethink for iOS 28.",
+     "published": "2026-12-13T16:20:01+00:00"
+    }
+   ],
    "topics": [
     "Accessibility"
    ]
