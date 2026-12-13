@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "generated": "2026-12-13T21:46:04+00:00",
+ "generated": "2026-12-13T22:01:56+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -372,7 +372,7 @@
   {
    "source": "Planet PostgreSQL",
    "fetched": 30,
-   "recent": 2,
+   "recent": 3,
    "error": null
   },
   {
@@ -665,9 +665,9 @@
   },
   {
    "source": "CERT-EU advisories",
-   "fetched": 10,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "TimeoutError: The read operation timed out"
   },
   {
    "source": "NCSC UK",
@@ -1158,7 +1158,7 @@
   {
    "source": "Linuxiac",
    "fetched": 10,
-   "recent": 9,
+   "recent": 8,
    "error": null
   },
   {
@@ -1488,7 +1488,7 @@
   {
    "source": "Guardian Technology",
    "fetched": 36,
-   "recent": 11,
+   "recent": 10,
    "error": null
   },
   {
@@ -1500,7 +1500,7 @@
   {
    "source": "Neowin",
    "fetched": 40,
-   "recent": 15,
+   "recent": 16,
    "error": null
   },
   {
@@ -1829,7 +1829,7 @@
   },
   {
    "source": "DigiCert Blog (TLS & PKI)",
-   "fetched": 292,
+   "fetched": 293,
    "recent": 0,
    "error": null
   },
@@ -1890,7 +1890,7 @@
   {
    "source": "Calcalist Tech",
    "fetched": 100,
-   "recent": 26,
+   "recent": 25,
    "error": null
   },
   {
@@ -2465,9 +2465,9 @@
   },
   {
    "source": "Google DeepMind blog",
-   "fetched": 0,
+   "fetched": 100,
    "recent": 0,
-   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+   "error": null
   },
   {
    "source": "SonicWall PSIRT",
@@ -2609,6 +2609,61 @@
   }
  ],
  "items": [
+  {
+   "id": "85dc2e7e6043",
+   "title": "PC Aquarium v0.2.0 Brings Its System-Monitor Fish Tank to Linux and macOS",
+   "url": "https://joho-todai.com/en/pc-aquarium-v0-2-0-linux-macos-support/",
+   "source": "Joho no Todai (English)",
+   "source_category": "IT industry",
+   "published": "2026-12-13T21:51:00+00:00",
+   "summary": "The more memory an app uses, the larger its fish grows. The more CPU it uses, the faster the fish swims. PC Aquarium v0.2.0 brings that visualization to Linux and macOS, complete with bubbles carrying flags based on remote IP addresses.",
+   "also_covered_by": [],
+   "topics": [
+    "Linux & open source",
+    "Hardware"
+   ]
+  },
+  {
+   "id": "3d6a06a01059",
+   "title": "Sources: Samsung is considering a ~$226M investment in South Korean AI chip startup Rebellions via its US subsidiary, expected to lift its valuation to ~$3.8B",
+   "url": "https://www.techmeme.com/261213/p19#a261213p19",
+   "source": "Techmeme",
+   "source_category": "IT industry",
+   "published": "2026-12-13T21:50:02+00:00",
+   "summary": "Kang Yoon-seung / Yonhap News Agency : Sources: Samsung is considering a ~$226M investment in South Korean AI chip startup Rebellions via its US subsidiary, expected to lift its valuation to ~$3.8B — Samsung Electronics Co.",
+   "also_covered_by": [],
+   "topics": [
+    "AI",
+    "Hardware"
+   ]
+  },
+  {
+   "id": "c3b446572ea4",
+   "title": "Samsung Galaxy Book6 Windows laptop gets massive 38% discount",
+   "url": "https://www.neowin.net/deals/samsung-galaxy-book6-windows-laptop-gets-massive-38-discount/?utm_source=rss",
+   "source": "Neowin",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-13T21:50:02+00:00",
+   "summary": "Samsung's lightweight Galaxy Book6 has several practical features for work, and this latest Amazon offer makes this laptop especially tempting.",
+   "also_covered_by": [],
+   "topics": [
+    "Microsoft & Windows",
+    "Hardware"
+   ]
+  },
+  {
+   "id": "7b2a54f34f6e",
+   "title": "Radim Marek: The (SELECT ...) in your RLS policy",
+   "url": "https://postgr.es/p/9Hp",
+   "source": "Planet PostgreSQL",
+   "source_category": "Databases",
+   "published": "2026-12-13T21:45:37+00:00",
+   "summary": "Row-Level Security isn't a feature most PostgreSQL users reach for every day. Personally I know only a handful of cases where it's used successfully. Because it's interesting and relatively niche, it attracts a fair bit of cargo-culting.",
+   "also_covered_by": [],
+   "topics": [
+    "Databases"
+   ]
+  },
   {
    "id": "6d54ab7b95e8",
    "title": "Elevated error rates in ChatGPT, Codex",
@@ -3720,7 +3775,16 @@
    "source_category": "Security",
    "published": "2026-12-13T15:26:13+00:00",
    "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "6beccb177df3",
+     "source": "Hacker News",
+     "title": "OpenDNS Service Unavailable to Users in Belgium",
+     "url": "https://community.cisco.com/t5/security-knowledge-base/opendns-service-unavailable-to-users-in-belgium/ta-p/5590519",
+     "summary": "Comments",
+     "published": "2026-12-13T21:00:34+00:00"
+    }
+   ],
    "topics": [
     "Cloud & infrastructure",
     "Networking"
