@@ -1,12 +1,12 @@
 {
  "date": "2026-12-13",
- "generated": "2026-12-14T03:15:55+00:00",
+ "generated": "2026-12-14T03:31:11+00:00",
  "window_hours": 36,
  "sources": [
   {
    "source": "BleepingComputer",
    "fetched": 15,
-   "recent": 3,
+   "recent": 2,
    "error": null
   },
   {
@@ -161,8 +161,8 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 21,
-   "recent": 21,
+   "fetched": 23,
+   "recent": 23,
    "error": null
   },
   {
@@ -240,7 +240,7 @@
   {
    "source": "The New Stack",
    "fetched": 26,
-   "recent": 5,
+   "recent": 4,
    "error": null
   },
   {
@@ -1499,9 +1499,9 @@
   },
   {
    "source": "Neowin",
-   "fetched": 40,
-   "recent": 18,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "source": "NIST Cybersecurity Insights",
@@ -1704,7 +1704,7 @@
   {
    "source": "9to5Mac",
    "fetched": 100,
-   "recent": 12,
+   "recent": 11,
    "error": null
   },
   {
@@ -1829,7 +1829,7 @@
   },
   {
    "source": "DigiCert Blog (TLS & PKI)",
-   "fetched": 292,
+   "fetched": 293,
    "recent": 0,
    "error": null
   },
@@ -1890,7 +1890,7 @@
   {
    "source": "Calcalist Tech",
    "fetched": 100,
-   "recent": 24,
+   "recent": 23,
    "error": null
   },
   {
@@ -2009,7 +2009,7 @@
   },
   {
    "source": "Accessibility news (Google News)",
-   "fetched": 12,
+   "fetched": 13,
    "recent": 0,
    "error": null
   },
@@ -2183,8 +2183,8 @@
   },
   {
    "source": "9to5Google",
-   "fetched": 79,
-   "recent": 3,
+   "fetched": 78,
+   "recent": 2,
    "error": null
   },
   {
@@ -2610,6 +2610,66 @@
  ],
  "items": [
   {
+   "id": "55d9deb8d82d",
+   "title": "CVE-2026-151184: YurunHttp before 5.1.1 contains an improper certificate validation vulnerability in the Swoole handler that…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151184",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-14T03:17:45.163000+00:00",
+   "summary": "YurunHttp before 5.1.1 contains an improper certificate validation vulnerability in the Swoole handler that skips TLS verification for HTTP/2 requests even when isVerifyCA is enabled.",
+   "kind": "cve",
+   "cve": "CVE-2026-151184",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-151184",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "TLS & PKI"
+   ]
+  },
+  {
+   "id": "cd45d3ab9abb",
+   "title": "CVE-2026-151181: YurunHttp before 5.2.0 contains an improper certificate validation vulnerability because…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151181",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-14T03:17:44.623000+00:00",
+   "summary": "YurunHttp before 5.2.0 contains an improper certificate validation vulnerability because HttpRequest::$isVerifyCA defaults to false, disabling TLS verification. Attackers in a man-in-the-middle position can present any certificate to intercept and modify HTTPS traffic, including credentials and API responses.",
+   "kind": "cve",
+   "cve": "CVE-2026-151181",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-151181",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "TLS & PKI",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "e16ba867a6d1",
+   "title": "DDR5 Chip Prices Fall as One 64 GB Kit’s Lowest Listing in Japan Rises ¥20,000",
+   "url": "https://joho-todai.com/en/ddr5-chip-prices-drop-64gb-kit-20000-yen-increase/",
+   "source": "Joho no Todai (English)",
+   "source_category": "IT industry",
+   "published": "2026-12-14T03:13:00+00:00",
+   "summary": "DDR5 chip spot prices have fallen, but the lowest listed price of one Corsair 64 GB kit in Japan rose ¥20,000 from December 10 to 13. Component markets and what it costs to build a PC can move in different directions.",
+   "also_covered_by": [],
+   "topics": [
+    "Hardware"
+   ]
+  },
+  {
    "id": "81af3c371eda",
    "title": "Opmed, which built an agentic platform that helps health systems forecast demand, raised a $30M Series B led by Viola Growth, bringing its total funding to $45M",
    "url": "https://www.techmeme.com/261213/p25#a261213p25",
@@ -2633,6 +2693,32 @@
    "also_covered_by": [],
    "topics": [
     "Ransomware & breaches"
+   ]
+  },
+  {
+   "id": "dc28d1aaac11",
+   "title": "A Maker Builds a Replacement SSD for Sony’s VAIO P and Publishes the Design",
+   "url": "https://joho-todai.com/en/sony-vaio-p-ssd-custom-build-open-source-design/",
+   "source": "Joho no Todai (English)",
+   "source_category": "IT industry",
+   "published": "2026-12-14T02:53:00+00:00",
+   "summary": "A hardware maker built a replacement SSD for a later model of Sony's tiny VAIO P. The open schematics and board files give owners another way to keep an old PC running.",
+   "also_covered_by": [],
+   "topics": [
+    "Hardware"
+   ]
+  },
+  {
+   "id": "8120774233cf",
+   "title": "C4ADS Calls for Closer Look at Foxconn-Linked Companies in NVIDIA GPU Diversion Inquiry",
+   "url": "https://joho-todai.com/en/nvidia-gpu-china-export-investigation-foxconn/",
+   "source": "Joho no Todai (English)",
+   "source_category": "IT industry",
+   "published": "2026-12-14T02:31:00+00:00",
+   "summary": "The U.S. nonprofit C4ADS says Foxconn-linked companies identified in trade records warrant closer scrutiny in a wider inquiry into suspected diversion of NVIDIA GPUs to China. A U.S. superseding indictment in the Megaspeed case also alleges a request to place orders through a Japanese company.",
+   "also_covered_by": [],
+   "topics": [
+    "Hardware"
    ]
   },
   {
@@ -3490,6 +3576,14 @@
      "url": "https://slashdot.org/story/26/12/14/0244215/microsoft-has-broken-its-own-cloud-again---this-time-azure-storage-and-a-dozen-downstream-services?utm_source=rss1.0mainlinkanon&utm_medium=feed",
      "summary": "Microsoft's cloud service Azure admits a multi-region issue \"resulting in some storage resources becoming unavailable\" and \"causing failures for customers\". But \"That's a bit of an understatement,\" notes The Register...",
      "published": "2026-12-14T02:46:00+00:00"
+    },
+    {
+     "id": "c998da4095f5",
+     "source": "Joho no Todai (English)",
+     "title": "Major Microsoft Azure Outage Spreads From Storage Infrastructure to Multiple Services",
+     "url": "https://joho-todai.com/en/microsoft-azure-major-outage-storage-infrastructure/",
+     "summary": "A failure in Azure Storage infrastructure affected virtual machines, databases, and other services across multiple regions, including Japan East and Japan West. Microsoft traced the disruption to a problem with software that manages storage servers.",
+     "published": "2026-12-14T02:09:00+00:00"
     }
    ],
    "topics": [
