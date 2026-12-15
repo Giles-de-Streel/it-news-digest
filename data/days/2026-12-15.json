@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "generated": "2026-12-15T22:31:35+00:00",
+ "generated": "2026-12-15T22:46:07+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -144,7 +144,7 @@
   {
    "source": "SANS NewsBites",
    "fetched": 12,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -168,7 +168,7 @@
   {
    "source": "Tom's Hardware",
    "fetched": 50,
-   "recent": 33,
+   "recent": 31,
    "error": null
   },
   {
@@ -234,7 +234,7 @@
   {
    "source": "InfoQ",
    "fetched": 15,
-   "recent": 10,
+   "recent": 9,
    "error": null
   },
   {
@@ -486,7 +486,7 @@
   {
    "source": "Zero Day Initiative",
    "fetched": 20,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -576,7 +576,7 @@
   {
    "source": "ITPro",
    "fetched": 50,
-   "recent": 10,
+   "recent": 9,
    "error": null
   },
   {
@@ -1026,7 +1026,7 @@
   {
    "source": "InfoQ Culture & Methods",
    "fetched": 6,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -1332,7 +1332,7 @@
   {
    "source": "Security Affairs",
    "fetched": 10,
-   "recent": 9,
+   "recent": 8,
    "error": null
   },
   {
@@ -1511,9 +1511,9 @@
   },
   {
    "source": "NIST CSRC Drafts",
-   "fetched": 0,
+   "fetched": 10,
    "recent": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "error": null
   },
   {
    "source": "EFF Deeplinks",
@@ -1704,7 +1704,7 @@
   {
    "source": "9to5Mac",
    "fetched": 100,
-   "recent": 71,
+   "recent": 72,
    "error": null
   },
   {
@@ -1890,7 +1890,7 @@
   {
    "source": "Calcalist Tech",
    "fetched": 100,
-   "recent": 28,
+   "recent": 27,
    "error": null
   },
   {
@@ -2184,7 +2184,7 @@
   {
    "source": "9to5Google",
    "fetched": 81,
-   "recent": 22,
+   "recent": 21,
    "error": null
   },
   {
@@ -2274,7 +2274,7 @@
   {
    "source": "VMware Security Blog (Broadcom)",
    "fetched": 10,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -2465,9 +2465,9 @@
   },
   {
    "source": "Google DeepMind blog",
-   "fetched": 100,
-   "recent": 3,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
   },
   {
    "source": "SonicWall PSIRT",
@@ -2657,6 +2657,62 @@
   }
  ],
  "items": [
+  {
+   "id": "23aa94519095",
+   "title": "Magic Keyboard, Mouse, and Trackpad get new firmware updates",
+   "url": "https://9to5mac.com/2026/12/15/magic-keyboard-mouse-and-trackpad-get-new-firmware-updates/",
+   "source": "9to5Mac",
+   "source_category": "IT industry",
+   "published": "2026-12-15T22:44:13+00:00",
+   "summary": "In addition to releasing the first developer betas of iOS 27.4 and its counterparts, Apple also rolled out firmware updates to several Mac accessories. Here are the details. more…",
+   "also_covered_by": [],
+   "topics": [
+    "Hardware",
+    "Development",
+    "Embedded & IoT"
+   ]
+  },
+  {
+   "id": "7121b057d0f0",
+   "title": "Deconstructing NemesIIS (CVE-2026-142748): How the Exploit Works and How to Stop It with Avi WAF and vDefend",
+   "url": "https://blogs.vmware.com/security/2026/12/deconstructing-nemesiis-cve-2026-142748-how-the-exploit-works-and-how-to-stop-it-with-avi-waf-and-vdefend.html",
+   "source": "VMware Security Blog (Broadcom)",
+   "source_category": "Virtualization",
+   "published": "2026-12-15T22:37:40+00:00",
+   "summary": "Microsoft released the December 8 .NET Framework update, and a public proof of concept appeared the same day. Exploitation in the wild was seen on December 9, and CISA added CVE-2026-142748 (NemesIIS) to the KEV catalog that day with a federal deadline of December 12.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Microsoft & Windows",
+    "Development",
+    "Pen testing & red team",
+    "Policy & regulation"
+   ],
+   "cves": [
+    {
+     "id": "CVE-2026-142748",
+     "score": 9.8,
+     "severity": "Critical",
+     "version": "3.1",
+     "scored_by": "microsoft"
+    }
+   ],
+   "exploit": {
+    "kev": [
+     {
+      "id": "CVE-2026-142748",
+      "added": "2026-12-09",
+      "ransomware": true
+     }
+    ],
+    "epss": {
+     "id": "CVE-2026-142748",
+     "score": 0.9999,
+     "percentile": 0.99987,
+     "date": "2026-12-14"
+    }
+   }
+  },
   {
    "id": "961541ced545",
    "title": "AI rewrote legacy code and passed 4,339 tests — but the job wasn’t done",
@@ -6714,6 +6770,22 @@
    "topics": [
     "AI"
    ]
+  },
+  {
+   "id": "5acf0c429bfc",
+   "title": "SANS NewsBites XXVIII-92: NemesIIS Exploitation Targets US Gov’t; Akira, Chaos, and KAZU Ransomware Disrupted; CISA Deployed Untested Cyber Tools",
+   "url": "https://www.sans.org/newsletters/newsbites/xxviii-92",
+   "source": "SANS NewsBites",
+   "source_category": "Security",
+   "published": "2026-12-15T17:56:35.323000+00:00",
+   "summary": "Semiweekly SANS summary of the most important security news, with expert commentary.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Ransomware & breaches",
+    "Policy & regulation"
+   ],
+   "follow_up_of": "c7a40ad56d27"
   },
   {
    "id": "1f74fd78cf6e",
@@ -13279,6 +13351,29 @@
    ]
   },
   {
+   "id": "497001d711c5",
+   "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+   "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+   "source": "Anthropic News",
+   "source_category": "IT industry",
+   "published": "2026-12-15T12:00:00+00:00",
+   "summary": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
+   "also_covered_by": [
+    {
+     "id": "a2e6265f8707",
+     "source": "Techmeme",
+     "title": "Anthropic details seven principles for laws requiring embedded evaluators at frontier AI companies, including letting governments act on evaluators' findings",
+     "url": "https://www.techmeme.com/261215/p44#a261215p44",
+     "summary": "Anthropic : Anthropic details seven principles for laws requiring embedded evaluators at frontier AI companies, including letting governments act on evaluators' findings — As AI models grow more powerful, the public should not have to take developers at their word that these systems are safe.",
+     "published": "2026-12-15T22:40:03+00:00"
+    }
+   ],
+   "topics": [
+    "AI",
+    "Policy & regulation"
+   ]
+  },
+  {
    "id": "915e23b8c023",
    "title": "Webinar Today: Testing and Verifying AI Agents",
    "url": "https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents/",
@@ -13470,20 +13565,6 @@
      "date": "2026-12-15"
     }
    }
-  },
-  {
-   "id": "497001d711c5",
-   "title": "Policy principles for embedding independent evaluators in frontier AI companies",
-   "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
-   "source": "Anthropic News",
-   "source_category": "IT industry",
-   "published": "2026-12-15T12:00:00+00:00",
-   "summary": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
-   "also_covered_by": [],
-   "topics": [
-    "AI",
-    "Policy & regulation"
-   ]
   },
   {
    "id": "6280599bd848",
