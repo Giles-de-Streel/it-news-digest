@@ -61,8 +61,10 @@ def parse_msrc_blog(page, base_url):
     """
     items = []
     pattern = re.compile(
-        r'<p[^>]*class="c-heading-3"[^>]*>(.*?)</p>\s*<p[^>]*class="c-paragraph-4"[^>]*>(.*?)</p>\s*'
-        r'<a[^>]+href="([^"]*/msrc/blog/\d{4}/\d{2}/[^"]+)"', re.S)
+        # Heading, then the description, then the dated link; other tags may sit between them (since
+        # 2026-12-10 the link is wrapped in its own <p>), but never another post's heading.
+        r'<p[^>]*class="c-heading-3"[^>]*>(.*?)</p>\s*<p[^>]*class="c-paragraph-4"[^>]*>(.*?)</p>'
+        r'(?:(?!c-heading-3).){0,600}?<a[^>]+href="([^"]*/msrc/blog/\d{4}/\d{2}/[^"]+)"', re.S)
     for title, desc, href in pattern.findall(page):
         items.append({"title": _strip(title), "url": urljoin(base_url, href), "summary": _strip(desc), "published": ""})
     return items
