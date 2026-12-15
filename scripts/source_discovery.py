@@ -99,6 +99,26 @@ DECLINED = {
     "worksinprogress.news": "general long-form essays, not IT",
     "xetera.dev": "personal blog on mixed topics",
     "yogthos.net": "niche Clojure blog",
+    # Reviewed 2026-12-15
+    "cmu.edu": "university news, mostly old papers linked from HN",
+    "columbia.edu": "university math pages and PDFs, not IT news",
+    "openrouter.ai": "AI model marketplace, no feed",
+    "aisi.gov.uk": "UK AI Security Institute, no feed (/feed, /rss.xml, /blog/rss.xml all 404)",
+    "ambrook.com": "agriculture magazine, not IT",
+    "ashbyhq.com": "job postings (YC hiring ads)",
+    "asteriskmag.com": "general long-form essays, not IT",
+    "gwern.net": "long essays and PDFs on mixed topics, no feed",
+    "iacr.org": "cryptography preprint firehose (ePrint), papers rather than news",
+    "maccus.fr": "rewrites of other outlets' headlines",
+    "washingtonsun.com": "rewrites of other outlets' headlines",
+    "msn.com": "syndicates other outlets' articles",
+    "macrumors.com": "Apple rumors and consumer news; 9to5Mac already covers Apple",
+    "notebookcheck.net": "consumer device reviews and deals",
+    "pewresearch.org": "feed covers all Pew research (religion, politics), mostly not IT",
+    "plover.com": "personal blog on mixed, mostly math topics",
+    "techfundingnews.com": "startup funding rounds",
+    "ventureburn.com": "startup funding rounds",
+    "thedrive.com": "car news",
 }
 # Outlets with a paywall or registration wall on most articles; never suggested or checked
 PAYWALLED = {
