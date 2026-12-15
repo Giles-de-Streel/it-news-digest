@@ -987,6 +987,36 @@ def retag(items, sources):
     return changed
 
 
+UNDATED_SEEN_PATH = ROOT / "data" / "undated_seen.json"
+UNDATED_KEEP_DAYS = 90  # forget an undated post this long after it was last fetched
+
+
+def load_undated_seen():
+    try:
+        return json.loads(UNDATED_SEEN_PATH.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def stamp_undated(found, seen, fetch_time):
+    """Date the posts of a source that gives no dates (the MSRC page parser) with the time they were
+    first fetched, remembered in data/undated_seen.json. The front page and the fetch window then treat
+    them like dated posts: new for one window after they first appear, not again on every later run,
+    however long the page keeps showing them."""
+    now = fetch_time.isoformat()
+    for it in found:
+        entry = seen.setdefault(it["id"], {"first": now})
+        entry["last"] = now
+        it["published"] = entry["first"]
+        it["date_from"] = "first_fetch"
+
+
+def save_undated_seen(seen, fetch_time):
+    keep_after = (fetch_time - timedelta(days=UNDATED_KEEP_DAYS)).isoformat()
+    seen = {k: v for k, v in seen.items() if v.get("last", v["first"]) >= keep_after}
+    UNDATED_SEEN_PATH.write_text(json.dumps(seen, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--hours", type=int, default=36, help="only keep stories published in the last N hours (default 36)")
@@ -1011,10 +1041,14 @@ def main():
 
     items, status = [], []
     seen_ids = set()
+    undated_seen = load_undated_seen()
+    fetch_time = datetime.now(timezone.utc).replace(microsecond=0)
     for source, found, error in results:
         # Undated items count as new only from sources that never give dates (e.g. the MSRC page parser);
         # a feed that dates its new posts but not its old ones (Objective-See) would otherwise flood the day
         dated = any(it["published"] for it in found)
+        if not dated:
+            stamp_undated(found, undated_seen, fetch_time)
         recent = [it for it in found
                   if (datetime.fromisoformat(it["published"]) >= cutoff if it["published"] else not dated)]
         status.append({"source": source["name"], "fetched": len(found), "recent": len(recent), "error": error})
@@ -1058,6 +1092,7 @@ def main():
         "items": merged,
     }
     day_path.write_text(json.dumps(payload, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    save_undated_seen(undated_seen, fetch_time)
 
     # Front page: the last 24 hours across midnight (the News tab reads this; History reads day files)
     yesterday_path = days_dir / f"{(datetime.fromisoformat(day) - timedelta(days=1)).date().isoformat()}.json"
