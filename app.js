@@ -230,7 +230,11 @@
   const fmtTime = (iso) => (iso ? new Date(iso).toLocaleString(undefined, { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }) : "");
 
   function render() {
-    for (const tab of document.querySelectorAll(".tabs button")) tab.setAttribute("aria-selected", String(tab.dataset.view === state.view));
+    for (const tab of document.querySelectorAll(".tabs button")) {
+      const on = tab.dataset.view === state.view;
+      tab.setAttribute("aria-selected", String(on));
+      tab.tabIndex = on ? 0 : -1; // roving tab stop: Tab lands on the open tab, arrow keys move between tabs
+    }
     for (const v of VIEWS) $(`#view-${v}`).hidden = state.view !== v;
     for (const b of document.querySelectorAll("[data-layout]")) b.setAttribute("aria-pressed", String(b.dataset.layout === state.layout));
     $("#cve-tab-count").textContent = cveItems().length ? String(cveItems().length) : "";
@@ -1248,6 +1252,19 @@
     });
     $("#scene-toggle").addEventListener("click", () => setScene(!sceneOn()));
     document.querySelectorAll(".tabs button").forEach((b) => b.addEventListener("click", () => setView(b.dataset.view)));
+    // Tab list keyboard pattern: Left/Right (wrapping), Home and End open and focus a tab
+    $(".tabs").addEventListener("keydown", (e) => {
+      const tabs = [...document.querySelectorAll(".tabs button")];
+      const i = tabs.indexOf(document.activeElement);
+      if (i < 0) return;
+      const j = { ArrowRight: (i + 1) % tabs.length, ArrowLeft: (i - 1 + tabs.length) % tabs.length, Home: 0, End: tabs.length - 1 }[e.key];
+      if (j === undefined) return;
+      e.preventDefault();
+      setView(tabs[j].dataset.view);
+      tabs[j].focus();
+    });
+    // Skip link: move focus to the main content without putting #main in the address (the hash names the tab)
+    $(".skip-link").addEventListener("click", (e) => { e.preventDefault(); $("#main").focus(); });
     window.addEventListener("hashchange", () => { const v = location.hash.slice(1); if (VIEWS.includes(v) && v !== state.view) setView(v); });
     $("#cve-search").addEventListener("input", (e) => { state.cveQuery = e.target.value; render(); });
     $("#src-search").addEventListener("input", (e) => { state.srcQuery = e.target.value; renderSources(); });

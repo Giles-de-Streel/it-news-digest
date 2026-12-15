@@ -1192,3 +1192,25 @@ button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px s
 .kev-check { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; white-space: nowrap; }
 .kev-more { display: block; margin: 18px auto 0; }
 #view-kev .cve-list { grid-template-columns: repeat(auto-fill, minmax(min(100%, 640px), 1fr)); }
+
+/* ---------- Accessibility (WCAG 2.2 AA) ---------- */
+/* Skip link: first Tab stop, hidden until focused */
+.skip-link { position: absolute; left: 8px; top: -60px; z-index: 100; padding: 8px 14px; background: var(--surface); color: var(--text);
+  border: 2px solid var(--accent); border-radius: var(--radius); font-weight: 600; text-decoration: none; }
+.skip-link:focus { top: 8px; }
+#main:focus { outline: none; } /* focused only by the skip link, not interactive itself */
+/* 2.5.8 target size: the sun/moon and colour-mode buttons sit flush together, so each needs a 24x24 hit area */
+.scene-toggle, .theme-toggle { min-width: 24px; min-height: 24px; justify-content: center; }
+/* 1.4.3 contrast: the newspaper link colour (ink) was overriding the white text on the red badges */
+:root[data-theme="newspaper"] .meta .kev, :root[data-theme="newspaper"] .meta .cvss { color: #fff; }
+/* ...and the red count on the open (ink-filled) newspaper tab takes the tab's own light text colour */
+:root[data-theme="newspaper"] .tabs button[aria-selected="true"] .tab-count { color: inherit; }
+/* 2.2.2 pause, stop, hide: the chrome header sheen sweeps once (about 4 s of motion) instead of looping */
+:root[data-theme="chrome"] .topbar::after { animation-iteration-count: 1; animation-fill-mode: forwards; }
+/* 2.2.2: every looping decoration follows the header animation switch ("Walk, don't run"), which is off by
+   default. With it on they still run under reduced motion, as chosen; with it off they stop. */
+.scene-off .theme-toggle .match-flame,
+.scene-off .clippy-toggle[aria-pressed="true"] svg, .scene-off .clippy-toggle .clip-body,
+.scene-off .apple-toggle[aria-pressed="true"] .apple-body, .scene-off .tux-toggle[aria-pressed="true"] .tux-body,
+.scene-off .filter-head .filter-mascot svg, .scene-off .filter-head .filter-mascot .clip-body,
+.scene-off .filter-head .filter-mascot .tux-body, .scene-off .filter-head .filter-mascot .apple-body { animation: none !important; }
