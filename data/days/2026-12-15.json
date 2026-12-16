@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "generated": "2026-12-16T03:31:14+00:00",
+ "generated": "2026-12-16T03:46:08+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -12,7 +12,7 @@
   {
    "source": "The Hacker News",
    "fetched": 50,
-   "recent": 11,
+   "recent": 10,
    "error": null
   },
   {
@@ -24,7 +24,7 @@
   {
    "source": "Dark Reading",
    "fetched": 50,
-   "recent": 8,
+   "recent": 7,
    "error": null
   },
   {
@@ -168,7 +168,7 @@
   {
    "source": "Tom's Hardware",
    "fetched": 50,
-   "recent": 24,
+   "recent": 23,
    "error": null
   },
   {
@@ -222,7 +222,7 @@
   {
    "source": "Hacker News",
    "fetched": 30,
-   "recent": 24,
+   "recent": 25,
    "error": null
   },
   {
@@ -576,7 +576,7 @@
   {
    "source": "ITPro",
    "fetched": 50,
-   "recent": 8,
+   "recent": 7,
    "error": null
   },
   {
@@ -690,7 +690,7 @@
   {
    "source": "Infosecurity Magazine",
    "fetched": 250,
-   "recent": 8,
+   "recent": 7,
    "error": null
   },
   {
@@ -1326,7 +1326,7 @@
   {
    "source": "CyberScoop",
    "fetched": 10,
-   "recent": 5,
+   "recent": 4,
    "error": null
   },
   {
@@ -1470,7 +1470,7 @@
   {
    "source": "ZDNet",
    "fetched": 25,
-   "recent": 12,
+   "recent": 11,
    "error": null
   },
   {
@@ -1511,9 +1511,9 @@
   },
   {
    "source": "NIST CSRC Drafts",
-   "fetched": 0,
+   "fetched": 10,
    "recent": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "error": null
   },
   {
    "source": "EFF Deeplinks",
@@ -1884,7 +1884,7 @@
   {
    "source": "CBS News Tech",
    "fetched": 30,
-   "recent": 3,
+   "recent": 2,
    "error": null
   },
   {
@@ -2009,7 +2009,7 @@
   },
   {
    "source": "Accessibility news (Google News)",
-   "fetched": 11,
+   "fetched": 10,
    "recent": 4,
    "error": null
   },
@@ -2184,7 +2184,7 @@
   {
    "source": "9to5Google",
    "fetched": 81,
-   "recent": 18,
+   "recent": 17,
    "error": null
   },
   {
@@ -2640,7 +2640,7 @@
   {
    "source": "Daniel Lemire",
    "fetched": 40,
-   "recent": 0,
+   "recent": 2,
    "error": null
   },
   {
@@ -2657,6 +2657,62 @@
   }
  ],
  "items": [
+  {
+   "id": "46e11ac159e6",
+   "title": "It is easy to make regular expressions blow up in Node.js",
+   "url": "https://lemire.me/blog/2026/12/16/each-extra-a-doubles-the-time-of-this-regular-expression/",
+   "source": "Daniel Lemire",
+   "source_category": "Development",
+   "published": "2026-12-16T03:45:11+00:00",
+   "summary": "/^(a+)+$/.test('a'.repeat(30) + 'b'); I timed it on an Apple M4 Max in Node.js 25.9.0 (V8 14.1.146). It takes 4.7 seconds. Let me vary the length. Call the number of a‘s k. /^(a+)+$/.test('a'.repeat(k) + 'b'); I get… k milliseconds 20 4.48 21 9.35 22 18.3 23 36.0 24 71.6 25 145 26 289 27 580 28 …",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "39d17e83352f",
+   "title": "Instructions per cycle on AMD Zen 6",
+   "url": "https://lemire.me/blog/2026/12/16/instructions-per-cycle-on-amd-zen-6/",
+   "source": "Daniel Lemire",
+   "source_category": "Development",
+   "published": "2026-12-16T03:39:19+00:00",
+   "summary": "Our processors work in cycles. Instructions are issued and retired each cycle. We have billions of cycles per second. To go faster, our processors execute several instructions at once, even on just a single core. We say that our processors are superscalar. How many depends on the processor and on the software.",
+   "also_covered_by": [],
+   "topics": [
+    "Hardware"
+   ]
+  },
+  {
+   "id": "24ff959379de",
+   "title": "Microsoft resolves back-to-back cloud outages, including a five-hour Microsoft 365 disruption",
+   "url": "https://4sysops.com/archives/microsoft-resolves-back-to-back-cloud-outages-including-a-five-hour-microsoft-365-disruption/",
+   "source": "4sysops",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-16T03:30:37+00:00",
+   "summary": "Microsoft restored Microsoft 365 after a nearly five-hour outage in West Europe, following an Azure Storage failure the previous day and a separate disruption to Teams, SharePoint, and OneDrive detailed in 4sysops’ report on the second Azure outage .",
+   "also_covered_by": [],
+   "topics": [
+    "Microsoft & Windows",
+    "Cloud & infrastructure",
+    "Backup & recovery",
+    "Cloud status"
+   ]
+  },
+  {
+   "id": "c76d0b4bca56",
+   "title": "Microsoft brings on-device video super resolution to 615 million Windows PCs",
+   "url": "https://4sysops.com/archives/microsoft-brings-on-device-video-super-resolution-to-615-million-windows-pcs/",
+   "source": "4sysops",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-16T03:30:33+00:00",
+   "summary": "Microsoft’s new Video Super Resolution (VSR) models sharpen live video locally on supported Windows 10 and Windows 11 PCs, using a CPU, GPU, or neural processing unit (NPU).",
+   "also_covered_by": [],
+   "topics": [
+    "Microsoft & Windows",
+    "Hardware"
+   ]
+  },
   {
    "id": "8175d7f16a1b",
    "title": "Surface Laptop Ultra firmware tackles ghosting, shutdowns, and audio bugs",
@@ -3053,6 +3109,14 @@
      "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
      "summary": "Trump said he discussed the allegations against Nvidia CEO Jensen Huang with Xi Jinping and blamed the controversy for hurting the U.S. economy.",
      "published": "2026-12-16T01:14:13+00:00"
+    },
+    {
+     "id": "0f658f239684",
+     "source": "Slashdot",
+     "title": "Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns",
+     "url": "https://yro.slashdot.org/story/26/12/16/0049247/jensen-huang-admitted-sex-with-more-foreign-women-prompting-concerns?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+     "summary": "An anonymous reader quotes a report from The New York Times: Jensen Huang, the chief executive of Nvidia, admitted at a closed-door congressional hearing last week to having sex with more foreign nationals than he had previously acknowledged, including at least one woman who was in Taiwan, according to people familiar…",
+     "published": "2026-12-16T03:30:00+00:00"
     }
    ],
    "topics": [
@@ -7678,7 +7742,16 @@
    "source_category": "IT industry",
    "published": "2026-12-15T18:38:00+00:00",
    "summary": "Contracted revenue falls $26B quarter on quarter, but Big Red says canceled business has already been replaced",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "b5381e7736e3",
+     "source": "4sysops",
+     "title": "Oracle’s AI cloud backlog drops $26B despite $42B in new contracts",
+     "url": "https://4sysops.com/archives/oracles-ai-cloud-backlog-drops-26b-despite-42b-in-new-contracts/",
+     "summary": "Oracle’s remaining performance obligations (RPO), its contracted revenue not yet recognized, fell by $26 billion in its fiscal second quarter, even as it signed $42 billion in new cloud infrastructure contracts.",
+     "published": "2026-12-16T03:30:36+00:00"
+    }
+   ],
    "topics": [
     "Cloud & infrastructure",
     "AI",
@@ -8955,7 +9028,16 @@
    "source_category": "Windows & M365 admin",
    "published": "2026-12-15T17:22:01+00:00",
    "summary": "Meta has brought its consumer-focused personal AI agent, Muse, to Windows 10 and Windows 11 via the Microsoft Store.",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "a441136b714c",
+     "source": "4sysops",
+     "title": "Meta Muse AI arrives on Windows as a native app with PC controls",
+     "url": "https://4sysops.com/archives/meta-muse-ai-arrives-on-windows-as-a-native-app-with-pc-controls/",
+     "summary": "Meta Muse is an AI agent for handling personal tasks, and it is now rolling out as a native app for Windows 11 PCs. Available through the Microsoft Store for x64 and Arm64 systems, Muse can go beyond chat: with permission, it can access files and operate apps on the computer. Source",
+     "published": "2026-12-16T03:30:35+00:00"
+    }
+   ],
    "topics": [
     "Microsoft & Windows",
     "AI"
@@ -10620,7 +10702,16 @@
    "source_category": "Windows & M365 admin",
    "published": "2026-12-15T16:02:01+00:00",
    "summary": "As browsers phase out an aging web technology, Microsoft has flagged disruption for several familiar business tools, with workarounds still available.",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "90488dcbcb35",
+     "source": "4sysops",
+     "title": "Microsoft warns XSLT removal will break four Power Platform features",
+     "url": "https://4sysops.com/archives/microsoft-warns-xslt-removal-will-break-four-power-platform-features/",
+     "summary": "Microsoft says browser removal of XSLT support will disrupt four legacy features in Power Apps and Dynamics 365. XSLT is a technology browsers use to transform XML documents, and Microsoft Edge 159 has already disabled it by default ahead of full removal planned for summer 2027.",
+     "published": "2026-12-16T03:30:38+00:00"
+    }
+   ],
    "topics": [
     "Microsoft & Windows"
    ]
@@ -10727,13 +10818,13 @@
    ]
   },
   {
-   "id": "e9f6f05f076a",
-   "title": "Trend Micro discloses data breach after NemesIIS attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-   "source": "BleepingComputer",
-   "source_category": "Security",
+   "id": "ad539806ba22",
+   "title": "Trend Micro confirms NemesIIS breach exposed partner portal passwords",
+   "url": "https://4sysops.com/archives/trend-micro-confirms-nemesiis-breach-exposed-partner-portal-passwords/",
+   "source": "4sysops",
+   "source_category": "Windows & M365 admin",
    "published": "2026-12-15T16:00:30+00:00",
-   "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
+   "summary": "Trend Micro says attackers exploited the NemesIIS flaw to steal customer data, including partner portal passwords, from a Japan-based server. The breach adds a confirmed victim to a campaign that had already compromised more than 1,400 organizations in 36 hours .",
    "also_covered_by": [
     {
      "id": "690a98e09aa6",
@@ -10750,13 +10841,20 @@
      "url": "https://www.neowin.net/news/security-company-trend-micro-suffers-data-breach-revealing-partner-portal-data/?utm_source=rss",
      "summary": "Cybersecurity company Trend Micro has fallen victim to a data breach caused by an exploitation of the NemesIIS vulnerability. Here's what you need to know.",
      "published": "2026-12-15T23:30:01+00:00"
+    },
+    {
+     "id": "e9f6f05f076a",
+     "source": "BleepingComputer",
+     "title": "Trend Micro discloses data breach after NemesIIS attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+     "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
+     "published": "2026-12-15T16:00:30+00:00"
     }
    ],
    "topics": [
     "Vulnerabilities & patches",
     "Ransomware & breaches",
     "Threats & malware",
-    "Microsoft & Windows",
     "Identity & access"
    ]
   },
@@ -19859,7 +19957,16 @@
    "source_category": "IT industry",
    "published": "2026-12-15T06:03:46+00:00",
    "summary": "The race to build better AI models is heating up. DeepSeek V4.1 Flash-1214 has just been released, putting low costs and long-horizon agent capabilities in the spotlight. Meanwhile, OpenAI’s GPT-6.3 Astra continues to push the performance limits of flagship models, targeting more complex and challenging tasks.",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "bf7711c899ac",
+     "source": "4sysops",
+     "title": "DeepSeek V4.1-Flash-1214 tops cybersecurity benchmark at $1.08 per task",
+     "url": "https://4sysops.com/archives/deepseek-v4-1-flash-1214-tops-cybersecurity-benchmark-at-1-08-per-task/",
+     "summary": "DeepSeek V4.1-Flash-1214 solved more cybersecurity tasks than 19 other tested configurations in Blackbox Arena, at the lowest reported cost per solution. The model, available through DeepSeek’s website, mobile app, and API, had previously gained computer-use capabilities and faster agent execution .",
+     "published": "2026-12-16T03:30:34+00:00"
+    }
+   ],
    "topics": [
     "AI"
    ]
