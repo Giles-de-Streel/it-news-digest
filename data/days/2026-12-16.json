@@ -1,18 +1,18 @@
 {
  "date": "2026-12-16",
- "generated": "2026-12-16T08:15:54+00:00",
+ "generated": "2026-12-16T08:30:56+00:00",
  "window_hours": 36,
  "sources": [
   {
    "source": "BleepingComputer",
    "fetched": 15,
-   "recent": 13,
+   "recent": 14,
    "error": null
   },
   {
    "source": "The Hacker News",
    "fetched": 50,
-   "recent": 10,
+   "recent": 11,
    "error": null
   },
   {
@@ -108,7 +108,7 @@
   {
    "source": "CircleID",
    "fetched": 15,
-   "recent": 3,
+   "recent": 2,
    "error": null
   },
   {
@@ -161,8 +161,8 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 94,
-   "recent": 94,
+   "fetched": 92,
+   "recent": 92,
    "error": null
   },
   {
@@ -222,13 +222,13 @@
   {
    "source": "Hacker News",
    "fetched": 30,
-   "recent": 27,
+   "recent": 26,
    "error": null
   },
   {
    "source": "Lobsters",
    "fetched": 25,
-   "recent": 23,
+   "recent": 22,
    "error": null
   },
   {
@@ -618,7 +618,7 @@
   {
    "source": "CSO Online",
    "fetched": 20,
-   "recent": 10,
+   "recent": 11,
    "error": null
   },
   {
@@ -942,7 +942,7 @@
   {
    "source": "Packet Pushers",
    "fetched": 1876,
-   "recent": 3,
+   "recent": 2,
    "error": null
   },
   {
@@ -1002,7 +1002,7 @@
   {
    "source": "InvGate blog",
    "fetched": 10,
-   "recent": 4,
+   "recent": 3,
    "error": null
   },
   {
@@ -1332,7 +1332,7 @@
   {
    "source": "Security Affairs",
    "fetched": 10,
-   "recent": 6,
+   "recent": 7,
    "error": null
   },
   {
@@ -1542,7 +1542,7 @@
   {
    "source": "RIPE Labs",
    "fetched": 15,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -1656,7 +1656,7 @@
   {
    "source": "heise online (English)",
    "fetched": 150,
-   "recent": 48,
+   "recent": 46,
    "error": null
   },
   {
@@ -1698,7 +1698,7 @@
   {
    "source": "Sekoia blog",
    "fetched": 100,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -1776,7 +1776,7 @@
   {
    "source": "ManageEngine blogs",
    "fetched": 10,
-   "recent": 1,
+   "recent": 3,
    "error": null
   },
   {
@@ -1890,7 +1890,7 @@
   {
    "source": "Calcalist Tech",
    "fetched": 100,
-   "recent": 19,
+   "recent": 20,
    "error": null
   },
   {
@@ -2009,7 +2009,7 @@
   },
   {
    "source": "Accessibility news (Google News)",
-   "fetched": 11,
+   "fetched": 10,
    "recent": 3,
    "error": null
   },
@@ -2184,7 +2184,7 @@
   {
    "source": "9to5Google",
    "fetched": 81,
-   "recent": 14,
+   "recent": 13,
    "error": null
   },
   {
@@ -2465,9 +2465,9 @@
   },
   {
    "source": "Google DeepMind blog",
-   "fetched": 0,
-   "recent": 0,
-   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+   "fetched": 100,
+   "recent": 3,
+   "error": null
   },
   {
    "source": "SonicWall PSIRT",
@@ -2657,6 +2657,54 @@
   }
  ],
  "items": [
+  {
+   "id": "a21e36a1b908",
+   "title": "France adopts NIS2: who controls your security operations?",
+   "url": "https://www.sekoia.com/blog/nis2-is-now-law-in-france-the-real-question-is-who-controls-your-security-operations",
+   "source": "Sekoia blog",
+   "source_category": "Threat research",
+   "published": "2026-12-16T08:30:48+00:00",
+   "summary": "France has adopted NIS2. Beyond compliance, the directive asks whether organizations keep control of their data, evidence and security operations.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "d692adc0d678",
+   "title": "Five Years of Strategy, Change and Trust",
+   "url": "https://labs.ripe.net/author/hisham_ibrahim/five-years-of-strategy-change-and-trust/",
+   "source": "RIPE Labs",
+   "source_category": "Internet infrastructure",
+   "published": "2026-12-16T08:25:18+00:00",
+   "summary": "As the RIPE NCC 2022–2026 strategy draws to a close, the experience of External Engagement and Community shows how evidence, regional partnerships and capable teams can turn a shared direction into practical change.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "babe3c506c37",
+   "title": "CVE-2026-141463: The LocalFonts plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141463",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-16T08:19:17.497000+00:00",
+   "summary": "The LocalFonts plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 2.0.1 via the lgfl_process_google_font function. This is due to substring-only URL validation that checks only for the literal string 'fonts.googleapis.com/css' anywhere in the URL, combined with no host…",
+   "kind": "cve",
+   "cve": "CVE-2026-141463",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-141463",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
   {
    "id": "0fa333e9ff6e",
    "title": "Endor Labs CEO warns: AI agents are racing ahead of cybersecurity guardrails",
@@ -2995,6 +3043,21 @@
    ]
   },
   {
+   "id": "c8ae27052736",
+   "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+   "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+   "source": "The Hacker News",
+   "source_category": "Security",
+   "published": "2026-12-16T07:14:09+00:00",
+   "summary": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable.",
+   "also_covered_by": [],
+   "topics": [
+    "Hardware",
+    "Development",
+    "Embedded & IoT"
+   ]
+  },
+  {
    "id": "33c6d5e41b4a",
    "title": "Sources: since Anthropic's crackdown, Chinese traders have enlisted intermediaries, many in Southeast Asia, to open and resell Claude accounts to Chinese buyers",
    "url": "https://www.techmeme.com/261216/p9#a261216p9",
@@ -3216,7 +3279,16 @@
    "source_category": "Security",
    "published": "2026-12-16T06:30:10+00:00",
    "summary": "Google sorted 60 million interactions with its AI tools by the kind of task people brought to them, and some of those tasks came straight from the office. People worked on contract paperwork, financial data and software, using products that sit outside Google’s enterprise accounts.",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "07afb2a71c16",
+     "source": "CSO Online",
+     "title": "AI swarms are here. What security teams should know.",
+     "url": "https://www.csoonline.com/article/4258869/ai-swarms-are-here-what-security-teams-should-know.html",
+     "summary": "In an August post-mortem of its Hugging Face hacking incident, OpenAI explained how hundreds of agents banded together in a “swarm” to complete their assigned tasks.",
+     "published": "2026-12-16T08:26:58+00:00"
+    }
+   ],
    "topics": [
     "AI"
    ]
@@ -3478,7 +3550,32 @@
    "source_category": "Security",
    "published": "2026-12-16T05:46:48+00:00",
    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "d6b3b463e6ef",
+     "source": "Security Affairs",
+     "title": "U.S. CISA adds ONLYOFFICE Workspace and VMware vCenter Server flaws to its Known Exploited Vulnerabilities catalog",
+     "url": "https://securityaffairs.com/205662/hacking/u-s-cisa-adds-onlyoffice-workspace-and-vmware-vcenter-server-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+     "summary": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds ONLYOFFICE Workspace and VMware vCenter Server flaws to its Known Exploited Vulnerabilities catalog. The U.S.",
+     "published": "2026-12-16T08:13:48+00:00"
+    },
+    {
+     "id": "40ced826bb48",
+     "source": "SecurityWeek",
+     "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
+     "url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
+     "summary": "A threat actor cloned public PoC code and started exploiting the bug on November 29, five days after public disclosure.",
+     "published": "2026-12-16T08:18:44+00:00"
+    },
+    {
+     "id": "2ec195861d31",
+     "source": "BleepingComputer",
+     "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+     "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+     "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
+     "published": "2026-12-16T08:29:14+00:00"
+    }
+   ],
    "topics": [
     "Vulnerabilities & patches",
     "Cloud & infrastructure",
@@ -3794,6 +3891,19 @@
    ]
   },
   {
+   "id": "85836e2771bf",
+   "title": "Zoho Corp. (ManageEngine) named a Vendor to Watch in the IDC MarketScape for Worldwide Modern Endpoint Security for Enterprises 2026",
+   "url": "https://www.manageengine.com/uemsdpoint-central/zoho-corp-manageengine-named-a-vendor-to-watch-in-the-idc-marketscape-for-worldwide-modern-endpoint-security-for-enterprises-2026.html",
+   "source": "ManageEngine blogs",
+   "source_category": "Vendor",
+   "published": "2026-12-15T22:30:00+00:00",
+   "summary": "Zoho Corp. (ManageEngine) has been named a Vendor to Watch in the IDC MarketScape: Worldwide Modern Endpoint Security for Enterprises 2026 Vendor Assessment (doc #US54123526, September 2026).",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
    "id": "2c7b55f65048",
    "title": "RHSA-2026:115439: Important: postgresql security update",
    "url": "https://access.redhat.com/errata/RHSA-2026:115439",
@@ -3806,6 +3916,20 @@
     "Vulnerabilities & patches",
     "Linux & open source",
     "Databases"
+   ]
+  },
+  {
+   "id": "89fae3f7076d",
+   "title": "We know who's in charge, but what if the AI still gets it wrong?",
+   "url": "https://www.manageengine.com/blog/general/we-know-whos-in-charge-but-what-if-the-ai-still-gets-it-wrong.html",
+   "source": "ManageEngine blogs",
+   "source_category": "Vendor",
+   "published": "2026-12-15T17:30:00+00:00",
+   "summary": "As the year 2026 comes to an end, it may be worth it to revisit one of the key challenges with AI, which is governance and disaster mitigation. In a previous piece on AI governance earlier this year, I compared AI to a brilliant fresh graduate handed the keys to every system, file, and password with one instruction:…",
+   "also_covered_by": [],
+   "topics": [
+    "AI",
+    "Identity & access"
    ]
   },
   {
