@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "generated": "2026-12-16T23:31:46+00:00",
+ "generated": "2026-12-16T23:46:05+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -143,7 +143,7 @@
   },
   {
    "source": "SANS NewsBites",
-   "fetched": 1,
+   "fetched": 6,
    "recent": 0,
    "error": null
   },
@@ -168,7 +168,7 @@
   {
    "source": "Tom's Hardware",
    "fetched": 50,
-   "recent": 38,
+   "recent": 37,
    "error": null
   },
   {
@@ -222,7 +222,7 @@
   {
    "source": "Hacker News",
    "fetched": 30,
-   "recent": 27,
+   "recent": 26,
    "error": null
   },
   {
@@ -1122,7 +1122,7 @@
   {
    "source": "Sysinternals Blog",
    "fetched": 20,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -1152,7 +1152,7 @@
   {
    "source": "9to5Linux",
    "fetched": 10,
-   "recent": 6,
+   "recent": 7,
    "error": null
   },
   {
@@ -1392,7 +1392,7 @@
   {
    "source": "Chrome Releases",
    "fetched": 25,
-   "recent": 10,
+   "recent": 9,
    "error": null
   },
   {
@@ -1409,8 +1409,8 @@
   },
   {
    "source": "AWS Security Bulletins",
-   "fetched": 26,
-   "recent": 5,
+   "fetched": 28,
+   "recent": 7,
    "error": null
   },
   {
@@ -1511,9 +1511,9 @@
   },
   {
    "source": "NIST CSRC Drafts",
-   "fetched": 10,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "source": "EFF Deeplinks",
@@ -1536,7 +1536,7 @@
   {
    "source": "Palo Alto Identity Security",
    "fetched": 10,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -1626,7 +1626,7 @@
   {
    "source": "CNBC Technology",
    "fetched": 30,
-   "recent": 25,
+   "recent": 26,
    "error": null
   },
   {
@@ -1637,9 +1637,9 @@
   },
   {
    "source": "NASA News Releases",
-   "fetched": 0,
-   "recent": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "fetched": 10,
+   "recent": 10,
+   "error": null
   },
   {
    "source": "ScienceDaily Computers & Math",
@@ -1662,7 +1662,7 @@
   {
    "source": "Le Monde in English (Pixels)",
    "fetched": 20,
-   "recent": 8,
+   "recent": 7,
    "error": null
   },
   {
@@ -1704,7 +1704,7 @@
   {
    "source": "9to5Mac",
    "fetched": 100,
-   "recent": 57,
+   "recent": 58,
    "error": null
   },
   {
@@ -2658,6 +2658,105 @@
  ],
  "items": [
   {
+   "id": "304b1b5aeec1",
+   "title": "Google changes its mind about removing a useful Gmail feature",
+   "url": "https://www.neowin.net/news/google-changes-its-mind-about-removing-a-useful-gmail-feature/?utm_source=rss",
+   "source": "Neowin",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-16T23:44:01+00:00",
+   "summary": "Google has listened to customer feedback and decided to spare one of the Gmail features it was planning to remove next month.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "29df2b56ca4a",
+   "title": "Meet Zetrian, a New Arch-Based Linux Distro With Native ZFS and Bcachefs Support",
+   "url": "https://linuxiac.com/meet-zetrian-a-new-arch-based-linux-distro-with-native-zfs-and-bcachefs-support/",
+   "source": "Linuxiac",
+   "source_category": "Linux admin",
+   "published": "2026-12-16T23:43:46+00:00",
+   "summary": "Zetrian is a new Arch-based Linux distribution featuring native ZFS and bcachefs support, graphical filesystem management, and bootable snapshots.",
+   "also_covered_by": [],
+   "topics": [
+    "Linux & open source"
+   ]
+  },
+  {
+   "id": "2b39fa5c5ed5",
+   "title": "CVE-2026-149930 - Command injection through alias arguments in AWS CLI on Windows",
+   "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-224-aws/",
+   "source": "AWS Security Bulletins",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-16T23:39:14+00:00",
+   "summary": "Bulletin ID: 2026-224-AWS Publication Date: 12/16/2026 12:30 PM PST Description: We identified CVE-2026-149930, an issue in the external alias argument handling of the AWS CLI on Windows that might allow a context-dependent actor to execute arbitrary commands with the privileges of the local user.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Microsoft & Windows",
+    "Cloud & infrastructure"
+   ],
+   "cves": [
+    {
+     "id": "CVE-2026-149930",
+     "score": 7.3,
+     "severity": "High",
+     "version": "4.0",
+     "scored_by": "AMZN"
+    }
+   ]
+  },
+  {
+   "id": "0930701821d7",
+   "title": "CVE-2026-151802 - Field-Level Security Bypass via terms_lookup Document-Level Security in OpenSearch Security Plugin",
+   "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-222-aws/",
+   "source": "AWS Security Bulletins",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-16T23:36:10+00:00",
+   "summary": "Bulletin ID: 2026-222-AWS Publication Date: 12/16/2026 11:30 AM PST Description: AWS is aware of CVE-2026-151802, an issue in the Field-Level Security enforcement logic in the OpenSearch Security plugin.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Cloud & infrastructure"
+   ],
+   "cves": [
+    {
+     "id": "CVE-2026-151802",
+     "score": 7.1,
+     "severity": "High",
+     "version": "4.0",
+     "scored_by": "AMZN"
+    }
+   ]
+  },
+  {
+   "id": "162741e88071",
+   "title": "Databricks raises $4B following latest revenue growth milestone",
+   "url": "https://siliconangle.com/2026/12/16/databricks-raises-4b-following-latest-revenue-growth-milestone/",
+   "source": "SiliconANGLE",
+   "source_category": "IT industry",
+   "published": "2026-12-16T23:35:39+00:00",
+   "summary": "Databricks Inc. today announced that it has raised $4 billion in funding at a $236 billion valuation. The investment comes just four months after the company’s previous multibillion-dollar round. Databricks disclosed at the time that its annualized recurring revenue topped $7 billion before the raise.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "ae943c8f3d36",
+   "title": "I don't want your goddamn Claude output",
+   "url": "https://news.ycombinator.com/item?id=50927814",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-16T23:28:40+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
    "id": "27f3435a2ec7",
    "title": "Gemini agent is widely rolling out in 4 countries for free",
    "url": "https://9to5google.com/2026/12/16/gemini-agent-rollout/",
@@ -2681,6 +2780,19 @@
    "also_covered_by": [],
    "topics": [
     "Databases"
+   ]
+  },
+  {
+   "id": "9a75d795021f",
+   "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
+   "url": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
+   "source": "CNBC Technology",
+   "source_category": "IT industry",
+   "published": "2026-12-16T23:18:14+00:00",
+   "summary": "TSMC confirmed on Wednesday that it plans to spend $22.6 billion to expand in Texas.",
+   "also_covered_by": [],
+   "topics": [
+    "Hardware"
    ]
   },
   {
@@ -2797,7 +2909,16 @@
    "source_category": "Linux admin",
    "published": "2026-12-16T23:10:25+00:00",
    "summary": "Wireshark 5.0.1 network protocol analyzer fixes 17 security vulnerabilities amid a rise in AI-assisted vulnerability reports.",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "116f68b04615",
+     "source": "9to5Linux",
+     "title": "Wireshark 5.0.1 Released with Updated Protocol Support, Security and Bug Fixes",
+     "url": "https://9to5linux.com/wireshark-5-0-1-released-with-updated-protocol-support-security-and-bug-fixes",
+     "summary": "Wireshark 5.0.1 open-source network protocol analyzer is now available for download with updated protocol and capture file support, as well as various bug and security fixes.",
+     "published": "2026-12-16T23:31:02+00:00"
+    }
+   ],
    "topics": [
     "Vulnerabilities & patches",
     "AI",
@@ -4887,7 +5008,16 @@
    "source_category": "IT industry",
    "published": "2026-12-16T19:45:01+00:00",
    "summary": "Anna Tong / Forbes : Source: AI robotics startup Physical Intelligence raised $1.5B led by Avenir and Lux Capital at a $20.6B valuation, up from $11.5B earlier this year — Its financing comes amid a robotics investment surge, as it unveils a new AI ‘robot brain’ that can perform increasingly complex and long physical…",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "6cba21a61dfd",
+     "source": "SiliconANGLE",
+     "title": "Physical Intelligence, a startup building AI brains for real-world robots, raises $1.5B in funding",
+     "url": "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/",
+     "summary": "If robots are ever going to replace human labor out here in the real world, they’re going to have to be much smarter than they currently are now. And investors are spending a lot of money trying to make that happen, with the latest beneficiary being the San Francisco-based startup Physical Intelligence, which has just…",
+     "published": "2026-12-16T23:42:35+00:00"
+    }
+   ],
    "topics": [
     "AI"
    ]
@@ -7404,6 +7534,14 @@
      "url": "https://www.techtarget.com/news/what-ai-agents-demand-from-enterprise-data-architecture/886079/",
      "summary": "Outdated or conflicting records can make AI answers or actions unreliable, even when the retrieval system works as designed.",
      "published": "2026-12-16T19:05:06+00:00"
+    },
+    {
+     "id": "917cf8471a21",
+     "source": "Hacker News",
+     "title": "Evaluating AI agents on open-ended computer architecture design",
+     "url": "https://arxiv.org/abs/2612.21142",
+     "summary": "Comments",
+     "published": "2026-12-16T20:19:19+00:00"
     }
    ],
    "topics": [
@@ -10800,7 +10938,16 @@
    "source_category": "Vendor advisories",
    "published": "2026-12-16T14:13:32.478000+00:00",
    "summary": "Hi everyone! We've just released Chrome Beta 161 (161.0.8219.5) for iOS; it'll become available on App Store in the next few days. You can see a partial list of the changes in the Git log . If you find a new issue, please let us know by filing a bug . Chrome Release Team Google Chrome",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "69fbeccfd690",
+     "source": "9to5Mac",
+     "title": "9to5Mac Daily: December 16, 2026 – iOS 27.4 beta 1 changes, more",
+     "url": "https://9to5mac.com/2026/12/16/daily-december-16-2026/",
+     "summary": "Listen to a recap of the top stories of the day from 9to5Mac . 9to5Mac Daily is available on iTunes and Apple’s Podcasts app , Stitcher , TuneIn , Google Play , or through our dedicated RSS feed for Overcast and other podcast players.",
+     "published": "2026-12-16T23:33:23+00:00"
+    }
+   ],
    "topics": [
     "Development"
    ]
