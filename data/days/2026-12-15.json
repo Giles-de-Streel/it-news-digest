@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "generated": "2026-12-16T03:46:08+00:00",
+ "generated": "2026-12-16T04:01:47+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -41,9 +41,9 @@
   },
   {
    "source": "SANS ISC",
-   "fetched": 10,
-   "recent": 3,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "NotAFeed: Got a web page instead of the feed (page title \"SANS.edu Internet Storm Center - SANS Internet Storm Center\"); likely a temporary error or bot-check page"
   },
   {
    "source": "The Record",
@@ -60,7 +60,7 @@
   {
    "source": "The Register",
    "fetched": 50,
-   "recent": 34,
+   "recent": 33,
    "error": null
   },
   {
@@ -222,7 +222,7 @@
   {
    "source": "Hacker News",
    "fetched": 30,
-   "recent": 25,
+   "recent": 24,
    "error": null
   },
   {
@@ -234,7 +234,7 @@
   {
    "source": "InfoQ",
    "fetched": 15,
-   "recent": 6,
+   "recent": 5,
    "error": null
   },
   {
@@ -306,7 +306,7 @@
   {
    "source": "SQL Server Tech Community",
    "fetched": 20,
-   "recent": 2,
+   "recent": 0,
    "error": null
   },
   {
@@ -402,7 +402,7 @@
   {
    "source": "Check Point Research",
    "fetched": 15,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -678,7 +678,7 @@
   {
    "source": "Red Hat security advisories (Important/Critical)",
    "fetched": 122,
-   "recent": 87,
+   "recent": 82,
    "error": null
   },
   {
@@ -690,13 +690,13 @@
   {
    "source": "Infosecurity Magazine",
    "fetched": 250,
-   "recent": 7,
+   "recent": 6,
    "error": null
   },
   {
    "source": "Cybersecurity Dive",
    "fetched": 10,
-   "recent": 3,
+   "recent": 4,
    "error": null
   },
   {
@@ -852,7 +852,7 @@
   {
    "source": "AWS What's New",
    "fetched": 100,
-   "recent": 25,
+   "recent": 24,
    "error": null
   },
   {
@@ -1098,7 +1098,7 @@
   {
    "source": "Exchange Team Blog",
    "fetched": 20,
-   "recent": 0,
+   "recent": 3,
    "error": null
   },
   {
@@ -1188,7 +1188,7 @@
   {
    "source": "Jeff Geerling",
    "fetched": 20,
-   "recent": 1,
+   "recent": 2,
    "error": null
   },
   {
@@ -1482,7 +1482,7 @@
   {
    "source": "BBC Technology",
    "fetched": 21,
-   "recent": 8,
+   "recent": 7,
    "error": null
   },
   {
@@ -1500,7 +1500,7 @@
   {
    "source": "Neowin",
    "fetched": 40,
-   "recent": 39,
+   "recent": 38,
    "error": null
   },
   {
@@ -1890,7 +1890,7 @@
   {
    "source": "Calcalist Tech",
    "fetched": 100,
-   "recent": 22,
+   "recent": 21,
    "error": null
   },
   {
@@ -2382,7 +2382,7 @@
   {
    "source": "n8n blog",
    "fetched": 15,
-   "recent": 3,
+   "recent": 1,
    "error": null
   },
   {
@@ -2598,7 +2598,7 @@
   {
    "source": "Scott Aaronson",
    "fetched": 10,
-   "recent": 2,
+   "recent": 1,
    "error": null
   },
   {
@@ -2657,6 +2657,34 @@
   }
  ],
  "items": [
+  {
+   "id": "8f09b823d015",
+   "title": "Net::SAML2 versions from 0.86 before 0.90 for Perl allow SAML authentication bypass via a forged Assertion inside the Signature element of a signed Response",
+   "url": "https://seclists.org/oss-sec/2026/q4/1212",
+   "source": "oss-security (Openwall)",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-16T03:56:57+00:00",
+   "summary": "Posted by Timothy Legge on Dec 15 ======================================================================== CVE-2026-151127 CPAN Security Group ======================================================================== CVE ID: CVE-2026-151127 Distribution: Net-SAML2 Versions: from 0.86 before 0.90 MetaCPAN:…",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ],
+   "cves": []
+  },
+  {
+   "id": "cd343b0d9e89",
+   "title": "macOS 27 runs on Raspberry Pi 5 (bare metal XNU)",
+   "url": "https://www.jeffgeerling.com/blog/2026/macos-27-on-raspberry-pi-5/",
+   "source": "Jeff Geerling",
+   "source_category": "Linux admin",
+   "published": "2026-12-16T03:50:00+00:00",
+   "summary": "Over the weekend, I noticed a few new 'macOS on Raspberry Pi' projects in my feeds, most notably MacOS-on-Raspberry-Pi and ProjectMalum . I've seen plenty of emulator-based approaches to running one OS on a device it doesn't support, so even though it is technically interesting, I didn't pursue testing the former…",
+   "also_covered_by": [],
+   "topics": [
+    "Embedded & IoT"
+   ]
+  },
   {
    "id": "46e11ac159e6",
    "title": "It is easy to make regular expressions blow up in Node.js",
@@ -2753,21 +2781,6 @@
    "also_covered_by": [],
    "topics": [
     "Threats & malware"
-   ]
-  },
-  {
-   "id": "805e398374e1",
-   "title": "Exchange admins get a script to rotate ASP.NET keys, but CU15 has a gap",
-   "url": "https://4sysops.com/archives/exchange-admins-get-a-script-to-rotate-asp-net-keys-but-cu15-has-a-gap/",
-   "source": "4sysops",
-   "source_category": "Windows & M365 admin",
-   "published": "2026-12-16T03:30:22+00:00",
-   "summary": "Microsoft has released Reset-ExchangeAspNetKeys.ps1 to help Exchange administrators replace ASP.NET keys used by web applications. The script is tested on Exchange Server Subscription Edition RTM and CU1, while a separate Microsoft support notice warns that CU15’s built-in machine-key rotation currently covers only…",
-   "also_covered_by": [],
-   "topics": [
-    "Microsoft & Windows",
-    "Development",
-    "System administration"
    ]
   },
   {
@@ -12729,27 +12742,35 @@
    ]
   },
   {
-   "id": "fc877699087a",
-   "title": "Exchange Server SE CU1 Requires New Product Keys and Adds TLS 1.3 Support",
-   "url": "https://petri.com/exchange-server-se-cu1-licensing-security/",
-   "source": "Petri IT Knowledgebase",
+   "id": "9aa4a44cab64",
+   "title": "Resetting ASP.NET keys on Exchange servers",
+   "url": "https://techcommunity.microsoft.com/t5/exchange-team-blog/resetting-asp-net-keys-on-exchange-servers/ba-p/4581608",
+   "source": "Exchange Team Blog",
    "source_category": "Windows & M365 admin",
    "published": "2026-12-15T14:27:10+00:00",
-   "summary": "Microsoft has released Cumulative Update 1 (CU1) for Exchange Server Subscription Edition (SE), introducing new licensing requirements, updated prerequisites, and security enhancements for organizations managing on-premises email infrastructure.",
+   "summary": "Introducing the Reset-ExchangeAspNetKeys script for Exchange Server We are pleased to announce the availability of Reset-ExchangeAspNetKeys.ps1 , a new script designed to help Exchange Server administrators rotate the ASP.NET keys used by Exchange web applications .",
    "also_covered_by": [
     {
-     "id": "9aa4a44cab64",
-     "source": "Exchange Team Blog",
-     "title": "Resetting ASP.NET keys on Exchange servers",
-     "url": "https://techcommunity.microsoft.com/t5/exchange-team-blog/resetting-asp-net-keys-on-exchange-servers/ba-p/4581608",
-     "summary": "Introducing the Reset-ExchangeAspNetKeys script for Exchange Server We are pleased to announce the availability of Reset-ExchangeAspNetKeys.ps1 , a new script designed to help Exchange Server administrators rotate the ASP.NET keys used by Exchange web applications .",
-     "published": "2026-12-15T19:39:37+00:00"
+     "id": "fc877699087a",
+     "source": "Petri IT Knowledgebase",
+     "title": "Exchange Server SE CU1 Requires New Product Keys and Adds TLS 1.3 Support",
+     "url": "https://petri.com/exchange-server-se-cu1-licensing-security/",
+     "summary": "Microsoft has released Cumulative Update 1 (CU1) for Exchange Server Subscription Edition (SE), introducing new licensing requirements, updated prerequisites, and security enhancements for organizations managing on-premises email infrastructure.",
+     "published": "2026-12-15T14:27:10+00:00"
+    },
+    {
+     "id": "805e398374e1",
+     "source": "4sysops",
+     "title": "Exchange admins get a script to rotate ASP.NET keys, but CU15 has a gap",
+     "url": "https://4sysops.com/archives/exchange-admins-get-a-script-to-rotate-asp-net-keys-but-cu15-has-a-gap/",
+     "summary": "Microsoft has released Reset-ExchangeAspNetKeys.ps1 to help Exchange administrators replace ASP.NET keys used by web applications. The script is tested on Exchange Server Subscription Edition RTM and CU1, while a separate Microsoft support notice warns that CU15’s built-in machine-key rotation currently covers only…",
+     "published": "2026-12-16T03:30:22+00:00"
     }
    ],
    "topics": [
     "Microsoft & Windows",
-    "System administration",
-    "TLS & PKI"
+    "Development",
+    "System administration"
    ]
   },
   {
@@ -17378,6 +17399,20 @@
     "Development",
     "Endpoint management",
     "System administration"
+   ]
+  },
+  {
+   "id": "4c44992a10f0",
+   "title": "USN-9806-1: Perl vulnerabilities",
+   "url": "https://ubuntu.com/security/notices/USN-9806-1",
+   "source": "Ubuntu security notices",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-15T10:09:02+00:00",
+   "summary": "It was discovered that Perl did not correctly handle malformed dates in ZIP archives. If a user or automated system were tricked into processing a specially crafted ZIP file, an attacker could possibly use this issue to cause a denial of service. This issue was only addressed in Ubuntu 26.04 LTS.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
    ]
   },
   {
