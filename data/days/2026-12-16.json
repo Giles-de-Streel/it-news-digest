@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "generated": "2026-12-16T23:16:44+00:00",
+ "generated": "2026-12-16T23:31:46+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -143,9 +143,9 @@
   },
   {
    "source": "SANS NewsBites",
-   "fetched": 0,
+   "fetched": 1,
    "recent": 0,
-   "error": "Page fetched but no items found; the site's layout may have changed"
+   "error": null
   },
   {
    "source": "MITRE ATT&CK Blog",
@@ -161,14 +161,14 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 169,
-   "recent": 169,
+   "fetched": 173,
+   "recent": 173,
    "error": null
   },
   {
    "source": "Tom's Hardware",
    "fetched": 50,
-   "recent": 39,
+   "recent": 38,
    "error": null
   },
   {
@@ -198,7 +198,7 @@
   {
    "source": "Phoronix",
    "fetched": 32,
-   "recent": 17,
+   "recent": 16,
    "error": null
   },
   {
@@ -222,7 +222,7 @@
   {
    "source": "Hacker News",
    "fetched": 30,
-   "recent": 26,
+   "recent": 27,
    "error": null
   },
   {
@@ -306,7 +306,7 @@
   {
    "source": "SQL Server Tech Community",
    "fetched": 20,
-   "recent": 0,
+   "recent": 2,
    "error": null
   },
   {
@@ -576,7 +576,7 @@
   {
    "source": "ITPro",
    "fetched": 50,
-   "recent": 11,
+   "recent": 10,
    "error": null
   },
   {
@@ -1098,7 +1098,7 @@
   {
    "source": "Exchange Team Blog",
    "fetched": 20,
-   "recent": 3,
+   "recent": 2,
    "error": null
   },
   {
@@ -1637,9 +1637,9 @@
   },
   {
    "source": "NASA News Releases",
-   "fetched": 10,
-   "recent": 10,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "source": "ScienceDaily Computers & Math",
@@ -1656,7 +1656,7 @@
   {
    "source": "heise online (English)",
    "fetched": 150,
-   "recent": 56,
+   "recent": 58,
    "error": null
   },
   {
@@ -2184,13 +2184,13 @@
   {
    "source": "9to5Google",
    "fetched": 82,
-   "recent": 28,
+   "recent": 29,
    "error": null
   },
   {
    "source": "NPR Technology",
    "fetched": 10,
-   "recent": 4,
+   "recent": 5,
    "error": null
   },
   {
@@ -2544,7 +2544,7 @@
   {
    "source": "OpenBSD Journal",
    "fetched": 9,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -2658,6 +2658,138 @@
  ],
  "items": [
   {
+   "id": "27f3435a2ec7",
+   "title": "Gemini agent is widely rolling out in 4 countries for free",
+   "url": "https://9to5google.com/2026/12/16/gemini-agent-rollout/",
+   "source": "9to5Google",
+   "source_category": "IT industry",
+   "published": "2026-12-16T23:23:50+00:00",
+   "summary": "Following the announcement on Monday , the new Gemini agent is seeing wide availability in Australia, Canada, South Korea, and the US for all users. more…",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "id": "41e3e72ade23",
+   "title": "MariaDB Post-Auth RCE",
+   "url": "https://brosu.dev/posts/mariadb-postauth-rce/",
+   "source": "Lobsters",
+   "source_category": "Development",
+   "published": "2026-12-16T23:22:38+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "Databases"
+   ]
+  },
+  {
+   "id": "d05b354ae93a",
+   "title": "CVE-2026-154160: A vulnerability was identified in D-Link DIR-615 5.11RU.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154160",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-16T23:17:49.007000+00:00",
+   "summary": "A vulnerability was identified in D-Link DIR-615 5.11RU. This vulnerability affects the function FUN_0042cf54 of the file /sbin/httpd of the component HTTP Request Handler. The manipulation of the argument SOAPAction leads to buffer overflow. The attack is possible to be carried out remotely.",
+   "kind": "cve",
+   "cve": "CVE-2026-154160",
+   "cvss": {
+    "score": 10.0,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-154160",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "abd409d30016",
+   "title": "CVE-2026-149330: Joomla Extension - vi-solutions - Unauthenticated SQL injection in reload task through input placeholders in…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149330",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-16T23:17:47.290000+00:00",
+   "summary": "Joomla Extension - vi-solutions - Unauthenticated SQL injection in reload task through input placeholders in Visforms extension 1.0.0-5.6.6, 6.0.0-6.2.3, 6.3.0-6.3.0 - The fix for CVE-2026-129402 was incomplete: escaped values of input placeholders in SQL field statements were inserted as regular expression…",
+   "kind": "cve",
+   "cve": "CVE-2026-149330",
+   "cvss": {
+    "score": 9.2,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-149330",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Databases",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "9512e10066a1",
+   "title": "CVE-2026-149327: Joomla Extension - hikashop.com - Payment notification bypass through debug output in CardSave payment plugin…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149327",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-16T23:17:46.880000+00:00",
+   "summary": "Joomla Extension - hikashop.com - Payment notification bypass through debug output in CardSave payment plugin in HikaShop extension < 6.8.5 - With the debug option enabled, the CardSave payment plugin returned the order data, the merchant password and the expected hash in the response to rejected payment…",
+   "kind": "cve",
+   "cve": "CVE-2026-149327",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-149327",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "dc5a97509f58",
+   "title": "CVE-2026-146805: Joomla Extension - tzportfolio.com - Unauthenticated SQL injection in portfolio view in TZ Portfolio+…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146805",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-16T23:17:46.150000+00:00",
+   "summary": "Joomla Extension - tzportfolio.com - Unauthenticated SQL injection in portfolio view in TZ Portfolio+ extension 2.2.5-2.7.3 - The shownIds request value was used in an SQL query of the portfolio view without integer casting.",
+   "kind": "cve",
+   "cve": "CVE-2026-146805",
+   "cvss": {
+    "score": 9.3,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-146805",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Databases",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "89a429375208",
+   "title": "Hacker laws: Interior ministers seek immunity for IT security researchers",
+   "url": "https://www.heise.de/en/news/Hacker-laws-Interior-ministers-seek-immunity-for-IT-security-researchers-11563751.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
+   "source": "heise online (English)",
+   "source_category": "IT industry",
+   "published": "2026-12-16T23:11:00+00:00",
+   "summary": "Even the Conference of Interior Ministers is pushing to reform computer crime law. A clause is intended to protect ethical hackers from prosecution.",
+   "also_covered_by": [],
+   "topics": [
+    "Policy & regulation"
+   ]
+  },
+  {
    "id": "ca8bdcee7606",
    "title": "Wireshark 5.0.1 Network Protocol Analyzer Fixes 17 Security Flaws",
    "url": "https://linuxiac.com/wireshark-5-0-1-network-protocol-analyzer-fixes-17-security-flaws/",
@@ -2680,6 +2812,19 @@
    "source_category": "IT industry",
    "published": "2026-12-16T23:05:01+00:00",
    "summary": "Jyoti Mann / The Information : Internal memo: Meta plans to roll out monthly AI token budgets for full-time employees starting in January as it moves to rein in its internal AI costs — Meta Platforms is rolling out monthly AI token budgets for full-time employees starting in January as it moves to rein in its internal…",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "id": "7ae2946bb0aa",
+   "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+   "url": "https://wisdomtable.ai/",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-16T23:02:25+00:00",
+   "summary": "Comments",
    "also_covered_by": [],
    "topics": [
     "AI"
@@ -3745,7 +3890,16 @@
    "source_category": "IT industry",
    "published": "2026-12-16T21:15:58+00:00",
    "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "b1ce5c3ee0de",
+     "source": "heise online (English)",
+     "title": "Google pushed AI on children, will pay $1 billion fine",
+     "url": "https://www.heise.de/en/news/Google-pushed-AI-on-children-will-pay-1-billion-fine-11563779.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
+     "summary": "Google pushed AI on children, both in its search engine and through the Gemini chatbot. The move has drawn the largest U.S. fine yet under child privacy law.",
+     "published": "2026-12-16T23:20:00+00:00"
+    }
+   ],
    "topics": [
     "AI"
    ]
@@ -4565,6 +4719,19 @@
      "published": "2026-12-16T19:00:00+00:00"
     }
    ],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "a495c873ee90",
+   "title": "Upcoming Critical PHP Security Release",
+   "url": "https://www.php.net/archive/2026.php",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-16T19:56:01+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
    "topics": [
     "General IT"
    ]
@@ -8409,6 +8576,16 @@
    "topics": [
     "AI",
     "Policy & regulation"
+   ],
+   "extra_articles": [
+    {
+     "id": "b346186e49cd",
+     "source": "NPR Technology",
+     "title": "Google will let parents, schools turn off AI in Search as part of $1 billion FTC deal",
+     "url": "https://www.npr.org/2026/12/16/nx-s1-6081521/google-will-let-parents-schools-turn-off-ai-in-search-as-part-of-1-billion-ftc-deal",
+     "summary": "Google makes a deal with the FTC for a record-breaking $1 billion to settle charges on violating children's privacy law.",
+     "published": "2026-12-16T23:19:17+00:00"
+    }
    ]
   },
   {
