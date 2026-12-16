@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "generated": "2026-12-16T18:01:09+00:00",
+ "generated": "2026-12-16T18:16:59+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -143,8 +143,8 @@
   },
   {
    "source": "SANS NewsBites",
-   "fetched": 1,
-   "recent": 0,
+   "fetched": 2,
+   "recent": 1,
    "error": null
   },
   {
@@ -222,7 +222,7 @@
   {
    "source": "Hacker News",
    "fetched": 30,
-   "recent": 24,
+   "recent": 25,
    "error": null
   },
   {
@@ -306,7 +306,7 @@
   {
    "source": "SQL Server Tech Community",
    "fetched": 20,
-   "recent": 2,
+   "recent": 0,
    "error": null
   },
   {
@@ -749,9 +749,9 @@
   },
   {
    "source": "Electronic Design",
-   "fetched": 25,
-   "recent": 10,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "TimeoutError: The read operation timed out"
   },
   {
    "source": "EE Times",
@@ -780,7 +780,7 @@
   {
    "source": "Redis blog",
    "fetched": 50,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -852,7 +852,7 @@
   {
    "source": "AWS What's New",
    "fetched": 100,
-   "recent": 18,
+   "recent": 20,
    "error": null
   },
   {
@@ -1098,7 +1098,7 @@
   {
    "source": "Exchange Team Blog",
    "fetched": 20,
-   "recent": 2,
+   "recent": 0,
    "error": null
   },
   {
@@ -1122,7 +1122,7 @@
   {
    "source": "Sysinternals Blog",
    "fetched": 20,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -1445,9 +1445,9 @@
   },
   {
    "source": "Fedora Magazine",
-   "fetched": 10,
-   "recent": 1,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "source": "OMG! Ubuntu",
@@ -1511,9 +1511,9 @@
   },
   {
    "source": "NIST CSRC Drafts",
-   "fetched": 0,
+   "fetched": 10,
    "recent": 0,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "error": null
   },
   {
    "source": "EFF Deeplinks",
@@ -1668,7 +1668,7 @@
   {
    "source": "TechNode",
    "fetched": 1998,
-   "recent": 17,
+   "recent": 16,
    "error": null
   },
   {
@@ -1896,7 +1896,7 @@
   {
    "source": "Game Developer",
    "fetched": 50,
-   "recent": 5,
+   "recent": 6,
    "error": null
   },
   {
@@ -2057,8 +2057,8 @@
   },
   {
    "source": "Cloudflare status",
-   "fetched": 2,
-   "recent": 2,
+   "fetched": 3,
+   "recent": 3,
    "error": null
   },
   {
@@ -2183,8 +2183,8 @@
   },
   {
    "source": "9to5Google",
-   "fetched": 79,
-   "recent": 18,
+   "fetched": 80,
+   "recent": 20,
    "error": null
   },
   {
@@ -2430,7 +2430,7 @@
   {
    "source": "Cisco Blogs",
    "fetched": 9,
-   "recent": 8,
+   "recent": 9,
    "error": null
   },
   {
@@ -2658,6 +2658,101 @@
  ],
  "items": [
   {
+   "id": "b5506e6938c7",
+   "title": "1047 Games shares candid postmortem of Splitgate, Empulse struggles",
+   "url": "https://www.gamedeveloper.com/business/splitgate-developers-1047-games-reveal-they-are-still-around-in-postmortem-assessment",
+   "source": "Game Developer",
+   "source_category": "Game development",
+   "published": "2026-12-16T18:15:00+00:00",
+   "summary": "Thought to be closed after layoffs and the failure of Empulse, 1047 Games is still around and sharing details about its struggles.",
+   "also_covered_by": [],
+   "topics": [
+    "DevOps & SRE",
+    "Game development"
+   ]
+  },
+  {
+   "id": "d216cf574b27",
+   "title": "Gemini fatigue is real; a year later, chatting with Google Home devices has become a whole chore",
+   "url": "https://9to5google.com/2026/12/16/gemini-for-home-fatigue-is-real/",
+   "source": "9to5Google",
+   "source_category": "IT industry",
+   "published": "2026-12-16T18:15:00+00:00",
+   "summary": "Misheard commands, novel-length responses, and sudden lapses in understanding with Gemini for Home have me considering a replacement for my Google Nest Hubs. more…",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "id": "712beb2be7fa",
+   "title": "Elevated write errors for R2 Object Storage",
+   "url": "https://www.cloudflarestatus.com/incidents/p99730j8ttvg",
+   "source": "Cloudflare status",
+   "source_category": "Cloud status",
+   "published": "2026-12-16T18:10:34+00:00",
+   "summary": "Dec 16 , 18:10 UTC Monitoring - Some customers experienced intermittent errors when uploading objects to R2 in the San Jose and Phoenix storage regions. Write error rates have returned to normal, and we are monitoring for recurrence.",
+   "also_covered_by": [],
+   "topics": [
+    "Cloud status"
+   ]
+  },
+  {
+   "id": "c1d754a5daaa",
+   "title": "CVE-2026-152014: Apache Pekko: HTTP Request Smuggling via Chunked Transfer-Encoding Processing",
+   "url": "https://seclists.org/oss-sec/2026/q4/1216",
+   "source": "oss-security (Openwall)",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-16T18:08:17+00:00",
+   "summary": "Posted by PJ Fanning on Dec 16 Severity: moderate Affected versions: - Apache Pekko 1.0.0 before 1.4.2 - Apache Pekko 1.0.0 before 1.4.2 - Apache Pekko 1.0.0 before 1.4.2 Description: Inconsistent Interpretation of HTTP Requests ('HTTP Request/Response Smuggling') in the HTTP/1.1 message parser (pekko-http-core) in…",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ],
+   "cves": []
+  },
+  {
+   "id": "b92c10118fc2",
+   "title": "CVE-2026-152008: Apache Pekko: HTTP Request Smuggling via HTTP/1.1 Request Processing",
+   "url": "https://seclists.org/oss-sec/2026/q4/1215",
+   "source": "oss-security (Openwall)",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-16T18:06:00+00:00",
+   "summary": "Posted by PJ Fanning on Dec 16 Severity: moderate Affected versions: - Apache Pekko 1.0.0 before 1.4.2 - Apache Pekko 1.0.0 before 1.4.2 - Apache Pekko 1.0.0 before 1.4.2 Description: Inconsistent Interpretation of HTTP Requests ('HTTP Request/Response Smuggling') in the HTTP/1.1 message parser (pekko-http-core) in…",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ],
+   "cves": []
+  },
+  {
+   "id": "586147899890",
+   "title": "Developers are putting AI agents to work. Can they see the full picture?",
+   "url": "https://thenewstack.io/opensearchcon-2027-europe-speaker-proposals/",
+   "source": "The New Stack",
+   "source_category": "Development",
+   "published": "2026-12-16T18:05:47+00:00",
+   "summary": "OpenSearchCon Europe is back for another two-day event on April 7-8, 2027, in Berlin, bringing together the growing OpenSearch community",
+   "also_covered_by": [],
+   "topics": [
+    "AI",
+    "Development"
+   ]
+  },
+  {
+   "id": "1e39b3b64792",
+   "title": "Cisco earns 31 TrustRadius 2027 Buyer’s Choice Awards",
+   "url": "https://blogs.cisco.com/customerexperience/cisco-earns-31-trustradius-2027-buyers-choice-awards",
+   "source": "Cisco Blogs",
+   "source_category": "Networking",
+   "published": "2026-12-16T18:01:10+00:00",
+   "summary": "We’re proud to share our 2027 Buyer’s Choice Award winners! Thank you to our customers for your feedback. Our integrated solutions continue to support your success. View the full list and leave a review on TrustRadius today.",
+   "also_covered_by": [],
+   "topics": [
+    "Networking"
+   ]
+  },
+  {
    "id": "abba933fb9f8",
    "title": "Balance lead volume and lead quality in your Google Ads campaigns.",
    "url": "https://blog.google/products/ads-commerce/ads-decoded-podcast-lead-gen/",
@@ -2681,6 +2776,32 @@
    "also_covered_by": [],
    "topics": [
     "Cloud & infrastructure"
+   ]
+  },
+  {
+   "id": "3ce37fa06bf0",
+   "title": "Hebrew Wikipedia's Erasure of Palestinians",
+   "url": "https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-16T17:57:20+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "4986573c5025",
+   "title": "Toronto approves one-year data centre moratorium",
+   "url": "https://dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium/",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-16T17:53:23+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "Hardware"
    ]
   },
   {
@@ -3182,6 +3303,32 @@
    ]
   },
   {
+   "id": "3bbd72705ab2",
+   "title": "Amazon Connect Customer makes it easier to authenticate data requests in agentic CX designer",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-agentic-cx-oauth/",
+   "source": "AWS What's New",
+   "source_category": "Cloud",
+   "published": "2026-12-16T17:13:00+00:00",
+   "summary": "Amazon Connect Customer now makes it easier to use OAuth 2.0 with data requests in agentic CX designer, so you can securely connect your customer experiences to business systems.",
+   "also_covered_by": [],
+   "topics": [
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "175c9f6fbaf8",
+   "title": "Why is there such glee for AI subsuming humanity?",
+   "url": "https://news.ycombinator.com/item?id=50922488",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-16T17:10:35+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
    "id": "31e2fb754a98",
    "title": "How the US Commerce Department's BIS became mired in dysfunction during the second Trump administration as it expedited Nvidia's requests while delaying others",
    "url": "https://www.techmeme.com/261216/p54#a261216p54",
@@ -3360,6 +3507,28 @@
    ]
   },
   {
+   "id": "5315fd38f915",
+   "title": "Make learning more engaging with Immersive Audio Overviews in Gemini Notebook.",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
+   "source": "Google Blog",
+   "source_category": "Vendor",
+   "published": "2026-12-16T17:00:00+00:00",
+   "summary": "Google introduces Immersive Audio Overviews in Gemini Notebook. Customize your audio with music, sound effects, and voices. Try it out today.",
+   "also_covered_by": [
+    {
+     "id": "25b9ac3f1302",
+     "source": "9to5Google",
+     "title": "Gemini Notebook rolling out Immersive Audio Overviews with music, up to 10 speakers",
+     "url": "https://9to5google.com/2026/12/16/gemini-notebook-immersive-audio-overviews/",
+     "summary": "Google is rolling out new Immersive Audio Overviews in beta for Gemini Notebook. It comes as users have made over 250 million audio generations. more…",
+     "published": "2026-12-16T18:06:43+00:00"
+    }
+   ],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
    "id": "5a0b28918bc1",
    "title": "10 Years, 10 Voices: Checkymander on a Decade of BloodHound",
    "url": "https://specterops.io/blog/2026/12/16/10-years-10-voices-checkymander-on-a-decade-of-bloodhound/",
@@ -3477,19 +3646,6 @@
     "Cloud & infrastructure",
     "AI",
     "Databases"
-   ]
-  },
-  {
-   "id": "5315fd38f915",
-   "title": "Make learning more engaging with Immersive Audio Overviews in Gemini Notebook.",
-   "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
-   "source": "Google Blog",
-   "source_category": "Vendor",
-   "published": "2026-12-16T17:00:00+00:00",
-   "summary": "Google introduces Immersive Audio Overviews in Gemini Notebook. Customize your audio with music, sound effects, and voices. Try it out today.",
-   "also_covered_by": [],
-   "topics": [
-    "AI"
    ]
   },
   {
@@ -4842,6 +4998,14 @@
      "url": "https://www.techmeme.com/261216/p51#a261216p51",
      "summary": "Jody Godoy / Reuters : The FTC says Google agreed to pay $1B and let parents and schools use Search without AI Mode, marking the largest COPPA settlement to date — Alphabet's (GOOGL.O) Google has agreed to pay $1 billion and let parents and schools use its online search engine without AI mode to settle claims …",
      "published": "2026-12-16T16:30:01+00:00"
+    },
+    {
+     "id": "4829d99a2333",
+     "source": "Slashdot",
+     "title": "Google To Let Schools Opt Out of AI Mode",
+     "url": "https://yro.slashdot.org/story/26/12/16/1710234/google-to-let-schools-opt-out-of-ai-mode?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+     "summary": "Google has agreed to pay $1 billion in a record settlement under the Children's Online Privacy Protection Act to resolve FTC allegations that it deceptively rolled out Gemini to children under 13 without parental consent.",
+     "published": "2026-12-16T18:00:00+00:00"
     }
    ],
    "topics": [
@@ -13123,7 +13287,16 @@
    "source_category": "Security",
    "published": "2026-12-16T06:26:32+00:00",
    "summary": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that discovered it, calls it \"Oracle24Shell\".",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "c48bd5621c87",
+     "source": "BleepingComputer",
+     "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+     "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+     "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
+     "published": "2026-12-16T18:15:05+00:00"
+    }
+   ],
    "topics": [
     "Vulnerabilities & patches",
     "Databases",
@@ -15360,6 +15533,19 @@
    ]
   },
   {
+   "id": "82c50b68cd11",
+   "title": "Security Incident: Update on Redis development systems and software releases",
+   "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+   "source": "Redis blog",
+   "source_category": "Databases",
+   "published": "2026-12-16T00:00:00+00:00",
+   "summary": "We are sharing the details of a recent incident affecting our development systems and software releases: what happened, what we've done, and what you should do next. Some of our reviews are still in progress. We are publishing what we've confirmed now...",
+   "also_covered_by": [],
+   "topics": [
+    "Databases"
+   ]
+  },
+  {
    "id": "10fd62346053",
    "title": "Notice: Hybrid Post-Quantum Encryption Updates",
    "url": "https://slack-status.com/2026-12/fba5a1806dc01de1",
@@ -15398,6 +15584,20 @@
    "topics": [
     "AI",
     "TLS & PKI",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "d0da725243f7",
+   "title": "AWS Quick extends trusted identity propagation to IAM-federated users",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-extends-trusted-identity-propagation-iam-federated-users/",
+   "source": "AWS What's New",
+   "source_category": "Cloud",
+   "published": "2026-12-15T18:52:00+00:00",
+   "summary": "AWS Quick now supports trusted identity propagation for IAM-federated users. When users query data through the Amazon Redshift and Amazon Athena connectors, or retrieve content from Amazon Bedrock managed knowledge bases, Quick passes each user's identity with the request, and AWS CloudTrail records which user made…",
+   "also_covered_by": [],
+   "topics": [
+    "Cloud & infrastructure",
     "Identity & access"
    ]
   },
