@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "generated": "2026-12-16T00:16:08+00:00",
+ "generated": "2026-12-16T00:31:30+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -161,14 +161,14 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 109,
-   "recent": 109,
+   "fetched": 108,
+   "recent": 108,
    "error": null
   },
   {
    "source": "Tom's Hardware",
    "fetched": 50,
-   "recent": 28,
+   "recent": 26,
    "error": null
   },
   {
@@ -222,7 +222,7 @@
   {
    "source": "Hacker News",
    "fetched": 30,
-   "recent": 25,
+   "recent": 23,
    "error": null
   },
   {
@@ -294,7 +294,7 @@
   {
    "source": "Simon Willison",
    "fetched": 30,
-   "recent": 4,
+   "recent": 5,
    "error": null
   },
   {
@@ -359,9 +359,9 @@
   },
   {
    "source": "Pythian",
-   "fetched": 10,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "source": "PostgreSQL News",
@@ -432,7 +432,7 @@
   {
    "source": "Malwarebytes Labs",
    "fetched": 20,
-   "recent": 6,
+   "recent": 5,
    "error": null
   },
   {
@@ -455,9 +455,9 @@
   },
   {
    "source": "Hex-Rays (IDA)",
-   "fetched": 10,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "source": "Binary Ninja",
@@ -576,7 +576,7 @@
   {
    "source": "ITPro",
    "fetched": 50,
-   "recent": 9,
+   "recent": 8,
    "error": null
   },
   {
@@ -618,7 +618,7 @@
   {
    "source": "CSO Online",
    "fetched": 20,
-   "recent": 9,
+   "recent": 8,
    "error": null
   },
   {
@@ -696,7 +696,7 @@
   {
    "source": "Cybersecurity Dive",
    "fetched": 10,
-   "recent": 5,
+   "recent": 4,
    "error": null
   },
   {
@@ -1001,9 +1001,9 @@
   },
   {
    "source": "InvGate blog",
-   "fetched": 10,
-   "recent": 6,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "source": "TOPdesk blog",
@@ -1098,7 +1098,7 @@
   {
    "source": "Exchange Team Blog",
    "fetched": 20,
-   "recent": 3,
+   "recent": 0,
    "error": null
   },
   {
@@ -1206,7 +1206,7 @@
   {
    "source": "CNCF Blog",
    "fetched": 10,
-   "recent": 4,
+   "recent": 3,
    "error": null
   },
   {
@@ -1350,7 +1350,7 @@
   {
    "source": "CrowdStrike Blog",
    "fetched": 10,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -1499,9 +1499,9 @@
   },
   {
    "source": "Neowin",
-   "fetched": 40,
-   "recent": 39,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "source": "NIST Cybersecurity Insights",
@@ -1674,13 +1674,13 @@
   {
    "source": "Pandaily",
    "fetched": 20,
-   "recent": 10,
+   "recent": 12,
    "error": null
   },
   {
    "source": "VnExpress International (Tech)",
    "fetched": 60,
-   "recent": 3,
+   "recent": 4,
    "error": null
   },
   {
@@ -1788,7 +1788,7 @@
   {
    "source": "Semafor Technology & Security",
    "fetched": 40,
-   "recent": 9,
+   "recent": 8,
    "error": null
   },
   {
@@ -1890,7 +1890,7 @@
   {
    "source": "Calcalist Tech",
    "fetched": 100,
-   "recent": 24,
+   "recent": 25,
    "error": null
   },
   {
@@ -2009,8 +2009,8 @@
   },
   {
    "source": "Accessibility news (Google News)",
-   "fetched": 11,
-   "recent": 5,
+   "fetched": 10,
+   "recent": 4,
    "error": null
   },
   {
@@ -2183,8 +2183,8 @@
   },
   {
    "source": "9to5Google",
-   "fetched": 82,
-   "recent": 21,
+   "fetched": 81,
+   "recent": 20,
    "error": null
   },
   {
@@ -2430,7 +2430,7 @@
   {
    "source": "Cisco Blogs",
    "fetched": 9,
-   "recent": 6,
+   "recent": 7,
    "error": null
   },
   {
@@ -2658,6 +2658,92 @@
  ],
  "items": [
   {
+   "id": "f5db2858964a",
+   "title": "CVE-2026-152982: libEtPan through 2.0.1 contains an improper certificate validation vulnerability in the GnuTLS backend that…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152982",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-16T00:23:32.097000+00:00",
+   "summary": "libEtPan through 2.0.1 contains an improper certificate validation vulnerability in the GnuTLS backend that accepts any server certificate because ssl_data_new() performs gnutls_handshake() without verifying the peer.",
+   "kind": "cve",
+   "cve": "CVE-2026-152982",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-152982",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "TLS & PKI"
+   ]
+  },
+  {
+   "id": "4f08f4cd43fd",
+   "title": "CVE-2026-152981: libEtPan through 2.0.1 contains an improper certificate validation vulnerability in mailstream_openssl.c that…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152981",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-16T00:23:31.920000+00:00",
+   "summary": "libEtPan through 2.0.1 contains an improper certificate validation vulnerability in mailstream_openssl.c that fails to verify server hostnames and skips certificate verification unless mailstream_ssl_set_server_certicate() is called.",
+   "kind": "cve",
+   "cve": "CVE-2026-152981",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-152981",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source",
+    "TLS & PKI"
+   ]
+  },
+  {
+   "id": "2adb80a2d40a",
+   "title": "Why Xteink Put a Book on the Back of Your Phone",
+   "url": "https://pandaily.com/why-xteink-put-a-book-on-the-back-of-your-phone",
+   "source": "Pandaily",
+   "source_category": "IT industry",
+   "published": "2026-12-16T00:22:45+00:00",
+   "summary": "Crusoe Hu spent years scaling other people's companies. Then he put a 199-yuan page on the back of a phone.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "8882cba21919",
+   "title": "Which Southeast Asian city ranks among the world’s 10 smartest?",
+   "url": "https://e.vnexpress.net/news/tech/challenge-hub/which-southeast-asian-city-ranks-among-the-world-s-10-smartest-5153385.html",
+   "source": "VnExpress International (Tech)",
+   "source_category": "IT industry",
+   "published": "2026-12-16T00:16:23+00:00",
+   "summary": "The city placed ninth among 148 cities worldwide in the 2026 Smart City Index released by Swiss business school IMD.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "090e4c35fc94",
+   "title": "AITO’s New M7 Opens at RMB 289,800 With Huawei ADS 5 Standard Across the Range",
+   "url": "https://pandaily.com/aito-new-m7-rmb-289800-huawei-ads-5-standard",
+   "source": "Pandaily",
+   "source_category": "IT industry",
+   "published": "2026-12-16T00:12:24+00:00",
+   "summary": "AITO launched the new M7 in Shenzhen on December 15, pricing the refreshed flagship SUV from RMB 289,800 (about USD 41,000).",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
    "id": "0a626900c90a",
    "title": "Who Can Pull the Plug on December 24?",
    "url": "https://isc.sans.edu/diary/rss/33628",
@@ -2694,6 +2780,19 @@
    "also_covered_by": [],
    "topics": [
     "Microsoft & Windows"
+   ]
+  },
+  {
+   "id": "1f7f07bd1467",
+   "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
+   "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-16T00:03:43+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
    ]
   },
   {
@@ -3042,7 +3141,16 @@
    "source_category": "IT industry",
    "published": "2026-12-15T22:51:35+00:00",
    "summary": "Social engineering defense startup Doppel Inc. today announced that it has raised $150 million in new funding at a $1.25 billion valuation to expand its platform for protecting people and artificial intelligence agents from phishing, impersonation and fraud.",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "2e2eec2e7847",
+     "source": "Techmeme",
+     "title": "Doppel, which makes an AI social engineering detection service, raised a $150M Series D led by 9Yards at a $1.25B valuation, up from $600M+ in November 2025",
+     "url": "https://www.techmeme.com/261215/p48#a261215p48",
+     "summary": "Duncan Riley / SiliconANGLE : Doppel, which makes an AI social engineering detection service, raised a $150M Series D led by 9Yards at a $1.25B valuation, up from $600M+ in November 2025 — Social engineering defense startup Doppel Inc.",
+     "published": "2026-12-16T00:25:01+00:00"
+    }
+   ],
    "topics": [
     "Threats & malware",
     "AI"
@@ -3166,6 +3274,19 @@
     "Vulnerabilities & patches",
     "Ransomware & breaches",
     "Threats & malware"
+   ]
+  },
+  {
+   "id": "1e933dd5a3b7",
+   "title": "datasette-secrets 0.3a1",
+   "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
+   "source": "Simon Willison",
+   "source_category": "Development",
+   "published": "2026-12-15T22:27:05+00:00",
+   "summary": "Release: datasette-secrets 0.3a1 This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your internal.db database. The new release fixes one minor bug and upgrades the UI. Tags: datasette",
+   "also_covered_by": [],
+   "topics": [
+    "Databases"
    ]
   },
   {
@@ -5055,6 +5176,20 @@
    "also_covered_by": [],
    "topics": [
     "General IT"
+   ]
+  },
+  {
+   "id": "4654eb41535a",
+   "title": "USN-8685-2: bzip2 vulnerability",
+   "url": "https://ubuntu.com/security/notices/USN-8685-2",
+   "source": "Ubuntu security notices",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-15T20:20:47+00:00",
+   "summary": "USN-8685-1 fixed a vulnerability in bzip2. This update provides the corresponding fix for Ubuntu 26.10. Original advisory details: It was discovered that bzip2 did not properly manage memory under certain circumstances. An attacker could possibly use this issue to cause a crash, resulting in a denial of service.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
    ]
   },
   {
@@ -7392,7 +7527,16 @@
    "source_category": "Development",
    "published": "2026-12-15T17:57:20+00:00",
    "summary": "Read the technology press, and you’d be forgiven for thinking that there were but a few AI companies in the",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "047615b892cb",
+     "source": "Cisco Blogs",
+     "title": "Why Responsible AI Skills Matter in Every Career",
+     "url": "https://blogs.cisco.com/learning/why-responsible-ai-skills-matter-in-every-career",
+     "summary": "Using AI responsibly becomes easier when you understand the foundations of AI. Start building responsible AI skills by learning how to verify AI outputs, protect sensitive information, and keep people in control.",
+     "published": "2026-12-15T12:00:11+00:00"
+    }
+   ],
    "topics": [
     "AI"
    ]
