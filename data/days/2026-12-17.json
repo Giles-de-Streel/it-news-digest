@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "generated": "2026-12-17T22:31:05+00:00",
+ "generated": "2026-12-17T22:46:07+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -101,9 +101,9 @@
   },
   {
    "source": "Slashdot",
-   "fetched": 15,
-   "recent": 15,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "ParseError: no element found: line 1, column 0"
   },
   {
    "source": "CircleID",
@@ -396,7 +396,7 @@
   {
    "source": "Microsoft Security Blog",
    "fetched": 10,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -576,7 +576,7 @@
   {
    "source": "ITPro",
    "fetched": 50,
-   "recent": 13,
+   "recent": 12,
    "error": null
   },
   {
@@ -678,7 +678,7 @@
   {
    "source": "Red Hat security advisories (Important/Critical)",
    "fetched": 152,
-   "recent": 74,
+   "recent": 73,
    "error": null
   },
   {
@@ -804,7 +804,7 @@
   {
    "source": "Microsoft Intune Blog",
    "fetched": 20,
-   "recent": 2,
+   "recent": 1,
    "error": null
   },
   {
@@ -1002,7 +1002,7 @@
   {
    "source": "InvGate blog",
    "fetched": 10,
-   "recent": 6,
+   "recent": 5,
    "error": null
   },
   {
@@ -1409,8 +1409,8 @@
   },
   {
    "source": "AWS Security Bulletins",
-   "fetched": 25,
-   "recent": 4,
+   "fetched": 28,
+   "recent": 11,
    "error": null
   },
   {
@@ -1656,7 +1656,7 @@
   {
    "source": "heise online (English)",
    "fetched": 150,
-   "recent": 60,
+   "recent": 59,
    "error": null
   },
   {
@@ -1704,7 +1704,7 @@
   {
    "source": "9to5Mac",
    "fetched": 100,
-   "recent": 55,
+   "recent": 56,
    "error": null
   },
   {
@@ -1871,8 +1871,8 @@
   },
   {
    "source": "Sectigo",
-   "fetched": 9,
-   "recent": 5,
+   "fetched": 8,
+   "recent": 4,
    "error": null
   },
   {
@@ -2009,8 +2009,8 @@
   },
   {
    "source": "Accessibility news (Google News)",
-   "fetched": 18,
-   "recent": 9,
+   "fetched": 19,
+   "recent": 10,
    "error": null
   },
   {
@@ -2184,7 +2184,7 @@
   {
    "source": "9to5Google",
    "fetched": 81,
-   "recent": 24,
+   "recent": 25,
    "error": null
   },
   {
@@ -2232,7 +2232,7 @@
   {
    "source": "VMware Blogs (Broadcom)",
    "fetched": 10,
-   "recent": 5,
+   "recent": 4,
    "error": null
   },
   {
@@ -2430,7 +2430,7 @@
   {
    "source": "Cisco Blogs",
    "fetched": 9,
-   "recent": 7,
+   "recent": 8,
    "error": null
   },
   {
@@ -2465,9 +2465,9 @@
   },
   {
    "source": "Google DeepMind blog",
-   "fetched": 100,
-   "recent": 2,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
   },
   {
    "source": "SonicWall PSIRT",
@@ -2658,6 +2658,240 @@
  ],
  "items": [
   {
+   "id": "1936aecf6fe1",
+   "title": "CVE-2026-154223 - Type confusion in the MQTT5 client acknowledgement handling in aws-c-mqtt",
+   "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-231-aws/",
+   "source": "AWS Security Bulletins",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-17T22:42:42+00:00",
+   "summary": "Bulletin ID: 2026-231-AWS Publication Date: 12/17/2026 13:00 PM PST Description: We identified CVE-2026-154223, an issue in the MQTT5 client in aws-c-mqtt versions 0.8.0 through 1.1.1. The client did not check that an acknowledgement packet from the broker matched the type of the pending operation it completed.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Cloud & infrastructure"
+   ],
+   "cves": [
+    {
+     "id": "CVE-2026-154223",
+     "score": 8.2,
+     "severity": "High",
+     "version": "4.0",
+     "scored_by": "AMZN"
+    }
+   ]
+  },
+  {
+   "id": "c70fa2972edd",
+   "title": "Issues with Loom for AWS - Authorization, resource group isolation and cross-site scripting issues",
+   "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-230-aws/",
+   "source": "AWS Security Bulletins",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-17T22:42:32+00:00",
+   "summary": "Bulletin ID: 2026-230-AWS Publication Date: 12/17/2026 12:30 PM PST Description: We are aware of five issues in Loom for AWS. These issues involve access controls between users and resource groups, stored credential handling, and the OAuth sign-in flow.",
+   "also_covered_by": [],
+   "topics": [
+    "Cloud & infrastructure",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "a484c0e194e4",
+   "title": "Issue with Strands Shell - URL path scope enforcement issues (CVE-2026-150292, CVE-2026-150370)",
+   "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-229-aws/",
+   "source": "AWS Security Bulletins",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-17T22:42:23+00:00",
+   "summary": "Bulletin ID: 2026-229-AWS Publication Date: 12/17/2026 12:00 PM PST Description: We are aware of CVE-2026-150292, an issue in the credential scope check in Strands Shell before 0.7.2.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Cloud & infrastructure",
+    "Identity & access"
+   ],
+   "cves": [
+    {
+     "id": "CVE-2026-150292",
+     "score": 8.2,
+     "severity": "High",
+     "version": "3.1",
+     "scored_by": "AMZN"
+    },
+    {
+     "id": "CVE-2026-150370",
+     "score": 7.4,
+     "severity": "High",
+     "version": "3.1",
+     "scored_by": "AMZN"
+    }
+   ]
+  },
+  {
+   "id": "d383870310c7",
+   "title": "CVE-2026-152764 - Allocation of resources without limits in aws-smithy-http-server request handling",
+   "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-227-aws/",
+   "source": "AWS Security Bulletins",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-17T22:42:06+00:00",
+   "summary": "Bulletin ID: 2026-227-AWS Publication Date: 12/17/2026 09:00 AM PST Description: We are aware of CVE-2026-152764, an issue in the request handling of aws-smithy-http-server before 0.69.0 and aws-smithy-legacy-http-server before 0.68.0.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Cloud & infrastructure"
+   ],
+   "cves": [
+    {
+     "id": "CVE-2026-152764",
+     "score": 8.7,
+     "severity": "High",
+     "version": "4.0",
+     "scored_by": "AMZN"
+    }
+   ]
+  },
+  {
+   "id": "ac23dc55b3f5",
+   "title": "Issue with AWS CDK - OS command injection issues in Go and Python Lambda function bundling (CVE-2026-151627, CVE-2026-151628)",
+   "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-226-aws/",
+   "source": "AWS Security Bulletins",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-17T22:41:55+00:00",
+   "summary": "Bulletin ID: 2026-226-AWS Publication Date: 12/17/2026 08:30 AM PST Description: We are aware of CVE-2026-151627 an issue in the GoFunction construct of the AWS CDK @aws-cdk/aws-lambda-go-alpha module.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Cloud & infrastructure",
+    "Development"
+   ],
+   "cves": [
+    {
+     "id": "CVE-2026-151627",
+     "score": 7.3,
+     "severity": "High",
+     "version": "3.1",
+     "scored_by": "AMZN"
+    },
+    {
+     "id": "CVE-2026-151628",
+     "score": 6.1,
+     "severity": "Medium",
+     "version": "3.1",
+     "scored_by": "AMZN"
+    }
+   ]
+  },
+  {
+   "id": "844770d8c6bc",
+   "title": "Issue with Amazon RDS for Oracle - Oracle Database December 2026 Critical Security Patch Update (CVE-2026-127507, CVE-2026-127506, CVE-2026-127508)",
+   "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-225-aws/",
+   "source": "AWS Security Bulletins",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-17T22:41:44+00:00",
+   "summary": "Bulletin ID: 2026-225-AWS Publication Date: 12/17/2026 08:20 AM PST Description: Oracle's December 2026 Critical Security Patch Update addresses three issues that apply to Amazon RDS for Oracle. Some fixed engine versions are already available, and the rest will be released soon.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Cloud & infrastructure",
+    "Databases"
+   ],
+   "cves": [
+    {
+     "id": "CVE-2026-127506",
+     "score": 9.9,
+     "severity": "Critical",
+     "version": "3.1",
+     "scored_by": "oracle"
+    },
+    {
+     "id": "CVE-2026-127507",
+     "score": 9.8,
+     "severity": "Critical",
+     "version": "3.1",
+     "scored_by": "oracle"
+    },
+    {
+     "id": "CVE-2026-127508",
+     "score": 7.1,
+     "severity": "High",
+     "version": "3.1",
+     "scored_by": "oracle"
+    }
+   ],
+   "exploit": {
+    "epss": {
+     "id": "CVE-2026-127507",
+     "score": 0.00923,
+     "percentile": 0.62031,
+     "date": "2026-12-16"
+    }
+   }
+  },
+  {
+   "id": "85b3f61e9487",
+   "title": "Apple TV just had its biggest year yet: Here’s what you might have missed",
+   "url": "https://9to5mac.com/2026/12/17/apple-tv-just-had-its-biggest-year-yet-heres-what-you-might-have-missed/",
+   "source": "9to5Mac",
+   "source_category": "IT industry",
+   "published": "2026-12-17T22:38:11+00:00",
+   "summary": "With 57 premieres across new movies, new shows, and new seasons of returning favorites, Apple TV had one of its busiest years since its launch in 2019. Here’s everything that premiered on the service this year. more…",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "96f72135d23d",
+   "title": "Digital Transformation in Action: Empowering Learners Across Latin America",
+   "url": "https://blogs.cisco.com/learning/digital-transformation-2026-latin-america",
+   "source": "Cisco Blogs",
+   "source_category": "Networking",
+   "published": "2026-12-17T22:32:48+00:00",
+   "summary": "Discover how Cisco Networking Academy’s Digital Transformation Mission helped learners across 16 Latin American countries build digital, AI and English for IT skills.",
+   "also_covered_by": [],
+   "topics": [
+    "AI",
+    "Networking"
+   ]
+  },
+  {
+   "id": "d1b98bc9dd4c",
+   "title": "A gunman's mosque attack video went viral on X. Experts say years ago, it wouldn't have",
+   "url": "https://www.npr.org/2026/12/17/nx-s1-6078565/a-gunmans-mosque-attack-video-went-viral-on-x-experts-say-years-ago-it-wouldnt-have",
+   "source": "NPR Technology",
+   "source_category": "IT industry",
+   "published": "2026-12-17T22:31:50+00:00",
+   "summary": "A gunman's livestreamed video attacking a mosque in Milwaukee has been viewed millions of times on the platform X. It's raising concerns about the virality of such content, and failures to rein it in.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "21e20b6f2c08",
+   "title": "Googlebook ‘Better Together’ updates improve Android Notification Sync, Cast My Apps",
+   "url": "https://9to5google.com/2026/12/17/googlebook-better-together-updates/",
+   "source": "9to5Google",
+   "source_category": "IT industry",
+   "published": "2026-12-17T22:31:48+00:00",
+   "summary": "Following the OS update at the start of December, Google is improving the “Better Together” suite of features on Googlebooks. more…",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "d531992cf961",
+   "title": "Block agrees to pay $964M to settle a DOJ probe over claims it violated anti-money laundering laws by failing to effectively police transactions on its Cash App",
+   "url": "https://www.techmeme.com/261217/p62#a261217p62",
+   "source": "Techmeme",
+   "source_category": "IT industry",
+   "published": "2026-12-17T22:30:01+00:00",
+   "summary": "Reuters : Block agrees to pay $964M to settle a DOJ probe over claims it violated anti-money laundering laws by failing to effectively police transactions on its Cash App — Jack Dorsey's payments firm Block (XYZ.N) agreed Thursday to a nearly $1 billion settlement with the Justice Department …",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
    "id": "9590b7a5d8c0",
    "title": "Samsung Galaxy Buds4 drop to all-time low of $129.99 in latest deal",
    "url": "https://www.neowin.net/deals/samsung-galaxy-buds4-drop-to-all-time-low-of-12999-in-latest-deal/?utm_source=rss",
@@ -2668,6 +2902,19 @@
    "also_covered_by": [],
    "topics": [
     "General IT"
+   ]
+  },
+  {
+   "id": "ba837e4249de",
+   "title": "ESET Finds Two New Android and iOS Malware Strains Distributed Through a Fake Investment Service",
+   "url": "https://joho-todai.com/en/eset-discovers-android-ios-malware-fake-investment-service/",
+   "source": "Joho no Todai (English)",
+   "source_category": "IT industry",
+   "published": "2026-12-17T22:23:00+00:00",
+   "summary": "Researchers discovered GhostBroker and DarkSwordBroker, distributed through the fake investment service AuroraEx. The malware puts Android devices at risk of screen monitoring and remote control, and targets cryptocurrency wallet data on iOS.",
+   "also_covered_by": [],
+   "topics": [
+    "Threats & malware"
    ]
   },
   {
@@ -2819,6 +3066,45 @@
    "source_category": "IT industry",
    "published": "2026-12-17T22:14:07+00:00",
    "summary": "As WhatsApp works to expand its chat customization options, the platform is also experimenting with themes developed in collaboration with third parties. Here are the details. more…",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "0aba58991658",
+   "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
+   "url": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
+   "source": "CNBC Technology",
+   "source_category": "IT industry",
+   "published": "2026-12-17T22:08:18+00:00",
+   "summary": "Elon Musk and xAI co-founder Jimmy Ba are each named as parties in the lawsuit along with SpaceX.",
+   "also_covered_by": [],
+   "topics": [
+    "Policy & regulation"
+   ]
+  },
+  {
+   "id": "998f46048944",
+   "title": "5 years and 100Gb of offline web browsing",
+   "url": "https://ploum.net/2026-12-17-5years-offpunk.html",
+   "source": "Lobsters",
+   "source_category": "Development",
+   "published": "2026-12-17T22:07:05+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "b6a18d99a4ec",
+   "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
+   "source": "NASA News Releases",
+   "source_category": "Science & space",
+   "published": "2026-12-17T22:05:52+00:00",
+   "summary": "Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars Odyssey orbiter.",
    "also_covered_by": [],
    "topics": [
     "General IT"
@@ -16038,6 +16324,14 @@
      "title": "GitLab 19.7 released",
      "url": "https://docs.gitlab.com/releases/19/gitlab-19-7-released/",
      "published": "2026-12-17T00:00:00+00:00"
+    },
+    {
+     "id": "4bef8c6175e9",
+     "source": "AWS Security Bulletins",
+     "title": "PHP Foundation Security Releases – December 17, 2026",
+     "url": "https://aws.amazon.com/security/security-bulletins/rss/2026-232-aws/",
+     "summary": "Bulletin ID: 2026-232-AWS Publication Date: 12/17/2026 14:00 PM PST Description: AWS is aware of security releases that the PHP Foundation published on December 17, 2026. PHP versions 8.2.37, 8.3.38, 8.4.29, 8.5.14, and 8.6.1 address 15 issues across the PHP 8.2, 8.3, 8.4, 8.5, and 8.6 branches.",
+     "published": "2026-12-17T22:42:51+00:00"
     }
    ],
    "topics": [
