@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "generated": "2026-12-17T13:01:42+00:00",
+ "generated": "2026-12-17T13:16:39+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -114,7 +114,7 @@
   {
    "source": "Windows IT Pro Blog",
    "fetched": 20,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -143,9 +143,9 @@
   },
   {
    "source": "SANS NewsBites",
-   "fetched": 0,
+   "fetched": 1,
    "recent": 0,
-   "error": "Page fetched but no items found; the site's layout may have changed"
+   "error": null
   },
   {
    "source": "MITRE ATT&CK Blog",
@@ -168,7 +168,7 @@
   {
    "source": "Tom's Hardware",
    "fetched": 50,
-   "recent": 31,
+   "recent": 33,
    "error": null
   },
   {
@@ -318,7 +318,7 @@
   {
    "source": "Brent Ozar",
    "fetched": 4,
-   "recent": 1,
+   "recent": 2,
    "error": null
   },
   {
@@ -341,9 +341,9 @@
   },
   {
    "source": "Mike Dietrich (Oracle upgrades)",
-   "fetched": 25,
-   "recent": 2,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "NotAFeed: Got a web page instead of the feed; likely a temporary error or bot-check page"
   },
   {
    "source": "Oracle-Base",
@@ -804,7 +804,7 @@
   {
    "source": "Microsoft Intune Blog",
    "fetched": 20,
-   "recent": 2,
+   "recent": 0,
    "error": null
   },
   {
@@ -1080,7 +1080,7 @@
   {
    "source": "Petri IT Knowledgebase",
    "fetched": 10,
-   "recent": 3,
+   "recent": 4,
    "error": null
   },
   {
@@ -1098,13 +1098,13 @@
   {
    "source": "Exchange Team Blog",
    "fetched": 20,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
    "source": "Core Infrastructure and Security Blog",
    "fetched": 20,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -1499,9 +1499,9 @@
   },
   {
    "source": "Neowin",
-   "fetched": 40,
-   "recent": 40,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "source": "NIST Cybersecurity Insights",
@@ -1644,7 +1644,7 @@
   {
    "source": "ScienceDaily Computers & Math",
    "fetched": 60,
-   "recent": 1,
+   "recent": 2,
    "error": null
   },
   {
@@ -1656,7 +1656,7 @@
   {
    "source": "heise online (English)",
    "fetched": 150,
-   "recent": 55,
+   "recent": 59,
    "error": null
   },
   {
@@ -1680,7 +1680,7 @@
   {
    "source": "VnExpress International (Tech)",
    "fetched": 60,
-   "recent": 6,
+   "recent": 7,
    "error": null
   },
   {
@@ -1704,7 +1704,7 @@
   {
    "source": "9to5Mac",
    "fetched": 100,
-   "recent": 28,
+   "recent": 29,
    "error": null
   },
   {
@@ -2009,7 +2009,7 @@
   },
   {
    "source": "Accessibility news (Google News)",
-   "fetched": 15,
+   "fetched": 14,
    "recent": 8,
    "error": null
   },
@@ -2070,7 +2070,7 @@
   {
    "source": "Zscaler trust",
    "fetched": 126,
-   "recent": 2,
+   "recent": 0,
    "error": null
   },
   {
@@ -2184,7 +2184,7 @@
   {
    "source": "9to5Google",
    "fetched": 82,
-   "recent": 19,
+   "recent": 18,
    "error": null
   },
   {
@@ -2286,7 +2286,7 @@
   {
    "source": "Virtualization Howto",
    "fetched": 10,
-   "recent": 1,
+   "recent": 2,
    "error": null
   },
   {
@@ -2465,9 +2465,9 @@
   },
   {
    "source": "Google DeepMind blog",
-   "fetched": 100,
-   "recent": 2,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
   },
   {
    "source": "SonicWall PSIRT",
@@ -2514,7 +2514,7 @@
   {
    "source": "The Deep View",
    "fetched": 25,
-   "recent": 4,
+   "recent": 3,
    "error": null
   },
   {
@@ -2639,9 +2639,9 @@
   },
   {
    "source": "Daniel Lemire",
-   "fetched": 40,
-   "recent": 3,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "NotAFeed: Got a web page instead of the feed; likely a temporary error or bot-check page"
   },
   {
    "source": "Armin Ronacher",
@@ -2657,6 +2657,115 @@
   }
  ],
  "items": [
+  {
+   "id": "03f255c79486",
+   "title": "The PSPO Perfect Storm: How a 2025 Upgrade Caused 100% CPU Usage",
+   "url": "https://www.brentozar.com/archive/2026/12/the-pspo-perfect-storm-a-2025-upgrade-caused-100-cpu-usage/",
+   "source": "Brent Ozar",
+   "source_category": "Databases",
+   "published": "2026-12-17T13:15:55+00:00",
+   "summary": "The short story: if your Entity Framework code doesn’t correctly specify parameter length, you can be in for a real world of hurt when you “upgrade” to newer compatibility levels. By no means am I saying newer compatibility levels are bad, or that PSPO is bad! They’re great, especially in SQL Server 2025 – but […]",
+   "also_covered_by": [],
+   "topics": [
+    "Microsoft & Windows",
+    "Hardware",
+    "Databases",
+    "System administration"
+   ]
+  },
+  {
+   "id": "871dd78cd989",
+   "title": "Retro enthusiast vibe codes prototype 3D engine for NES with GPT-6.3 Astra",
+   "url": "https://www.tomshardware.com/video-games/nintendo/retro-enthusiast-vibe-codes-prototype-3d-engine-for-nes-with-gpt-6-3-astra-bx3d-brings-mario64-style-action-to-the-43-year-old-8-bit-console",
+   "source": "Tom's Hardware",
+   "source_category": "Hardware",
+   "published": "2026-12-17T13:08:05+00:00",
+   "summary": "A vibe-coded prototype 3D engine for the original Nintendo console from the 1980s appears to deliver next-next generation graphics to the ancient platform.",
+   "also_covered_by": [],
+   "topics": [
+    "Game development"
+   ]
+  },
+  {
+   "id": "0fe4b69c7452",
+   "title": "Exchange Online Gets New Message Trace Retention Options With a 365-Day Lock",
+   "url": "https://petri.com/exchange-online-custom-message-trace-retention/",
+   "source": "Petri IT Knowledgebase",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-17T13:07:48+00:00",
+   "summary": "Microsoft has announced that customized Message Trace retention in Exchange Online will become generally available on December 30, 2026. This feature allows organizations to shorten the retention period for email tracking records to meet specific regulatory, legal, or internal compliance requirements.",
+   "also_covered_by": [],
+   "topics": [
+    "Microsoft & Windows",
+    "System administration",
+    "Policy & regulation"
+   ]
+  },
+  {
+   "id": "37970a93fe1f",
+   "title": "Vision Pro may be dead, but I believe the tech still has a future",
+   "url": "https://9to5mac.com/2026/12/17/vision-pro-may-be-dead-but-i-believe-the-tech-still-has-a-future/",
+   "source": "9to5Mac",
+   "source_category": "IT industry",
+   "published": "2026-12-17T13:07:14+00:00",
+   "summary": "A report yesterday gave a very strong impression that Vision Pro as a product is dead. It appears Apple may have near-ceased manufacturing the device some time ago and is now getting close to running out of what little stock remains .",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "c69616149c5c",
+   "title": "Samsung expands Taylor, Texas site to five fabs in up to $133 billion plan",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/samsung-expands-taylor-texas-site-to-five-fabs-in-up-to-usd133-billion-plan-adds-2nm-and-below-logic-hbm-base-dies-and-packaging-support",
+   "source": "Tom's Hardware",
+   "source_category": "Hardware",
+   "published": "2026-12-17T13:05:00+00:00",
+   "summary": "Samsung plans three more fabs in Taylor, Texas, raising its investment in the state to as much as $133 billion.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "8786b652a6c2",
+   "title": "US Senate aide: the Banking Committee will ask Nvidia Chair Harvey Jones, three directors, Tim Teter, and US official Jeffrey Kessler to testify in public",
+   "url": "https://www.techmeme.com/261217/p29#a261217p29",
+   "source": "Techmeme",
+   "source_category": "IT industry",
+   "published": "2026-12-17T13:05:00+00:00",
+   "summary": "Courtney Rozen / Reuters : US Senate aide: the Banking Committee will ask Nvidia Chair Harvey Jones, three directors, Tim Teter, and US official Jeffrey Kessler to testify in public — The leaders of the US Senate Banking Committee will ask Nvidia's (NVDA.O) board chair Harvey Jones and three directors overseeing …",
+   "also_covered_by": [],
+   "topics": [
+    "Hardware"
+   ]
+  },
+  {
+   "id": "cc1428b07cb2",
+   "title": "Before connecting AI to ERP systems, answer these 5 questions",
+   "url": "https://www.cio.com/article/4261801/before-connecting-ai-to-erp-systems-answer-these-5-questions.html",
+   "source": "CIO.com",
+   "source_category": "IT industry",
+   "published": "2026-12-17T13:02:00+00:00",
+   "summary": "As a consultant who helps businesses plan and implement Enterprise Resource Planning (ERP) platform modernization initiatives, I spend much of my time responding to requests from CIOs and other IT leaders who want to deploy AI solutions that integrate with their ERP systems.",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "id": "13111a252a93",
+   "title": "Licensing deal lets Anker resume Qi charger sales in Germany",
+   "url": "https://www.heise.de/en/news/Licensing-deal-lets-Anker-resume-Qi-charger-sales-in-Germany-11564605.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
+   "source": "heise online (English)",
+   "source_category": "IT industry",
+   "published": "2026-12-17T13:01:00+00:00",
+   "summary": "Anker had to halt sales of some wireless chargers, including in Germany, because of a patent lawsuit. Now most are back.",
+   "also_covered_by": [],
+   "topics": [
+    "Policy & regulation"
+   ]
+  },
   {
    "id": "f620f8aea54c",
    "title": "ARTEX-Like Frameworks Account for Third of Critical Incidents",
@@ -2685,6 +2794,46 @@
     "AI",
     "Development",
     "Embedded & IoT"
+   ]
+  },
+  {
+   "id": "ea27dcd337a5",
+   "title": "Germany commandeers Android malware to warn victims of device infections",
+   "url": "https://therecord.media/germany-android-malware-infection",
+   "source": "The Record",
+   "source_category": "Security",
+   "published": "2026-12-17T13:00:00+00:00",
+   "summary": "Germany’s cybersecurity agency has commandeered the command-and-control infrastructure for a strain of malware that comes pre-installed on cheap Android tablets to send a pop-up warning owners that their devices are infected.",
+   "also_covered_by": [],
+   "topics": [
+    "Threats & malware",
+    "Pen testing & red team"
+   ]
+  },
+  {
+   "id": "25f1c8dfa3c6",
+   "title": "BibTeX meets Git: JabRef 6.0 cleans up your bibliography",
+   "url": "https://www.heise.de/en/news/BibTeX-meets-Git-JabRef-6-0-cleans-up-your-bibliography-11564579.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
+   "source": "heise online (English)",
+   "source_category": "IT industry",
+   "published": "2026-12-17T13:00:00+00:00",
+   "summary": "Free bibliographic manager JabRef 6.0 merges BibTeX changes field by field through Git and exchanges citations directly with Zotero in LibreOffice.",
+   "also_covered_by": [],
+   "topics": [
+    "Development"
+   ]
+  },
+  {
+   "id": "4b65b2ff3071",
+   "title": "Apple lets users switch apps and transfer data in iOS 27.2",
+   "url": "https://www.heise.de/en/news/Apple-lets-users-switch-apps-and-transfer-data-in-iOS-27-2-11564505.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
+   "source": "heise online (English)",
+   "source_category": "IT industry",
+   "published": "2026-12-17T12:57:00+00:00",
+   "summary": "With iOS 27.2 and iPadOS 27.2, developers can offer users the option to switch to a new app with their data and settings.",
+   "also_covered_by": [],
+   "topics": [
+    "Development"
    ]
   },
   {
@@ -3577,7 +3726,16 @@
    "source_category": "Security",
    "published": "2026-12-17T11:53:15+00:00",
    "summary": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process.",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "00a8b76d2ad9",
+     "source": "4sysops",
+     "title": "Microsoft confirms IIS2Bleed exploitation as CISA sets Saturday patch deadline",
+     "url": "https://4sysops.com/archives/microsoft-confirms-iis2bleed-exploitation-as-cisa-sets-saturday-patch-deadline/",
+     "summary": "Microsoft now says it has solid evidence that attackers are exploiting IIS2Bleed, a high-severity Windows HTTP.sys flaw that can expose ASP.NET secrets and, under some configurations, lead to remote code execution.",
+     "published": "2026-12-17T13:04:58+00:00"
+    }
+   ],
    "topics": [
     "Vulnerabilities & patches",
     "Microsoft & Windows",
@@ -4113,7 +4271,8 @@
    "also_covered_by": [],
    "topics": [
     "Policy & regulation"
-   ]
+   ],
+   "follow_up_of": "a45342a3dd66"
   },
   {
    "id": "ec2f26c62374",
@@ -4181,6 +4340,22 @@
      "url": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html",
      "summary": "Comments",
      "published": "2026-12-17T11:25:20+00:00"
+    },
+    {
+     "id": "895eb4597f0f",
+     "source": "heise online (English)",
+     "title": "Addictive video feed: EU hits TikTok with multibillion-euro fine",
+     "url": "https://www.heise.de/en/news/Addictive-video-feed-EU-hits-TikTok-with-multibillion-euro-fine-11564555.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
+     "summary": "The EU Commission says TikTok poses a high risk of addiction for teens and isn’t doing enough to address it — and has imposed a record fine.",
+     "published": "2026-12-17T12:59:00+00:00"
+    },
+    {
+     "id": "07bf0dc19eae",
+     "source": "VnExpress International (Tech)",
+     "title": "EU fines TikTok $2B for 'harmful impact' on users",
+     "url": "https://e.vnexpress.net/news/tech/tech-news/eu-fines-tiktok-2b-for-harmful-impact-on-users-5155347.html",
+     "summary": "The EU announced Thursday a fine of 1.91 billion euros (US$2 billion) against TikTok for failing to protect users, especially children, from what it called the \"harmful impact of its addictive design\" -- which TikTok said it would appeal.",
+     "published": "2026-12-17T13:00:07+00:00"
     }
    ],
    "topics": [
@@ -5409,7 +5584,16 @@
    "source_category": "Windows & M365 admin",
    "published": "2026-12-17T09:00:44+00:00",
    "summary": "There’s a scene in the recent Netflix movie Bad Day in which the Cameron Diaz character goes to a bank and tries to use her ATM card. It had both me and my sister laughing. You can see a bit of it in the preview. The bank teller tells her various ways to try to […]",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "7ad494633244",
+     "source": "Inside Higher Ed",
+     "title": "More Like a Business?",
+     "url": "https://www.insidehighered.com/opinion/views/2026/12/17/university-governance-and-nvidia-opinion",
+     "summary": "More Like a Business? Elizabeth Redden Thu, 12/17/2026 - 03:00 AM The Nvidia scandal should make us think twice about what works for university governance. Byline(s) Frank Fernandez Neal H. Hutchens",
+     "published": "2026-12-17T08:00:00+00:00"
+    }
+   ],
    "topics": [
     "General IT"
    ]
@@ -5478,7 +5662,16 @@
    "source_category": "Security",
    "published": "2026-12-17T08:47:35+00:00",
    "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC.",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "89a3ecf1805c",
+     "source": "4sysops",
+     "title": "PHP admins: critical security release lands December 17 for all supported versions",
+     "url": "https://4sysops.com/archives/php-admins-critical-security-release-lands-december-17-for-all-supported-versions/",
+     "summary": "PHP, the server-side scripting language behind many web applications, has scheduled a critical security release for December 17, 2026, between 14:00 and 14:30 UTC. The PHP Foundation rates the most severe issues as critical and says they affect all supported PHP versions.",
+     "published": "2026-12-17T13:04:59+00:00"
+    }
+   ],
    "topics": [
     "Vulnerabilities & patches",
     "Development",
@@ -5809,6 +6002,123 @@
     "Cloud & infrastructure",
     "AI",
     "Hardware"
+   ]
+  },
+  {
+   "id": "a8d11f263703",
+   "title": "College Sports Overhaul Passes the House",
+   "url": "https://www.insidehighered.com/news/quick-takes/2026/12/17/senate-eyes-college-sports-overhaul-after-house-vote",
+   "source": "Inside Higher Ed",
+   "source_category": "Higher ed",
+   "published": "2026-12-17T08:00:00+00:00",
+   "summary": "College Sports Overhaul Passes the House Katherine Knott Thu, 12/17/2026 - 03:00 AM Byline(s) Jessica Blake",
+   "also_covered_by": [],
+   "topics": [
+    "Higher education"
+   ]
+  },
+  {
+   "id": "1efdc194b27f",
+   "title": "AmeriCorps Union Settles With Trump Over Layoffs, Grant Cuts",
+   "url": "https://www.insidehighered.com/news/quick-takes/2026/12/17/americorps-union-settles-lawsuit-over-layoffs-grant-cuts",
+   "source": "Inside Higher Ed",
+   "source_category": "Higher ed",
+   "published": "2026-12-17T08:00:00+00:00",
+   "summary": "AmeriCorps Union Settles With Trump Over Layoffs, Grant Cuts Katherine Knott Thu, 12/17/2026 - 03:00 AM Byline(s) Jessica Blake",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "1190a10245c9",
+   "title": "UNC Aims to Decrease Number of Nonresident Freshmen",
+   "url": "https://www.insidehighered.com/news/quick-takes/2026/12/17/unc-aims-decrease-number-nonresident-freshmen",
+   "source": "Inside Higher Ed",
+   "source_category": "Higher ed",
+   "published": "2026-12-17T08:00:00+00:00",
+   "summary": "UNC Aims to Decrease Number of Nonresident Freshmen Johanna Alonso Thu, 12/17/2026 - 03:00 AM Byline(s) Johanna Alonso",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "426938a69b56",
+   "title": "Where FIRE and the AAUP Align on Academic Freedom",
+   "url": "https://www.insidehighered.com/news/faculty/academic-freedom/2026/12/17/where-fire-and-aaup-align-academic-freedom",
+   "source": "Inside Higher Ed",
+   "source_category": "Higher ed",
+   "published": "2026-12-17T08:00:00+00:00",
+   "summary": "Where FIRE and the AAUP Align on Academic Freedom Emma Whitford Thu, 12/17/2026 - 03:00 AM The new FIRE statement on academic freedom splits with the AAUP’s legacy document in several key ways, including over tenure. Byline(s) Emma Whitford",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "66bdf5fc48b4",
+   "title": "From Turfgrass to Queen Bey: The Higher Ed Stories That Won Me Over",
+   "url": "https://www.insidehighered.com/opinion/columns/editors-note/2026/12/17/higher-ed-stories-won-me-over",
+   "source": "Inside Higher Ed",
+   "source_category": "Higher ed",
+   "published": "2026-12-17T08:00:00+00:00",
+   "summary": "From Turfgrass to Queen Bey: The Higher Ed Stories That Won Me Over sara.custer@in… Thu, 12/17/2026 - 03:00 AM The research, teaching and people across the sector that turned a professional skeptic into a believer in 2026. Byline(s) Sara Custer",
+   "also_covered_by": [],
+   "topics": [
+    "Higher education"
+   ]
+  },
+  {
+   "id": "bfa0df4f31fc",
+   "title": "Chinese Universities Backed by Billionaires ‘Not to Be Scoffed At’",
+   "url": "https://www.insidehighered.com/news/institutions/2026/12/17/dont-scoff-chinese-universities-backed-billionaires",
+   "source": "Inside Higher Ed",
+   "source_category": "Higher ed",
+   "published": "2026-12-17T08:00:00+00:00",
+   "summary": "Chinese Universities Backed by Billionaires ‘Not to Be Scoffed At’ Susan H. Greenberg Thu, 12/17/2026 - 03:00 AM New model of research-intensive institutions could prove to be a “new paradigm” in China, but experts say success will depend on whether founders are committed to the long haul.",
+   "also_covered_by": [],
+   "topics": [
+    "Higher education"
+   ]
+  },
+  {
+   "id": "be425a25f4ee",
+   "title": "Evaluating Workforce Pell’s First Months",
+   "url": "https://www.insidehighered.com/news/tech-innovation/alternative-credentials/2026/12/17/evaluating-workforce-pells-first-months",
+   "source": "Inside Higher Ed",
+   "source_category": "Higher ed",
+   "published": "2026-12-17T08:00:00+00:00",
+   "summary": "Evaluating Workforce Pell’s First Months Sara Weissman Thu, 12/17/2026 - 03:00 AM Lawmakers are happy with the rollout of the aid program over all, though some Congress members and experts described growing pains. Byline(s) Sara Weissman",
+   "also_covered_by": [],
+   "topics": [
+    "Policy & regulation"
+   ]
+  },
+  {
+   "id": "8c4cb0c89616",
+   "title": "The Year in Photos: 2026",
+   "url": "https://www.insidehighered.com/news/2026/12/17/2026-year-photos",
+   "source": "Inside Higher Ed",
+   "source_category": "Higher ed",
+   "published": "2026-12-17T08:00:00+00:00",
+   "summary": "The Year in Photos: 2026 justin.morriso… Thu, 12/17/2026 - 03:00 AM Looking back at the year through images that shaped it. Byline(s) IHE Staff",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "975f970df213",
+   "title": "Mansfield Campus Closure Vote Postponed After Governor Intervenes",
+   "url": "https://www.insidehighered.com/news/quick-takes/2026/12/17/mansfield-closure-vote-postponed-after-governor-intervenes",
+   "source": "Inside Higher Ed",
+   "source_category": "Higher ed",
+   "published": "2026-12-17T08:00:00+00:00",
+   "summary": "Mansfield Campus Closure Vote Postponed After Governor Intervenes Ryan Quinn Thu, 12/17/2026 - 03:00 AM Byline(s) Ryan Quinn",
+   "also_covered_by": [],
+   "topics": [
+    "Higher education"
    ]
   },
   {
@@ -6864,6 +7174,19 @@
    ]
   },
   {
+   "id": "64911532ff46",
+   "title": "A clever physics trick could capture the sunlight that solar panels miss",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261212075343.htm",
+   "source": "ScienceDaily Computers & Math",
+   "source_category": "Science & space",
+   "published": "2026-12-17T04:21:43+00:00",
+   "summary": "Researchers have devised a promising way to turn graphene into a more effective light-harvesting material using magnetic fields and electrical voltages. The approach could unlock a largely untapped source of solar energy by harnessing infrared light that conventional silicon solar cells cannot convert into electricity.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
    "id": "c0c6a7683368",
    "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
    "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
@@ -7245,6 +7568,19 @@
    "topics": [
     "Vulnerabilities & patches",
     "Linux & open source"
+   ]
+  },
+  {
+   "id": "884ae319ba5f",
+   "title": "Salesforce Now Lets Teams Turn Claude Prompts Into Sales Quotes",
+   "url": "https://www.eweek.com/news/salesforce-claude-sales-quotes/",
+   "source": "eWeek",
+   "source_category": "IT industry",
+   "published": "2026-12-16T16:00:00+00:00",
+   "summary": "Salesforce in Claude can turn a prompt into a sales quote or order, but enterprise teams still need the right licenses and approval controls.",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
    ]
   },
   {
