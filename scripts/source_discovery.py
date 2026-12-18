@@ -119,6 +119,13 @@ DECLINED = {
     "techfundingnews.com": "startup funding rounds",
     "ventureburn.com": "startup funding rounds",
     "thedrive.com": "car news",
+    # Reviewed 2026-12-18
+    "carette.xyz": "personal blog on mixed topics",
+    "hexagonmath.org": "maths preprint firehose, papers rather than news",
+    "maths.org": "maths magazine, not IT; rarely updated",
+    "meta.ai": "product site, no feed found; Meta Engineering is already a source",
+    "usatoday.com": "general news, no working tech feed found",
+    "workers.dev": "shared host (see MULTI_TENANT); this drops the old combined entry, subdomains still count",
 }
 # Outlets with a paywall or registration wall on most articles; never suggested or checked
 PAYWALLED = {
@@ -134,7 +141,7 @@ PAYWALL_MARKER = re.compile(r'"isAccessibleForFree"\s*:\s*"?false', re.I)
 MULTI_TENANT = (
     "substack.com", "medium.com", "github.io", "gitlab.io", "blogspot.com", "wordpress.com",
     "bearblog.dev", "micro.blog", "tumblr.com", "ghost.io", "netlify.app", "vercel.app",
-    "pages.dev", "neocities.org", "svbtle.com", "hashnode.dev", "dev.to",
+    "pages.dev", "neocities.org", "svbtle.com", "hashnode.dev", "dev.to", "workers.dev",
 )
 SECOND_LEVEL = {"co", "com", "org", "net", "ac", "gov", "edu", "ne", "or"}
 # One outlet under several registrable domains: every alias counts as the canonical site, so a source
