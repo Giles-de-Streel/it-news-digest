@@ -386,6 +386,7 @@
     const box = $("#news");
     if (!list.length && !cves.length) {
       box.replaceChildren(el("p", { class: "empty", text: items.length ? "Nothing matches these filters." : "No stories for this day yet." }));
+      renderJump(box);
       return;
     }
     // A source picked in the drop-down: one flat list of that outlet's own articles, newest first
@@ -398,6 +399,7 @@
         cves.length && !cveFirst ? cveSection(cves) : null,
       ].filter(Boolean));
       addMoreToggles(box);
+      renderJump(box);
       return;
     }
     // Follow-ups move under their story while it's on the list; a search shows them as stories again
@@ -440,26 +442,33 @@
     const cveBlock = cves.length ? cveSection(cves) : null;
     // A search that looks like a CVE ID puts the CVE matches first; otherwise they follow the stories
     const cveFirst = /cve-\d/i.test(state.query);
+    // Section sizes for the jump links
+    const counted = (n, sec) => { sec.dataset.count = n; return sec; };
+    const vulnSection = vulns.length ? counted(vulns.length, section("Current vulnerabilities",
+      `${vulns.length} ${vulns.length === 1 ? "story mentions" : "stories mention"} a CVE scored High (7.0+) or Critical (9.0+), highest score first`, vulns, [], capped)) : null;
+    const incidentSection = incidents.length ? counted(incidents.length, section("Breaches & attacks",
+      `${incidents.length} ${incidents.length === 1 ? "story" : "stories"} about an organization being breached, hacked or hit by a cyberattack, newest first`, incidents, [], capped)) : null;
+    // Side by side on wide screens (style.css). List layout only, and not for a search, whose
+    // uncapped lists can differ a lot in length.
+    const paired = vulnSection && incidentSection && capped && state.layout === "list";
     // replaceChildren() turns a null argument into the text "null", so drop the empty section
     box.replaceChildren(...[
       cveFirst ? cveBlock : null,
-      top.length ? section("Most reported", state.dayData?.front_page
+      top.length ? counted(top.length, section("Most reported", state.dayData?.front_page
         ? `${top.length} ${top.length === 1 ? "story" : "stories"} reported by two or more outlets in the last 24 hours, most widely and most recently covered first`
-        : `${top.length} ${top.length === 1 ? "story" : "stories"} covered by more than one source`, top, [], capped) : null,
-      vulns.length ? section("Current vulnerabilities",
-        `${vulns.length} ${vulns.length === 1 ? "story mentions" : "stories mention"} a CVE scored High (7.0+) or Critical (9.0+), highest score first`, vulns, [], capped) : null,
-      incidents.length ? section("Breaches & attacks",
-        `${incidents.length} ${incidents.length === 1 ? "story" : "stories"} about an organization being breached, hacked or hit by a cyberattack, newest first`, incidents, [], capped) : null,
-      rest.length ? section(top.length || vulns.length || incidents.length ? "Other stories" : "Stories",
+        : `${top.length} ${top.length === 1 ? "story" : "stories"} covered by more than one source`, top, [], capped)) : null,
+      ...(paired ? [el("div", { class: "news-pair" }, vulnSection, incidentSection)] : [vulnSection, incidentSection]),
+      rest.length ? counted(rest.length, section(top.length || vulns.length || incidents.length ? "Other stories" : "Stories",
         `${rest.length} from a single outlet${state.dayData?.front_page ? " (or one outlet and a link aggregator)" : ""}, newest first${folded.size ? `; at most ${SOURCE_CAP} per source shown, the rest are folded below` : ""}`,
-        shown, more, capped) : null,
-      streams.length ? el("section", { class: "news-section" },
+        shown, more, capped)) : null,
+      streams.length ? counted(streamed.length, el("section", { class: "news-section" },
         el("div", { class: "section-head" }, el("h2", { text: "Release notes and advisories" }),
           el("span", { class: "muted", text: `${streamed.length} posts from high-volume update feeds, newest first; picking a topic or source lists them with the other stories` })),
-        ...streams) : null,
+        ...streams)) : null,
       cveFirst ? null : cveBlock,
     ].filter(Boolean));
     addMoreToggles(box);
+    renderJump(box);
   }
 
   // The picked source's own version of a story: as-is when it is the lead outlet, otherwise its own
@@ -781,6 +790,55 @@
       : [el("p", { class: "empty", text: searching ? "Nothing matches these filters." : "Nothing for these days." })]));
     addMoreToggles(box);
   }
+
+  // ---------- Jump links ----------
+  // One button per section on the News tab, inside the sticky filter bar. The section being read is
+  // highlighted; two sections side by side (.news-pair) are highlighted together.
+  const JUMP_LABELS = { "Current vulnerabilities": "Vulnerabilities", "Breaches & attacks": "Breaches", "Release notes and advisories": "Release notes" };
+  let jumps = []; // [{ section, button }]
+
+  // Lower edge of the bars that stay pinned while scrolling (on phones only the filter bar does)
+  function pinnedBottom() {
+    const bar = $(".news-main .filters");
+    return (parseFloat(getComputedStyle(bar).top) || 0) + bar.getBoundingClientRect().height;
+  }
+
+  function renderJump(box) {
+    const nav = $("#jump-nav");
+    const sections = [...box.querySelectorAll(".news-section")];
+    jumps = sections.length < 2 ? [] : sections.map((section) => {
+      const h2 = section.querySelector("h2");
+      const button = el("button", { type: "button", class: "jump" }, JUMP_LABELS[h2.textContent] || h2.textContent,
+        section.dataset.count ? el("span", { class: "jump-n", text: section.dataset.count }) : "");
+      button.addEventListener("click", () => {
+        window.scrollTo({ top: window.scrollY + section.getBoundingClientRect().top - pinnedBottom() - 8 });
+        h2.tabIndex = -1;
+        h2.focus({ preventScroll: true }); // keyboard and screen-reader users continue from the section
+      });
+      return { section, button };
+    });
+    nav.hidden = !jumps.length;
+    nav.replaceChildren(...jumps.map((j) => j.button));
+    markJump();
+  }
+
+  function markJump() {
+    if (!jumps.length || $("#view-news").hidden) return;
+    const line = pinnedBottom() + 16;
+    const tops = jumps.map((j) => j.section.getBoundingClientRect().top);
+    let at = 0;
+    tops.forEach((t, i) => { if (t <= line) at = i; });
+    const page = document.documentElement;
+    if (window.scrollY > 0 && window.scrollY + window.innerHeight >= page.scrollHeight - 2) at = jumps.length - 1;
+    jumps.forEach((j, i) => {
+      if (Math.abs(tops[i] - tops[at]) < 2) j.button.setAttribute("aria-current", "true");
+      else j.button.removeAttribute("aria-current");
+    });
+  }
+  let jumpFrame = 0;
+  const queueMarkJump = () => { jumpFrame ||= requestAnimationFrame(() => { jumpFrame = 0; markJump(); }); };
+  window.addEventListener("scroll", queueMarkJump, { passive: true });
+  window.addEventListener("resize", queueMarkJump);
 
   // With cap set, the first SECTION_CAP stories show and the rest fold into a "N more stories" drop-down
   function section(title, note, items, extra = [], cap = false) {

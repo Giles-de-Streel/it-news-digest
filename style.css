@@ -156,7 +156,7 @@
   box-shadow: inset 0 1px 0 var(--chrome-hi), inset 0 -1px 0 var(--chrome-lo), 0 2px 6px rgba(20, 24, 30, .22);
 }
 /* plain buttons and fields only: the header icon toggles, nav items, More links and search clear stay bare */
-:root[data-theme="chrome"] button:not(.scene-toggle, .theme-toggle, .clippy-toggle, .apple-toggle, .tux-toggle, .dice-toggle, .dice-close, .dice-opt[aria-pressed="true"], .more-toggle, .search-clear, .nav-item, .tabs button, .seg button, .count-btn, .chip.on),
+:root[data-theme="chrome"] button:not(.scene-toggle, .theme-toggle, .clippy-toggle, .apple-toggle, .tux-toggle, .dice-toggle, .dice-close, .dice-opt[aria-pressed="true"], .more-toggle, .search-clear, .nav-item, .tabs button, .seg button, .count-btn, .jump, .chip.on),
 :root[data-theme="chrome"] select, :root[data-theme="chrome"] input:not([type="checkbox"], [type="radio"]) {
   background: var(--chrome-metal);
   box-shadow: inset 0 1px 0 var(--chrome-hi), 0 1px 2px rgba(20, 24, 30, .25);
@@ -1214,3 +1214,30 @@ button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px s
 .scene-off .apple-toggle[aria-pressed="true"] .apple-body, .scene-off .tux-toggle[aria-pressed="true"] .tux-body,
 .scene-off .filter-head .filter-mascot svg, .scene-off .filter-head .filter-mascot .clip-body,
 .scene-off .filter-head .filter-mascot .tux-body, .scene-off .filter-head .filter-mascot .apple-body { animation: none !important; }
+
+/* ---------- Jump links and wide-screen layout (News tab) ---------- */
+/* A row of section links inside the sticky filter bar; scrolls sideways when it doesn't fit */
+.jump-nav { flex: 1 0 100%; min-width: 0; display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; }
+.jump-nav::-webkit-scrollbar { display: none; }
+.jump-nav[hidden] { display: none; }
+:root .jump-nav .jump { flex: none; display: inline-flex; align-items: baseline; gap: 6px; padding: 3px 10px; border: 0; border-bottom: 2px solid transparent; border-radius: 6px 6px 0 0;
+  background: none; box-shadow: none; text-shadow: none; color: var(--muted); font-size: 13.5px; font-weight: 600; white-space: nowrap; }
+:root .jump-nav .jump:hover { color: var(--text); background: var(--accent-soft); }
+:root .jump-nav .jump[aria-current="true"] { color: var(--text); border-bottom-color: var(--accent); }
+.jump-nav .jump:focus-visible { outline-offset: -2px; } /* the scrolling row would clip an outer ring */
+.jump-n { font-size: 12.5px; font-weight: 500; color: var(--muted); font-variant-numeric: tabular-nums; }
+.news-section h2:focus { outline: none; } /* focused by script after a jump, not a control */
+
+@media (min-width: 1600px) {
+  .news-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 16px; align-items: start; }
+  /* Half-width rows: headline on its own line; badges, source and time under it */
+  .news-pair .row { justify-content: flex-start; gap: 3px 10px; }
+  .news-pair .row-main { display: contents; }
+  .news-pair .row-title { flex: 1 1 100%; }
+  .news-pair .row-badges { order: 1; }
+  .news-pair .row-meta { order: 2; }
+  .news-pair .row > .source-list { order: 3; }
+  /* Full-width lists: source and time start right after the headline column, not at the far edge */
+  #news > .news-section .row { justify-content: flex-start; }
+  #news > .news-section .row-main { flex: 0 1 960px; }
+}
