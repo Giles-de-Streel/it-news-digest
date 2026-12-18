@@ -125,6 +125,7 @@ DECLINED = {
     "maths.org": "maths magazine, not IT; rarely updated",
     "meta.ai": "product site, no feed found; Meta Engineering is already a source",
     "usatoday.com": "general news, no working tech feed found",
+    "platformengineering.org": "was a source; its RSS feed was removed in Dec 2026",
     "workers.dev": "shared host (see MULTI_TENANT); this drops the old combined entry, subdomains still count",
 }
 # Outlets with a paywall or registration wall on most articles; never suggested or checked
