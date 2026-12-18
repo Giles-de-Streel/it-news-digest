@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "generated": "2026-12-18T01:16:09+00:00",
+ "generated": "2026-12-18T01:31:03+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -42,7 +42,7 @@
   {
    "source": "SANS ISC",
    "fetched": 10,
-   "recent": 5,
+   "recent": 4,
    "error": null
   },
   {
@@ -161,8 +161,8 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 117,
-   "recent": 117,
+   "fetched": 122,
+   "recent": 122,
    "error": null
   },
   {
@@ -318,7 +318,7 @@
   {
    "source": "Brent Ozar",
    "fetched": 4,
-   "recent": 2,
+   "recent": 1,
    "error": null
   },
   {
@@ -425,8 +425,8 @@
   },
   {
    "source": "Huntress",
-   "fetched": 793,
-   "recent": 1,
+   "fetched": 795,
+   "recent": 3,
    "error": null
   },
   {
@@ -588,7 +588,7 @@
   {
    "source": "MIT Technology Review",
    "fetched": 10,
-   "recent": 7,
+   "recent": 6,
    "error": null
   },
   {
@@ -678,7 +678,7 @@
   {
    "source": "Red Hat security advisories (Important/Critical)",
    "fetched": 154,
-   "recent": 67,
+   "recent": 64,
    "error": null
   },
   {
@@ -690,7 +690,7 @@
   {
    "source": "Infosecurity Magazine",
    "fetched": 250,
-   "recent": 10,
+   "recent": 9,
    "error": null
   },
   {
@@ -1890,7 +1890,7 @@
   {
    "source": "Calcalist Tech",
    "fetched": 100,
-   "recent": 17,
+   "recent": 16,
    "error": null
   },
   {
@@ -2184,7 +2184,7 @@
   {
    "source": "9to5Google",
    "fetched": 81,
-   "recent": 25,
+   "recent": 24,
    "error": null
   },
   {
@@ -2465,9 +2465,9 @@
   },
   {
    "source": "Google DeepMind blog",
-   "fetched": 0,
-   "recent": 0,
-   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+   "fetched": 100,
+   "recent": 2,
+   "error": null
   },
   {
    "source": "SonicWall PSIRT",
@@ -2657,6 +2657,136 @@
   }
  ],
  "items": [
+  {
+   "id": "9081b7846a95",
+   "title": "CVE-2026-97392: Prism Coder provides persistent session memory for AI coding agents.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97392",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-18T01:17:52.030000+00:00",
+   "summary": "Prism Coder provides persistent session memory for AI coding agents. Prior to version 19.2.5, the HTTP bridge forwards network requests to the internal MCP gateway without authentication.",
+   "kind": "cve",
+   "cve": "CVE-2026-97392",
+   "cvss": {
+    "score": 9.4,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-97392",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "AI",
+    "Development",
+    "Networking",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "f1c05e7f60ab",
+   "title": "CVE-2026-155183: A weakness has been identified in DrayTek Vigor2960 up to 1.5.1.6.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155183",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-18T01:17:51.410000+00:00",
+   "summary": "A weakness has been identified in DrayTek Vigor2960 up to 1.5.1.6. The impacted element is the function sub_14914 of the file /cgi-bin/mainfunction.cgi. This manipulation of the argument mac_addr causes command injection. The attack is possible to be carried out remotely.",
+   "kind": "cve",
+   "cve": "CVE-2026-155183",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-155183",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "262c66edc19f",
+   "title": "CVE-2026-155182: A security flaw has been discovered in DrayTek Vigor2960 1.5.1.6.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155182",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-18T01:17:51.150000+00:00",
+   "summary": "A security flaw has been discovered in DrayTek Vigor2960 1.5.1.6. The affected element is an unknown function of the file mainfunction.cgi of the component cvmupload. The manipulation results in os command injection. The attack can be executed remotely.",
+   "kind": "cve",
+   "cve": "CVE-2026-155182",
+   "cvss": {
+    "score": 9.9,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-155182",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "534a0d8df1e1",
+   "title": "CVE-2026-155181: A vulnerability was identified in DrayTek Vigor2960 1.5.1.6.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155181",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-18T01:17:50.880000+00:00",
+   "summary": "A vulnerability was identified in DrayTek Vigor2960 1.5.1.6. Impacted is the function doAPMUpload of the file mainfunction.cgi of the component apmupload Handler. The manipulation leads to command injection. Remote exploitation of the attack is possible. The exploit is publicly available and might be used.",
+   "kind": "cve",
+   "cve": "CVE-2026-155181",
+   "cvss": {
+    "score": 9.9,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-155181",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "cfa69cd92c1a",
+   "title": "CVE-2026-134911: DPS Telecom NetGuardian 832A G5 associates web administrative authorization with the apparent source network…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-134911",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-18T01:17:46.360000+00:00",
+   "summary": "DPS Telecom NetGuardian 832A G5 associates web administrative authorization with the apparent source network address rather than a unique authenticated session. Another client whose requests appear to originate from an authorized address, such as through a shared network address or proxy, could obtain administrative…",
+   "kind": "cve",
+   "cve": "CVE-2026-134911",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-134911",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Networking",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "e4f52898c793",
+   "title": "Sources: several US megabanks suspect China and other state actors are behind many of the AI-fueled cyberattacks on banks, likely seeking financial system intel",
+   "url": "https://www.techmeme.com/261217/p65#a261217p65",
+   "source": "Techmeme",
+   "source_category": "IT industry",
+   "published": "2026-12-18T01:15:01+00:00",
+   "summary": "Gina Heeb / Wall Street Journal : Sources: several US megabanks suspect China and other state actors are behind many of the AI-fueled cyberattacks on banks, likely seeking financial system intel — Attackers appear to largely be seeking intelligence on the U.S. financial system, people familiar with the matter say",
+   "also_covered_by": [],
+   "topics": [
+    "AI",
+    "Hardware"
+   ]
+  },
   {
    "id": "231abe09ebeb",
    "title": "Proactive Leadership Communication as Part of Incident Management",
@@ -11338,6 +11468,19 @@
    ]
   },
   {
+   "id": "c50bf02f0a5f",
+   "title": "Everyday Pests in the Huntress Tragic Quadrant | Huntress",
+   "url": "https://www.huntress.com/blog/tragic-quadrant-everyday-pests",
+   "source": "Huntress",
+   "source_category": "Threat research",
+   "published": "2026-12-17T15:00:00+00:00",
+   "summary": "Exposed edge devices, ClickFix, and malicious attachments sit in the Tragic Quadrant's Everyday Pests corner. See the data and how to squash them early.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
    "id": "eb8595599a0a",
    "title": "House votes to extend powerful surveillance law, but faces obstacles in Senate",
    "url": "https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate",
@@ -12760,6 +12903,19 @@
    "also_covered_by": [],
    "topics": [
     "ITSM"
+   ]
+  },
+  {
+   "id": "50bb3b91af51",
+   "title": "macOS 27.3 Adds Granular Privacy Controls | Huntress",
+   "url": "https://www.huntress.com/blog/macos-tcc-privacy-controls",
+   "source": "Huntress",
+   "source_category": "Threat research",
+   "published": "2026-12-17T14:00:00+00:00",
+   "summary": "macOS 27.3 adds granular Full Disk Access and app-control permissions. Learn what changes for users and developers, and how to prepare.",
+   "also_covered_by": [],
+   "topics": [
+    "Development"
    ]
   },
   {
