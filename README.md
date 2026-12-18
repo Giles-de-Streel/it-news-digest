@@ -1,6 +1,6 @@
 # IT News
 
-A daily list of IT and security news from 444 sources, refreshed every 15 minutes, with the same story from different outlets merged into one entry. Stories reported by the most sources appear at the top.
+A daily list of IT and security news from 445 sources, refreshed every 15 minutes, with the same story from different outlets merged into one entry. Stories reported by the most sources appear at the top.
 
 Live page: https://giles-de-streel.github.io/it-news-digest/
 
@@ -175,4 +175,4 @@ Suggested sources reviewed (Dec 15 2026). All 27 sites on the suggestion list we
 
 Suggested sources reviewed (Dec 18 2026). Added (442 -> 445), each test-fetched with the fetcher's own code: Mistral AI News under IT industry (its feed is /news/rss, which discovery missed), David Álvarez Rosa under Development, and StatusGator outage reports under Cloud status (its blog is mostly product news, so `"category_include": "Early Warning Signals"` keeps only the outage write-ups). Declined, with the reason kept in `DECLINED`: carette.xyz, hexagonmath.org, maths.org, meta.ai and USA Today. workers.dev is now treated as a shared host, so each subdomain counts as its own site. Downdetector was checked too: no public RSS feed was found, and the site returns 403 to scripts.
 
-Dropped (Dec 18 2026, 445 -> 444): PlatformEngineering.org. Its feed has returned 404 since about Dec 15, the redesigned site offers no other one, and a Google News search for the site returns mostly glossary and event pages.
+Dropped (Dec 18 2026, 445 -> 444): PlatformEngineering.org. Its feed has returned 404 since about Dec 15, the redesigned site offers no other one, and a Google News search for the site returns mostly glossary and event pages. Platform Weekly (Luca Galante's newsletter, DevOps & automation) was added in its place (445).
