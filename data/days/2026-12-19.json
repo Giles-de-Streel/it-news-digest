@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "generated": "2026-12-19T08:02:29+00:00",
+ "generated": "2026-12-19T08:16:42+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -12,7 +12,7 @@
   {
    "source": "The Hacker News",
    "fetched": 50,
-   "recent": 14,
+   "recent": 15,
    "error": null
   },
   {
@@ -29,9 +29,9 @@
   },
   {
    "source": "Krebs on Security",
-   "fetched": 10,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "source": "Help Net Security",
@@ -61,7 +61,7 @@
    "source": "The Register",
    "fetched": 0,
    "recent": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "error": "NotAFeed: Got a web page instead of the feed (page title \"Are we human?\"); likely a temporary error or bot-check page"
   },
   {
    "source": "Ars Technica IT",
@@ -143,7 +143,7 @@
   },
   {
    "source": "SANS NewsBites",
-   "fetched": 1,
+   "fetched": 2,
    "recent": 0,
    "error": null
   },
@@ -181,7 +181,7 @@
    "source": "The Next Platform",
    "fetched": 0,
    "recent": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "error": "NotAFeed: Got a web page instead of the feed (page title \"Are we human?\"); likely a temporary error or bot-check page"
   },
   {
    "source": "Data Center Dynamics",
@@ -228,7 +228,7 @@
   {
    "source": "Lobsters",
    "fetched": 25,
-   "recent": 24,
+   "recent": 23,
    "error": null
   },
   {
@@ -665,9 +665,9 @@
   },
   {
    "source": "CERT-EU advisories",
-   "fetched": 0,
+   "fetched": 10,
    "recent": 0,
-   "error": "TimeoutError: The read operation timed out"
+   "error": null
   },
   {
    "source": "NCSC UK",
@@ -677,8 +677,8 @@
   },
   {
    "source": "Red Hat security advisories (Important/Critical)",
-   "fetched": 124,
-   "recent": 36,
+   "fetched": 123,
+   "recent": 37,
    "error": null
   },
   {
@@ -841,7 +841,7 @@
    "source": "Yellow Bricks",
    "fetched": 0,
    "recent": 0,
-   "error": "URLError: <urlopen error timed out>"
+   "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
   },
   {
    "source": "Nutanix.dev",
@@ -900,7 +900,7 @@
   {
    "source": "Red Hat Ansible blog",
    "fetched": 7,
-   "recent": 0,
+   "recent": 3,
    "error": null
   },
   {
@@ -1014,7 +1014,7 @@
   {
    "source": "Atlassian blog",
    "fetched": 2,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -1158,7 +1158,7 @@
   {
    "source": "Linuxiac",
    "fetched": 10,
-   "recent": 10,
+   "recent": 9,
    "error": null
   },
   {
@@ -1410,7 +1410,7 @@
   {
    "source": "Canadian Centre for Cyber Security",
    "fetched": 50,
-   "recent": 10,
+   "recent": 9,
    "error": null
   },
   {
@@ -1493,9 +1493,9 @@
   },
   {
    "source": "Neowin",
-   "fetched": 40,
-   "recent": 31,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "source": "NIST Cybersecurity Insights",
@@ -1583,15 +1583,15 @@
   },
   {
    "source": "Prajwal Desai",
-   "fetched": 0,
+   "fetched": 10,
    "recent": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "error": null
   },
   {
    "source": "Adrian Roselli",
-   "fetched": 0,
+   "fetched": 10,
    "recent": 0,
-   "error": "URLError: <urlopen error timed out>"
+   "error": null
   },
   {
    "source": "OpenSSL News",
@@ -1698,7 +1698,7 @@
   {
    "source": "9to5Mac",
    "fetched": 100,
-   "recent": 39,
+   "recent": 37,
    "error": null
   },
   {
@@ -1710,7 +1710,7 @@
   {
    "source": "NBC News Tech",
    "fetched": 25,
-   "recent": 2,
+   "recent": 1,
    "error": null
   },
   {
@@ -1967,9 +1967,9 @@
   },
   {
    "source": "Aras Pranckevičius",
-   "fetched": 0,
+   "fetched": 50,
    "recent": 0,
-   "error": "URLError: <urlopen error timed out>"
+   "error": null
   },
   {
    "source": "Level Access blog",
@@ -2124,7 +2124,7 @@
   {
    "source": "GitLab status",
    "fetched": 9,
-   "recent": 2,
+   "recent": 1,
    "error": null
   },
   {
@@ -2394,7 +2394,7 @@
   {
    "source": "Microsoft Defender XDR blog",
    "fetched": 20,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -2676,6 +2676,20 @@
  ],
  "items": [
   {
+   "id": "1d53e7cbf4b2",
+   "title": "RHSA-2026:119052: Important: php:8.3 security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119052",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-19T08:11:37+00:00",
+   "summary": "An update for the php:8.3 module is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
    "id": "bf558b50a4d4",
    "title": "\"Companies will start in Israel, but will move very quickly to the main market in the US.\"",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42RTQxYjZZMEliVnVXVzJZZXBGdldQOUVTMDN4QUpWdWlLZ2Zwa0VpRmp6VUYzWU5zQUhKM2JWOWhyd2ZCZExxYzBkcFRUamhUZXpGaWZUX0NrUGt6aTFCcFFZQ0NwdEk?oc=5",
@@ -2727,6 +2741,19 @@
     "Vulnerabilities & patches",
     "Microsoft & Windows",
     "TLS & PKI"
+   ]
+  },
+  {
+   "id": "a325a7c33da2",
+   "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+   "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+   "source": "The Hacker News",
+   "source_category": "Security",
+   "published": "2026-12-19T07:23:54+00:00",
+   "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off.",
+   "also_covered_by": [],
+   "topics": [
+    "Linux & open source"
    ]
   },
   {
@@ -2862,6 +2889,20 @@
    "topics": [
     "Vulnerabilities & patches",
     "Linux & open source"
+   ]
+  },
+  {
+   "id": "a687c31df9ef",
+   "title": "Microsoft Moves Its Post-Quantum Migration Target for Critical Products and Services From 2029 to Late 2027",
+   "url": "https://joho-todai.com/en/microsoft-quantum-resistant-cryptography-2027/",
+   "source": "Joho no Todai (English)",
+   "source_category": "IT industry",
+   "published": "2026-12-19T06:45:00+00:00",
+   "summary": "Microsoft has moved its target for migrating critical products and services to hybrid cryptography from 2029 to the end of 2027. The approach combines classical and post-quantum cryptography.",
+   "also_covered_by": [],
+   "topics": [
+    "Microsoft & Windows",
+    "TLS & PKI"
    ]
   },
   {
