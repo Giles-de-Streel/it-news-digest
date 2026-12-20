@@ -1,12 +1,12 @@
 {
  "date": "2026-12-20",
- "generated": "2026-12-20T09:02:07+00:00",
+ "generated": "2026-12-20T09:17:16+00:00",
  "window_hours": 36,
  "sources": [
   {
    "source": "BleepingComputer",
    "fetched": 15,
-   "recent": 4,
+   "recent": 3,
    "error": null
   },
   {
@@ -36,7 +36,7 @@
   {
    "source": "Help Net Security",
    "fetched": 10,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -174,7 +174,7 @@
   {
    "source": "ServeTheHome",
    "fetched": 6,
-   "recent": 2,
+   "recent": 1,
    "error": null
   },
   {
@@ -228,7 +228,7 @@
   {
    "source": "Lobsters",
    "fetched": 25,
-   "recent": 20,
+   "recent": 19,
    "error": null
   },
   {
@@ -372,7 +372,7 @@
   {
    "source": "Planet PostgreSQL",
    "fetched": 30,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -564,7 +564,7 @@
   {
    "source": "SiliconANGLE",
    "fetched": 30,
-   "recent": 3,
+   "recent": 2,
    "error": null
   },
   {
@@ -665,9 +665,9 @@
   },
   {
    "source": "CERT-EU advisories",
-   "fetched": 0,
+   "fetched": 10,
    "recent": 0,
-   "error": "HTTPError: HTTP Error 502: Bad Gateway"
+   "error": null
   },
   {
    "source": "NCSC UK",
@@ -677,8 +677,8 @@
   },
   {
    "source": "Red Hat security advisories (Important/Critical)",
-   "fetched": 84,
-   "recent": 15,
+   "fetched": 83,
+   "recent": 8,
    "error": null
   },
   {
@@ -1091,7 +1091,7 @@
   },
   {
    "source": "Microsoft 365 Roadmap",
-   "fetched": 2439,
+   "fetched": 2434,
    "recent": 4,
    "error": null
   },
@@ -1158,7 +1158,7 @@
   {
    "source": "Linuxiac",
    "fetched": 10,
-   "recent": 6,
+   "recent": 5,
    "error": null
   },
   {
@@ -1542,7 +1542,7 @@
   {
    "source": "TechTarget News",
    "fetched": 10,
-   "recent": 2,
+   "recent": 1,
    "error": null
   },
   {
@@ -1758,7 +1758,7 @@
   {
    "source": "Variety Digital",
    "fetched": 10,
-   "recent": 2,
+   "recent": 1,
    "error": null
   },
   {
@@ -2004,7 +2004,7 @@
   {
    "source": "Accessibility news (Google News)",
    "fetched": 17,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -2459,9 +2459,9 @@
   },
   {
    "source": "Google DeepMind blog",
-   "fetched": 100,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
   },
   {
    "source": "SonicWall PSIRT",
@@ -2604,7 +2604,7 @@
   {
    "source": "oss-security (Openwall)",
    "fetched": 13,
-   "recent": 8,
+   "recent": 6,
    "error": null
   },
   {
@@ -2675,6 +2675,20 @@
   }
  ],
  "items": [
+  {
+   "id": "80f459e14f1e",
+   "title": "Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware",
+   "url": "https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware/",
+   "source": "Help Net Security",
+   "source_category": "Security",
+   "published": "2026-12-20T09:00:32+00:00",
+   "summary": "Here’s an overview of some of last week’s most interesting news, articles, interviews and videos: Digital identity bribery is possible with EU wallet credentials, researchers show Signed credentials from digital identity systems like the EU Digital Identity Wallet can be turned into proof for automated bribes.",
+   "also_covered_by": [],
+   "topics": [
+    "Ransomware & breaches",
+    "Identity & access"
+   ]
+  },
   {
    "id": "9b8480242ce3",
    "title": "Nothing Jingles Like Bells You Make Yourself",
@@ -3050,6 +3064,19 @@
    "also_covered_by": [],
    "topics": [
     "Policy & regulation"
+   ]
+  },
+  {
+   "id": "fcc3af790d41",
+   "title": "Semyon Binev: Inside LogIndex, Part III: Scaling the Primary Write Path — the Flush List, the Buffer Map, and the XLog Queue",
+   "url": "https://postgr.es/p/9I3",
+   "source": "Planet PostgreSQL",
+   "source_category": "Databases",
+   "published": "2026-12-20T06:00:00+00:00",
+   "summary": "Every write on a shared-storage primary goes through three hot structures: one flush list, a coarsely partitioned buffer map, and a spinlock that serializes WAL reservation. This article takes them apart and shows how we scaled them, and finally removed the reservation spinlock with a lock-free CAS.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
    ]
   },
   {
