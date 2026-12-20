@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "generated": "2026-12-20T23:16:19+00:00",
+ "generated": "2026-12-20T23:31:40+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -161,14 +161,14 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 38,
-   "recent": 38,
+   "fetched": 40,
+   "recent": 40,
    "error": null
   },
   {
    "source": "Tom's Hardware",
    "fetched": 50,
-   "recent": 36,
+   "recent": 35,
    "error": null
   },
   {
@@ -179,9 +179,9 @@
   },
   {
    "source": "The Next Platform",
-   "fetched": 85,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "NotAFeed: Got a web page instead of the feed (page title \"Are we human?\"); likely a temporary error or bot-check page"
   },
   {
    "source": "Data Center Dynamics",
@@ -228,7 +228,7 @@
   {
    "source": "Lobsters",
    "fetched": 25,
-   "recent": 20,
+   "recent": 19,
    "error": null
   },
   {
@@ -323,9 +323,9 @@
   },
   {
    "source": "Erik Darling",
-   "fetched": 0,
+   "fetched": 10,
    "recent": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "error": null
   },
   {
    "source": "SQLServerCentral",
@@ -564,7 +564,7 @@
   {
    "source": "SiliconANGLE",
    "fetched": 30,
-   "recent": 2,
+   "recent": 3,
    "error": null
   },
   {
@@ -839,9 +839,9 @@
   },
   {
    "source": "Yellow Bricks",
-   "fetched": 0,
+   "fetched": 10,
    "recent": 0,
-   "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
+   "error": null
   },
   {
    "source": "Nutanix.dev",
@@ -941,9 +941,9 @@
   },
   {
    "source": "Packet Pushers",
-   "fetched": 0,
+   "fetched": 1878,
    "recent": 0,
-   "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
+   "error": null
   },
   {
    "source": "APNIC Blog",
@@ -1031,9 +1031,9 @@
   },
   {
    "source": "Johanna Rothman",
-   "fetched": 0,
-   "recent": 0,
-   "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
+   "fetched": 10,
+   "recent": 1,
+   "error": null
   },
   {
    "source": "Scrum Inc",
@@ -1152,7 +1152,7 @@
   {
    "source": "9to5Linux",
    "fetched": 10,
-   "recent": 4,
+   "recent": 3,
    "error": null
   },
   {
@@ -1493,9 +1493,9 @@
   },
   {
    "source": "Neowin",
-   "fetched": 40,
-   "recent": 20,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "source": "NIST Cybersecurity Insights",
@@ -1715,9 +1715,9 @@
   },
   {
    "source": "Terence Eden's Blog",
-   "fetched": 0,
-   "recent": 0,
-   "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
+   "fetched": 19,
+   "recent": 2,
+   "error": null
   },
   {
    "source": "David Bushell",
@@ -2003,8 +2003,8 @@
   },
   {
    "source": "Accessibility news (Google News)",
-   "fetched": 17,
-   "recent": 0,
+   "fetched": 18,
+   "recent": 1,
    "error": null
   },
   {
@@ -2388,7 +2388,7 @@
   {
    "source": "Windows Server News",
    "fetched": 20,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -2459,9 +2459,9 @@
   },
   {
    "source": "Google DeepMind blog",
-   "fetched": 0,
+   "fetched": 100,
    "recent": 0,
-   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+   "error": null
   },
   {
    "source": "SonicWall PSIRT",
@@ -2675,6 +2675,68 @@
   }
  ],
  "items": [
+  {
+   "id": "c6a6eced751d",
+   "title": "CVE-2026-91976: Xen Orchestra xo-server-auth-ldap before 0.10.14 contains an authentication bypass vulnerability that allows…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91976",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-20T23:16:05.690000+00:00",
+   "summary": "Xen Orchestra xo-server-auth-ldap before 0.10.14 contains an authentication bypass vulnerability that allows remote attackers to sign in as any LDAP user by passing a null password to session.signIn.",
+   "kind": "cve",
+   "cve": "CVE-2026-91976",
+   "cvss": {
+    "score": 9.2,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-91976",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ],
+   "exploit": {
+    "epss": {
+     "id": "CVE-2026-91976",
+     "score": 0.00648,
+     "percentile": 0.52722,
+     "date": "2026-12-20"
+    }
+   }
+  },
+  {
+   "id": "959db0914d13",
+   "title": "CVE-2026-91974: xoa-updater before 0.53.0, the Xen Orchestra Appliance update service, lacks authentication on the…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91974",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-20T23:16:05.313000+00:00",
+   "summary": "xoa-updater before 0.53.0, the Xen Orchestra Appliance update service, lacks authentication on the /api/updater WebSocket endpoint because xo-server's setUpProxies() forwards WebSocket upgrades without checking the user's session.",
+   "kind": "cve",
+   "cve": "CVE-2026-91974",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-91974",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ],
+   "exploit": {
+    "epss": {
+     "id": "CVE-2026-91974",
+     "score": 0.00809,
+     "percentile": 0.58683,
+     "date": "2026-12-20"
+    }
+   }
+  },
   {
    "id": "fb6794e826b1",
    "title": "CVE-2026-86036: WeeChat (Wee Enhanced Environment for Chat) is a free chat client.",
@@ -5279,21 +5341,29 @@
    ]
   },
   {
-   "id": "8619b8e1c2e3",
-   "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
-   "url": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
-   "source": "The Decoder",
+   "id": "76e737e210bd",
+   "title": "OpenAI Lenders Reportedly Seek Shorter Loan Terms Over Repayment Concerns",
+   "url": "https://joho-todai.com/en/openai-loan-term-reduction-repayment-concerns/",
+   "source": "Joho no Todai (English)",
    "source_category": "IT industry",
    "published": "2026-12-20T16:03:37+00:00",
-   "summary": "Lenders want OpenAI to take three-year loans instead of five-year ones and to pay off its debt in full by the time its leases expire. Without a credit rating from a major agency, OpenAI remains shut out of the bond market.",
+   "summary": "Some lenders concerned about OpenAI's ability to repay are reportedly seeking shorter loan terms. If payments come due before OpenAI recoups its investment, it will need other funds to cover the shortfall.",
    "also_covered_by": [
     {
-     "id": "76e737e210bd",
-     "source": "Joho no Todai (English)",
-     "title": "OpenAI Lenders Reportedly Seek Shorter Loan Terms Over Repayment Concerns",
-     "url": "https://joho-todai.com/en/openai-loan-term-reduction-repayment-concerns/",
-     "summary": "Some lenders concerned about OpenAI's ability to repay are reportedly seeking shorter loan terms. If payments come due before OpenAI recoups its investment, it will need other funds to cover the shortfall.",
-     "published": "2026-12-20T16:53:00+00:00"
+     "id": "8619b8e1c2e3",
+     "source": "The Decoder",
+     "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
+     "url": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
+     "summary": "Lenders want OpenAI to take three-year loans instead of five-year ones and to pay off its debt in full by the time its leases expire. Without a credit rating from a major agency, OpenAI remains shut out of the bond market.",
+     "published": "2026-12-20T16:03:37+00:00"
+    },
+    {
+     "id": "86a27474066a",
+     "source": "SiliconANGLE",
+     "title": "Report: Open AI lenders demanding shorter repayment periods, stricter terms to provide funding",
+     "url": "https://siliconangle.com/2026/12/20/report-open-ai-lenders-demanding-shorter-repayment-periods-stricter-terms-to-fund-its-ai-infrastructure-buildout/",
+     "summary": "OpenAI Group PBC is reportedly having a much tougher time with lenders as it seeks further capital to fuel its ambitious artificial intelligence infrastructure bailout, with credit providers asking for stronger protections to front up any more cash.",
+     "published": "2026-12-20T23:25:11+00:00"
     }
    ],
    "topics": [
