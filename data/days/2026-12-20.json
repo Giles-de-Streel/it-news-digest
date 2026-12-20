@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "generated": "2026-12-20T21:02:17+00:00",
+ "generated": "2026-12-20T21:16:17+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -161,8 +161,8 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 2,
-   "recent": 2,
+   "fetched": 6,
+   "recent": 6,
    "error": null
   },
   {
@@ -179,9 +179,9 @@
   },
   {
    "source": "The Next Platform",
-   "fetched": 0,
+   "fetched": 85,
    "recent": 0,
-   "error": "NotAFeed: Got a web page instead of the feed (page title \"Are we human?\"); likely a temporary error or bot-check page"
+   "error": null
   },
   {
    "source": "Data Center Dynamics",
@@ -665,9 +665,9 @@
   },
   {
    "source": "CERT-EU advisories",
-   "fetched": 10,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 502: Bad Gateway"
   },
   {
    "source": "NCSC UK",
@@ -677,7 +677,7 @@
   },
   {
    "source": "Red Hat security advisories (Important/Critical)",
-   "fetched": 41,
+   "fetched": 40,
    "recent": 1,
    "error": null
   },
@@ -1025,7 +1025,7 @@
   },
   {
    "source": "InfoQ Culture & Methods",
-   "fetched": 7,
+   "fetched": 6,
    "recent": 1,
    "error": null
   },
@@ -1494,7 +1494,7 @@
   {
    "source": "Neowin",
    "fetched": 40,
-   "recent": 19,
+   "recent": 20,
    "error": null
   },
   {
@@ -1589,9 +1589,9 @@
   },
   {
    "source": "Adrian Roselli",
-   "fetched": 0,
+   "fetched": 10,
    "recent": 0,
-   "error": "URLError: <urlopen error timed out>"
+   "error": null
   },
   {
    "source": "OpenSSL News",
@@ -1769,9 +1769,9 @@
   },
   {
    "source": "ManageEngine blogs",
-   "fetched": 0,
+   "fetched": 10,
    "recent": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "error": null
   },
   {
    "source": "Kagi Blog",
@@ -1884,7 +1884,7 @@
   {
    "source": "Calcalist Tech",
    "fetched": 100,
-   "recent": 19,
+   "recent": 21,
    "error": null
   },
   {
@@ -1967,9 +1967,9 @@
   },
   {
    "source": "Aras Pranckevičius",
-   "fetched": 0,
+   "fetched": 50,
    "recent": 0,
-   "error": "URLError: <urlopen error timed out>"
+   "error": null
   },
   {
    "source": "Level Access blog",
@@ -2003,8 +2003,8 @@
   },
   {
    "source": "Accessibility news (Google News)",
-   "fetched": 17,
-   "recent": 0,
+   "fetched": 18,
+   "recent": 1,
    "error": null
   },
   {
@@ -2178,7 +2178,7 @@
   {
    "source": "9to5Google",
    "fetched": 79,
-   "recent": 2,
+   "recent": 3,
    "error": null
   },
   {
@@ -2309,7 +2309,7 @@
   },
   {
    "source": "Red Hat OpenShift blog",
-   "fetched": 4,
+   "fetched": 7,
    "recent": 0,
    "error": null
   },
@@ -2675,6 +2675,215 @@
   }
  ],
  "items": [
+  {
+   "id": "962371a5b8e1",
+   "title": "CVE-2026-153060: A security issue was discovered in Cluster API Provider Azure (CAPZ) where the namespace field of…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153060",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-20T21:14:29.033000+00:00",
+   "summary": "A security issue was discovered in Cluster API Provider Azure (CAPZ) where the namespace field of AzureClusterIdentity.spec.clientSecret was not validated against the identity's own namespace.",
+   "kind": "cve",
+   "cve": "CVE-2026-153060",
+   "cvss": {
+    "score": 9.9,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-153060",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Microsoft & Windows",
+    "Identity & access"
+   ],
+   "exploit": {
+    "epss": {
+     "id": "CVE-2026-153060",
+     "score": 0.00591,
+     "percentile": 0.49808,
+     "date": "2026-12-19"
+    }
+   }
+  },
+  {
+   "id": "e833a76da44f",
+   "title": "CVE-2026-153059: A security issue was discovered in Cluster API Provider Azure (CAPZ) versions 1.18.0 and later where setting…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-153059",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-20T21:14:28.867000+00:00",
+   "summary": "A security issue was discovered in Cluster API Provider Azure (CAPZ) versions 1.18.0 and later where setting AzureClusterIdentity.spec.certPath causes the CAPZ controller manager to read an arbitrary file from its own pod filesystem, and the ASO credential controller copies the file contents into the -aso-secret…",
+   "kind": "cve",
+   "cve": "CVE-2026-153059",
+   "cvss": {
+    "score": 9.6,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-153059",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Microsoft & Windows",
+    "Identity & access"
+   ],
+   "exploit": {
+    "epss": {
+     "id": "CVE-2026-153059",
+     "score": 0.00547,
+     "percentile": 0.47342,
+     "date": "2026-12-19"
+    }
+   }
+  },
+  {
+   "id": "f603024850f0",
+   "title": "How GPT-6.3 Astra used years of Windows updates for successful BitLocker recovery",
+   "url": "https://www.neowin.net/news/how-gpt-63-astra-used-years-of-windows-updates-for-successful-bitlocker-recovery/?utm_source=rss",
+   "source": "Neowin",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-20T21:14:01+00:00",
+   "summary": "Read how OpenAI's GPT-6.3 Astra connected the dots across years of Windows updates to achieve a breakthrough in BitLocker recovery.",
+   "also_covered_by": [],
+   "topics": [
+    "Microsoft & Windows",
+    "AI",
+    "Endpoint management"
+   ]
+  },
+  {
+   "id": "af57fa1c6a26",
+   "title": "CVE-2026-152407: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152407",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-20T21:13:57.477000+00:00",
+   "summary": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in 8theme.com XStore xstore allows Blind SQL Injection.This issue affects XStore: from n/a before 9.7.12.",
+   "kind": "cve",
+   "cve": "CVE-2026-152407",
+   "cvss": {
+    "score": 9.3,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-152407",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Databases"
+   ],
+   "exploit": {
+    "epss": {
+     "id": "CVE-2026-152407",
+     "score": 0.004,
+     "percentile": 0.36117,
+     "date": "2026-12-20"
+    }
+   }
+  },
+  {
+   "id": "372ca7759388",
+   "title": "Anthropic Open Sources Rattle, a Rust-Like Systems Programming Language",
+   "url": "https://linuxiac.com/anthropic-open-sources-rattle-a-rust-like-systems-programming-language/",
+   "source": "Linuxiac",
+   "source_category": "Linux admin",
+   "published": "2026-12-20T21:13:06+00:00",
+   "summary": "Anthropic open sources Rattle, a Rust-like systems programming language with memory safety, formal verification, and support for x86-64 Linux.",
+   "also_covered_by": [],
+   "topics": [
+    "Linux & open source",
+    "Development"
+   ]
+  },
+  {
+   "id": "a771d48cfe42",
+   "title": "CVE-2026-150035: A security issue was discovered in Cluster API Provider Azure (CAPZ) where…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150035",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-20T21:11:34.620000+00:00",
+   "summary": "A security issue was discovered in Cluster API Provider Azure (CAPZ) where AzureClusterIdentity.spec.allowedNamespaces was enforced only in the AzureCluster and AzureManagedControlPlane controllers. Other controllers that convert an AzureClusterIdentity into credentials did not check allowedNamespaces.",
+   "kind": "cve",
+   "cve": "CVE-2026-150035",
+   "cvss": {
+    "score": 9.9,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-150035",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Microsoft & Windows",
+    "Identity & access"
+   ],
+   "exploit": {
+    "epss": {
+     "id": "CVE-2026-150035",
+     "score": 0.00488,
+     "percentile": 0.43551,
+     "date": "2026-12-19"
+    }
+   }
+  },
+  {
+   "id": "efce2091a05c",
+   "title": "Motorola Razr Flex gets US release date & price, specs, and iPhone Duo comparison [Gallery]",
+   "url": "https://9to5google.com/2026/12/20/motorola-razr-flex-price-release-date-iphone-duo/",
+   "source": "9to5Google",
+   "source_category": "IT industry",
+   "published": "2026-12-20T21:10:00+00:00",
+   "summary": "Motorola’s tiny Razr Flex foldable has leaked a lot in the past few days, including an iPhone Duo, revealing its specs, and even the price. more…",
+   "also_covered_by": [],
+   "topics": [
+    "Ransomware & breaches"
+   ]
+  },
+  {
+   "id": "9def1170c54f",
+   "title": "Backlash to Anthropic's LLM pretraining research block, which exempts its own models: critics say it stifles competition, makes the world less safe, and more",
+   "url": "https://www.techmeme.com/261220/p18#a261220p18",
+   "source": "Techmeme",
+   "source_category": "IT industry",
+   "published": "2026-12-20T21:05:01+00:00",
+   "summary": "Tejas Kumar / Tejas's Blog : Backlash to Anthropic's LLM pretraining research block, which exempts its own models: critics say it stifles competition, makes the world less safe, and more — On 18 December 2026, Anthropic announced that its next Claude Opus model will block work on how large language models (LLMs) …",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "id": "fd971d048b59",
+   "title": "Hackers claim breach of Israeli AI giant Vast Data and leak of hundreds of thousands of records",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51SzI3aEJZQ0N5Ui1lRVN2azV4QlpHbTdkRlVxUVFVU0lvYzl5eGFweThIY3M0WDlFN0FYaFVYWFBwbHc2Q192NHRSM1UtRS00UmM3a01RQkxBZE5FRmFybUF2ZWcwM0E?oc=5",
+   "source": "Calcalist Tech",
+   "source_category": "IT industry",
+   "published": "2026-12-20T21:03:00+00:00",
+   "summary": "Hackers claim breach of Israeli AI giant Vast Data and leak of hundreds of thousands of records CTech",
+   "also_covered_by": [],
+   "topics": [
+    "Ransomware & breaches",
+    "AI"
+   ]
+  },
+  {
+   "id": "c090e0783de0",
+   "title": "Camera Lens Changes Shape to Adjust Focus",
+   "url": "https://hackaday.com/2026/12/20/camera-lens-changes-shape-to-adjust-focus/",
+   "source": "Hackaday",
+   "source_category": "Embedded",
+   "published": "2026-12-20T21:00:56+00:00",
+   "summary": "The human eye is a remarkable piece of optical equipment, accomplishing with two organic lenses what generally takes a camera lens four or more precision-made elements to achieve. A healthy …read more",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
   {
    "id": "bcaa61eafa3e",
    "title": "Linux 7.4 Released With Greater Performance, AMD HDMI 2.1 By Default & New Hardware",
@@ -5156,6 +5365,19 @@
    "source_category": "IT industry",
    "published": "2026-12-20T09:22:00+00:00",
    "summary": "Zafran appoints Natalie Schneider Amitai as VP of HR www.calcalistech.com",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "4c807a83878e",
+   "title": "Israeli gas is already powering Syria. Could it become the foundation for a new regional alliance?",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83TVVtUXVfdnV6ZWlvZnhMSjZQSXMyVTZtVl9lSmJLMk53eldJTktfcEI5cnRwWjhxclJTblcweFNfS3lWRXp0d19oQ1JuVnp6NEtfSFc4bWFhX3ZUYnNaV3NLR0hxeVU?oc=5",
+   "source": "Calcalist Tech",
+   "source_category": "IT industry",
+   "published": "2026-12-20T09:03:00+00:00",
+   "summary": "Israeli gas is already powering Syria. Could it become the foundation for a new regional alliance? CTech",
    "also_covered_by": [],
    "topics": [
     "General IT"
