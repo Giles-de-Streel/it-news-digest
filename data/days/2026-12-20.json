@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "generated": "2026-12-20T19:32:14+00:00",
+ "generated": "2026-12-20T19:47:10+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -143,9 +143,9 @@
   },
   {
    "source": "SANS NewsBites",
-   "fetched": 0,
+   "fetched": 2,
    "recent": 0,
-   "error": "Page fetched but no items found; the site's layout may have changed"
+   "error": null
   },
   {
    "source": "MITRE ATT&CK Blog",
@@ -222,7 +222,7 @@
   {
    "source": "Hacker News",
    "fetched": 30,
-   "recent": 19,
+   "recent": 18,
    "error": null
   },
   {
@@ -240,7 +240,7 @@
   {
    "source": "The New Stack",
    "fetched": 26,
-   "recent": 5,
+   "recent": 6,
    "error": null
   },
   {
@@ -341,9 +341,9 @@
   },
   {
    "source": "Mike Dietrich (Oracle upgrades)",
-   "fetched": 0,
+   "fetched": 25,
    "recent": 0,
-   "error": "URLError: <urlopen error timed out>"
+   "error": null
   },
   {
    "source": "Oracle-Base",
@@ -372,7 +372,7 @@
   {
    "source": "Planet PostgreSQL",
    "fetched": 30,
-   "recent": 2,
+   "recent": 3,
    "error": null
   },
   {
@@ -677,8 +677,8 @@
   },
   {
    "source": "Red Hat security advisories (Important/Critical)",
-   "fetched": 46,
-   "recent": 2,
+   "fetched": 41,
+   "recent": 3,
    "error": null
   },
   {
@@ -1494,7 +1494,7 @@
   {
    "source": "Neowin",
    "fetched": 40,
-   "recent": 22,
+   "recent": 21,
    "error": null
   },
   {
@@ -1589,9 +1589,9 @@
   },
   {
    "source": "Adrian Roselli",
-   "fetched": 10,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "TimeoutError: The read operation timed out"
   },
   {
    "source": "OpenSSL News",
@@ -1691,9 +1691,9 @@
   },
   {
    "source": "Sekoia blog",
-   "fetched": 0,
+   "fetched": 100,
    "recent": 0,
-   "error": "URLError: <urlopen error timed out>"
+   "error": null
   },
   {
    "source": "9to5Mac",
@@ -1884,7 +1884,7 @@
   {
    "source": "Calcalist Tech",
    "fetched": 100,
-   "recent": 18,
+   "recent": 19,
    "error": null
   },
   {
@@ -2058,7 +2058,7 @@
   {
    "source": "Akamai status",
    "fetched": 25,
-   "recent": 2,
+   "recent": 1,
    "error": null
   },
   {
@@ -2645,8 +2645,8 @@
   },
   {
    "source": "Sebastian Raschka",
-   "fetched": 179,
-   "recent": 1,
+   "fetched": 180,
+   "recent": 2,
    "error": null
   },
   {
@@ -2675,6 +2675,62 @@
   }
  ],
  "items": [
+  {
+   "id": "b454553222d2",
+   "title": "RHSA-2026:119602: Important: Updated Container Images: HawtIO 4.4.2 for Red Hat build of Apache Camel 4 Release and security update.",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119602",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-20T19:44:16+00:00",
+   "summary": "Updated container images are now available",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source",
+    "DevOps & SRE"
+   ]
+  },
+  {
+   "id": "7685f98954f7",
+   "title": "US Congress Renews Warrantless Wiretap Law - For Six Months",
+   "url": "https://news.slashdot.org/story/26/12/20/1823222/us-congress-renews-warrantless-wiretap-law---for-six-months?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "source": "Slashdot",
+   "source_category": "IT industry",
+   "published": "2026-12-20T19:34:00+00:00",
+   "summary": "It's the U.S. law that allows wiretaps without a warrant for surveilling foreign targets. It \"technically\" lapsed in June, reports Politico, but the program continued \"under a court certification\" that lasts through March of 2027.",
+   "also_covered_by": [],
+   "topics": [
+    "Policy & regulation"
+   ]
+  },
+  {
+   "id": "d7a4698cd9d7",
+   "title": "Developers hand agents a human’s credentials. Then the logs say the human did it.",
+   "url": "https://thenewstack.io/ory-ai-agent-permissions/",
+   "source": "The New Stack",
+   "source_category": "Development",
+   "published": "2026-12-20T19:30:00+00:00",
+   "summary": "Nearly half of the technology and security executives surveyed for a new study commissioned by identity management company Ory said",
+   "also_covered_by": [],
+   "topics": [
+    "Development",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "2dc2292ca58d",
+   "title": "Hubert 'depesz' Lubaczewski: Waiting for PostgreSQL 20 – Add IMPLIES logical operator.",
+   "url": "https://postgr.es/p/9I6",
+   "source": "Planet PostgreSQL",
+   "source_category": "Databases",
+   "published": "2026-12-20T19:25:50+00:00",
+   "summary": "On 11th of December 2026, Nathan Bossart committed patch: Add IMPLIES logical operator. This commit adds an IMPLIES operator for boolean values. \"a IMPLIES b\" is equivalent to \"NOT a OR b\", but it is easier to read in conditional rules like CHECK constraints. For example, CHECK (NOT shipped OR ship_date IS NOT …",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Databases"
+   ]
+  },
   {
    "id": "6cb878bd3956",
    "title": "HandBrake 1.12 Video Transcoder Adds AMD Hardware Decoding, 11 Audio Filters",
@@ -4319,6 +4375,19 @@
    "source_category": "IT industry",
    "published": "2026-12-20T12:00:05+00:00",
    "summary": "You may have stopped buying from a retailer or closed an account, but your data could still be held for many years Customers of everything from toilet roll brands to football clubs have been caught up in data hacks in recent weeks.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "32c523a56092",
+   "title": "Muse Glimmer 1.5 vs. Qwen4",
+   "url": "https://sebastianraschka.com/blog/2026/muse-glimmer-1-5-vs-qwen4.html",
+   "source": "Sebastian Raschka",
+   "source_category": "Development",
+   "published": "2026-12-20T12:00:00+00:00",
+   "summary": "I compared Meta’s Muse Glimmer 1.5 and Qwen4-35B-A3B on my DGX Spark using 4-bit weights in llama.cpp. How fast are they, and how much memory do they use?",
    "also_covered_by": [],
    "topics": [
     "General IT"
