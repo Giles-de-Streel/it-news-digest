@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "generated": "2026-12-20T20:01:04+00:00",
+ "generated": "2026-12-20T20:17:11+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -41,9 +41,9 @@
   },
   {
    "source": "SANS ISC",
-   "fetched": 0,
+   "fetched": 10,
    "recent": 0,
-   "error": "NotAFeed: Got a web page instead of the feed (page title \"SANS.edu Internet Storm Center - SANS Internet Storm Center\"); likely a temporary error or bot-check page"
+   "error": null
   },
   {
    "source": "The Record",
@@ -143,7 +143,7 @@
   },
   {
    "source": "SANS NewsBites",
-   "fetched": 2,
+   "fetched": 1,
    "recent": 0,
    "error": null
   },
@@ -161,14 +161,14 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 0,
-   "recent": 0,
+   "fetched": 1,
+   "recent": 1,
    "error": null
   },
   {
    "source": "Tom's Hardware",
    "fetched": 50,
-   "recent": 36,
+   "recent": 37,
    "error": null
   },
   {
@@ -198,7 +198,7 @@
   {
    "source": "Phoronix",
    "fetched": 32,
-   "recent": 13,
+   "recent": 14,
    "error": null
   },
   {
@@ -665,9 +665,9 @@
   },
   {
    "source": "CERT-EU advisories",
-   "fetched": 0,
+   "fetched": 10,
    "recent": 0,
-   "error": "HTTPError: HTTP Error 502: Bad Gateway"
+   "error": null
   },
   {
    "source": "NCSC UK",
@@ -678,7 +678,7 @@
   {
    "source": "Red Hat security advisories (Important/Critical)",
    "fetched": 41,
-   "recent": 3,
+   "recent": 2,
    "error": null
   },
   {
@@ -1494,7 +1494,7 @@
   {
    "source": "Neowin",
    "fetched": 40,
-   "recent": 21,
+   "recent": 20,
    "error": null
   },
   {
@@ -1589,9 +1589,9 @@
   },
   {
    "source": "Adrian Roselli",
-   "fetched": 10,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "TimeoutError: The read operation timed out"
   },
   {
    "source": "OpenSSL News",
@@ -1650,7 +1650,7 @@
   {
    "source": "heise online (English)",
    "fetched": 150,
-   "recent": 16,
+   "recent": 18,
    "error": null
   },
   {
@@ -2003,8 +2003,8 @@
   },
   {
    "source": "Accessibility news (Google News)",
-   "fetched": 18,
-   "recent": 1,
+   "fetched": 16,
+   "recent": 0,
    "error": null
   },
   {
@@ -2388,7 +2388,7 @@
   {
    "source": "Windows Server News",
    "fetched": 20,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -2459,9 +2459,9 @@
   },
   {
    "source": "Google DeepMind blog",
-   "fetched": 100,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
   },
   {
    "source": "SonicWall PSIRT",
@@ -2675,6 +2675,91 @@
   }
  ],
  "items": [
+  {
+   "id": "75dc5e657558",
+   "title": "CVE-2026-108370: IBM TRIRIGA Application Platform 5.0.0 through 5.0.10 could allow a remote unauthenticated attacker to…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108370",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-20T20:14:21.467000+00:00",
+   "summary": "IBM TRIRIGA Application Platform 5.0.0 through 5.0.10 could allow a remote unauthenticated attacker to execute arbitrary code on the system due to the deserialization of untrusted data.",
+   "kind": "cve",
+   "cve": "CVE-2026-108370",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-108370",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ],
+   "exploit": {
+    "epss": {
+     "id": "CVE-2026-108370",
+     "score": 0.00849,
+     "percentile": 0.59954,
+     "date": "2026-12-20"
+    }
+   }
+  },
+  {
+   "id": "d6f3bd588705",
+   "title": "Analysis: China's Inner Mongolia has ~34GW of committed data center capacity but only ~4GW delivered, as tight grid connections and land quotas slow buildouts",
+   "url": "https://www.techmeme.com/261220/p17#a261220p17",
+   "source": "Techmeme",
+   "source_category": "IT industry",
+   "published": "2026-12-20T20:05:01+00:00",
+   "summary": "SemiAnalysis : Analysis: China's Inner Mongolia has ~34GW of committed data center capacity but only ~4GW delivered, as tight grid connections and land quotas slow buildouts — Everlyn Tan, Xiaopeng Laoban, Jeremie Eliahou Ontiveros, and Dylan Patel — In our last report, we took readers inside Envision's 800MW campus …",
+   "also_covered_by": [],
+   "topics": [
+    "Cloud & infrastructure",
+    "Hardware",
+    "Higher education"
+   ]
+  },
+  {
+   "id": "f713b6f9e8b4",
+   "title": "CXL 3.0's Back-Invalidate \"BI\" & HDM-DB Features Ready For Linux 7.5",
+   "url": "https://www.phoronix.com/news/CXL-3.0-Back-Invalidate-Linux",
+   "source": "Phoronix",
+   "source_category": "Hardware",
+   "published": "2026-12-20T20:02:14+00:00",
+   "summary": "The Compute Express Link (CXL) subsystem updates have been submitted ahead of the Linux 7.5 merge window with the most notable addition being CXL 3.0 Back-Invalidate support...",
+   "also_covered_by": [],
+   "topics": [
+    "Linux & open source"
+   ]
+  },
+  {
+   "id": "bfe65f9bd1b3",
+   "title": "XGIMI built a laser engraver with a projector inside",
+   "url": "https://www.tomshardware.com/maker-stem/xgimi-built-a-laser-engraver-with-a-projector-inside-dual-60w-makezen-laser-ditches-vague-red-dots-debuts-at-ces-2027",
+   "source": "Tom's Hardware",
+   "source_category": "Hardware",
+   "published": "2026-12-20T20:00:00+00:00",
+   "summary": "Projection company XGIMI brings its light expertise to consumer lasers.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "53161616e35d",
+   "title": "Stuttgart proposals: Most oppose centralized data protection oversight",
+   "url": "https://www.heise.de/en/news/Stuttgart-proposals-Most-oppose-centralized-data-protection-oversight-11567279.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
+   "source": "heise online (English)",
+   "source_category": "IT industry",
+   "published": "2026-12-20T19:56:00+00:00",
+   "summary": "State data protection officials assessed comments on their proposals. Most favor federal-state oversight, while the federal government plans the opposite.",
+   "also_covered_by": [],
+   "topics": [
+    "Policy & regulation"
+   ]
+  },
   {
    "id": "a0e914825c36",
    "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
@@ -3845,7 +3930,16 @@
    "source_category": "Windows & M365 admin",
    "published": "2026-12-20T14:58:01+00:00",
    "summary": "Microsoft has added three of Meta Superintelligence Labs' Muse AI models to Microsoft Foundry for developers to build AI applications.",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "f3f8d09460da",
+     "source": "heise online (English)",
+     "title": "Meta Muse Glimmer 1.5: New open AI model for coding",
+     "url": "https://www.heise.de/en/news/Meta-Muse-Glimmer-1-5-New-open-AI-model-for-coding-11567319.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
+     "summary": "Meta’s new AI model, Muse Glimmer 1.5, runs locally and excels at coding. But it shows weaknesses in factual knowledge alone.",
+     "published": "2026-12-20T20:01:00+00:00"
+    }
+   ],
    "topics": [
     "Microsoft & Windows",
     "AI",
