@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "generated": "2026-12-21T09:46:00+00:00",
+ "generated": "2026-12-21T10:02:16+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -18,7 +18,7 @@
   {
    "source": "SecurityWeek",
    "fetched": 10,
-   "recent": 3,
+   "recent": 4,
    "error": null
   },
   {
@@ -161,8 +161,8 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 45,
-   "recent": 45,
+   "fetched": 64,
+   "recent": 64,
    "error": null
   },
   {
@@ -228,7 +228,7 @@
   {
    "source": "Lobsters",
    "fetched": 25,
-   "recent": 17,
+   "recent": 18,
    "error": null
   },
   {
@@ -294,7 +294,7 @@
   {
    "source": "Simon Willison",
    "fetched": 30,
-   "recent": 3,
+   "recent": 2,
    "error": null
   },
   {
@@ -1283,9 +1283,9 @@
   },
   {
    "source": "Martin Fowler",
-   "fetched": 30,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "URLError: <urlopen error timed out>"
   },
   {
    "source": "Azure DevOps Blog",
@@ -1698,7 +1698,7 @@
   {
    "source": "9to5Mac",
    "fetched": 100,
-   "recent": 7,
+   "recent": 6,
    "error": null
   },
   {
@@ -1865,9 +1865,9 @@
   },
   {
    "source": "Sectigo",
-   "fetched": 11,
-   "recent": 2,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "source": "Terence Tao",
@@ -2675,6 +2675,461 @@
   }
  ],
  "items": [
+  {
+   "id": "f5b57f601e1c",
+   "title": "Migrating from HCP Terraform to OpenTofu: What We Learned",
+   "url": "https://blog.dnsimple.com/2026/12/hcp-terraform-to-opentofu-migration/",
+   "source": "Lobsters",
+   "source_category": "Development",
+   "published": "2026-12-21T09:56:42+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "DevOps & SRE"
+   ]
+  },
+  {
+   "id": "1ef03e7869e3",
+   "title": "CVE-2026-156317: Floci 1.5.8 before 2.7.0 contains an external control of file path vulnerability in Lambda hot-reload that…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156317",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-21T09:50:55.273000+00:00",
+   "summary": "Floci 1.5.8 before 2.7.0 contains an external control of file path vulnerability in Lambda hot-reload that allows unauthenticated attackers to access the Docker host filesystem.",
+   "kind": "cve",
+   "cve": "CVE-2026-156317",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-156317",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "DevOps & SRE",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "7937a2f295a1",
+   "title": "CVE-2026-156316: Floci 1.5.10 before 2.7.0 contains an improper privilege management vulnerability in CodeBuild emulation that…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156316",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-21T09:50:55.047000+00:00",
+   "summary": "Floci 1.5.10 before 2.7.0 contains an improper privilege management vulnerability in CodeBuild emulation that allows unauthenticated attackers to take over the Docker host.",
+   "kind": "cve",
+   "cve": "CVE-2026-156316",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-156316",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "DevOps & SRE",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "62eb3123846f",
+   "title": "CVE-2026-156302: Securo 0.15.0 before 0.19.0 contains a stored cross-site scripting vulnerability because _validate_file in…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156302",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-21T09:50:51.763000+00:00",
+   "summary": "Securo 0.15.0 before 0.19.0 contains a stored cross-site scripting vulnerability because _validate_file in attachment_service.py checks only extension and size, trusting uploader-supplied Content-Type.",
+   "kind": "cve",
+   "cve": "CVE-2026-156302",
+   "cvss": {
+    "score": 9.3,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-156302",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "e508898bc032",
+   "title": "CVE-2026-156301: HeadlessX before 2.2.0 contains a default credentials vulnerability where its Docker Compose stack exposes…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156301",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-21T09:50:51.570000+00:00",
+   "summary": "HeadlessX before 2.2.0 contains a default credentials vulnerability where its Docker Compose stack exposes PostgreSQL and Redis on all interfaces with weak or no authentication.",
+   "kind": "cve",
+   "cve": "CVE-2026-156301",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-156301",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Databases",
+    "DevOps & SRE",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "9a0c7f1afa40",
+   "title": "CVE-2026-156245: A flaw has been found in TRENDnet TEW-921DAP 2.13B02/2.18B03.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156245",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-21T09:50:48.620000+00:00",
+   "summary": "A flaw has been found in TRENDnet TEW-921DAP 2.13B02/2.18B03. This affects an unknown part of the file /www/cgi/ssi of the component Action Dispatcher. This manipulation causes missing authentication. The attack may be initiated remotely. The exploit has been published and may be used.",
+   "kind": "cve",
+   "cve": "CVE-2026-156245",
+   "cvss": {
+    "score": 10.0,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-156245",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "8b137ea1ed3b",
+   "title": "CVE-2026-156241: A security flaw has been discovered in Linksys Velop LN1100 1.0.9.216616.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156241",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-21T09:50:39.627000+00:00",
+   "summary": "A security flaw has been discovered in Linksys Velop LN1100 1.0.9.216616. This impacts the function BTRequestGetSmartConnectStatus of the file /etc/init.d/run_central.sh of the component JNAP Action Handler. Performing a manipulation of the argument pin results in os command injection.",
+   "kind": "cve",
+   "cve": "CVE-2026-156241",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-156241",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "4e7f67df35de",
+   "title": "CVE-2026-156240: A vulnerability was identified in Linksys Velop LN1100 1.0.9.216616.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156240",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-21T09:50:39.140000+00:00",
+   "summary": "A vulnerability was identified in Linksys Velop LN1100 1.0.9.216616. This affects the function BTRequestStartSmartConnectClient of the file /etc/init.d/run_central.sh of the component JNAP Action Handler. Such manipulation of the argument setupAP leads to os command injection. The attack may be performed from remote.",
+   "kind": "cve",
+   "cve": "CVE-2026-156240",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-156240",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "e5709b9c6f57",
+   "title": "CVE-2026-156239: A vulnerability was determined in Linksys Velop LN1100 1.0.9.216616.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156239",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-21T09:50:38.873000+00:00",
+   "summary": "A vulnerability was determined in Linksys Velop LN1100 1.0.9.216616. The impacted element is the function BTRequestGetSmartConnectStatus of the file /etc/init.d/run_central.sh of the component JNAP Action Handler. This manipulation of the argument pin causes os command injection.",
+   "kind": "cve",
+   "cve": "CVE-2026-156239",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-156239",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "dabc1854db96",
+   "title": "CVE-2026-156238: A vulnerability was found in Linksys Velop LN1100 1.0.9.216616.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156238",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-21T09:50:38.610000+00:00",
+   "summary": "A vulnerability was found in Linksys Velop LN1100 1.0.9.216616. The affected element is the function Ol_SetSmartConnectServer in the library libolympus_api.so of the component SmartConnect. The manipulation of the argument uuid results in os command injection. The attack can be executed remotely.",
+   "kind": "cve",
+   "cve": "CVE-2026-156238",
+   "cvss": {
+    "score": 9.6,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-156238",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "7fc7df49c67e",
+   "title": "CVE-2026-156232: A weakness has been identified in TOTOLINK A3700R 6322.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156232",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-21T09:50:37.237000+00:00",
+   "summary": "A weakness has been identified in TOTOLINK A3700R 6322. Affected by this issue is the function UploadCustomModule of the file /www/cgi-bin/cstecgi.cgi of the component Custom Module Upload. This manipulation of the argument File causes unrestricted upload. The attack can be initiated remotely.",
+   "kind": "cve",
+   "cve": "CVE-2026-156232",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-156232",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "1d806fac27a0",
+   "title": "CVE-2026-156226: A flaw has been found in Netis NC63 3.0.0.3327.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156226",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-21T09:50:35.457000+00:00",
+   "summary": "A flaw has been found in Netis NC63 3.0.0.3327. The affected element is the function FUN_00402f84 of the file netis.cgi. This manipulation causes stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit has been published and may be used.",
+   "kind": "cve",
+   "cve": "CVE-2026-156226",
+   "cvss": {
+    "score": 10.0,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-156226",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "826c528f04de",
+   "title": "CVE-2026-156219: A flaw has been found in Linksys WRT320N 1.0.05.002.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156219",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-21T09:50:33.400000+00:00",
+   "summary": "A flaw has been found in Linksys WRT320N 1.0.05.002. This affects the function validate_forward_single of the file apply.cgi of the component Single Port Forwarding Validator. Executing a manipulation of the argument enable can lead to buffer overflow. The attack can be executed remotely.",
+   "kind": "cve",
+   "cve": "CVE-2026-156219",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-156219",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "78673645cb9e",
+   "title": "CVE-2026-156218: A vulnerability was detected in Linksys WRT320N 1.0.05.002.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156218",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-21T09:50:33.137000+00:00",
+   "summary": "A vulnerability was detected in Linksys WRT320N 1.0.05.002. The impacted element is the function get_merge_ipaddr of the component httpd. Performing a manipulation results in stack-based buffer overflow. Remote exploitation of the attack is possible. The exploit is now public and may be used.",
+   "kind": "cve",
+   "cve": "CVE-2026-156218",
+   "cvss": {
+    "score": 9.9,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-156218",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "9810eb4413f5",
+   "title": "CVE-2026-156216: A weakness has been identified in D-Link DAP-2310 1.00_o772.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156216",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-21T09:50:32.590000+00:00",
+   "summary": "A weakness has been identified in D-Link DAP-2310 1.00_o772. Impacted is the function ExeShell of the file /sbin/atp of the component Web Backend. This manipulation of the argument exeshell causes os command injection. The attack may be initiated remotely.",
+   "kind": "cve",
+   "cve": "CVE-2026-156216",
+   "cvss": {
+    "score": 9.9,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-156216",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "55152564b2ee",
+   "title": "CVE-2026-156215: A security flaw has been discovered in D-Link DIR-1260 up to 4.5.2.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156215",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-21T09:50:32.313000+00:00",
+   "summary": "A security flaw has been discovered in D-Link DIR-1260 up to 4.5.2. This issue affects the function action_ping/action_traceroute of the component anweb. The manipulation of the argument I/s results in os command injection. The attack can be launched remotely.",
+   "kind": "cve",
+   "cve": "CVE-2026-156215",
+   "cvss": {
+    "score": 9.9,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-156215",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "fce06f72bc6b",
+   "title": "CVE-2026-156212: A vulnerability was found in TOTOLINK A7100RU up to 7.4cu.2313_B20191024.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156212",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-21T09:50:31.483000+00:00",
+   "summary": "A vulnerability was found in TOTOLINK A7100RU up to 7.4cu.2313_B20191024. Affected by this issue is the function setDiagnosisCfg of the file /cgi-bin/cstecgi.cgi. Performing a manipulation of the argument ip results in stack-based buffer overflow. It is possible to initiate the attack remotely.",
+   "kind": "cve",
+   "cve": "CVE-2026-156212",
+   "cvss": {
+    "score": 10.0,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-156212",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "6fa97e2e626f",
+   "title": "CVE-2026-156211: A vulnerability has been found in TOTOLINK X5000R 9.1.0cu.2350_B20230313/9.1.0cu.2415_B20250515.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156211",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-21T09:50:31.110000+00:00",
+   "summary": "A vulnerability has been found in TOTOLINK X5000R 9.1.0cu.2350_B20230313/9.1.0cu.2415_B20250515. Affected by this vulnerability is an unknown functionality of the file /cgi-bin/cstecgi.cgi. Such manipulation of the argument p leads to improper authentication. The attack may be performed from remote.",
+   "kind": "cve",
+   "cve": "CVE-2026-156211",
+   "cvss": {
+    "score": 10.0,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-156211",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "e8f7b789a009",
+   "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+   "url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+   "source": "SecurityWeek",
+   "source_category": "Security",
+   "published": "2026-12-21T09:50:31+00:00",
+   "summary": "Guitar Center told Oregon regulators that nearly 4.4 million people were affected by an incident that exposed payment card data.",
+   "also_covered_by": [],
+   "topics": [
+    "Ransomware & breaches",
+    "Policy & regulation"
+   ]
+  },
+  {
+   "id": "74791df7659a",
+   "title": "CVE-2026-156197: A vulnerability was detected in TOTOLINK N600R 4.3.0cu.7866_B20220506.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156197",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-21T09:50:28.680000+00:00",
+   "summary": "A vulnerability was detected in TOTOLINK N600R 4.3.0cu.7866_B20220506. The impacted element is the function setDiagnosisCfg of the component Validity_check. Performing a manipulation of the argument ipDoamin results in os command injection. The attack is possible to be carried out remotely.",
+   "kind": "cve",
+   "cve": "CVE-2026-156197",
+   "cvss": {
+    "score": 9.9,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-156197",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "19ab868b331e",
+   "title": "CVE-2026-156196: A security vulnerability has been detected in TOTOLINK A720R 4.1.5cu.532_B20210610.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156196",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-21T09:50:28.300000+00:00",
+   "summary": "A security vulnerability has been detected in TOTOLINK A720R 4.1.5cu.532_B20210610. The affected element is the function UploadCustomModule of the file /cgi-bin/cstecgi.cgi. Such manipulation of the argument File leads to missing authentication. The attack can be executed remotely.",
+   "kind": "cve",
+   "cve": "CVE-2026-156196",
+   "cvss": {
+    "score": 10.0,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-156196",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ]
+  },
   {
    "id": "2af838780844",
    "title": "Sensor Tower: astrology app downloads rose 100%+ YoY to 190M+ in India in 2026 to November, above dating apps for the first time, as AI-powered apps fuel growth",
