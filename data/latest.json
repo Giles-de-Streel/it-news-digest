@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "generated": "2026-12-21T06:01:02+00:00",
+ "generated": "2026-12-21T06:16:16+00:00",
  "window_hours": 24,
  "sources": [
   {
@@ -36,7 +36,7 @@
   {
    "source": "Help Net Security",
    "fetched": 10,
-   "recent": 5,
+   "recent": 6,
    "error": null
   },
   {
@@ -143,9 +143,9 @@
   },
   {
    "source": "SANS NewsBites",
-   "fetched": 0,
+   "fetched": 1,
    "recent": 0,
-   "error": "Page fetched but no items found; the site's layout may have changed"
+   "error": null
   },
   {
    "source": "MITRE ATT&CK Blog",
@@ -372,7 +372,7 @@
   {
    "source": "Planet PostgreSQL",
    "fetched": 30,
-   "recent": 5,
+   "recent": 4,
    "error": null
   },
   {
@@ -576,7 +576,7 @@
   {
    "source": "ITPro",
    "fetched": 50,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -677,8 +677,8 @@
   },
   {
    "source": "Red Hat security advisories (Important/Critical)",
-   "fetched": 55,
-   "recent": 17,
+   "fetched": 80,
+   "recent": 42,
    "error": null
   },
   {
@@ -1632,7 +1632,7 @@
   {
    "source": "NASA News Releases",
    "fetched": 10,
-   "recent": 1,
+   "recent": 2,
    "error": null
   },
   {
@@ -1698,7 +1698,7 @@
   {
    "source": "9to5Mac",
    "fetched": 100,
-   "recent": 9,
+   "recent": 8,
    "error": null
   },
   {
@@ -1865,9 +1865,9 @@
   },
   {
    "source": "Sectigo",
-   "fetched": 12,
-   "recent": 2,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "source": "Terence Tao",
@@ -1884,7 +1884,7 @@
   {
    "source": "Calcalist Tech",
    "fetched": 100,
-   "recent": 20,
+   "recent": 19,
    "error": null
   },
   {
@@ -1901,9 +1901,9 @@
   },
   {
    "source": "GameFromScratch",
-   "fetched": 10,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "NotAFeed: Got a web page instead of the feed (page title \"One moment, please...\"); likely a temporary error or bot-check page"
   },
   {
    "source": "GameDev.net",
@@ -2388,7 +2388,7 @@
   {
    "source": "Windows Server News",
    "fetched": 20,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -2459,9 +2459,9 @@
   },
   {
    "source": "Google DeepMind blog",
-   "fetched": 100,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
   },
   {
    "source": "SonicWall PSIRT",
@@ -2676,6 +2676,100 @@
  ],
  "items": [
   {
+   "id": "ddf1a1ffb746",
+   "title": "RHSA-2026:119888: Important: postgresql-odbc security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119888",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T06:12:41+00:00",
+   "summary": "An update for postgresql-odbc is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source",
+    "Databases"
+   ],
+   "outlets": 1.0,
+   "score": 0.9966
+  },
+  {
+   "id": "60d8a2314b8b",
+   "title": "RHSA-2026:119896: Important: frr security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119896",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T06:06:06+00:00",
+   "summary": "An update for frr is now available for Fast Datapath for Red Hat Enterprise Linux 9.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ],
+   "outlets": 1.0,
+   "score": 0.9903
+  },
+  {
+   "id": "a5c195573cb4",
+   "title": "Teardown of a TDS Water Quality Meter",
+   "url": "https://hackaday.com/2026/12/20/teardown-of-a-tds-water-quality-meter/",
+   "source": "Hackaday",
+   "source_category": "Embedded",
+   "published": "2026-12-21T06:00:30+00:00",
+   "summary": "Recently [electronupdate] came across a delightfully cheap water quality meter on a popular online retailer’s website and figured that it’d make for a nice teardown and analysis video. Total Dissolved …read more",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ],
+   "outlets": 1.0,
+   "score": 0.9849
+  },
+  {
+   "id": "1d4e8ecc5d78",
+   "title": "Your browser tabs can spy on each other through the GPU",
+   "url": "https://www.helpnetsecurity.com/2026/12/21/research-gpu-side-channel-attack/",
+   "source": "Help Net Security",
+   "source_category": "Security",
+   "published": "2026-12-21T06:00:02+00:00",
+   "summary": "Researchers have built a browser attack called GPUScope that lets one web page work out which site or video you have open in another tab. It runs on JavaScript, and it works in Chrome, Safari, and Firefox.",
+   "also_covered_by": [],
+   "topics": [
+    "Hardware",
+    "Development"
+   ],
+   "outlets": 1.0,
+   "score": 0.9845
+  },
+  {
+   "id": "f533f02ece14",
+   "title": "ARTEX explained: What’s the risk and what should businesses know?",
+   "url": "https://www.itpro.com/cyber-resilience/cyber-attacks/artex-explained-whats-the-risk-and-what-should-businesses-know",
+   "source": "ITPro",
+   "source_category": "IT industry",
+   "published": "2026-12-21T06:00:00+00:00",
+   "summary": "The agentic platform is linked to attacks on the UK Department for Work and Pensions (DWP) as well as the CIA, FBI, and USDA breaches – here’s what you need to know",
+   "also_covered_by": [],
+   "topics": [
+    "Ransomware & breaches"
+   ],
+   "outlets": 1.0,
+   "score": 0.9845
+  },
+  {
+   "id": "dc7ca8d3ebcf",
+   "title": "Hacker News Nearly Doubles New Submitters as a Call for Human Conversation Tops 2026 Through December 9",
+   "url": "https://joho-todai.com/en/hacker-news-submissions-double-2026/",
+   "source": "Joho no Todai (English)",
+   "source_category": "IT industry",
+   "published": "2026-12-21T05:57:00+00:00",
+   "summary": "From January 1 through December 9, 2026, 74,981 accounts posted for the first time on Hacker News and submitted at least one story. The top post earned 4,229 points and highlighted rules barring AI-generated or AI-edited comments.",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ],
+   "outlets": 1.0,
+   "score": 0.9816
+  },
+  {
    "id": "51991b097abe",
    "title": "BVIO, which builds personal agent device Violoop X that plugs into and controls users' PCs, raised a $22M seed led by Lanchi after a $3.4M+ Kickstarter campaign",
    "url": "https://www.techmeme.com/261221/p3#a261221p3",
@@ -2688,7 +2782,7 @@
     "Threats & malware"
    ],
    "outlets": 0.5,
-   "score": 0.4971
+   "score": 0.4899
   },
   {
    "id": "96b41a469e7c",
@@ -2704,7 +2798,7 @@
     "Higher education"
    ],
    "outlets": 1.0,
-   "score": 0.9847
+   "score": 0.9703
   },
   {
    "id": "fdf31eed8093",
@@ -2719,7 +2813,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.9743
+   "score": 0.9601
   },
   {
    "id": "5cdb76c3e707",
@@ -2734,7 +2828,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.9714
+   "score": 0.9572
   },
   {
    "id": "61fff3229228",
@@ -2749,7 +2843,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.9706
+   "score": 0.9564
   },
   {
    "id": "1c7f24226093",
@@ -2764,7 +2858,23 @@
     "Development"
    ],
    "outlets": 1.0,
-   "score": 0.9706
+   "score": 0.9564
+  },
+  {
+   "id": "41fba7bd86e7",
+   "title": "RHSA-2026:119878: Important: grub2 security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119878",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T05:29:36+00:00",
+   "summary": "An update for grub2 is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the…",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ],
+   "outlets": 1.0,
+   "score": 0.9561
   },
   {
    "id": "4b16ff882915",
@@ -2779,7 +2889,7 @@
     "Development"
    ],
    "outlets": 0.5,
-   "score": 0.4832
+   "score": 0.4762
   },
   {
    "id": "aea9b3622adb",
@@ -2794,7 +2904,53 @@
     "AI"
    ],
    "outlets": 0.5,
-   "score": 0.483
+   "score": 0.4759
+  },
+  {
+   "id": "6f4781c54ba7",
+   "title": "RHSA-2026:119895: Important: frr security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119895",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T05:23:47+00:00",
+   "summary": "An update for frr is now available for Fast Datapath for Red Hat Enterprise Linux 10.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ],
+   "outlets": 1.0,
+   "score": 0.9507
+  },
+  {
+   "id": "f8b57d129824",
+   "title": "RHSA-2026:119870: Important: criu security, bug fix, and enhancement update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119870",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T05:22:57+00:00",
+   "summary": "An update for criu is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Linux & open source"
+   ],
+   "outlets": 1.0,
+   "score": 0.95
+  },
+  {
+   "id": "657d2161a52a",
+   "title": "RHSA-2026:119874: Important: container-tools:rhel8 security, bug fix, and enhancement update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119874",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T05:20:41+00:00",
+   "summary": "An update for the container-tools:rhel8 module is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Linux & open source"
+   ],
+   "outlets": 1.0,
+   "score": 0.9479
   },
   {
    "id": "11bdcc32dc05",
@@ -2809,7 +2965,7 @@
     "Development"
    ],
    "outlets": 1.0,
-   "score": 0.9613
+   "score": 0.9473
   },
   {
    "id": "862fe5c82fe0",
@@ -2824,7 +2980,23 @@
     "Backup & recovery"
    ],
    "outlets": 1.0,
-   "score": 0.9576
+   "score": 0.9436
+  },
+  {
+   "id": "39947679f01d",
+   "title": "RHSA-2026:119838: Important: openssh security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119838",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T05:08:12+00:00",
+   "summary": "An update for openssh is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ],
+   "outlets": 1.0,
+   "score": 0.9366
   },
   {
    "id": "3a0de7d636c5",
@@ -2839,7 +3011,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.9493
+   "score": 0.9355
   },
   {
    "id": "f1914b500e93",
@@ -2854,7 +3026,39 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.9481
+   "score": 0.9343
+  },
+  {
+   "id": "c8c58baad8c2",
+   "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
+   "source": "NASA News Releases",
+   "source_category": "Science & space",
+   "published": "2026-12-21T05:05:00+00:00",
+   "summary": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ],
+   "outlets": 1.0,
+   "score": 0.9337
+  },
+  {
+   "id": "4ce572ea2bc7",
+   "title": "RHSA-2026:119864: Important: postgresql-odbc security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119864",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T05:01:39+00:00",
+   "summary": "An update for postgresql-odbc is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source",
+    "Databases"
+   ],
+   "outlets": 1.0,
+   "score": 0.9307
   },
   {
    "id": "911273d3314c",
@@ -2869,7 +3073,7 @@
     "AI"
    ],
    "outlets": 0.5,
-   "score": 0.4722
+   "score": 0.4653
   },
   {
    "id": "f7b8bf57f12c",
@@ -2884,7 +3088,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.9432
+   "score": 0.9295
   },
   {
    "id": "832c48f9941b",
@@ -2899,7 +3103,23 @@
     "Development"
    ],
    "outlets": 1.0,
-   "score": 0.9429
+   "score": 0.9292
+  },
+  {
+   "id": "ba623a42dd74",
+   "title": "RHSA-2026:119873: Important: squid security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119873",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T04:59:44+00:00",
+   "summary": "An update for squid is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ],
+   "outlets": 1.0,
+   "score": 0.929
   },
   {
    "id": "6f769a502f29",
@@ -2915,7 +3135,39 @@
     "Higher education"
    ],
    "outlets": 1.0,
-   "score": 0.9384
+   "score": 0.9247
+  },
+  {
+   "id": "b7488d0ac567",
+   "title": "RHSA-2026:119860: Important: gstreamer1-plugins-bad-free security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119860",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T04:49:12+00:00",
+   "summary": "An update for gstreamer1-plugins-bad-free is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ],
+   "outlets": 1.0,
+   "score": 0.9196
+  },
+  {
+   "id": "bb3b0fe80b2d",
+   "title": "RHSA-2026:119844: Important: gstreamer1-plugins-good security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119844",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T04:49:02+00:00",
+   "summary": "An update for gstreamer1-plugins-good is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ],
+   "outlets": 1.0,
+   "score": 0.9194
   },
   {
    "id": "cbd0e3867d1d",
@@ -2930,7 +3182,7 @@
     "Hardware"
    ],
    "outlets": 0.5,
-   "score": 0.4625
+   "score": 0.4557
   },
   {
    "id": "fe0b137d4c4c",
@@ -2947,7 +3199,7 @@
     "Development"
    ],
    "outlets": 1.0,
-   "score": 0.9249
+   "score": 0.9115
   },
   {
    "id": "cf98498bb734",
@@ -2962,7 +3214,7 @@
     "Higher education"
    ],
    "outlets": 1.0,
-   "score": 0.9184
+   "score": 0.905
   },
   {
    "id": "1dea013eb017",
@@ -2977,7 +3229,7 @@
     "DevOps & SRE"
    ],
    "outlets": 1.0,
-   "score": 0.9175
+   "score": 0.9042
   },
   {
    "id": "90e8469ba5e9",
@@ -2992,7 +3244,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.9143
+   "score": 0.901
   },
   {
    "id": "bcaaccd8be52",
@@ -3008,7 +3260,23 @@
     "Cloud status"
    ],
    "outlets": 1.0,
-   "score": 0.9099
+   "score": 0.8967
+  },
+  {
+   "id": "ae9e9a94d492",
+   "title": "RHSA-2026:119837: Important: openssh security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119837",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T04:20:02+00:00",
+   "summary": "An update for openssh is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ],
+   "outlets": 1.0,
+   "score": 0.8941
   },
   {
    "id": "fd95a49a6410",
@@ -3023,7 +3291,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.4534
+   "score": 0.4468
   },
   {
    "id": "ccf5603f535a",
@@ -3038,7 +3306,23 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.9066
+   "score": 0.8934
+  },
+  {
+   "id": "8520e1d00ef8",
+   "title": "RHSA-2026:119854: Important: gstreamer1-plugins-bad-free security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119854",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T04:18:17+00:00",
+   "summary": "An update for gstreamer1-plugins-bad-free is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ],
+   "outlets": 1.0,
+   "score": 0.8926
   },
   {
    "id": "9166189f7e37",
@@ -3053,7 +3337,39 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.9012
+   "score": 0.8881
+  },
+  {
+   "id": "2dfcf07505a7",
+   "title": "RHSA-2026:119836: Important: httpd:2.4 security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119836",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T04:08:57+00:00",
+   "summary": "An update for the httpd:2.4 module is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ],
+   "outlets": 1.0,
+   "score": 0.8846
+  },
+  {
+   "id": "932b355bbc4b",
+   "title": "RHSA-2026:119863: Important: gstreamer1 security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119863",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T04:05:07+00:00",
+   "summary": "An update for gstreamer1 is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ],
+   "outlets": 1.0,
+   "score": 0.8814
   },
   {
    "id": "acf68d3176c4",
@@ -3069,7 +3385,39 @@
     "DevOps & SRE"
    ],
    "outlets": 1.0,
-   "score": 0.8917
+   "score": 0.8787
+  },
+  {
+   "id": "b2b49aa585ff",
+   "title": "RHSA-2026:119855: Important: gstreamer1-plugins-bad-free security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119855",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T04:01:27+00:00",
+   "summary": "An update for gstreamer1-plugins-bad-free is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ],
+   "outlets": 1.0,
+   "score": 0.8783
+  },
+  {
+   "id": "3209860b6fad",
+   "title": "RHSA-2026:119841: Important: gstreamer1-plugins-good security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119841",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T03:58:22+00:00",
+   "summary": "An update for gstreamer1-plugins-good is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ],
+   "outlets": 1.0,
+   "score": 0.8757
   },
   {
    "id": "d24651eca70f",
@@ -3084,7 +3432,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.4429
+   "score": 0.4364
   },
   {
    "id": "0812d8690218",
@@ -3102,7 +3450,7 @@
     "Identity & access"
    ],
    "outlets": 1.0,
-   "score": 0.8848
+   "score": 0.8719
   },
   {
    "id": "400353a61f9b",
@@ -3117,7 +3465,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.884
+   "score": 0.8712
   },
   {
    "id": "dcd42ff563b3",
@@ -3132,7 +3480,55 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.4408
+   "score": 0.4344
+  },
+  {
+   "id": "2b5227e859fd",
+   "title": "RHSA-2026:119832: Important: container-tools:rhel8 security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119832",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T03:49:37+00:00",
+   "summary": "An update for the container-tools:rhel8 module is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ],
+   "outlets": 1.0,
+   "score": 0.8683
+  },
+  {
+   "id": "38472ed65f60",
+   "title": "RHSA-2026:119848: Important: gstreamer1-plugins-good security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119848",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T03:47:59+00:00",
+   "summary": "An update for gstreamer1-plugins-good is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ],
+   "outlets": 1.0,
+   "score": 0.867
+  },
+  {
+   "id": "5e31c42664af",
+   "title": "RHSA-2026:119858: Important: gstreamer1-plugins-bad-free security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119858",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T03:47:34+00:00",
+   "summary": "An update for gstreamer1-plugins-bad-free is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ],
+   "outlets": 1.0,
+   "score": 0.8666
   },
   {
    "id": "739fd83ab6c0",
@@ -3150,7 +3546,7 @@
     "System administration"
    ],
    "outlets": 1.0,
-   "score": 0.8768
+   "score": 0.864
   },
   {
    "id": "159e9390491d",
@@ -3166,7 +3562,7 @@
     "Identity & access"
    ],
    "outlets": 1.0,
-   "score": 0.8767
+   "score": 0.864
   },
   {
    "id": "0898b0b16082",
@@ -3182,7 +3578,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.8767
+   "score": 0.8639
   },
   {
    "id": "5a3ea5131f2e",
@@ -3197,7 +3593,39 @@
     "Networking"
    ],
    "outlets": 1.0,
-   "score": 0.8762
+   "score": 0.8634
+  },
+  {
+   "id": "14a36eca6408",
+   "title": "RHSA-2026:119853: Important: gstreamer1-plugins-bad-free security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119853",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T03:42:35+00:00",
+   "summary": "An update for gstreamer1-plugins-bad-free is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ],
+   "outlets": 1.0,
+   "score": 0.8625
+  },
+  {
+   "id": "3f0c87b0ada3",
+   "title": "RHSA-2026:119861: Important: gdm security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119861",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T03:40:50+00:00",
+   "summary": "An update for gdm is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ],
+   "outlets": 1.0,
+   "score": 0.861
   },
   {
    "id": "e5f3922ea7e5",
@@ -3212,7 +3640,23 @@
     "AI"
    ],
    "outlets": 0.5,
-   "score": 0.4365
+   "score": 0.4302
+  },
+  {
+   "id": "7d071adbfe6f",
+   "title": "RHSA-2026:119839: Important: gstreamer1-plugins-bad-free security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119839",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T03:37:19+00:00",
+   "summary": "An update for gstreamer1-plugins-bad-free is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ],
+   "outlets": 1.0,
+   "score": 0.8581
   },
   {
    "id": "0c3575fd3816",
@@ -3229,7 +3673,23 @@
     "TLS & PKI"
    ],
    "outlets": 1.0,
-   "score": 0.8684
+   "score": 0.8557
+  },
+  {
+   "id": "b874e6acd410",
+   "title": "RHSA-2026:119845: Important: gstreamer1-plugins-good security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119845",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T03:31:58+00:00",
+   "summary": "An update for gstreamer1-plugins-good is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ],
+   "outlets": 1.0,
+   "score": 0.8537
   },
   {
    "id": "d891e05f0b33",
@@ -3244,7 +3704,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.8653
+   "score": 0.8527
   },
   {
    "id": "146657c7a8f4",
@@ -3259,7 +3719,23 @@
     "Game development"
    ],
    "outlets": 1.0,
-   "score": 0.8532
+   "score": 0.8408
+  },
+  {
+   "id": "783ca343cc64",
+   "title": "RHSA-2026:119851: Important: cockpit security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119851",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T03:14:49+00:00",
+   "summary": "An update for cockpit is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ],
+   "outlets": 1.0,
+   "score": 0.8397
   },
   {
    "id": "99b170705692",
@@ -3274,7 +3750,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.426
+   "score": 0.4198
   },
   {
    "id": "e5c3cc2929a2",
@@ -3289,7 +3765,7 @@
     "AI"
    ],
    "outlets": 0.5,
-   "score": 0.4241
+   "score": 0.4179
   },
   {
    "id": "56d175c4996f",
@@ -3304,7 +3780,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.4237
+   "score": 0.4176
   },
   {
    "id": "65b0612b7740",
@@ -3320,7 +3796,7 @@
     "Linux & open source"
    ],
    "outlets": 1.0,
-   "score": 0.8441
+   "score": 0.8318
   },
   {
    "id": "abc983e1db52",
@@ -3336,7 +3812,7 @@
     "Linux & open source"
    ],
    "outlets": 1.0,
-   "score": 0.8434
+   "score": 0.8311
   },
   {
    "id": "baddc02ac931",
@@ -3352,7 +3828,7 @@
     "Linux & open source"
    ],
    "outlets": 1.0,
-   "score": 0.8421
+   "score": 0.8298
   },
   {
    "id": "743c4b300f0b",
@@ -3368,7 +3844,7 @@
     "Linux & open source"
    ],
    "outlets": 1.0,
-   "score": 0.8415
+   "score": 0.8292
   },
   {
    "id": "b7a905176ccb",
@@ -3384,7 +3860,7 @@
     "Linux & open source"
    ],
    "outlets": 1.0,
-   "score": 0.8409
+   "score": 0.8287
   },
   {
    "id": "c509343f4dd5",
@@ -3399,7 +3875,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.8403
+   "score": 0.8281
   },
   {
    "id": "1894872bdf9f",
@@ -3414,7 +3890,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.414
+   "score": 0.408
   },
   {
    "id": "47f79d06e745",
@@ -3430,7 +3906,7 @@
     "Linux & open source"
    ],
    "outlets": 1.0,
-   "score": 0.824
+   "score": 0.8121
   },
   {
    "id": "ee7164ebd4d4",
@@ -3446,7 +3922,7 @@
     "Linux & open source"
    ],
    "outlets": 1.0,
-   "score": 0.8238
+   "score": 0.8119
   },
   {
    "id": "fe80b006b0d1",
@@ -3462,7 +3938,7 @@
     "Policy & regulation"
    ],
    "outlets": 1.0,
-   "score": 0.822
+   "score": 0.81
   },
   {
    "id": "20cdbd5a01ac",
@@ -3477,7 +3953,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.4104
+   "score": 0.4045
   },
   {
    "id": "34cfbd6c07bc",
@@ -3501,7 +3977,7 @@
     "AI"
    ],
    "outlets": 1.5,
-   "score": 1.2731
+   "score": 1.2545
   },
   {
    "id": "c871f3c83715",
@@ -3517,7 +3993,7 @@
     "System administration"
    ],
    "outlets": 1.0,
-   "score": 0.8194
+   "score": 0.8075
   },
   {
    "id": "3e87971880c4",
@@ -3533,7 +4009,7 @@
     "Linux & open source"
    ],
    "outlets": 1.0,
-   "score": 0.8165
+   "score": 0.8046
   },
   {
    "id": "23eb7c515b9a",
@@ -3549,7 +4025,7 @@
     "Linux & open source"
    ],
    "outlets": 1.0,
-   "score": 0.8164
+   "score": 0.8045
   },
   {
    "id": "25a74ad6c6cf",
@@ -3565,7 +4041,7 @@
     "Linux & open source"
    ],
    "outlets": 1.0,
-   "score": 0.816
+   "score": 0.8041
   },
   {
    "id": "3f8368c7e08c",
@@ -3581,7 +4057,7 @@
     "Linux & open source"
    ],
    "outlets": 1.0,
-   "score": 0.8156
+   "score": 0.8038
   },
   {
    "id": "4bd27008fb3f",
@@ -3597,7 +4073,7 @@
     "Linux & open source"
    ],
    "outlets": 1.0,
-   "score": 0.8144
+   "score": 0.8026
   },
   {
    "id": "5ec10d38c525",
@@ -3612,7 +4088,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.405
+   "score": 0.3991
   },
   {
    "id": "81992ab89843",
@@ -3627,7 +4103,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.4015
+   "score": 0.3956
   },
   {
    "id": "d510432ed6a1",
@@ -3643,7 +4119,7 @@
     "Linux & open source"
    ],
    "outlets": 1.0,
-   "score": 0.7993
+   "score": 0.7876
   },
   {
    "id": "f30dcf5586e9",
@@ -3658,7 +4134,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.7969
+   "score": 0.7853
   },
   {
    "id": "80bfa62f07a1",
@@ -3690,7 +4166,7 @@
     "Hardware"
    ],
    "outlets": 2.5,
-   "score": 2.1455
+   "score": 2.1142
   },
   {
    "id": "9f35004fa01d",
@@ -3705,7 +4181,7 @@
     "Development"
    ],
    "outlets": 0.5,
-   "score": 0.3969
+   "score": 0.3912
   },
   {
    "id": "afd572105817",
@@ -3720,7 +4196,7 @@
     "AI"
    ],
    "outlets": 0.5,
-   "score": 0.3959
+   "score": 0.3901
   },
   {
    "id": "1b5d54706549",
@@ -3736,7 +4212,7 @@
     "Linux & open source"
    ],
    "outlets": 1.0,
-   "score": 0.7917
+   "score": 0.7802
   },
   {
    "id": "6c93c0b9960c",
@@ -3752,7 +4228,7 @@
     "TLS & PKI"
    ],
    "outlets": 0.5,
-   "score": 0.395
+   "score": 0.3892
   },
   {
    "id": "6895a5c913d9",
@@ -3768,7 +4244,7 @@
     "System administration"
    ],
    "outlets": 1.0,
-   "score": 0.7896
+   "score": 0.7781
   },
   {
    "id": "b3e0b6a9b0f7",
@@ -3783,7 +4259,7 @@
     "Game development"
    ],
    "outlets": 1.0,
-   "score": 0.783
+   "score": 0.7716
   },
   {
    "id": "8d7b033f16a3",
@@ -3798,7 +4274,7 @@
     "AI"
    ],
    "outlets": 0.5,
-   "score": 0.3909
+   "score": 0.3852
   },
   {
    "id": "7c201ed3ffd7",
@@ -3813,7 +4289,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.7817
+   "score": 0.7703
   },
   {
    "id": "2bea5dd99d97",
@@ -3828,7 +4304,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.7817
+   "score": 0.7703
   },
   {
    "id": "a54938f35672",
@@ -3843,7 +4319,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.7817
+   "score": 0.7703
   },
   {
    "id": "77c74db118f7",
@@ -3858,7 +4334,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.7817
+   "score": 0.7703
   },
   {
    "id": "e9481b6cfb6c",
@@ -3873,7 +4349,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.7816
+   "score": 0.7703
   },
   {
    "id": "903e564e6769",
@@ -3898,7 +4374,7 @@
     "Hardware"
    ],
    "outlets": 1.5,
-   "score": 1.1622
+   "score": 1.1452
   },
   {
    "id": "6a0add66da33",
@@ -3914,7 +4390,7 @@
     "Linux & open source"
    ],
    "outlets": 1.0,
-   "score": 0.7708
+   "score": 0.7596
   },
   {
    "id": "391f9b9ae770",
@@ -3930,7 +4406,7 @@
     "Linux & open source"
    ],
    "outlets": 1.0,
-   "score": 0.7697
+   "score": 0.7585
   },
   {
    "id": "df83a17a49b0",
@@ -3946,7 +4422,7 @@
     "Development"
    ],
    "outlets": 1.0,
-   "score": 0.7674
+   "score": 0.7562
   },
   {
    "id": "83b420ed9ec2",
@@ -3964,7 +4440,7 @@
     "Embedded & IoT"
    ],
    "outlets": 1.0,
-   "score": 0.7611
+   "score": 0.75
   },
   {
    "id": "89a9992f46d4",
@@ -3980,7 +4456,7 @@
     "Higher education"
    ],
    "outlets": 0.5,
-   "score": 0.3799
+   "score": 0.3744
   },
   {
    "id": "b65f284429bd",
@@ -3995,7 +4471,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.7593
+   "score": 0.7483
   },
   {
    "id": "1dea7dfdc165",
@@ -4011,7 +4487,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.7571
+   "score": 0.7461
   },
   {
    "id": "0357711373f5",
@@ -4037,7 +4513,7 @@
     "Development"
    ],
    "outlets": 2.0,
-   "score": 1.6281
+   "score": 1.6044
   },
   {
    "id": "70b9c914645c",
@@ -4052,7 +4528,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.3734
+   "score": 0.3679
   },
   {
    "id": "708d1046f034",
@@ -4067,7 +4543,7 @@
     "Development"
    ],
    "outlets": 0.5,
-   "score": 0.3707
+   "score": 0.3653
   },
   {
    "id": "9c670f94a2d0",
@@ -4082,7 +4558,7 @@
     "DevOps & SRE"
    ],
    "outlets": 1.0,
-   "score": 0.7363
+   "score": 0.7255
   },
   {
    "id": "7061a4254ff2",
@@ -4097,7 +4573,7 @@
     "TLS & PKI"
    ],
    "outlets": 1.0,
-   "score": 0.7352
+   "score": 0.7245
   },
   {
    "id": "eac6358bcb59",
@@ -4114,7 +4590,7 @@
     "Policy & regulation"
    ],
    "outlets": 0.5,
-   "score": 0.3675
+   "score": 0.3622
   },
   {
    "id": "ff94622eba03",
@@ -4129,7 +4605,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.7279
+   "score": 0.7173
   },
   {
    "id": "20315777f01c",
@@ -4145,7 +4621,7 @@
     "Embedded & IoT"
    ],
    "outlets": 1.0,
-   "score": 0.7272
+   "score": 0.7166
   },
   {
    "id": "efa04a3b73d6",
@@ -4169,7 +4645,7 @@
     "Microsoft & Windows"
    ],
    "outlets": 1.5,
-   "score": 1.2266
+   "score": 1.2087
   },
   {
    "id": "1ac4be8efeb7",
@@ -4184,7 +4660,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.3609
+   "score": 0.3556
   },
   {
    "id": "5c759c3c0269",
@@ -4199,7 +4675,7 @@
     "AI"
    ],
    "outlets": 0.5,
-   "score": 0.3586
+   "score": 0.3533
   },
   {
    "id": "7a61189986b5",
@@ -4215,7 +4691,7 @@
     "Agile & delivery"
    ],
    "outlets": 1.0,
-   "score": 0.7142
+   "score": 0.7038
   },
   {
    "id": "5bd765f23ee3",
@@ -4230,7 +4706,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.7125
+   "score": 0.7021
   },
   {
    "id": "7a90af741b42",
@@ -4245,7 +4721,7 @@
     "AI"
    ],
    "outlets": 0.5,
-   "score": 0.3549
+   "score": 0.3497
   },
   {
    "id": "85ff0c2fc297",
@@ -4260,7 +4736,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.7071
+   "score": 0.6968
   },
   {
    "id": "00d77f7c87e8",
@@ -4277,7 +4753,7 @@
     "System administration"
    ],
    "outlets": 1.0,
-   "score": 0.7069
+   "score": 0.6966
   },
   {
    "id": "e443726e925d",
@@ -4294,7 +4770,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.7069
+   "score": 0.6966
   },
   {
    "id": "9c0b764686eb",
@@ -4309,7 +4785,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.7064
+   "score": 0.6961
   },
   {
    "id": "4451089c4a7f",
@@ -4324,7 +4800,7 @@
     "Game development"
    ],
    "outlets": 0.5,
-   "score": 0.3509
+   "score": 0.3458
   },
   {
    "id": "35e85e644809",
@@ -4339,7 +4815,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.35
+   "score": 0.3449
   },
   {
    "id": "0170939f7a76",
@@ -4354,7 +4830,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.6963
+   "score": 0.6861
   },
   {
    "id": "4efc81761e8c",
@@ -4369,7 +4845,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.6929
+   "score": 0.6828
   },
   {
    "id": "d6886423ca34",
@@ -4384,7 +4860,7 @@
     "AI"
    ],
    "outlets": 0.5,
-   "score": 0.3451
+   "score": 0.3401
   },
   {
    "id": "347baf0a7e17",
@@ -4399,7 +4875,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.3394
+   "score": 0.3345
   },
   {
    "id": "c6a6eced751d",
@@ -4508,7 +4984,7 @@
     "Networking"
    ],
    "outlets": 0.5,
-   "score": 0.335
+   "score": 0.3301
   },
   {
    "id": "1cdcc8fd3a4b",
@@ -4523,7 +4999,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.3334
+   "score": 0.3286
   },
   {
    "id": "d1d09a2cb41d",
@@ -4538,7 +5014,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.6605
+   "score": 0.6509
   },
   {
    "id": "7c8f04593ecd",
@@ -4553,7 +5029,7 @@
     "Databases"
    ],
    "outlets": 1.0,
-   "score": 0.6573
+   "score": 0.6477
   },
   {
    "id": "5918477af6cd",
@@ -4569,7 +5045,7 @@
    ],
    "cves": [],
    "outlets": 1.0,
-   "score": 0.6548
+   "score": 0.6453
   },
   {
    "id": "0701b6365593",
@@ -4584,7 +5060,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.3261
+   "score": 0.3213
   },
   {
    "id": "5a4b2f7f8d00",
@@ -4599,7 +5075,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.6511
+   "score": 0.6417
   },
   {
    "id": "6f1e8c2eee64",
@@ -4614,7 +5090,7 @@
     "AI"
    ],
    "outlets": 0.5,
-   "score": 0.3254
+   "score": 0.3207
   },
   {
    "id": "e6207fddf789",
@@ -4630,7 +5106,7 @@
     "Policy & regulation"
    ],
    "outlets": 1.0,
-   "score": 0.6508
+   "score": 0.6413
   },
   {
    "id": "2971837886f6",
@@ -4645,7 +5121,7 @@
     "Vulnerabilities & patches"
    ],
    "outlets": 1.0,
-   "score": 0.6507
+   "score": 0.6412
   },
   {
    "id": "1d84cab5c627",
@@ -4661,7 +5137,7 @@
     "Cloud status"
    ],
    "outlets": 1.0,
-   "score": 0.645
+   "score": 0.6356
   },
   {
    "id": "257666be61b1",
@@ -4676,7 +5152,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.6426
+   "score": 0.6333
   },
   {
    "id": "b3165ebff11b",
@@ -4691,7 +5167,7 @@
     "Microsoft & Windows"
    ],
    "outlets": 1.0,
-   "score": 0.6367
+   "score": 0.6274
   },
   {
    "id": "2e654d15ca36",
@@ -4707,7 +5183,7 @@
     "AI"
    ],
    "outlets": 0.5,
-   "score": 0.3162
+   "score": 0.3116
   },
   {
    "id": "62177fdd3168",
@@ -4723,7 +5199,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.6315
+   "score": 0.6223
   },
   {
    "id": "d8be3edb1b51",
@@ -4738,7 +5214,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.6299
+   "score": 0.6207
   },
   {
    "id": "e09ff5b94088",
@@ -4753,7 +5229,7 @@
     "Linux & open source"
    ],
    "outlets": 1.0,
-   "score": 0.6263
+   "score": 0.6172
   },
   {
    "id": "ba459f29b4db",
@@ -4768,7 +5244,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.6247
+   "score": 0.6156
   },
   {
    "id": "6341fb0bb9b4",
@@ -4783,7 +5259,7 @@
     "AI"
    ],
    "outlets": 0.5,
-   "score": 0.3122
+   "score": 0.3077
   },
   {
    "id": "ac12097fa15c",
@@ -4798,7 +5274,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.6174
+   "score": 0.6085
   },
   {
    "id": "e8f4a2403193",
@@ -4813,7 +5289,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.6107
+   "score": 0.6018
   },
   {
    "id": "45cd615c8d26",
@@ -5759,7 +6235,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.3015
+   "score": 0.2971
   },
   {
    "id": "962371a5b8e1",
@@ -5858,7 +6334,7 @@
     "Backup & recovery"
    ],
    "outlets": 3.0,
-   "score": 2.0809
+   "score": 2.0506
   },
   {
    "id": "af57fa1c6a26",
@@ -5931,7 +6407,7 @@
     "Development"
    ],
    "outlets": 4.0,
-   "score": 2.7509
+   "score": 2.7109
   },
   {
    "id": "a771d48cfe42",
@@ -5978,7 +6454,7 @@
     "Ransomware & breaches"
    ],
    "outlets": 1.0,
-   "score": 0.5998
+   "score": 0.591
   },
   {
    "id": "9def1170c54f",
@@ -5993,7 +6469,7 @@
     "AI"
    ],
    "outlets": 0.5,
-   "score": 0.2984
+   "score": 0.2941
   },
   {
    "id": "4b4ba85e8bbf",
@@ -6008,7 +6484,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.2982
+   "score": 0.2939
   },
   {
    "id": "fd971d048b59",
@@ -6024,7 +6500,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.5957
+   "score": 0.5871
   },
   {
    "id": "c090e0783de0",
@@ -6039,7 +6515,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.5945
+   "score": 0.5859
   },
   {
    "id": "80a7b044b091",
@@ -6055,7 +6531,7 @@
    ],
    "follow_up_of": "bd613e8af293",
    "outlets": 0.5,
-   "score": 0.2951
+   "score": 0.2908
   },
   {
    "id": "8c3e7a3d227c",
@@ -6070,7 +6546,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.5898
+   "score": 0.5812
   },
   {
    "id": "b64ff446e301",
@@ -6128,7 +6604,7 @@
     "Networking"
    ],
    "outlets": 6.0,
-   "score": 4.0749
+   "score": 4.0156
   },
   {
    "id": "9de37dbeb218",
@@ -6143,7 +6619,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.5857
+   "score": 0.5772
   },
   {
    "id": "64e8a1106f6a",
@@ -6193,7 +6669,7 @@
     "Embedded & IoT"
    ],
    "outlets": 1.0,
-   "score": 0.582
+   "score": 0.5735
   },
   {
    "id": "75dc5e657558",
@@ -6240,7 +6716,7 @@
     "Databases"
    ],
    "outlets": 0.5,
-   "score": 0.2838
+   "score": 0.2796
   },
   {
    "id": "4b7a51f2c254",
@@ -6255,7 +6731,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.5639
+   "score": 0.5557
   },
   {
    "id": "d6f3bd588705",
@@ -6272,7 +6748,7 @@
     "Higher education"
    ],
    "outlets": 0.5,
-   "score": 0.2817
+   "score": 0.2776
   },
   {
    "id": "f713b6f9e8b4",
@@ -6287,7 +6763,7 @@
     "Linux & open source"
    ],
    "outlets": 1.0,
-   "score": 0.5619
+   "score": 0.5537
   },
   {
    "id": "bfe65f9bd1b3",
@@ -6302,7 +6778,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.5607
+   "score": 0.5525
   },
   {
    "id": "53161616e35d",
@@ -6317,7 +6793,7 @@
     "Policy & regulation"
    ],
    "outlets": 1.0,
-   "score": 0.5585
+   "score": 0.5504
   },
   {
    "id": "a0e914825c36",
@@ -6332,7 +6808,7 @@
     "AI"
    ],
    "outlets": 0.5,
-   "score": 0.2782
+   "score": 0.2742
   },
   {
    "id": "403102f14934",
@@ -6348,7 +6824,7 @@
     "Policy & regulation"
    ],
    "outlets": 1.0,
-   "score": 0.5564
+   "score": 0.5483
   },
   {
    "id": "aacfd0ae4a89",
@@ -6363,7 +6839,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.5553
+   "score": 0.5472
   },
   {
    "id": "83b5f552419f",
@@ -6378,7 +6854,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.5548
+   "score": 0.5467
   },
   {
    "id": "fd41920d00e8",
@@ -6393,7 +6869,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.5542
+   "score": 0.5462
   },
   {
    "id": "79b01301dc31",
@@ -6408,7 +6884,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.554
+   "score": 0.5459
   },
   {
    "id": "4c6dcd206837",
@@ -6424,7 +6900,7 @@
     "Threats & malware"
    ],
    "outlets": 1.0,
-   "score": 0.5532
+   "score": 0.5451
   },
   {
    "id": "93059a1f8563",
@@ -6439,7 +6915,7 @@
     "Cloud & infrastructure"
    ],
    "outlets": 1.0,
-   "score": 0.5526
+   "score": 0.5446
   },
   {
    "id": "b454553222d2",
@@ -6456,7 +6932,7 @@
     "DevOps & SRE"
    ],
    "outlets": 1.0,
-   "score": 0.5522
+   "score": 0.5442
   },
   {
    "id": "99fe28124cea",
@@ -6471,7 +6947,7 @@
     "Embedded & IoT"
    ],
    "outlets": 1.0,
-   "score": 0.5516
+   "score": 0.5435
   },
   {
    "id": "7685f98954f7",
@@ -6486,7 +6962,7 @@
     "Policy & regulation"
    ],
    "outlets": 0.5,
-   "score": 0.2734
+   "score": 0.2694
   },
   {
    "id": "d7a4698cd9d7",
@@ -6502,7 +6978,7 @@
     "Identity & access"
    ],
    "outlets": 1.0,
-   "score": 0.5447
+   "score": 0.5368
   },
   {
    "id": "2dc2292ca58d",
@@ -6518,7 +6994,7 @@
     "Databases"
    ],
    "outlets": 1.0,
-   "score": 0.5425
+   "score": 0.5346
   },
   {
    "id": "0d12bc143eb6",
@@ -6558,7 +7034,7 @@
     "Hardware"
    ],
    "outlets": 4.0,
-   "score": 2.4361
+   "score": 2.4007
   },
   {
    "id": "2e04c97a38a6",
@@ -6573,7 +7049,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.5401
+   "score": 0.5323
   },
   {
    "id": "add76ce99e19",
@@ -6588,7 +7064,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.5401
+   "score": 0.5323
   },
   {
    "id": "d8541f972aab",
@@ -6603,7 +7079,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.5292
+   "score": 0.5215
   },
   {
    "id": "eb7466656ab6",
@@ -6618,7 +7094,7 @@
     "Linux & open source"
    ],
    "outlets": 1.0,
-   "score": 0.5271
+   "score": 0.5195
   },
   {
    "id": "649b5c68e8b7",
@@ -6634,7 +7110,7 @@
     "Policy & regulation"
    ],
    "outlets": 0.5,
-   "score": 0.2581
+   "score": 0.2543
   },
   {
    "id": "460ed88906e8",
@@ -6649,7 +7125,7 @@
     "AI"
    ],
    "outlets": 0.5,
-   "score": 0.2558
+   "score": 0.2521
   },
   {
    "id": "dc955f0de454",
@@ -6664,7 +7140,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.2553
+   "score": 0.2516
   },
   {
    "id": "eeec5d9c8556",
@@ -6688,7 +7164,7 @@
     "AI"
    ],
    "outlets": 2.0,
-   "score": 1.3855
+   "score": 1.3654
   },
   {
    "id": "28d0b3c534a3",
@@ -6703,7 +7179,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.252
+   "score": 0.2484
   },
   {
    "id": "893f1851f049",
@@ -6718,7 +7194,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.4996
+   "score": 0.4923
   },
   {
    "id": "8057cddf2f9f",
@@ -6733,7 +7209,7 @@
     "Networking"
    ],
    "outlets": 1.0,
-   "score": 0.4995
+   "score": 0.4922
   },
   {
    "id": "df5a6d393ec4",
@@ -6749,7 +7225,7 @@
     "Development"
    ],
    "outlets": 1.0,
-   "score": 0.4995
+   "score": 0.4922
   },
   {
    "id": "2353f164962c",
@@ -6766,7 +7242,7 @@
     "Identity & access"
    ],
    "outlets": 1.0,
-   "score": 0.4995
+   "score": 0.4922
   },
   {
    "id": "ee019a4af338",
@@ -6781,7 +7257,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.2484
+   "score": 0.2448
   },
   {
    "id": "10a38e93141f",
@@ -6797,7 +7273,7 @@
     "Policy & regulation"
    ],
    "outlets": 1.0,
-   "score": 0.4955
+   "score": 0.4883
   },
   {
    "id": "a407bb508833",
@@ -6812,7 +7288,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.4938
+   "score": 0.4866
   },
   {
    "id": "d11d69fa96f3",
@@ -6827,7 +7303,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.4922
+   "score": 0.485
   },
   {
    "id": "e84551b34d1f",
@@ -6842,7 +7318,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.2454
+   "score": 0.2418
   },
   {
    "id": "dfb80b5f598e",
@@ -6858,7 +7334,7 @@
     "Game development"
    ],
    "outlets": 0.5,
-   "score": 0.244
+   "score": 0.2405
   },
   {
    "id": "7f56327c2b6b",
@@ -6875,7 +7351,7 @@
     "Policy & regulation"
    ],
    "outlets": 0.5,
-   "score": 0.2436
+   "score": 0.24
   },
   {
    "id": "b041132176ad",
@@ -6890,7 +7366,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.4872
+   "score": 0.4801
   },
   {
    "id": "4c2dbfcacf0b",
@@ -6947,7 +7423,7 @@
     "Hardware"
    ],
    "outlets": 5.0,
-   "score": 2.7568
+   "score": 2.7167
   },
   {
    "id": "735343f0cf23",
@@ -6962,7 +7438,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.4826
+   "score": 0.4756
   },
   {
    "id": "5f8c92762ba3",
@@ -6978,7 +7454,7 @@
     "Policy & regulation"
    ],
    "outlets": 1.0,
-   "score": 0.482
+   "score": 0.475
   },
   {
    "id": "d9e89eec2efe",
@@ -6994,7 +7470,7 @@
     "Policy & regulation"
    ],
    "outlets": 1.0,
-   "score": 0.482
+   "score": 0.475
   },
   {
    "id": "ede3e98ef3d0",
@@ -7018,7 +7494,7 @@
     "General IT"
    ],
    "outlets": 2.0,
-   "score": 1.3056
+   "score": 1.2866
   },
   {
    "id": "e23758225526",
@@ -7033,7 +7509,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.4796
+   "score": 0.4726
   },
   {
    "id": "e0bf565ff740",
@@ -7048,7 +7524,7 @@
     "AI"
    ],
    "outlets": 0.5,
-   "score": 0.2388
+   "score": 0.2353
   },
   {
    "id": "cd44770f1ca8",
@@ -7063,7 +7539,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.4768
+   "score": 0.4699
   },
   {
    "id": "c9b1a68df7c6",
@@ -7078,7 +7554,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.4756
+   "score": 0.4686
   },
   {
    "id": "f961610b6048",
@@ -7093,7 +7569,7 @@
     "Ransomware & breaches"
    ],
    "outlets": 1.0,
-   "score": 0.4737
+   "score": 0.4668
   },
   {
    "id": "50573199bda6",
@@ -7110,7 +7586,7 @@
     "Hardware"
    ],
    "outlets": 0.5,
-   "score": 0.236
+   "score": 0.2326
   },
   {
    "id": "97ab79a504f9",
@@ -7127,7 +7603,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.4715
+   "score": 0.4646
   },
   {
    "id": "81b4ce881291",
@@ -7142,7 +7618,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.4715
+   "score": 0.4646
   },
   {
    "id": "02253cbd32fd",
@@ -7157,7 +7633,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.2352
+   "score": 0.2318
   },
   {
    "id": "0a3f8e36b1f0",
@@ -7172,7 +7648,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.4698
+   "score": 0.463
   },
   {
    "id": "6fd36b7759fc",
@@ -7187,7 +7663,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.4629
+   "score": 0.4562
   },
   {
    "id": "9cd9f5edad64",
@@ -7202,7 +7678,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.2315
+   "score": 0.2281
   },
   {
    "id": "baac8781ba64",
@@ -7217,7 +7693,7 @@
     "Ransomware & breaches"
    ],
    "outlets": 0.5,
-   "score": 0.2312
+   "score": 0.2279
   },
   {
    "id": "d75d996ccc67",
@@ -7233,7 +7709,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.4617
+   "score": 0.455
   },
   {
    "id": "7a0d581f9757",
@@ -7248,7 +7724,7 @@
     "Game development"
    ],
    "outlets": 0.5,
-   "score": 0.2299
+   "score": 0.2266
   },
   {
    "id": "3fed773784eb",
@@ -7264,7 +7740,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.4588
+   "score": 0.4521
   },
   {
    "id": "4cb176004685",
@@ -7280,7 +7756,7 @@
     "Backup & recovery"
    ],
    "outlets": 1.0,
-   "score": 0.4558
+   "score": 0.4492
   },
   {
    "id": "4a8c6059f3e6",
@@ -7296,7 +7772,7 @@
     "Linux & open source"
    ],
    "outlets": 1.0,
-   "score": 0.4547
+   "score": 0.448
   },
   {
    "id": "9b26e0db5744",
@@ -7311,7 +7787,7 @@
     "Policy & regulation"
    ],
    "outlets": 1.0,
-   "score": 0.4545
+   "score": 0.4479
   },
   {
    "id": "3ddf4bf8d667",
@@ -7327,7 +7803,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.4532
+   "score": 0.4466
   },
   {
    "id": "dad3f0068318",
@@ -7342,7 +7818,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.4519
+   "score": 0.4453
   },
   {
    "id": "14dd4ab686ac",
@@ -7358,7 +7834,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.4515
+   "score": 0.4449
   },
   {
    "id": "2da64b3de81e",
@@ -7373,7 +7849,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.4489
+   "score": 0.4423
   },
   {
    "id": "d4165d0c708b",
@@ -7388,7 +7864,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.4472
+   "score": 0.4407
   },
   {
    "id": "fe55d4ed7f76",
@@ -7403,7 +7879,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.4471
+   "score": 0.4406
   },
   {
    "id": "76e737e210bd",
@@ -7435,7 +7911,7 @@
     "AI"
    ],
    "outlets": 3.0,
-   "score": 1.5762
+   "score": 1.5533
   },
   {
    "id": "9339b4c7ab74",
@@ -7450,7 +7926,7 @@
     "Linux & open source"
    ],
    "outlets": 1.0,
-   "score": 0.445
+   "score": 0.4385
   },
   {
    "id": "0b3a2477670e",
@@ -7465,7 +7941,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.445
+   "score": 0.4385
   },
   {
    "id": "7beab878a37e",
@@ -7481,7 +7957,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.445
+   "score": 0.4385
   },
   {
    "id": "12ee28f2ffc3",
@@ -7496,7 +7972,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.4426
+   "score": 0.4362
   },
   {
    "id": "1049f322d8a2",
@@ -7512,7 +7988,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.4419
+   "score": 0.4355
   },
   {
    "id": "852a2a711b1c",
@@ -7527,7 +8003,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.439
+   "score": 0.4327
   },
   {
    "id": "2763a6accb0b",
@@ -7542,7 +8018,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.4386
+   "score": 0.4322
   },
   {
    "id": "bb7fdb0f8c13",
@@ -7558,7 +8034,7 @@
     "DevOps & SRE"
    ],
    "outlets": 0.5,
-   "score": 0.2185
+   "score": 0.2153
   },
   {
    "id": "8f641340ff61",
@@ -7583,7 +8059,7 @@
     "Linux & open source"
    ],
    "outlets": 1.0,
-   "score": 0.4667
+   "score": 0.4599
   },
   {
    "id": "3ed873b52e66",
@@ -7598,7 +8074,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.4318
+   "score": 0.4255
   },
   {
    "id": "4821c124774d",
@@ -7613,7 +8089,7 @@
     "Ransomware & breaches"
    ],
    "outlets": 1.0,
-   "score": 0.431
+   "score": 0.4247
   },
   {
    "id": "cc531210f5bb",
@@ -7628,7 +8104,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.2149
+   "score": 0.2117
   },
   {
    "id": "0b90d77f0ccf",
@@ -7643,7 +8119,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.4297
+   "score": 0.4234
   },
   {
    "id": "3be6c3595ee8",
@@ -7658,7 +8134,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.4278
+   "score": 0.4216
   },
   {
    "id": "4ae4ae8fb48d",
@@ -7675,7 +8151,7 @@
     "Game development"
    ],
    "outlets": 1.0,
-   "score": 0.4257
+   "score": 0.4195
   },
   {
    "id": "e1d34f2647e6",
@@ -7690,7 +8166,7 @@
     "Networking"
    ],
    "outlets": 1.0,
-   "score": 0.4257
+   "score": 0.4195
   },
   {
    "id": "c93473d2fd36",
@@ -7705,7 +8181,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.4241
+   "score": 0.4179
   },
   {
    "id": "df2087b82421",
@@ -7720,7 +8196,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.4237
+   "score": 0.4175
   },
   {
    "id": "ea9b65c77c6b",
@@ -7735,7 +8211,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.2112
+   "score": 0.2082
   },
   {
    "id": "e5a6aa211d04",
@@ -7751,7 +8227,7 @@
     "Policy & regulation"
    ],
    "outlets": 0.5,
-   "score": 0.2102
+   "score": 0.2072
   },
   {
    "id": "18e837bfee9a",
@@ -7766,7 +8242,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.4202
+   "score": 0.4141
   },
   {
    "id": "297e76e557ec",
@@ -7791,7 +8267,7 @@
     "Development"
    ],
    "outlets": 1.5,
-   "score": 0.6828
+   "score": 0.6728
   },
   {
    "id": "d498af97db63",
@@ -7825,7 +8301,7 @@
     "Development"
    ],
    "outlets": 3.0,
-   "score": 1.8572
+   "score": 1.8302
   },
   {
    "id": "07ff9b532d22",
@@ -7840,7 +8316,7 @@
     "Ransomware & breaches"
    ],
    "outlets": 1.0,
-   "score": 0.4168
+   "score": 0.4107
   },
   {
    "id": "3ebbcb715972",
@@ -7856,7 +8332,7 @@
     "Development"
    ],
    "outlets": 1.0,
-   "score": 0.416
+   "score": 0.4099
   },
   {
    "id": "1f70d07e8967",
@@ -7871,7 +8347,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.4126
+   "score": 0.4066
   },
   {
    "id": "5ddac8598547",
@@ -7886,7 +8362,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.2061
+   "score": 0.2031
   },
   {
    "id": "d5e179ad8745",
@@ -7928,7 +8404,7 @@
     }
    },
    "outlets": 1.0,
-   "score": 0.4114
+   "score": 0.4054
   },
   {
    "id": "ef6df3da0514",
@@ -7943,7 +8419,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.2055
+   "score": 0.2025
   },
   {
    "id": "0f702741bb6d",
@@ -7958,7 +8434,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.2048
+   "score": 0.2018
   },
   {
    "id": "9bb64b765d55",
@@ -7973,7 +8449,7 @@
     "Game development"
    ],
    "outlets": 1.0,
-   "score": 0.4081
+   "score": 0.4021
   },
   {
    "id": "affd80a015bf",
@@ -7988,7 +8464,7 @@
     "Cloud status"
    ],
    "outlets": 1.0,
-   "score": 0.4028
+   "score": 0.3969
   },
   {
    "id": "f4d602856026",
@@ -8003,7 +8479,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.2008
+   "score": 0.1978
   },
   {
    "id": "4edc52ae1d01",
@@ -8018,7 +8494,7 @@
     "Accessibility"
    ],
    "outlets": 1.0,
-   "score": 0.4003
+   "score": 0.3945
   },
   {
    "id": "c2aae12ba757",
@@ -8035,7 +8511,7 @@
     "Game development"
    ],
    "outlets": 1.0,
-   "score": 0.399
+   "score": 0.3932
   },
   {
    "id": "f55a64e07261",
@@ -8050,7 +8526,7 @@
     "Game development"
    ],
    "outlets": 1.0,
-   "score": 0.3965
+   "score": 0.3907
   },
   {
    "id": "58dc13e8be4e",
@@ -8067,7 +8543,7 @@
     "Pen testing & red team"
    ],
    "outlets": 1.0,
-   "score": 0.3965
+   "score": 0.3907
   },
   {
    "id": "dc135c1fcdd6",
@@ -8082,7 +8558,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.3965
+   "score": 0.3907
   },
   {
    "id": "09001d967718",
@@ -8098,7 +8574,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.3957
+   "score": 0.39
   },
   {
    "id": "e7dd2e303cf6",
@@ -8113,7 +8589,7 @@
     "Microsoft & Windows"
    ],
    "outlets": 1.0,
-   "score": 0.3896
+   "score": 0.384
   },
   {
    "id": "9a35a4e897ce",
@@ -8128,7 +8604,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.3889
+   "score": 0.3832
   },
   {
    "id": "a3f8acc598e5",
@@ -8143,7 +8619,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.3881
+   "score": 0.3825
   },
   {
    "id": "2881b77988eb",
@@ -8158,7 +8634,7 @@
     "Development"
    ],
    "outlets": 1.0,
-   "score": 0.3852
+   "score": 0.3796
   },
   {
    "id": "fea9f4cb40de",
@@ -8173,7 +8649,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.1922
+   "score": 0.1894
   },
   {
    "id": "4b323f24216f",
@@ -8188,7 +8664,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.191
+   "score": 0.1882
   },
   {
    "id": "d08b2d9f0869",
@@ -8205,7 +8681,7 @@
     "Higher education"
    ],
    "outlets": 1.0,
-   "score": 0.3799
+   "score": 0.3744
   },
   {
    "id": "b58690d78a6b",
@@ -8220,7 +8696,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.3778
+   "score": 0.3723
   },
   {
    "id": "f595471cd7cf",
@@ -8235,7 +8711,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.3766
+   "score": 0.3712
   },
   {
    "id": "09b9481402e6",
@@ -8260,7 +8736,7 @@
     "Hardware"
    ],
    "outlets": 2.0,
-   "score": 1.2474
+   "score": 1.2292
   },
   {
    "id": "bd1e09fcf22a",
@@ -8275,7 +8751,7 @@
     "Backup & recovery"
    ],
    "outlets": 1.0,
-   "score": 0.3692
+   "score": 0.3638
   },
   {
    "id": "89d99fa96e0f",
@@ -8290,7 +8766,7 @@
     "Networking"
    ],
    "outlets": 1.0,
-   "score": 0.3688
+   "score": 0.3635
   },
   {
    "id": "c9efbfd8314f",
@@ -8305,7 +8781,7 @@
     "Linux & open source"
    ],
    "outlets": 1.0,
-   "score": 0.3672
+   "score": 0.3619
   },
   {
    "id": "293a93e68933",
@@ -8320,7 +8796,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.1831
+   "score": 0.1804
   },
   {
    "id": "06361eddeef3",
@@ -8335,7 +8811,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.3651
+   "score": 0.3598
   },
   {
    "id": "dc178a06e1c5",
@@ -8350,7 +8826,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.1825
+   "score": 0.1798
   },
   {
    "id": "b6b7a854454e",
@@ -8365,7 +8841,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.365
+   "score": 0.3596
   },
   {
    "id": "706fab3974d0",
@@ -8380,7 +8856,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.3635
+   "score": 0.3583
   },
   {
    "id": "418bb0350941",
@@ -8395,7 +8871,7 @@
     "Cloud & infrastructure"
    ],
    "outlets": 1.0,
-   "score": 0.3632
+   "score": 0.3579
   },
   {
    "id": "cedfeaeb0fd9",
@@ -8420,7 +8896,7 @@
     "Threats & malware"
    ],
    "outlets": 2.0,
-   "score": 0.9093
+   "score": 0.8961
   },
   {
    "id": "9bba2466ef25",
@@ -8436,7 +8912,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.3618
+   "score": 0.3565
   },
   {
    "id": "23c8c7e5d8f8",
@@ -8451,7 +8927,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.3608
+   "score": 0.3555
   },
   {
    "id": "e5961848105a",
@@ -8466,7 +8942,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.3601
+   "score": 0.3548
   },
   {
    "id": "659b6531f063",
@@ -8481,7 +8957,7 @@
     "Networking"
    ],
    "outlets": 1.0,
-   "score": 0.3587
+   "score": 0.3535
   },
   {
    "id": "ad3a7137be01",
@@ -8496,7 +8972,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.3573
+   "score": 0.3521
   },
   {
    "id": "bf3bce467b11",
@@ -8511,7 +8987,7 @@
     "Linux & open source"
    ],
    "outlets": 1.0,
-   "score": 0.3566
+   "score": 0.3514
   },
   {
    "id": "def4e20badd3",
@@ -8551,7 +9027,7 @@
     "Game development"
    ],
    "outlets": 4.0,
-   "score": 1.5805
+   "score": 1.5575
   },
   {
    "id": "37292cf9128b",
@@ -8566,7 +9042,7 @@
     "Game development"
    ],
    "outlets": 1.0,
-   "score": 0.3535
+   "score": 0.3484
   },
   {
    "id": "04fb3dc4e33d",
@@ -8591,7 +9067,7 @@
     "Hardware"
    ],
    "outlets": 1.5,
-   "score": 0.5541
+   "score": 0.5461
   },
   {
    "id": "0472c5380cdf",
@@ -8606,7 +9082,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.3532
+   "score": 0.3481
   },
   {
    "id": "32c523a56092",
@@ -8621,7 +9097,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.3532
+   "score": 0.3481
   },
   {
    "id": "88b7a8a2d58c",
@@ -8636,7 +9112,7 @@
     "Game development"
    ],
    "outlets": 1.0,
-   "score": 0.3525
+   "score": 0.3474
   },
   {
    "id": "53e94d2a8d4b",
@@ -8651,7 +9127,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.3519
+   "score": 0.3468
   },
   {
    "id": "149aced815fc",
@@ -8667,7 +9143,7 @@
     "System administration"
    ],
    "outlets": 0.5,
-   "score": 0.1756
+   "score": 0.173
   },
   {
    "id": "165bc24ea80c",
@@ -8682,7 +9158,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.3502
+   "score": 0.3451
   },
   {
    "id": "c22b18277aa4",
@@ -8699,7 +9175,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.3498
+   "score": 0.3447
   },
   {
    "id": "da5e6c683d27",
@@ -8714,7 +9190,7 @@
     "Microsoft & Windows"
    ],
    "outlets": 1.0,
-   "score": 0.3449
+   "score": 0.3399
   },
   {
    "id": "d79a8829ce06",
@@ -8729,7 +9205,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.3415
+   "score": 0.3365
   },
   {
    "id": "3e11bb0e4b29",
@@ -8744,7 +9220,7 @@
     "Accessibility"
    ],
    "outlets": 1.0,
-   "score": 0.339
+   "score": 0.334
   },
   {
    "id": "75265be231d4",
@@ -8760,7 +9236,7 @@
     "Development"
    ],
    "outlets": 1.0,
-   "score": 0.3383
+   "score": 0.3333
   },
   {
    "id": "fb54b814ab50",
@@ -8775,7 +9251,7 @@
     "Cloud & infrastructure"
    ],
    "outlets": 0.5,
-   "score": 0.1688
+   "score": 0.1664
   },
   {
    "id": "e952b1e7bbbb",
@@ -8790,7 +9266,7 @@
     "Linux & open source"
    ],
    "outlets": 1.0,
-   "score": 0.3372
+   "score": 0.3322
   },
   {
    "id": "03953f5555a8",
@@ -8805,7 +9281,7 @@
     "Ransomware & breaches"
    ],
    "outlets": 1.0,
-   "score": 0.3366
+   "score": 0.3317
   },
   {
    "id": "9c9183534960",
@@ -8822,7 +9298,7 @@
     "Development"
    ],
    "outlets": 1.0,
-   "score": 0.3338
+   "score": 0.3289
   },
   {
    "id": "aa072d179fd3",
@@ -8837,7 +9313,7 @@
     "AI"
    ],
    "outlets": 0.5,
-   "score": 0.1667
+   "score": 0.1643
   },
   {
    "id": "260c4238e7fc",
@@ -8853,7 +9329,7 @@
     "Policy & regulation"
    ],
    "outlets": 1.0,
-   "score": 0.3334
+   "score": 0.3285
   },
   {
    "id": "a68c6aa3c41c",
@@ -8868,7 +9344,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.3334
+   "score": 0.3285
   },
   {
    "id": "4b4112a4cecf",
@@ -8883,7 +9359,7 @@
     "Linux & open source"
    ],
    "outlets": 1.0,
-   "score": 0.3303
+   "score": 0.3255
   },
   {
    "id": "bd3fd0f402fd",
@@ -8898,7 +9374,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.3298
+   "score": 0.325
   },
   {
    "id": "d3add99b999f",
@@ -8913,7 +9389,7 @@
     "Vulnerabilities & patches"
    ],
    "outlets": 1.0,
-   "score": 0.3289
+   "score": 0.3242
   },
   {
    "id": "446ec20471af",
@@ -8928,7 +9404,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.1642
+   "score": 0.1618
   },
   {
    "id": "0369cc11a318",
@@ -8944,7 +9420,7 @@
     "Databases"
    ],
    "outlets": 1.0,
-   "score": 0.3257
+   "score": 0.321
   },
   {
    "id": "b2bf602d226a",
@@ -8959,7 +9435,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.3245
+   "score": 0.3198
   },
   {
    "id": "f5c9e3aaa1cd",
@@ -8974,7 +9450,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.1604
+   "score": 0.1581
   },
   {
    "id": "f5c9d214a46e",
@@ -8989,7 +9465,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.1603
+   "score": 0.158
   },
   {
    "id": "649347a52486",
@@ -9008,7 +9484,7 @@
     "Development"
    ],
    "outlets": 1.0,
-   "score": 0.3148
+   "score": 0.3102
   },
   {
    "id": "fad888d324e6",
@@ -9023,7 +9499,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.3147
+   "score": 0.3101
   },
   {
    "id": "770704a65e1f",
@@ -9039,7 +9515,7 @@
     "Game development"
    ],
    "outlets": 1.0,
-   "score": 0.3135
+   "score": 0.3089
   },
   {
    "id": "d8bb5bc31996",
@@ -9054,7 +9530,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.1558
+   "score": 0.1536
   },
   {
    "id": "2b1fb4aa3fa6",
@@ -9070,7 +9546,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.3105
+   "score": 0.3059
   },
   {
    "id": "2ff841a586f7",
@@ -9085,7 +9561,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.1534
+   "score": 0.1512
   },
   {
    "id": "93b1d9dedeeb",
@@ -9100,7 +9576,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.3034
+   "score": 0.2989
   },
   {
    "id": "4c807a83878e",
@@ -9115,7 +9591,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.2979
+   "score": 0.2935
   },
   {
    "id": "80f459e14f1e",
@@ -9131,7 +9607,7 @@
     "Identity & access"
    ],
    "outlets": 1.0,
-   "score": 0.2972
+   "score": 0.2928
   },
   {
    "id": "9b8480242ce3",
@@ -9146,7 +9622,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.2971
+   "score": 0.2928
   },
   {
    "id": "f18cdbc3ccf4",
@@ -9161,7 +9637,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.293
+   "score": 0.2888
   },
   {
    "id": "7bb4eea0d168",
@@ -9177,7 +9653,7 @@
     "ITSM"
    ],
    "outlets": 1.0,
-   "score": 0.2883
+   "score": 0.2841
   },
   {
    "id": "8389918c1cb4",
@@ -9192,7 +9668,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.2855
+   "score": 0.2814
   },
   {
    "id": "0172700ce249",
@@ -9208,7 +9684,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.283
+   "score": 0.2789
   },
   {
    "id": "5853e1b778dc",
@@ -9232,7 +9708,7 @@
     "AI"
    ],
    "outlets": 2.0,
-   "score": 1.0839
+   "score": 1.0681
   },
   {
    "id": "08370e2544ea",
@@ -9247,7 +9723,7 @@
     "AI"
    ],
    "outlets": 0.5,
-   "score": 0.1391
+   "score": 0.137
   },
   {
    "id": "6d89e8592c1d",
@@ -9262,7 +9738,7 @@
     "Development"
    ],
    "outlets": 0.5,
-   "score": 0.1387
+   "score": 0.1366
   },
   {
    "id": "5c940e3b53f6",
@@ -9277,7 +9753,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.2746
+   "score": 0.2706
   },
   {
    "id": "6f083367933c",
@@ -9292,7 +9768,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.2702
+   "score": 0.2663
   },
   {
    "id": "aa26dc82ae85",
@@ -9308,7 +9784,7 @@
     "Microsoft & Windows"
    ],
    "outlets": 1.0,
-   "score": 0.2693
+   "score": 0.2653
   },
   {
    "id": "9f2e7509f057",
@@ -9323,7 +9799,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.2677
+   "score": 0.2638
   },
   {
    "id": "d34e67994c12",
@@ -9338,7 +9814,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.2677
+   "score": 0.2638
   },
   {
    "id": "14e7f05515a6",
@@ -9353,7 +9829,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.2666
+   "score": 0.2628
   },
   {
    "id": "d83fb7b4fde1",
@@ -9370,7 +9846,7 @@
     "Hardware"
    ],
    "outlets": 0.5,
-   "score": 0.1324
+   "score": 0.1305
   },
   {
    "id": "f19e92938c7d",
@@ -9386,7 +9862,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.2646
+   "score": 0.2608
   },
   {
    "id": "91da192ea115",
@@ -9402,7 +9878,7 @@
     "Agile & delivery"
    ],
    "outlets": 1.0,
-   "score": 0.2646
+   "score": 0.2607
   },
   {
    "id": "f4be9b6030bf",
@@ -9417,7 +9893,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.2623
+   "score": 0.2585
   },
   {
    "id": "2ac904283136",
@@ -9433,7 +9909,7 @@
     "Hardware"
    ],
    "outlets": 0.5,
-   "score": 0.1304
+   "score": 0.1285
   },
   {
    "id": "6155650b6bb8",
@@ -9448,7 +9924,7 @@
     "AI"
    ],
    "outlets": 0.5,
-   "score": 0.1298
+   "score": 0.1279
   },
   {
    "id": "55fc5d53da6a",
@@ -9463,7 +9939,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.2576
+   "score": 0.2538
   },
   {
    "id": "699cc66fed0f",
@@ -9478,7 +9954,7 @@
     "AI"
    ],
    "outlets": 0.5,
-   "score": 0.1285
+   "score": 0.1267
   },
   {
    "id": "8d81d654d701",
@@ -9494,7 +9970,7 @@
     "Forensics & IR"
    ],
    "outlets": 1.0,
-   "score": 0.2553
+   "score": 0.2516
   },
   {
    "id": "3fa884ada40a",
@@ -9509,87 +9985,7 @@
     "AI"
    ],
    "outlets": 0.5,
-   "score": 0.1273
-  },
-  {
-   "id": "068ff5e3093b",
-   "title": "Japanese NAND maker Kioxia agrees to acquire TIP, Toshiba's Philippine SSD assembly plant, for $186M+ to strengthen its supply capacity amid AI-driven demand",
-   "url": "https://www.techmeme.com/261220/p4#a261220p4",
-   "source": "Techmeme",
-   "source_category": "IT industry",
-   "published": "2026-12-20T06:15:01+00:00",
-   "summary": "Nikkei Asia : Japanese NAND maker Kioxia agrees to acquire TIP, Toshiba's Philippine SSD assembly plant, for $186M+ to strengthen its supply capacity amid AI-driven demand — TOKYO — Japan's Kioxia Holdings will acquire Toshiba's semiconductor assembly operations in the Philippines for an estimated 30 billion yen …",
-   "also_covered_by": [],
-   "topics": [
-    "AI",
-    "Hardware"
-   ],
-   "outlets": 0.5,
-   "score": 0.1267
-  },
-  {
-   "id": "c28670e444de",
-   "title": "AI-Era Graduate Hiring Shifts as Some Indian Universities Estimate IT Recruitment Fell by Up to 50%",
-   "url": "https://joho-todai.com/en/ai-era-new-graduate-hiring-shifts-india-universities-it-recruitment/",
-   "source": "Joho no Todai (English)",
-   "source_category": "IT industry",
-   "published": "2026-12-20T06:13:00+00:00",
-   "summary": "Some Indian universities are seeing fewer students hired into IT jobs. In the US and France, employment or hiring among younger workers has also lagged in occupations more exposed to AI. What is changing for people entering the workforce?",
-   "also_covered_by": [],
-   "topics": [
-    "AI",
-    "Higher education"
-   ],
-   "outlets": 1.0,
-   "score": 0.2529
-  },
-  {
-   "id": "d546ebfa9de8",
-   "title": "I Got an App on Flathub. It Took 16 Days, 4 Pull Requests, and Cloudflare Got in the Way",
-   "url": "https://feed.itsfoss.com/link/24361/17573122/getting-app-on-flathub",
-   "source": "It's FOSS",
-   "source_category": "Linux admin",
-   "published": "2026-12-20T06:09:00+00:00",
-   "summary": "Porting Ashy Terminal to Flathub exposed an SSH bug that also hit people who never use Flatpak. The cause: a file path that was 21 bytes too long.",
-   "also_covered_by": [],
-   "topics": [
-    "Cloud & infrastructure",
-    "System administration"
-   ],
-   "outlets": 1.0,
-   "score": 0.2519
-  },
-  {
-   "id": "2280dff8b70a",
-   "title": "Palo Alto Networks agrees to acquire Israeli startup Clutch Security, which develops tech for mapping and securing AI agents' credentials, reportedly for ~$500M",
-   "url": "https://www.techmeme.com/261220/p3#a261220p3",
-   "source": "Techmeme",
-   "source_category": "IT industry",
-   "published": "2026-12-20T06:05:02+00:00",
-   "summary": "Meir Orbach / CTech : Palo Alto Networks agrees to acquire Israeli startup Clutch Security, which develops tech for mapping and securing AI agents' credentials, reportedly for ~$500M — The acquisition will add technology for mapping AI agents' identities, credentials and access permissions to Palo Alto's security…",
-   "also_covered_by": [],
-   "topics": [
-    "AI",
-    "Networking",
-    "Identity & access"
-   ],
-   "outlets": 0.5,
-   "score": 0.1255
-  },
-  {
-   "id": "6731fb30dfa8",
-   "title": "Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly",
-   "url": "http://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html",
-   "source": "Lobsters",
-   "source_category": "Development",
-   "published": "2026-12-20T06:01:13+00:00",
-   "summary": "Comments",
-   "also_covered_by": [],
-   "topics": [
-    "General IT"
-   ],
-   "outlets": 0.5,
-   "score": 0.125
+   "score": 0.1254
   },
   {
    "id": "28b573786dd3",
@@ -9614,7 +10010,7 @@
     "Linux & open source"
    ],
    "outlets": 2.0,
-   "score": 0.5816
+   "score": 0.5731
   }
  ],
  "front_page": true

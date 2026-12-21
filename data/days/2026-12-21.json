@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "generated": "2026-12-21T06:01:02+00:00",
+ "generated": "2026-12-21T06:16:16+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -36,7 +36,7 @@
   {
    "source": "Help Net Security",
    "fetched": 10,
-   "recent": 5,
+   "recent": 6,
    "error": null
   },
   {
@@ -143,9 +143,9 @@
   },
   {
    "source": "SANS NewsBites",
-   "fetched": 0,
+   "fetched": 1,
    "recent": 0,
-   "error": "Page fetched but no items found; the site's layout may have changed"
+   "error": null
   },
   {
    "source": "MITRE ATT&CK Blog",
@@ -372,7 +372,7 @@
   {
    "source": "Planet PostgreSQL",
    "fetched": 30,
-   "recent": 5,
+   "recent": 4,
    "error": null
   },
   {
@@ -576,7 +576,7 @@
   {
    "source": "ITPro",
    "fetched": 50,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -677,8 +677,8 @@
   },
   {
    "source": "Red Hat security advisories (Important/Critical)",
-   "fetched": 55,
-   "recent": 17,
+   "fetched": 80,
+   "recent": 42,
    "error": null
   },
   {
@@ -1632,7 +1632,7 @@
   {
    "source": "NASA News Releases",
    "fetched": 10,
-   "recent": 1,
+   "recent": 2,
    "error": null
   },
   {
@@ -1698,7 +1698,7 @@
   {
    "source": "9to5Mac",
    "fetched": 100,
-   "recent": 9,
+   "recent": 8,
    "error": null
   },
   {
@@ -1865,9 +1865,9 @@
   },
   {
    "source": "Sectigo",
-   "fetched": 12,
-   "recent": 2,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "source": "Terence Tao",
@@ -1884,7 +1884,7 @@
   {
    "source": "Calcalist Tech",
    "fetched": 100,
-   "recent": 20,
+   "recent": 19,
    "error": null
   },
   {
@@ -1901,9 +1901,9 @@
   },
   {
    "source": "GameFromScratch",
-   "fetched": 10,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "NotAFeed: Got a web page instead of the feed (page title \"One moment, please...\"); likely a temporary error or bot-check page"
   },
   {
    "source": "GameDev.net",
@@ -2388,7 +2388,7 @@
   {
    "source": "Windows Server News",
    "fetched": 20,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -2459,9 +2459,9 @@
   },
   {
    "source": "Google DeepMind blog",
-   "fetched": 100,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
   },
   {
    "source": "SonicWall PSIRT",
@@ -2676,6 +2676,88 @@
  ],
  "items": [
   {
+   "id": "ddf1a1ffb746",
+   "title": "RHSA-2026:119888: Important: postgresql-odbc security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119888",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T06:12:41+00:00",
+   "summary": "An update for postgresql-odbc is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source",
+    "Databases"
+   ]
+  },
+  {
+   "id": "60d8a2314b8b",
+   "title": "RHSA-2026:119896: Important: frr security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119896",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T06:06:06+00:00",
+   "summary": "An update for frr is now available for Fast Datapath for Red Hat Enterprise Linux 9.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
+   "id": "a5c195573cb4",
+   "title": "Teardown of a TDS Water Quality Meter",
+   "url": "https://hackaday.com/2026/12/20/teardown-of-a-tds-water-quality-meter/",
+   "source": "Hackaday",
+   "source_category": "Embedded",
+   "published": "2026-12-21T06:00:30+00:00",
+   "summary": "Recently [electronupdate] came across a delightfully cheap water quality meter on a popular online retailer’s website and figured that it’d make for a nice teardown and analysis video. Total Dissolved …read more",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "1d4e8ecc5d78",
+   "title": "Your browser tabs can spy on each other through the GPU",
+   "url": "https://www.helpnetsecurity.com/2026/12/21/research-gpu-side-channel-attack/",
+   "source": "Help Net Security",
+   "source_category": "Security",
+   "published": "2026-12-21T06:00:02+00:00",
+   "summary": "Researchers have built a browser attack called GPUScope that lets one web page work out which site or video you have open in another tab. It runs on JavaScript, and it works in Chrome, Safari, and Firefox.",
+   "also_covered_by": [],
+   "topics": [
+    "Hardware",
+    "Development"
+   ]
+  },
+  {
+   "id": "f533f02ece14",
+   "title": "ARTEX explained: What’s the risk and what should businesses know?",
+   "url": "https://www.itpro.com/cyber-resilience/cyber-attacks/artex-explained-whats-the-risk-and-what-should-businesses-know",
+   "source": "ITPro",
+   "source_category": "IT industry",
+   "published": "2026-12-21T06:00:00+00:00",
+   "summary": "The agentic platform is linked to attacks on the UK Department for Work and Pensions (DWP) as well as the CIA, FBI, and USDA breaches – here’s what you need to know",
+   "also_covered_by": [],
+   "topics": [
+    "Ransomware & breaches"
+   ]
+  },
+  {
+   "id": "dc7ca8d3ebcf",
+   "title": "Hacker News Nearly Doubles New Submitters as a Call for Human Conversation Tops 2026 Through December 9",
+   "url": "https://joho-todai.com/en/hacker-news-submissions-double-2026/",
+   "source": "Joho no Todai (English)",
+   "source_category": "IT industry",
+   "published": "2026-12-21T05:57:00+00:00",
+   "summary": "From January 1 through December 9, 2026, 74,981 accounts posted for the first time on Hacker News and submitted at least one story. The top post earned 4,229 points and highlighted rules barring AI-generated or AI-edited comments.",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
    "id": "51991b097abe",
    "title": "BVIO, which builds personal agent device Violoop X that plugs into and controls users' PCs, raised a $22M seed led by Lanchi after a $3.4M+ Kickstarter campaign",
    "url": "https://www.techmeme.com/261221/p3#a261221p3",
@@ -2755,6 +2837,20 @@
    ]
   },
   {
+   "id": "41fba7bd86e7",
+   "title": "RHSA-2026:119878: Important: grub2 security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119878",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T05:29:36+00:00",
+   "summary": "An update for grub2 is now available for Red Hat Enterprise Linux 10. Red Hat Product Security has rated this update as having a security impact of Important. A Common Vulnerability Scoring System (CVSS) base score, which gives a detailed severity rating, is available for each vulnerability from the CVE link(s) in the…",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
    "id": "4b16ff882915",
    "title": "Pattern Matching for C++29",
    "url": "https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/",
@@ -2778,6 +2874,46 @@
    "also_covered_by": [],
    "topics": [
     "AI"
+   ]
+  },
+  {
+   "id": "6f4781c54ba7",
+   "title": "RHSA-2026:119895: Important: frr security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119895",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T05:23:47+00:00",
+   "summary": "An update for frr is now available for Fast Datapath for Red Hat Enterprise Linux 10.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
+   "id": "f8b57d129824",
+   "title": "RHSA-2026:119870: Important: criu security, bug fix, and enhancement update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119870",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T05:22:57+00:00",
+   "summary": "An update for criu is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Linux & open source"
+   ]
+  },
+  {
+   "id": "657d2161a52a",
+   "title": "RHSA-2026:119874: Important: container-tools:rhel8 security, bug fix, and enhancement update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119874",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T05:20:41+00:00",
+   "summary": "An update for the container-tools:rhel8 module is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Linux & open source"
    ]
   },
   {
@@ -2807,6 +2943,20 @@
    ]
   },
   {
+   "id": "39947679f01d",
+   "title": "RHSA-2026:119838: Important: openssh security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119838",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T05:08:12+00:00",
+   "summary": "An update for openssh is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
    "id": "3a0de7d636c5",
    "title": "Study of Internet Speeds in 20 U.S. Cities Links Upload Speeds and Income in Dense Neighborhoods",
    "url": "https://joho-todai.com/en/us-20-cities-internet-speed-analysis-upload-speed-income-correlation/",
@@ -2830,6 +2980,34 @@
    "also_covered_by": [],
    "topics": [
     "AI"
+   ]
+  },
+  {
+   "id": "c8c58baad8c2",
+   "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
+   "source": "NASA News Releases",
+   "source_category": "Science & space",
+   "published": "2026-12-21T05:05:00+00:00",
+   "summary": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "4ce572ea2bc7",
+   "title": "RHSA-2026:119864: Important: postgresql-odbc security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119864",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T05:01:39+00:00",
+   "summary": "An update for postgresql-odbc is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source",
+    "Databases"
    ]
   },
   {
@@ -2872,6 +3050,20 @@
    ]
   },
   {
+   "id": "ba623a42dd74",
+   "title": "RHSA-2026:119873: Important: squid security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119873",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T04:59:44+00:00",
+   "summary": "An update for squid is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
    "id": "6f769a502f29",
    "title": "Mouse-Operating Robot Arm Hits Every Target in a Shooting Game, Ranks Third Against Four Students",
    "url": "https://joho-todai.com/en/robot-arm-mouse-control-shooting-game-perfect-accuracy/",
@@ -2883,6 +3075,34 @@
    "topics": [
     "Hardware",
     "Higher education"
+   ]
+  },
+  {
+   "id": "b7488d0ac567",
+   "title": "RHSA-2026:119860: Important: gstreamer1-plugins-bad-free security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119860",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T04:49:12+00:00",
+   "summary": "An update for gstreamer1-plugins-bad-free is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
+   "id": "bb3b0fe80b2d",
+   "title": "RHSA-2026:119844: Important: gstreamer1-plugins-good security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119844",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T04:49:02+00:00",
+   "summary": "An update for gstreamer1-plugins-good is now available for Red Hat Enterprise Linux 9.4 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
    ]
   },
   {
@@ -2928,6 +3148,34 @@
    ]
   },
   {
+   "id": "ae9e9a94d492",
+   "title": "RHSA-2026:119837: Important: openssh security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119837",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T04:20:02+00:00",
+   "summary": "An update for openssh is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
+   "id": "8520e1d00ef8",
+   "title": "RHSA-2026:119854: Important: gstreamer1-plugins-bad-free security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119854",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T04:18:17+00:00",
+   "summary": "An update for gstreamer1-plugins-bad-free is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
    "id": "9166189f7e37",
    "title": "Woolworths Ships Milk and Eggs Directly to Stores After Cyberattack, Even With Distribution Centers Open",
    "url": "https://joho-todai.com/en/australian-supermarket-cyber-attack-direct-delivery-milk-eggs/",
@@ -2938,6 +3186,34 @@
    "also_covered_by": [],
    "topics": [
     "General IT"
+   ]
+  },
+  {
+   "id": "2dfcf07505a7",
+   "title": "RHSA-2026:119836: Important: httpd:2.4 security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119836",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T04:08:57+00:00",
+   "summary": "An update for the httpd:2.4 module is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
+   "id": "932b355bbc4b",
+   "title": "RHSA-2026:119863: Important: gstreamer1 security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119863",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T04:05:07+00:00",
+   "summary": "An update for gstreamer1 is now available for Red Hat Enterprise Linux 8. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
    ]
   },
   {
@@ -2952,6 +3228,146 @@
    "topics": [
     "Cloud & infrastructure",
     "DevOps & SRE"
+   ]
+  },
+  {
+   "id": "b2b49aa585ff",
+   "title": "RHSA-2026:119855: Important: gstreamer1-plugins-bad-free security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119855",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T04:01:27+00:00",
+   "summary": "An update for gstreamer1-plugins-bad-free is now available for Red Hat Enterprise Linux 10.2 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
+   "id": "3209860b6fad",
+   "title": "RHSA-2026:119841: Important: gstreamer1-plugins-good security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119841",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T03:58:22+00:00",
+   "summary": "An update for gstreamer1-plugins-good is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
+   "id": "2b5227e859fd",
+   "title": "RHSA-2026:119832: Important: container-tools:rhel8 security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119832",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T03:49:37+00:00",
+   "summary": "An update for the container-tools:rhel8 module is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
+   "id": "38472ed65f60",
+   "title": "RHSA-2026:119848: Important: gstreamer1-plugins-good security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119848",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T03:47:59+00:00",
+   "summary": "An update for gstreamer1-plugins-good is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
+   "id": "5e31c42664af",
+   "title": "RHSA-2026:119858: Important: gstreamer1-plugins-bad-free security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119858",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T03:47:34+00:00",
+   "summary": "An update for gstreamer1-plugins-bad-free is now available for Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions and Red Hat Enterprise Linux 8.8 Telecommunications Update Service. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
+   "id": "14a36eca6408",
+   "title": "RHSA-2026:119853: Important: gstreamer1-plugins-bad-free security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119853",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T03:42:35+00:00",
+   "summary": "An update for gstreamer1-plugins-bad-free is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
+   "id": "3f0c87b0ada3",
+   "title": "RHSA-2026:119861: Important: gdm security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119861",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T03:40:50+00:00",
+   "summary": "An update for gdm is now available for Red Hat Enterprise Linux 9.6 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
+   "id": "7d071adbfe6f",
+   "title": "RHSA-2026:119839: Important: gstreamer1-plugins-bad-free security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119839",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T03:37:19+00:00",
+   "summary": "An update for gstreamer1-plugins-bad-free is now available for Red Hat Enterprise Linux 9.2 Update Services for SAP Solutions. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
+   "id": "b874e6acd410",
+   "title": "RHSA-2026:119845: Important: gstreamer1-plugins-good security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119845",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T03:31:58+00:00",
+   "summary": "An update for gstreamer1-plugins-good is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
+   "id": "783ca343cc64",
+   "title": "RHSA-2026:119851: Important: cockpit security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:119851",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-21T03:14:49+00:00",
+   "summary": "An update for cockpit is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
    ]
   },
   {
