@@ -127,6 +127,12 @@ DECLINED = {
     "usatoday.com": "general news, no working tech feed found",
     "platformengineering.org": "was a source; its RSS feed was removed in Dec 2026",
     "workers.dev": "shared host (see MULTI_TENANT); this drops the old combined entry, subdomains still count",
+    # Reviewed 2026-12-22
+    "entrackr.com": "Indian startup funding news",
+    "comentr.com": "one-off personal posts, no working feed",
+    "openwrt.org": "no news feed; the GitHub releases feed has bare version numbers as titles",
+    "theconversation.com": "general-interest essays; its technology feed is mostly not IT",
+    "techdirt.com": "mostly opinion, copyright and politics; EFF and Tech Policy Press cover tech policy",
 }
 # Outlets with a paywall or registration wall on most articles; never suggested or checked
 PAYWALLED = {
