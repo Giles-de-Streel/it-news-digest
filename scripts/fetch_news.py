@@ -16,6 +16,7 @@ import math
 import re
 import sys
 import time
+import zlib
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from difflib import SequenceMatcher
@@ -372,6 +373,28 @@ class NotAFeed(Exception):
 
 
 RETRY_PAUSE_SECONDS = 15
+MAX_FEED_BYTES = 50_000_000  # unpacked size limit, far above any real feed
+
+
+def unpack(data, encoding=""):
+    """Decompress a gzip or deflate response body. The fetcher never asks for compression,
+    but some CDNs now and then send a cached compressed copy anyway. gzip is recognised by its
+    first bytes, because the Content-Encoding header can be missing."""
+    if data[:2] == b"\x1f\x8b":
+        modes = (zlib.MAX_WBITS | 16,)
+    elif "deflate" in (encoding or "").lower():
+        modes = (zlib.MAX_WBITS, -zlib.MAX_WBITS)  # zlib-wrapped, then raw
+    else:
+        return data
+    for wbits in modes:
+        d = zlib.decompressobj(wbits)
+        try:
+            out = d.decompress(data, MAX_FEED_BYTES)
+        except zlib.error:
+            continue
+        if d.eof:
+            return out
+    raise NotAFeed("Got a compressed feed that could not be unpacked (damaged, cut short or too large)")
 
 
 def fetch_feed(url, attempts=2):
@@ -382,6 +405,8 @@ def fetch_feed(url, attempts=2):
             req = Request(url, headers={"User-Agent": USER_AGENT, "Accept": "application/rss+xml, application/atom+xml, application/xml;q=0.9, */*;q=0.5"})
             with urlopen(req, timeout=30) as resp:
                 data, final_url = resp.read(), resp.geturl()
+                encoding = resp.headers.get("Content-Encoding") or ""
+            data = unpack(data, encoding)
             try:
                 items = parse_feed(data)
                 # Some feeds (Jekyll's jekyll-feed, e.g. QEMU) give site-relative links; resolve
@@ -396,6 +421,8 @@ def fetch_feed(url, attempts=2):
                     title = re.search(rb"<title[^>]*>(.*?)</title>", data[:5000], re.I | re.S)
                     hint = f' (page title "{clean_text(title.group(1).decode("utf-8", "replace"))[:80]}")' if title else ""
                     raise NotAFeed(f"Got a web page instead of the feed{hint}; likely a temporary error or bot-check page") from exc
+                if b"<" not in data[:600]:  # not text at all: say what arrived (e.g. brotli)
+                    raise NotAFeed(f"Unreadable feed data (Content-Encoding: {encoding or 'none'}, first bytes {data[:8].hex(' ')})") from exc
                 raise
         except (NotAFeed, TimeoutError, URLError) as exc:
             transient = not isinstance(exc, HTTPError) or exc.code == 429 or exc.code >= 500
