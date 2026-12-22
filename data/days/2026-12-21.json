@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "generated": "2026-12-22T04:16:14+00:00",
+ "generated": "2026-12-22T04:32:21+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -143,9 +143,9 @@
   },
   {
    "source": "SANS NewsBites",
-   "fetched": 2,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "Page fetched but no items found; the site's layout may have changed"
   },
   {
    "source": "MITRE ATT&CK Blog",
@@ -161,14 +161,14 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 115,
-   "recent": 115,
+   "fetched": 117,
+   "recent": 117,
    "error": null
   },
   {
    "source": "Tom's Hardware",
    "fetched": 50,
-   "recent": 26,
+   "recent": 25,
    "error": null
   },
   {
@@ -1176,7 +1176,7 @@
   {
    "source": "Linux kernel releases",
    "fetched": 9,
-   "recent": 3,
+   "recent": 2,
    "error": null
   },
   {
@@ -1470,7 +1470,7 @@
   {
    "source": "GeekWire",
    "fetched": 35,
-   "recent": 4,
+   "recent": 5,
    "error": null
   },
   {
@@ -1494,7 +1494,7 @@
   {
    "source": "Neowin",
    "fetched": 40,
-   "recent": 28,
+   "recent": 27,
    "error": null
   },
   {
@@ -1589,9 +1589,9 @@
   },
   {
    "source": "Adrian Roselli",
-   "fetched": 10,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "URLError: <urlopen error timed out>"
   },
   {
    "source": "OpenSSL News",
@@ -1631,9 +1631,9 @@
   },
   {
    "source": "NASA News Releases",
-   "fetched": 0,
-   "recent": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "fetched": 10,
+   "recent": 10,
+   "error": null
   },
   {
    "source": "ScienceDaily Computers & Math",
@@ -1884,7 +1884,7 @@
   {
    "source": "Calcalist Tech",
    "fetched": 100,
-   "recent": 21,
+   "recent": 19,
    "error": null
   },
   {
@@ -1967,9 +1967,9 @@
   },
   {
    "source": "Aras Pranckevičius",
-   "fetched": 50,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "URLError: <urlopen error timed out>"
   },
   {
    "source": "Level Access blog",
@@ -2394,7 +2394,7 @@
   {
    "source": "Microsoft Defender XDR blog",
    "fetched": 20,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -2459,9 +2459,9 @@
   },
   {
    "source": "Google DeepMind blog",
-   "fetched": 100,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
   },
   {
    "source": "SonicWall PSIRT",
@@ -2675,6 +2675,65 @@
   }
  ],
  "items": [
+  {
+   "id": "5c4f561e6a77",
+   "title": "CVE-2026-156605: A flaw has been found in TOTOLINK A3700R 9.1.2u.6322_20220609.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156605",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-22T04:18:01.547000+00:00",
+   "summary": "A flaw has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. Affected by this issue is some unknown functionality of the file /cgi-bin/cstecgi.cgi of the component Web Management Interface. Executing a manipulation can lead to backdoor. The attack can be launched remotely.",
+   "kind": "cve",
+   "cve": "CVE-2026-156605",
+   "cvss": {
+    "score": 10.0,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-156605",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Threats & malware"
+   ]
+  },
+  {
+   "id": "df448fab65da",
+   "title": "CVE-2026-156603: A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.1360_B20241207.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156603",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-22T04:18:00.973000+00:00",
+   "summary": "A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.1360_B20241207. Affected is an unknown function of the file /usr/sbin/cloudupdate_check. Such manipulation leads to os command injection. It is possible to launch the attack remotely. The exploit has been disclosed publicly and may be used.",
+   "kind": "cve",
+   "cve": "CVE-2026-156603",
+   "cvss": {
+    "score": 10.0,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-156603",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Cloud & infrastructure"
+   ]
+  },
+  {
+   "id": "886bf36d3b4a",
+   "title": "Seattle biotech Sana raises $100M, gets FDA go-ahead to test one-time treatment for type 1 diabetes",
+   "url": "https://www.geekwire.com/2026/seattle-biotech-sana-raises-100m-gets-fda-go-ahead-to-test-one-time-treatment-for-type-1-diabetes/",
+   "source": "GeekWire",
+   "source_category": "IT industry",
+   "published": "2026-12-22T04:02:09+00:00",
+   "summary": "Sana Biotechnology has FDA clearance to start testing a one-time cell therapy for type 1 diabetes in about 12 patients. Two investment firms are putting $100 million into the company, which said in November that it needed new funding to stay in business. Read More",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
   {
    "id": "bab77c497cca",
    "title": "Moonshot AI unveils Kimi K3.2 Flash, its first Flash model, touting greater speed, lower costs, and improved document processing, research, and video editing",
