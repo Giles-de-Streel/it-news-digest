@@ -1,18 +1,18 @@
 {
  "date": "2026-12-22",
- "generated": "2026-12-22T12:16:16+00:00",
+ "generated": "2026-12-22T12:22:39+00:00",
  "window_hours": 36,
  "sources": [
   {
    "source": "BleepingComputer",
    "fetched": 15,
-   "recent": 12,
+   "recent": 13,
    "error": null
   },
   {
    "source": "The Hacker News",
    "fetched": 50,
-   "recent": 15,
+   "recent": 17,
    "error": null
   },
   {
@@ -90,7 +90,7 @@
   {
    "source": "InfoWorld",
    "fetched": 20,
-   "recent": 5,
+   "recent": 6,
    "error": null
   },
   {
@@ -161,8 +161,8 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 90,
-   "recent": 90,
+   "fetched": 94,
+   "recent": 94,
    "error": null
   },
   {
@@ -222,7 +222,7 @@
   {
    "source": "Hacker News",
    "fetched": 30,
-   "recent": 27,
+   "recent": 28,
    "error": null
   },
   {
@@ -641,8 +641,8 @@
   },
   {
    "source": "Proxmox Security Advisories",
-   "fetched": 107,
-   "recent": 12,
+   "fetched": 112,
+   "recent": 17,
    "error": null
   },
   {
@@ -1482,7 +1482,7 @@
   {
    "source": "Guardian Technology",
    "fetched": 36,
-   "recent": 9,
+   "recent": 8,
    "error": null
   },
   {
@@ -1649,7 +1649,7 @@
   },
   {
    "source": "heise online (English)",
-   "fetched": 150,
+   "fetched": 147,
    "recent": 45,
    "error": null
   },
@@ -1752,7 +1752,7 @@
   {
    "source": "Resilience Media",
    "fetched": 10,
-   "recent": 2,
+   "recent": 3,
    "error": null
   },
   {
@@ -2394,7 +2394,7 @@
   {
    "source": "Microsoft Defender XDR blog",
    "fetched": 20,
-   "recent": 2,
+   "recent": 0,
    "error": null
   },
   {
@@ -2459,9 +2459,9 @@
   },
   {
    "source": "Google DeepMind blog",
-   "fetched": 0,
+   "fetched": 100,
    "recent": 0,
-   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+   "error": null
   },
   {
    "source": "SonicWall PSIRT",
@@ -2838,7 +2838,7 @@
   {
    "source": "Windows Latest",
    "fetched": 10,
-   "recent": 5,
+   "recent": 6,
    "error": null
   },
   {
@@ -3072,6 +3072,273 @@
  ],
  "items": [
   {
+   "id": "39bc22e1bc07",
+   "title": "Noctalia’s Luciole 1.3 File Manager Expands Tab Support",
+   "url": "https://linuxiac.com/noctalia-luciole-1-3-file-manager-expands-tab-support/",
+   "source": "Linuxiac",
+   "source_category": "Linux admin",
+   "published": "2026-12-22T12:21:24+00:00",
+   "summary": "Luciole 1.3, Noctalia’s Wayland file manager, supports up to 32 tabs, improves archive extraction, and fixes NTFS-3G compatibility issues.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "6d69fa107b8e",
+   "title": "CVE-2026-157253: Hamlib before 4.7.0 contains a stack-based buffer overflow vulnerability in ampctl_parse() that allows remote…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157253",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-22T12:19:24.340000+00:00",
+   "summary": "Hamlib before 4.7.0 contains a stack-based buffer overflow vulnerability in ampctl_parse() that allows remote unauthenticated attackers to overwrite stack memory via unbounded scanf reads.",
+   "kind": "cve",
+   "cve": "CVE-2026-157253",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-157253",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "5f5f459b72ba",
+   "title": "CVE-2026-157252: Hamlib before 4.7.0 contains a stack-based buffer overflow vulnerability in rotctl_parse() that allows remote…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157252",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-22T12:19:24.143000+00:00",
+   "summary": "Hamlib before 4.7.0 contains a stack-based buffer overflow vulnerability in rotctl_parse() that allows remote unauthenticated attackers to overwrite the rotctld stack via unbounded scanf reads.",
+   "kind": "cve",
+   "cve": "CVE-2026-157252",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-157252",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "81b5574e73d0",
+   "title": "CVE-2026-157251: Hamlib before 4.7.0 contains a stack-based buffer overflow in rigctl_parse() that allows remote…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157251",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-22T12:19:23.943000+00:00",
+   "summary": "Hamlib before 4.7.0 contains a stack-based buffer overflow in rigctl_parse() that allows remote unauthenticated attackers to overwrite stack buffers via unbounded scanf reads.",
+   "kind": "cve",
+   "cve": "CVE-2026-157251",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-157251",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "5fde113436cf",
+   "title": "CVE-2026-11599: A flaw was found in the Red Hat OpenShift AI (RHOAI) odh-model-controller.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-11599",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-22T12:19:18.833000+00:00",
+   "summary": "A flaw was found in the Red Hat OpenShift AI (RHOAI) odh-model-controller. This controller processes a URL annotation from InferenceService resources without proper validation. A user with standard edit permissions can exploit this by setting the annotation to an attacker-controlled URL.",
+   "kind": "cve",
+   "cve": "CVE-2026-11599",
+   "cvss": {
+    "score": 9.9,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-11599",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source",
+    "AI"
+   ]
+  },
+  {
+   "id": "4257d3439119",
+   "title": "Japan’s upcoming cybersecurity rules likely to block all Chinese battery imports",
+   "url": "https://resiliencemedia.co/japans-upcoming-cybersecurity-rules-likely-to-block-all-chinese-battery-imports/",
+   "source": "Resilience Media",
+   "source_category": "IT industry",
+   "published": "2026-12-22T12:18:25+00:00",
+   "summary": "In Japan, increasing cybersecurity concerns could mean a shift away from Chinese technology imports, particularly for cleantech. From April, the new, mandatory JC-Star security certification for batteries used in grid-connected solar and battery storage could mean that most Chinese batteries will no longer be eligible…",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "1b3e8ffd87cb",
+   "title": "Archetyp dark web marketplace admin gets nine years in prison",
+   "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+   "source": "BleepingComputer",
+   "source_category": "Security",
+   "published": "2026-12-22T12:17:34+00:00",
+   "summary": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
+   "also_covered_by": [],
+   "topics": [
+    "System administration"
+   ]
+  },
+  {
+   "id": "f2b4d53dca7b",
+   "title": "OpenAI and Anthropic weigh multimillion-dollar deals for unreleased AI",
+   "url": "https://4sysops.com/archives/openai-and-anthropic-weigh-multimillion-dollar-deals-for-unreleased-ai/",
+   "source": "4sysops",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-22T12:17:20+00:00",
+   "summary": "OpenAI and Anthropic have discussed paid deals, in some cases worth nine figures, that would give selected partners access to unreleased frontier AI models. OpenAI’s Voyager program offers vetted organizations access to GPT-Ada and other emerging capabilities, raising concerns among potential customers that access to…",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "id": "73b38b181cce",
+   "title": "Signal Iduna will take online services offline over the holidays to reduce cyber risk",
+   "url": "https://4sysops.com/archives/signal-iduna-will-take-online-services-offline-over-the-holidays-to-reduce-cyber-risk/",
+   "source": "4sysops",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-22T12:17:17+00:00",
+   "summary": "The German insurance and financial services group Signal Iduna plans to disable its customer portal, mobile app, and other online services from December 22, 2026, through January 4, 2027, as a precaution against cyberattacks. The insurer says it has not suffered an incident and that customer data is safe.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "32245c8b5c77",
+   "title": "macOS Golden Gate 27.3.1 fixes Private Relay IP leak and certificate validation flaw",
+   "url": "https://4sysops.com/archives/macos-golden-gate-27-3-1-fixes-private-relay-ip-leak-and-certificate-validation-flaw/",
+   "source": "4sysops",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-22T12:17:16+00:00",
+   "summary": "Apple’s macOS Golden Gate 27.3.1 update patches two security issues, including one that could expose a user’s IP address even with iCloud Private Relay enabled. The December 21 release also fixes a certificate validation weakness that could let an attacker in a privileged network position intercept traffic.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Ransomware & breaches",
+    "Cloud & infrastructure",
+    "Networking"
+   ]
+  },
+  {
+   "id": "97c34f1a36a2",
+   "title": "Claude Opus 5.6 review: great at building children’s games, unusable because of repeated confirmation requests and hallucinations",
+   "url": "https://4sysops.com/archives/claude-opus-5-6-review-great-at-building-childrens-games-unusable-because-of-repeated-confirmation-requests-and-hallucinations/",
+   "source": "4sysops",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-22T12:17:14+00:00",
+   "summary": "Matthew Berman and Brian assess Claude Opus 5.6 through game-building demos, coding experiences, and benchmark results. The model creates polished browser games from short prompts, with detailed visuals and multiplayer features.",
+   "also_covered_by": [],
+   "topics": [
+    "AI",
+    "Development"
+   ]
+  },
+  {
+   "id": "82f68065f033",
+   "title": "Anthropic details Claude’s safety training—and why its tests can miss failures",
+   "url": "https://4sysops.com/archives/anthropic-details-claudes-safety-training-and-why-its-tests-can-miss-failures/",
+   "source": "4sysops",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-22T12:17:13+00:00",
+   "summary": "Anthropic’s new reports trace how Claude is trained to follow instructions, act safely, and be honest, from filtering pretraining data to rewarding safer responses. Source",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "id": "50b530d8a8ce",
+   "title": "Claude’s new constitution sets ground rules for AI agents",
+   "url": "https://4sysops.com/archives/claudes-new-constitution-sets-ground-rules-for-ai-agents/",
+   "source": "4sysops",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-22T12:17:12+00:00",
+   "summary": "Anthropic has rewritten Claude’s constitution to spell out how it should work alongside other AI agents: cooperate, refuse illicit tasks, flag misconduct through appropriate channels, and get human approval before risky actions. Source",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "id": "68d00c6b8f97",
+   "title": "Anthropic’s two-week AI speed limit cut restricted research by 98%",
+   "url": "https://4sysops.com/archives/anthropics-two-week-ai-speed-limit-cut-restricted-research-by-98/",
+   "source": "4sysops",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-22T12:17:11+00:00",
+   "summary": "Anthropic’s 14-day pause on using its new Model 8 for specified capabilities research reduced the share of compute spent on that work from about 12% for its predecessor to just 0.3%. Source",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "id": "3e96c4c65c7a",
+   "title": "Linux 7.5 Gets an Attestation Subsystem, Bringing AMD, Intel, and Arm Drivers Together",
+   "url": "https://joho-todai.com/en/linux-7-5-attestation-subsystem-amd-intel-arm-drivers/",
+   "source": "Joho no Todai (English)",
+   "source_category": "IT industry",
+   "published": "2026-12-22T12:17:00+00:00",
+   "summary": "Three vendors' guest drivers for proving virtual machine state have been brought together for Linux 7.5. Intel TDX retains names exposed to applications, while AMD SEV-SNP also preserves the module name used in boot-time settings.",
+   "also_covered_by": [],
+   "topics": [
+    "Linux & open source",
+    "Hardware"
+   ]
+  },
+  {
+   "id": "a25be9b19952",
+   "title": "Proxmox Mail Gateway PSA-2026-00142-1: Missing validation of values in perlmod String conversions",
+   "url": "https://forum.proxmox.com/posts/878887/",
+   "source": "Proxmox Security Advisories",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-22T12:16:19+00:00",
+   "summary": "Packages: librust-perlmod-dev, libpve-rs-perl, libpmg-rs-perl. The perlmod library used for integrating Rust code into perl applications, which is used by Proxmox VE and Proxmox Mailgateway, passed perl UTF-8 strings to Rust's std::rs::from_utf8_unchecked .",
+   "also_covered_by": [],
+   "topics": [
+    "Development"
+   ]
+  },
+  {
+   "id": "9f3c9af46de0",
+   "title": "Proxmox VE PSA-2026-00142-1: Missing validation of values in perlmod String conversions",
+   "url": "https://forum.proxmox.com/posts/878886/",
+   "source": "Proxmox Security Advisories",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-22T12:16:14+00:00",
+   "summary": "Packages: librust-perlmod-dev, libpve-rs-perl, libpmg-rs-perl. The perlmod library used for integrating Rust code into perl applications, which is used by Proxmox VE and Proxmox Mailgateway, passed perl UTF-8 strings to Rust's std::rs::from_utf8_unchecked .",
+   "also_covered_by": [],
+   "topics": [
+    "Development"
+   ]
+  },
+  {
    "id": "ada07f7a1fd3",
    "title": "iPhone 18 camera changes intended to cut costs, says leaker",
    "url": "https://9to5mac.com/2026/12/22/iphone-18-camera-changes-intended-to-cut-costs-says-leaker/",
@@ -3082,6 +3349,49 @@
    "also_covered_by": [],
    "topics": [
     "General IT"
+   ]
+  },
+  {
+   "id": "a5994c599442",
+   "title": "“Given where we are with RAM prices,” Microsoft says Windows 11 gaming upgrades will target your current PC, and Steam games could load faster next year",
+   "url": "https://www.windowslatest.com/2026/12/22/given-where-we-are-with-ram-prices-microsoft-says-windows-11-gaming-upgrades-will-target-your-current-pc-and-steam-games-could-load-faster-next-year/",
+   "source": "Windows Latest",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-22T12:15:03+00:00",
+   "summary": "RAM prices have already made PC upgrades more expensive but thankfully, Microsoft wants to improve gaming on the Windows 11 PC gamers already own. Features like Advanced Shader Delivery could soon arrive on platforms like Steam and the Epic Games Store in 2027 which will help reduce the time gamers wait for the…",
+   "also_covered_by": [],
+   "topics": [
+    "Microsoft & Windows",
+    "Game development"
+   ]
+  },
+  {
+   "id": "49d4aa1a6534",
+   "title": "Proxmox VE PSA-2026-00141-1: PAM authentication error handling",
+   "url": "https://forum.proxmox.com/posts/878885/",
+   "source": "Proxmox Security Advisories",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-22T12:15:02+00:00",
+   "summary": "Packages: libpve-access-control. Missing handling of some error conditions during PAM authentication might allow an attacker to obtain an authentication ticket for arbitrary enabled users in the PAM realm.",
+   "also_covered_by": [],
+   "topics": [
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "f60786496637",
+   "title": "Proxmox Backup Server PSA-2026-00140-1: Handling of passwordless or expired PAM accounts",
+   "url": "https://forum.proxmox.com/posts/878884/",
+   "source": "Proxmox Security Advisories",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-22T12:14:30+00:00",
+   "summary": "Packages: libpve-access-control, pmg-api, librust-proxmox-auth-api-dev, proxmox-backup-server, proxmox-datacenter-manager. Proxmox VE, Proxmox Backup Server, Proxmox Mailgateway and Proxmox Datacenter Manager can be configured to allow logins via PAM for an explicitly configured subset of PAM accounts (by adding…",
+   "also_covered_by": [],
+   "topics": [
+    "Cloud & infrastructure",
+    "Hardware",
+    "Backup & recovery",
+    "Identity & access"
    ]
   },
   {
@@ -3117,6 +3427,22 @@
    ]
   },
   {
+   "id": "8628694ba63d",
+   "title": "Proxmox VE PSA-2026-00140-1: Handling of passwordless or expired PAM accounts",
+   "url": "https://forum.proxmox.com/posts/878881/",
+   "source": "Proxmox Security Advisories",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-22T12:14:00+00:00",
+   "summary": "Packages: libpve-access-control, pmg-api, librust-proxmox-auth-api-dev, proxmox-backup-server, proxmox-datacenter-manager. Proxmox VE, Proxmox Backup Server, Proxmox Mailgateway and Proxmox Datacenter Manager can be configured to allow logins via PAM for an explicitly configured subset of PAM accounts (by adding…",
+   "also_covered_by": [],
+   "topics": [
+    "Cloud & infrastructure",
+    "Hardware",
+    "Backup & recovery",
+    "Identity & access"
+   ]
+  },
+  {
    "id": "1aa8020bc11f",
    "title": "Microsoft Accelerates Post-Quantum Cryptography Transition to 2027",
    "url": "https://petri.com/microsoft-post-quantum-cryptography-2027/",
@@ -3138,10 +3464,32 @@
    "source_category": "Security",
    "published": "2026-12-22T12:13:17+00:00",
    "summary": "Opening a pull request is a necessary first step towards contributing code to an open-source project. But security researchers are warning of an attack that abuses this process to run malicious code inside a project’s automated build environment, potentially exposing credentials and other sensitive information without…",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "158bab83cf08",
+     "source": "InfoWorld",
+     "title": "Malicious GitHub pull requests expose secrets without a single code merge",
+     "url": "https://www.infoworld.com/article/4264387/malicious-github-pull-requests-expose-secrets-without-a-single-code-merge-2.html",
+     "summary": "Opening a pull request is a necessary first step towards contributing code to an open-source project. But security researchers are warning of an attack that abuses this process to run malicious code inside a project’s automated build environment, potentially exposing credentials and other sensitive information without…",
+     "published": "2026-12-22T12:18:11+00:00"
+    }
+   ],
    "topics": [
     "Development",
     "Identity & access"
+   ]
+  },
+  {
+   "id": "2f9e4c1db6ea",
+   "title": "Starbucks Confirms About 930,000 Data Reads in Breach of Member Service",
+   "url": "https://joho-todai.com/en/starbucks-unauthorized-access-930000-data-breached/",
+   "source": "Joho no Todai (English)",
+   "source_category": "IT industry",
+   "published": "2026-12-22T12:11:47+00:00",
+   "summary": "Starbucks has not identified whose information was read during unauthorized access to its member service. It is emailing everyone potentially affected, including former members.",
+   "also_covered_by": [],
+   "topics": [
+    "Ransomware & breaches"
    ]
   },
   {
@@ -3225,6 +3573,19 @@
    ]
   },
   {
+   "id": "8823f98bd34d",
+   "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+   "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+   "source": "The Hacker News",
+   "source_category": "Security",
+   "published": "2026-12-22T12:01:04+00:00",
+   "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model.",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
    "id": "1caae6873cbf",
    "title": "Making a 100 year old Airplane with 21st Century Technology",
    "url": "https://hackaday.com/2026/12/22/making-a-100-year-old-airplane-with-21st-century-technology/",
@@ -3291,6 +3652,21 @@
    ]
   },
   {
+   "id": "1d74cd32766a",
+   "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+   "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+   "source": "The Hacker News",
+   "source_category": "Security",
+   "published": "2026-12-22T12:00:00+00:00",
+   "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for authorized red-teaming,…",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "AI",
+    "Pen testing & red team"
+   ]
+  },
+  {
    "id": "c862fa9af1ef",
    "title": "Intel Arc B580 Gains 29% Average Ray-Tracing Performance After Nearly Two Years of Driver Updates",
    "url": "https://joho-todai.com/en/intel-arc-b580-raytracing-performance-29-percent-improvement/",
@@ -3352,6 +3728,19 @@
    "source_category": "IT industry",
    "published": "2026-12-22T11:54:00+00:00",
    "summary": "\"Capital is global, but relationships are local.\" www.calcalistech.com",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "9d8cbdf8c407",
+   "title": "A Language Model Built by Hand",
+   "url": "https://www.vals.ai/research/hand-built-language-model",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-22T11:50:33+00:00",
+   "summary": "Comments",
    "also_covered_by": [],
    "topics": [
     "General IT"
@@ -3596,6 +3985,14 @@
      "url": "https://thenextweb.com/news/claude-opus-5-6-sonnet-5-6-anthropic-launch-safeguards",
      "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, new versions of its two main AI models. They cost the same as the 5.5 models they replace. Both launched on Monday with safeguards that send some biology, cybersecurity, cryptography and AI research requests to older models, Anthropic said.",
      "published": "2026-12-21T21:24:10+00:00"
+    },
+    {
+     "id": "164683d0eb2e",
+     "source": "4sysops",
+     "title": "Anthropic releases Claude Opus 5.6 and Claude Sonnet 5.6",
+     "url": "https://4sysops.com/archives/anthropic-releases-claude-opus-5-6-and-claude-sonnet-5-6/",
+     "summary": "Claude Opus 5.6 and Sonnet 5.6 bring Anthropic’s latest AI models to its apps and developer platforms, including AWS, Google Cloud, and Microsoft Foundry. Opus 5.6 improves coding, visual work, and complex analysis, while Sonnet 5.6 becomes the default model for Claude’s free users.",
+     "published": "2026-12-22T12:21:36+00:00"
     }
    ],
    "topics": [
@@ -5040,27 +5437,37 @@
    ]
   },
   {
-   "id": "1cfb6fd0b191",
-   "title": "OpenAI’s GPT-6.2 Cyber finds and fixes vulnerabilities without source code",
-   "url": "https://www.helpnetsecurity.com/2026/12/22/openai-gpt-6-2-cyber/",
-   "source": "Help Net Security",
-   "source_category": "Security",
+   "id": "869430727008",
+   "title": "OpenAI’s GPT-6.2 Cyber can find and patch flaws without source code",
+   "url": "https://thenextweb.com/news/openai-gpt-6-2-cyber-binary-patching-daybreak",
+   "source": "The Next Web",
+   "source_category": "IT industry",
    "published": "2026-12-22T09:30:18+00:00",
-   "summary": "OpenAI introduced GPT-6.2 Cyber, an AI model designed to discover software vulnerabilities, develop patches, and test whether attackers can bypass them, even without access to the original source code. The model is available to select Daybreak Red customers.",
+   "summary": "OpenAI has released GPT-6.2 Cyber, a security model that finds exploitable flaws, patches compiled software and firmware without source code, and tries to get around its own fixes. OpenAI says it beat Gemini Titanium and Mythos 5.2 on a Chrome exploit test. Only select Daybreak Red customers can use it.",
    "also_covered_by": [
     {
-     "id": "869430727008",
-     "source": "The Next Web",
-     "title": "OpenAI’s GPT-6.2 Cyber can find and patch flaws without source code",
-     "url": "https://thenextweb.com/news/openai-gpt-6-2-cyber-binary-patching-daybreak",
-     "summary": "OpenAI has released GPT-6.2 Cyber, a security model that finds exploitable flaws, patches compiled software and firmware without source code, and tries to get around its own fixes. OpenAI says it beat Gemini Titanium and Mythos 5.2 on a Chrome exploit test. Only select Daybreak Red customers can use it.",
-     "published": "2026-12-21T21:47:03+00:00"
+     "id": "1cfb6fd0b191",
+     "source": "Help Net Security",
+     "title": "OpenAI’s GPT-6.2 Cyber finds and fixes vulnerabilities without source code",
+     "url": "https://www.helpnetsecurity.com/2026/12/22/openai-gpt-6-2-cyber/",
+     "summary": "OpenAI introduced GPT-6.2 Cyber, an AI model designed to discover software vulnerabilities, develop patches, and test whether attackers can bypass them, even without access to the original source code. The model is available to select Daybreak Red customers.",
+     "published": "2026-12-22T09:30:18+00:00"
+    },
+    {
+     "id": "a99cd703723f",
+     "source": "4sysops",
+     "title": "OpenAI’s GPT-6.2 Cyber finds exploits and patches binaries with little guidance",
+     "url": "https://4sysops.com/archives/openais-gpt-6-2-cyber-finds-exploits-and-patches-binaries-with-little-guidance/",
+     "summary": "OpenAI is expanding its Daybreak cybersecurity program while introducing GPT-6.2 Cyber, a model for finding vulnerabilities, developing exploits, and testing patches. It can analyze compiled software and firmware, then patch binaries even when source code is unavailable.",
+     "published": "2026-12-22T12:17:19+00:00"
     }
    ],
    "topics": [
     "Vulnerabilities & patches",
     "AI",
-    "Development"
+    "Hardware",
+    "Development",
+    "Embedded & IoT"
    ]
   },
   {
@@ -5829,21 +6236,21 @@
    ]
   },
   {
-   "id": "9347fa48f65b",
-   "title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
-   "url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
-   "source": "The Decoder",
+   "id": "e0eb0128007f",
+   "title": "Meta’s Muse AI agents can now talk to each other to plan for you",
+   "url": "https://thenextweb.com/news/meta-muse-network-agents-coordinate-plans",
+   "source": "The Next Web",
    "source_category": "IT industry",
    "published": "2026-12-22T08:25:09+00:00",
-   "summary": "Meta's new Muse Network connects its Muse AI agent with other users' agents for tasks like coordinating schedules and planning trips. A second model checks every outgoing message for information the agent doesn't have permission to share.",
+   "summary": "Meta has launched Muse Network, which lets a person’s Muse AI agent work with the Muses of people they trust to compare calendars, relay information and handle follow-ups. Users choose who to connect with and what their agent can share, and can watch the agents talk. Meta is also making Muse spaces shareable.",
    "also_covered_by": [
     {
-     "id": "e0eb0128007f",
-     "source": "The Next Web",
-     "title": "Meta’s Muse AI agents can now talk to each other to plan for you",
-     "url": "https://thenextweb.com/news/meta-muse-network-agents-coordinate-plans",
-     "summary": "Meta has launched Muse Network, which lets a person’s Muse AI agent work with the Muses of people they trust to compare calendars, relay information and handle follow-ups. Users choose who to connect with and what their agent can share, and can watch the agents talk. Meta is also making Muse spaces shareable.",
-     "published": "2026-12-21T21:08:13+00:00"
+     "id": "9347fa48f65b",
+     "source": "The Decoder",
+     "title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
+     "url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
+     "summary": "Meta's new Muse Network connects its Muse AI agent with other users' agents for tasks like coordinating schedules and planning trips. A second model checks every outgoing message for information the agent doesn't have permission to share.",
+     "published": "2026-12-22T08:25:09+00:00"
     },
     {
      "id": "d94439dc5234",
@@ -5852,6 +6259,14 @@
      "url": "https://www.techrepublic.com/article/news-meta-muse-ai-ad-targeting-privacy/",
      "summary": "Meta plans to use Muse AI chat insights to personalize Facebook and Instagram ads. Learn how data sharing works and what users and IT teams should check.",
      "published": "2026-12-22T01:20:54+00:00"
+    },
+    {
+     "id": "5c6c82c9a684",
+     "source": "4sysops",
+     "title": "Meta Muse Network brings personal AI agents into group planning",
+     "url": "https://4sysops.com/archives/meta-muse-network-brings-personal-ai-agents-into-group-planning/",
+     "summary": "Muse is Meta’s personal AI assistant, and its new Muse Network lets it coordinate with the assistants of people you trust. The feature supports shared tasks such as organizing travel, managing family schedules, and preparing work follow-ups.",
+     "published": "2026-12-22T12:17:18+00:00"
     }
    ],
    "topics": [
@@ -6215,6 +6630,19 @@
    ]
   },
   {
+   "id": "9bfd7fc608e4",
+   "title": "Zotero 11",
+   "url": "https://www.zotero.org/blog/zotero-11/",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-22T07:32:58+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
    "id": "94ef96229276",
    "title": "CVE-2026-125422: Apache NimBLE: Use after free and NULL pointer dereference in EATT in NimBLE host",
    "url": "https://seclists.org/oss-sec/2026/q4/1271",
@@ -6498,7 +6926,16 @@
    "source_category": "Security",
    "published": "2026-12-22T07:06:58+00:00",
    "summary": "OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution.",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "4d8f25faaef5",
+     "source": "4sysops",
+     "title": "Apple iOS 27.3.1 fixes security issues, including a targeted-attack flaw",
+     "url": "https://4sysops.com/archives/apple-ios-27-3-1-fixes-security-issues-including-a-targeted-attack-flaw/",
+     "summary": "Apple has released iOS 27.3.1 and iPadOS 27.3.1 with security fixes, including one for a vulnerability that may have been used in an “extremely sophisticated” attack against specific individuals. The updates arrive one week after iOS 27.3 and iPadOS 27.3.",
+     "published": "2026-12-22T12:17:15+00:00"
+    }
+   ],
    "topics": [
     "Vulnerabilities & patches",
     "AI"
@@ -7542,7 +7979,16 @@
    "source_category": "IT industry",
    "published": "2026-12-22T03:55:45+00:00",
    "summary": "Export controls bill passed through Congress with overwhelming support in the House but has riled Beijing and allies in Europe The US Congress has voted overwhelmingly to approve legislation aimed at tightening US semiconductor export controls amid pressure to crack down on China’s access to sensitive American…",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "ddaf5531c726",
+     "source": "Techmeme",
+     "title": "The EU, Japan, and China criticize the US chip export bills; Ursula von der Leyen urges the US and Europe to \"find common ground\" before the law is enforced",
+     "url": "https://www.techmeme.com/261222/p22#a261222p22",
+     "summary": "New York Times : The EU, Japan, and China criticize the US chip export bills; Ursula von der Leyen urges the US and Europe to “find common ground” before the law is enforced — Legislation awaiting President Trump's approval would make it harder for countries to buy advanced American technology.",
+     "published": "2026-12-22T12:15:02+00:00"
+    }
+   ],
    "topics": [
     "Hardware",
     "Policy & regulation"
@@ -7600,7 +8046,8 @@
     "Microsoft & Windows",
     "Hardware",
     "Development"
-   ]
+   ],
+   "follow_up_of": "e0eb0128007f"
   },
   {
    "id": "08ccf310fdb9",
