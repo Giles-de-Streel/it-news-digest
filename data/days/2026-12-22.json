@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "generated": "2026-12-22T07:16:14+00:00",
+ "generated": "2026-12-22T07:31:15+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -143,9 +143,9 @@
   },
   {
    "source": "SANS NewsBites",
-   "fetched": 0,
+   "fetched": 1,
    "recent": 0,
-   "error": "Page fetched but no items found; the site's layout may have changed"
+   "error": null
   },
   {
    "source": "MITRE ATT&CK Blog",
@@ -240,7 +240,7 @@
   {
    "source": "The New Stack",
    "fetched": 26,
-   "recent": 12,
+   "recent": 11,
    "error": null
   },
   {
@@ -372,7 +372,7 @@
   {
    "source": "Planet PostgreSQL",
    "fetched": 30,
-   "recent": 5,
+   "recent": 4,
    "error": null
   },
   {
@@ -408,7 +408,7 @@
   {
    "source": "ESET WeLiveSecurity",
    "fetched": 100,
-   "recent": 0,
+   "recent": 2,
    "error": null
   },
   {
@@ -600,7 +600,7 @@
   {
    "source": "TechRepublic",
    "fetched": 20,
-   "recent": 20,
+   "recent": 18,
    "error": null
   },
   {
@@ -665,9 +665,9 @@
   },
   {
    "source": "CERT-EU advisories",
-   "fetched": 10,
-   "recent": 1,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "HTTPError: HTTP Error 502: Bad Gateway"
   },
   {
    "source": "NCSC UK",
@@ -677,8 +677,8 @@
   },
   {
    "source": "Red Hat security advisories (Important/Critical)",
-   "fetched": 152,
-   "recent": 150,
+   "fetched": 154,
+   "recent": 152,
    "error": null
   },
   {
@@ -1152,7 +1152,7 @@
   {
    "source": "9to5Linux",
    "fetched": 10,
-   "recent": 10,
+   "recent": 9,
    "error": null
   },
   {
@@ -1865,7 +1865,7 @@
   },
   {
    "source": "Sectigo",
-   "fetched": 12,
+   "fetched": 11,
    "recent": 3,
    "error": null
   },
@@ -1884,7 +1884,7 @@
   {
    "source": "Calcalist Tech",
    "fetched": 100,
-   "recent": 20,
+   "recent": 19,
    "error": null
   },
   {
@@ -1901,9 +1901,9 @@
   },
   {
    "source": "GameFromScratch",
-   "fetched": 0,
+   "fetched": 10,
    "recent": 0,
-   "error": "NotAFeed: Got a web page instead of the feed (page title \"One moment, please...\"); likely a temporary error or bot-check page"
+   "error": null
   },
   {
    "source": "GameDev.net",
@@ -2394,7 +2394,7 @@
   {
    "source": "Microsoft Defender XDR blog",
    "fetched": 20,
-   "recent": 0,
+   "recent": 2,
    "error": null
   },
   {
@@ -2459,9 +2459,9 @@
   },
   {
    "source": "Google DeepMind blog",
-   "fetched": 0,
+   "fetched": 100,
    "recent": 0,
-   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+   "error": null
   },
   {
    "source": "SonicWall PSIRT",
@@ -2603,8 +2603,8 @@
   },
   {
    "source": "oss-security (Openwall)",
-   "fetched": 14,
-   "recent": 8,
+   "fetched": 15,
+   "recent": 14,
    "error": null
   },
   {
@@ -2676,6 +2676,148 @@
  ],
  "items": [
   {
+   "id": "5f0d850f38ba",
+   "title": "CVE-2026-125420: Apache NimBLE: Out-of-bounds read in advertising data parsing in NimBLE host",
+   "url": "https://seclists.org/oss-sec/2026/q4/1269",
+   "source": "oss-security (Openwall)",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-22T07:29:18+00:00",
+   "summary": "Posted by Szymon Janc on Dec 21 Severity: moderate Affected versions: - Apache NimBLE through 1.10.0 Description: Out-of-bounds Read vulnerability in Apache NimBLE host advertising data parser. An advertising data field with zero length caused an integer underflow of the field value length.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ],
+   "cves": []
+  },
+  {
+   "id": "c5bd275fe27c",
+   "title": "RHSA-2026:121370: Important: libimobiledevice security, bug fix, and enhancement update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:121370",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-22T07:27:45+00:00",
+   "summary": "An update for libimobiledevice is now available for Red Hat Enterprise Linux 7 Extended Lifecycle Support. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Linux & open source"
+   ]
+  },
+  {
+   "id": "5f3492aeceb6",
+   "title": "CVE-2026-125417: Apache NimBLE: Authentication bypass and bond overwrite in NimBLE host security manager",
+   "url": "https://seclists.org/oss-sec/2026/q4/1268",
+   "source": "oss-security (Openwall)",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-22T07:27:31+00:00",
+   "summary": "Posted by Szymon Janc on Dec 21 Severity: important Affected versions: - Apache NimBLE through 1.10.0 Description: Improper Authentication vulnerability in Apache NimBLE host security manager.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ],
+   "cves": []
+  },
+  {
+   "id": "cfa91bdc6ce9",
+   "title": "CVE-2026-125416: Apache NimBLE: Improper input validation in L2CAP credit based channels in NimBLE host",
+   "url": "https://seclists.org/oss-sec/2026/q4/1267",
+   "source": "oss-security (Openwall)",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-22T07:25:42+00:00",
+   "summary": "Posted by Szymon Janc on Dec 21 Severity: important Affected versions: - Apache NimBLE through 1.10.0 Description: Improper Input Validation vulnerability in Apache NimBLE host L2CAP credit based channels.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ],
+   "cves": []
+  },
+  {
+   "id": "b71bb11cc180",
+   "title": "CVE-2026-107760: Apache NimBLE: Out-of-bounds read in extended advertising PDU handling in NimBLE controller",
+   "url": "https://seclists.org/oss-sec/2026/q4/1266",
+   "source": "oss-security (Openwall)",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-22T07:23:53+00:00",
+   "summary": "Posted by Szymon Janc on Dec 21 Severity: moderate Affected versions: - Apache NimBLE through 1.10.0 Description: Out-of-bounds Read vulnerability in Apache NimBLE controller when processing received extended advertising PDUs.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ],
+   "cves": []
+  },
+  {
+   "id": "ea23a59a907d",
+   "title": "Shelly 3.4.4 Arch Linux Package Manager Gets a Revamped GTK Interface",
+   "url": "https://linuxiac.com/shelly-3-4-4-arch-linux-package-manager-gets-a-revamped-gtk-interface/",
+   "source": "Linuxiac",
+   "source_category": "Linux admin",
+   "published": "2026-12-22T07:23:27+00:00",
+   "summary": "Shelly 3.4.4 adopts libpearl for its GTK interface, restores local package visibility, removes duplicate entries, and improves firmware updates.",
+   "also_covered_by": [],
+   "topics": [
+    "Linux & open source",
+    "Hardware",
+    "Embedded & IoT",
+    "Backup & recovery",
+    "System administration"
+   ]
+  },
+  {
+   "id": "c2cc0b6be009",
+   "title": "CVE-2026-107749: Apache NimBLE: Reachable assertion in periodic advertising synchronization in NimBLE controller",
+   "url": "https://seclists.org/oss-sec/2026/q4/1265",
+   "source": "oss-security (Openwall)",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-22T07:22:07+00:00",
+   "summary": "Posted by Szymon Janc on Dec 21 Severity: moderate Affected versions: - Apache NimBLE through 1.10.0 Description: Reachable Assertion vulnerability in Apache NimBLE controller when synchronizing to periodic advertising.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ],
+   "cves": []
+  },
+  {
+   "id": "4febb70d5a6d",
+   "title": "Open-weight AI models are just a few months behind the best closed ones at hacking",
+   "url": "https://www.helpnetsecurity.com/2026/12/22/ai-models-offensive-cyber-capabilities/",
+   "source": "Help Net Security",
+   "source_category": "Security",
+   "published": "2026-12-22T07:17:13+00:00",
+   "summary": "The strongest freely downloadable AI models can carry out multi-stage cyberattacks with little help and almost never refuse to do it, according to new tests by Irregular. “Open-weight models are steadily improving in cyberoffensive capabilities, and trail frontier closed models by roughly 3–4 months,” Irregular said.",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "id": "43886eeffd1b",
+   "title": "RHSA-2026:121371: Important: gstreamer1 security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:121371",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-22T07:15:40+00:00",
+   "summary": "An update for gstreamer1 is now available for Red Hat Enterprise Linux 10.0 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
+   "id": "d1bf1088368b",
+   "title": "CVE-2026-125427: Apache Mynewt: Stack buffer overflow in JSON string decoding",
+   "url": "https://seclists.org/oss-sec/2026/q4/1264",
+   "source": "oss-security (Openwall)",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-22T07:15:32+00:00",
+   "summary": "Posted by Szymon Janc on Dec 21 Severity: important Affected versions: - Apache Mynewt through 1.15.0 Description: Stack-based Buffer Overflow vulnerability in Apache Mynewt JSON decoder (encoding/json). The decoder checked the length of decoded string values only for regular characters and not for escape sequences.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ],
+   "cves": []
+  },
+  {
    "id": "eae412282cdb",
    "title": "CVE-2026-125426: Apache Mynewt: Improper input validation in USB mass storage drivers",
    "url": "https://seclists.org/oss-sec/2026/q4/1263",
@@ -2716,6 +2858,20 @@
     "Vulnerabilities & patches"
    ],
    "cves": []
+  },
+  {
+   "id": "dde5471b0721",
+   "title": "Intel in line for up to $22 billion in China AI chip sales as Nvidia suspends shipments",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iWUxYbEh4ZzhtZVpxSnBUZ2pSNFRrakRPWEFKam9oV243b2t3N3pPNU5PbXpzbWtMVzhyLXlkbUFScnI5QmlXWEZGcHRubVh2eGtCc25zeWE3VUd3WHFLWEdUei1FMzQ?oc=5",
+   "source": "Calcalist Tech",
+   "source_category": "IT industry",
+   "published": "2026-12-22T07:09:00+00:00",
+   "summary": "Intel in line for up to $22 billion in China AI chip sales as Nvidia suspends shipments CTech",
+   "also_covered_by": [],
+   "topics": [
+    "AI",
+    "Hardware"
+   ]
   },
   {
    "id": "be6d2a40e5d3",
