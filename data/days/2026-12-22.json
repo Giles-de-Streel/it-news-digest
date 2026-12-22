@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "generated": "2026-12-22T17:31:21+00:00",
+ "generated": "2026-12-22T17:46:16+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -143,7 +143,7 @@
   },
   {
    "source": "SANS NewsBites",
-   "fetched": 3,
+   "fetched": 2,
    "recent": 0,
    "error": null
   },
@@ -192,7 +192,7 @@
   {
    "source": "StorageReview",
    "fetched": 30,
-   "recent": 2,
+   "recent": 3,
    "error": null
   },
   {
@@ -582,7 +582,7 @@
   {
    "source": "CRN",
    "fetched": 20,
-   "recent": 7,
+   "recent": 9,
    "error": null
   },
   {
@@ -600,7 +600,7 @@
   {
    "source": "TechRepublic",
    "fetched": 20,
-   "recent": 20,
+   "recent": 18,
    "error": null
   },
   {
@@ -696,7 +696,7 @@
   {
    "source": "Cybersecurity Dive",
    "fetched": 10,
-   "recent": 5,
+   "recent": 4,
    "error": null
   },
   {
@@ -870,7 +870,7 @@
   {
    "source": "Azure Blog",
    "fetched": 10,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -1104,7 +1104,7 @@
   {
    "source": "Core Infrastructure and Security Blog",
    "fetched": 20,
-   "recent": 2,
+   "recent": 1,
    "error": null
   },
   {
@@ -1331,9 +1331,9 @@
   },
   {
    "source": "Graham Cluley",
-   "fetched": 20,
-   "recent": 1,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "NotAFeed: Got a web page instead of the feed (page title \"Bot Verification\"); likely a temporary error or bot-check page"
   },
   {
    "source": "Have I Been Pwned breaches",
@@ -1464,7 +1464,7 @@
   {
    "source": "ZDNet",
    "fetched": 25,
-   "recent": 9,
+   "recent": 10,
    "error": null
   },
   {
@@ -1494,7 +1494,7 @@
   {
    "source": "Neowin",
    "fetched": 40,
-   "recent": 36,
+   "recent": 35,
    "error": null
   },
   {
@@ -1626,7 +1626,7 @@
   {
    "source": "OpenAI News",
    "fetched": 1488,
-   "recent": 4,
+   "recent": 3,
    "error": null
   },
   {
@@ -1883,14 +1883,14 @@
   },
   {
    "source": "Calcalist Tech",
-   "fetched": 0,
-   "recent": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "fetched": 100,
+   "recent": 31,
+   "error": null
   },
   {
    "source": "Game Developer",
    "fetched": 50,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -2394,7 +2394,7 @@
   {
    "source": "Microsoft Defender XDR blog",
    "fetched": 20,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -3071,6 +3071,271 @@
   }
  ],
  "items": [
+  {
+   "id": "9c835f0ea82a",
+   "title": "CVE-2026-147197: Apache CouchDB: Authenticated blind SSRF via POST /_replicate",
+   "url": "https://seclists.org/oss-sec/2026/q4/1287",
+   "source": "oss-security (Openwall)",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-22T17:44:04+00:00",
+   "summary": "Posted by Jan Lehnardt on Dec 22 Severity: important CVSS 4.0: 2.7 (low) CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:N/SC:L/SI:N/SA:N/E:U/S:N/AU:N/R:U/V:D/RE:M/U:Amber Affected versions: - Apache CouchDB through 3.5.3 Description: Improper authorization in HTTP layer in Apache CouchDB 3.5.3 and below on all…",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ],
+   "cves": [
+    {
+     "id": "CVE-2026-147197",
+     "score": 2.7,
+     "severity": "Low",
+     "version": "4.0",
+     "scored_by": "apache"
+    }
+   ]
+  },
+  {
+   "id": "c82c7fb4fb9c",
+   "title": "This free tool blocks AI summaries from Google and Bing – how to try it",
+   "url": "https://www.zdnet.com/innovation/block-ai-summaries-google-bing-just-links/",
+   "source": "ZDNet",
+   "source_category": "IT industry",
+   "published": "2026-12-22T17:42:10+00:00",
+   "summary": "A new extension from the Electronic Freedom Foundation puts the kibosh on AI summaries in search results across most of the major browsers.",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "id": "64d1e4550514",
+   "title": "CVE-2026-147196: Apache CouchDB: JavaScript _rewrite functions can escape the database",
+   "url": "https://seclists.org/oss-sec/2026/q4/1286",
+   "source": "oss-security (Openwall)",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-22T17:42:06+00:00",
+   "summary": "Posted by Jan Lehnardt on Dec 22 Severity: moderate CVSS 4.0: 1.8 (low) CVSS:4.0/AV:N/AC:H/AT:P/PR:H/UI:A/VC:H/VI:L/VA:L/SC:N/SI:N/SA:N/E:U/S:N/AU:N/R:U/V:D/RE:L/U:Amber Affected versions: - Apache CouchDB through 3.5.3 Description: Improper input validation in HTTP layer in Apache CouchDB 3.5.3 and below on all…",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Development",
+    "Databases"
+   ],
+   "cves": [
+    {
+     "id": "CVE-2026-147196",
+     "score": 1.8,
+     "severity": "Low",
+     "version": "4.0",
+     "scored_by": "apache"
+    }
+   ]
+  },
+  {
+   "id": "e79bb79fb095",
+   "title": "AMD EPYC 9006 SP8 Enters Production With a 50% Performance-per-Dollar Claim That Rests Mostly on Eight Fewer DIMMs",
+   "url": "https://www.storagereview.com/news/amd-epyc-9006-sp8-production-50-percent-performance-per-server-dollar",
+   "source": "StorageReview",
+   "source_category": "Hardware",
+   "published": "2026-12-22T17:40:35+00:00",
+   "summary": "AMD says its EPYC 9006 SP8 server processors are in production, with the lead 128-core part ready and partner servers due to begin shipping in the first half of 2027.",
+   "also_covered_by": [],
+   "topics": [
+    "Hardware"
+   ]
+  },
+  {
+   "id": "16ae5df797f1",
+   "title": "CVE-2026-147195: Apache CouchDB: Low-privilege atom-table exhaustion via replication socket_options/ibrowse_options",
+   "url": "https://seclists.org/oss-sec/2026/q4/1285",
+   "source": "oss-security (Openwall)",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-22T17:39:59+00:00",
+   "summary": "Posted by Jan Lehnardt on Dec 22 Severity: important CVSS 4.0: 8.2 (high) CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:H/S:N/AU:N/R:A/V:D/RE:L/U:Red Affected versions: - Apache CouchDB through 3.5.3 Description: Improper input validation in HTTP layer in Apache CouchDB 3.5.3 and below on all platforms…",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ],
+   "cves": [
+    {
+     "id": "CVE-2026-147195",
+     "score": 8.2,
+     "severity": "High",
+     "version": "4.0",
+     "scored_by": "apache"
+    }
+   ]
+  },
+  {
+   "id": "3e9c6ee4d100",
+   "title": "UK Labour Party confirms member data ‘accessed’ in cyber incident",
+   "url": "https://therecord.media/uk-labor-party-data-breach",
+   "source": "The Record",
+   "source_category": "Security",
+   "published": "2026-12-22T17:39:00+00:00",
+   "summary": "In an email to members seen by Recorded Future News, the party said some personal data belonging to Labour Party members and to supporters was compromised.",
+   "also_covered_by": [],
+   "topics": [
+    "Ransomware & breaches"
+   ]
+  },
+  {
+   "id": "a81ec3b3bd99",
+   "title": "CVE-2026-147194: Apache CouchDB: Replicator member become owner of other member’s replication job document",
+   "url": "https://seclists.org/oss-sec/2026/q4/1284",
+   "source": "oss-security (Openwall)",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-22T17:38:05+00:00",
+   "summary": "Posted by Jan Lehnardt on Dec 22 Severity: important CVSS 4.0: 0.6 (low) CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:U/S:N/AU:Y/R:U/V:D/RE:L/U:Amber Affected versions: - Apache CouchDB through 3.5.3 Description: Improper authorization check in the _replicator database in Apache CouchDB 3.5.3 and…",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Databases"
+   ],
+   "cves": [
+    {
+     "id": "CVE-2026-147194",
+     "score": 0.6,
+     "severity": "Low",
+     "version": "4.0",
+     "scored_by": "apache"
+    }
+   ]
+  },
+  {
+   "id": "7238701b01b4",
+   "title": "CVE-2026-147182: Apache CouchDB: Potential Credential and Document Disclosure",
+   "url": "https://seclists.org/oss-sec/2026/q4/1283",
+   "source": "oss-security (Openwall)",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-22T17:36:11+00:00",
+   "summary": "Posted by Jan Lehnardt on Dec 22 Severity: moderate CVSS 4.0: 1.9 (low) CVSS:4.0/AV:N/AC:H/AT:P/PR:H/UI:P/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:U/S:N/AU:Y/R:U/V:D/RE:L/U:Amber Affected versions: - Apache CouchDB through 3.5.3 Description: Unconditional use of config input in replicator in Apache CouchDB 3.5.3 and below on…",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ],
+   "cves": [
+    {
+     "id": "CVE-2026-147182",
+     "score": 1.9,
+     "severity": "Low",
+     "version": "4.0",
+     "scored_by": "apache"
+    }
+   ]
+  },
+  {
+   "id": "4ac2d1c203a4",
+   "title": "SailPoint CEO On Massive Cyberattack, AI Agent Risk For Companies In 2027",
+   "url": "https://www.crn.com/news/security/2026/sailpoint-ceo-on-massive-cyberattack-ai-agent-risk-for-companies-in-2027",
+   "source": "CRN",
+   "source_category": "IT industry",
+   "published": "2026-12-22T17:36:00+00:00",
+   "summary": "With AI-powered attacks proving increasingly effective and widespread, businesses heading into 2027 have more reason than ever to rethink how they secure the identities of both human workers and AI agents that are being exploited to help enable the surging hacking activity, SailPoint CEO Mark McClain tells CRN.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "AI"
+   ]
+  },
+  {
+   "id": "689797050ae1",
+   "title": "Judge rules Sony has no obligation to pay tariff refunds back to customers",
+   "url": "https://www.gamedeveloper.com/business/a-judge-rules-sony-has-no-obligation-to-pay-tariff-refunds-back-to-customers",
+   "source": "Game Developer",
+   "source_category": "Game development",
+   "published": "2026-12-22T17:35:50+00:00",
+   "summary": "A lawsuit that sought to force Sony to refund customers who paid tariff prices for PlayStation 5 consoles has been dismissed by a US judge.",
+   "also_covered_by": [],
+   "topics": [
+    "Game development",
+    "Policy & regulation"
+   ]
+  },
+  {
+   "id": "29c27d11ea0e",
+   "title": "CVE-2026-141361: Apache CouchDB: Proxy-Authorization Header Exposed to Design Document Request Objects",
+   "url": "https://seclists.org/oss-sec/2026/q4/1282",
+   "source": "oss-security (Openwall)",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-22T17:34:15+00:00",
+   "summary": "Posted by Jan Lehnardt on Dec 22 Severity: moderate CVSS 4.0: 3.1 (low) CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:A/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N/E:U/S:P/AU:N/R:U/V:D/RE:L/U:Amber Affected versions: - Apache CouchDB through 3.5.3 Description: Improper scrubbing of sensitive data for design document function arguments in Apache…",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ],
+   "cves": [
+    {
+     "id": "CVE-2026-141361",
+     "score": 3.1,
+     "severity": "Low",
+     "version": "4.0",
+     "scored_by": "apache"
+    }
+   ]
+  },
+  {
+   "id": "7ad000b993e6",
+   "title": "Reconstructing Transducers",
+   "url": "https://jnkr.tech/blog/reconstructing-transducers",
+   "source": "Lobsters",
+   "source_category": "Development",
+   "published": "2026-12-22T17:33:26+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "eddd9750dd76",
+   "title": "CVE-2026-121605: Apache CouchDB: CRLF Header Injection",
+   "url": "https://seclists.org/oss-sec/2026/q4/1281",
+   "source": "oss-security (Openwall)",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-22T17:32:00+00:00",
+   "summary": "Posted by Jan Lehnardt on Dec 22 Severity: low CVSS 4.0: 0.5 (low) CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:A/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:U/S:N/AU:N/R:U/V:D/RE:L/U:Amber Affected versions: - Apache CouchDB through 3.5.3 Description: Improper input validation in HTTP layer in Apache CouchDB 3.5.3 and below on all platforms…",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ],
+   "cves": [
+    {
+     "id": "CVE-2026-121605",
+     "score": 0.5,
+     "severity": "Low",
+     "version": "4.0",
+     "scored_by": "apache"
+    }
+   ]
+  },
+  {
+   "id": "0a3a1d14247f",
+   "title": "Macquarie to transfer control of Hull fiber company KCOM to lenders - report",
+   "url": "https://www.datacenterdynamics.com/en/news/macquarie-to-transfer-control-of-hull-fiber-company-kcom-to-lenders-report/",
+   "source": "Data Center Dynamics",
+   "source_category": "Hardware",
+   "published": "2026-12-22T17:29:17+00:00",
+   "summary": "Macquarie has seen its efforts to sell the company fall short",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "69f578f48f35",
+   "title": "SpaceX calls for cancellation of BEAD amid claims from some US senators that program has favored its Starlink service",
+   "url": "https://www.datacenterdynamics.com/en/news/spacex-wants-bead-scrapped/",
+   "source": "Data Center Dynamics",
+   "source_category": "Hardware",
+   "published": "2026-12-22T17:28:00+00:00",
+   "summary": "The company has hit back at senator's claims that BEAD has favored SpaceX",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
   {
    "id": "df9e4a27da9d",
    "title": "5 Gov Tech Cybersecurity Predictions for 2027",
@@ -4201,7 +4466,16 @@
    "source_category": "IT industry",
    "published": "2026-12-22T16:15:55+00:00",
    "summary": "Enterprise software giant SAP SE today announced exclusive discussions to acquire business planning software startup Pigment SAS to fuel the company’s autonomous artificial intelligence trajectory. The announcement did not disclose the terms of the arrangement.",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "19a859a05204",
+     "source": "CRN",
+     "title": "SAP Plans To Acquire Pigment And Its AI-Native Enterprise Planning Platform",
+     "url": "https://www.crn.com/news/software/2026/sap-plans-to-acquire-pigment-and-its-ai-native-enterprise-planning-platform",
+     "summary": "SAP plans to buy Pigment and its AI-native enterprise planning platform.",
+     "published": "2026-12-22T17:29:00+00:00"
+    }
+   ],
    "topics": [
     "AI"
    ]
@@ -7125,7 +7399,16 @@
    "source_category": "IT industry",
    "published": "2026-12-22T13:01:40+00:00",
    "summary": "Bloomberg : Sources and docs: AI model costs push startups like Sierra, Harvey, Perplexity, and Rogo to negative gross margins in 2026; the first three are now positive — A look inside the balance sheets of some of tech's hottest companies. — Rogo Technologies Inc., a multibillion-dollar startup …",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "140c9e19acf8",
+     "source": "The Next Web",
+     "title": "AI startups’ gross margins went negative on model bills, Bloomberg reports",
+     "url": "https://thenextweb.com/news/ai-costs-negative-gross-margins-rogo-sierra-harvey-perplexity-bloomberg",
+     "summary": "Rogo sells AI that bankers use for research and financial models. It spent far more running that service than it earned. Its gross margin was negative 167% at the end of the third quarter, Bloomberg reported on Tuesday, citing a document it reviewed. Rogo is not alone.",
+     "published": "2026-12-22T17:41:23+00:00"
+    }
+   ],
    "topics": [
     "AI"
    ]
@@ -7409,6 +7692,14 @@
      "url": "https://joho-todai.com/en/xbox-live-signin-outage-game-launch-issues/",
      "summary": "An Xbox Live sign-in outage on December 22 left some purchasers unable to play GTA VI even alone. On Xbox, the console used to purchase a game may differ from the console that can play it offline.",
      "published": "2026-12-22T14:56:00+00:00"
+    },
+    {
+     "id": "42c59ece14cf",
+     "source": "The Next Web",
+     "title": "Xbox blames a server ‘syncing error’ for a global sign-in outage",
+     "url": "https://thenextweb.com/news/xbox-live-outage-sign-in-syncing-error",
+     "summary": "Xbox players around the world could not sign in for most of Tuesday. Microsoft blamed a “syncing error” in its servers. The outage began at about 10:30 UTC (5:30am ET). Xbox said sign-in and its other online services had recovered just before 17:00 UTC, about six and a half hours later.",
+     "published": "2026-12-22T17:23:12+00:00"
     }
    ],
    "topics": [
@@ -11320,7 +11611,16 @@
    "source_category": "IT industry",
    "published": "2026-12-22T08:31:00+00:00",
    "summary": "Israel signs NIS 2.6 billion deal with Nebius to buy AI computing power abroad CTech",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "26a8819d70ee",
+     "source": "Data Center Dynamics",
+     "title": "Nebius signs $778m GPU deal with State of Israel",
+     "url": "https://www.datacenterdynamics.com/en/news/nebius-signs-778m-gpu-deal-with-state-of-israel/",
+     "summary": "Part of broader move to boost Israeli AI capabilities",
+     "published": "2026-12-22T17:38:45+00:00"
+    }
+   ],
    "topics": [
     "AI"
    ]
