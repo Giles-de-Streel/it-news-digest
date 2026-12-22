@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "generated": "2026-12-22T02:01:09+00:00",
+ "generated": "2026-12-22T02:16:14+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -143,9 +143,9 @@
   },
   {
    "source": "SANS NewsBites",
-   "fetched": 4,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "Page fetched but no items found; the site's layout may have changed"
   },
   {
    "source": "MITRE ATT&CK Blog",
@@ -198,7 +198,7 @@
   {
    "source": "Phoronix",
    "fetched": 32,
-   "recent": 19,
+   "recent": 20,
    "error": null
   },
   {
@@ -228,7 +228,7 @@
   {
    "source": "Lobsters",
    "fetched": 25,
-   "recent": 24,
+   "recent": 23,
    "error": null
   },
   {
@@ -618,7 +618,7 @@
   {
    "source": "CSO Online",
    "fetched": 20,
-   "recent": 6,
+   "recent": 7,
    "error": null
   },
   {
@@ -677,8 +677,8 @@
   },
   {
    "source": "Red Hat security advisories (Important/Critical)",
-   "fetched": 139,
-   "recent": 133,
+   "fetched": 141,
+   "recent": 135,
    "error": null
   },
   {
@@ -1104,7 +1104,7 @@
   {
    "source": "Core Infrastructure and Security Blog",
    "fetched": 20,
-   "recent": 0,
+   "recent": 2,
    "error": null
   },
   {
@@ -1668,7 +1668,7 @@
   {
    "source": "Pandaily",
    "fetched": 20,
-   "recent": 12,
+   "recent": 16,
    "error": null
   },
   {
@@ -1686,7 +1686,7 @@
   {
    "source": "JPCERT/CC Eyes",
    "fetched": 15,
-   "recent": 2,
+   "recent": 3,
    "error": null
   },
   {
@@ -2004,7 +2004,7 @@
   {
    "source": "Accessibility news (Google News)",
    "fetched": 23,
-   "recent": 5,
+   "recent": 4,
    "error": null
   },
   {
@@ -2051,7 +2051,7 @@
   },
   {
    "source": "Cloudflare status",
-   "fetched": 5,
+   "fetched": 4,
    "recent": 3,
    "error": null
   },
@@ -2141,8 +2141,8 @@
   },
   {
    "source": "HashiCorp status",
-   "fetched": 19,
-   "recent": 1,
+   "fetched": 20,
+   "recent": 2,
    "error": null
   },
   {
@@ -2394,7 +2394,7 @@
   {
    "source": "Microsoft Defender XDR blog",
    "fetched": 20,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -2676,6 +2676,198 @@
  ],
  "items": [
   {
+   "id": "d32bd973b93f",
+   "title": "Attacks Using AI Agents to Exploit a .NET Framework Vulnerability (CVE-2026-142748)",
+   "url": "https://blogs.jpcert.or.jp/en/2026/12/ai_using_nemesiis.html",
+   "source": "JPCERT/CC Eyes",
+   "source_category": "Threat research",
+   "published": "2026-12-22T02:15:59+00:00",
+   "summary": "As noted in our advisory on the remote code execution vulnerability in .NET Framework (CVE-2026-142748), published on December 10, 2026, exploitation of this vulnerability has been observed since shortly after its disclosure. Organizations in Japan have already been affected, and...",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "AI",
+    "Development"
+   ],
+   "cves": [
+    {
+     "id": "CVE-2026-142748",
+     "score": 9.8,
+     "severity": "Critical",
+     "version": "3.1",
+     "scored_by": "microsoft"
+    }
+   ],
+   "exploit": {
+    "kev": [
+     {
+      "id": "CVE-2026-142748",
+      "added": "2026-12-09",
+      "ransomware": true
+     }
+    ],
+    "epss": {
+     "id": "CVE-2026-142748",
+     "score": 0.9984,
+     "percentile": 0.99961,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "b9392b980446",
+   "title": "Longsys Announces Replaceable LPDDR5/5X LPDIMM Memory, Claims About 60% Lower Active Power Than DDR5 SO-DIMM",
+   "url": "https://joho-todai.com/en/longsys-lpdimm-lpd4r5-5x-memory-60-percent-power-reduction/",
+   "source": "Joho no Todai (English)",
+   "source_category": "IT industry",
+   "published": "2026-12-22T02:10:00+00:00",
+   "summary": "Longsys's LPDIMM brings slotted, low-power LPDDR5 and LPDDR5X memory to laptops and mini PCs. Modules range from 8GB to 32GB and share the SO-DIMM form factor, but require motherboard and BIOS support.",
+   "also_covered_by": [],
+   "topics": [
+    "Hardware"
+   ]
+  },
+  {
+   "id": "8c41f24c0b1e",
+   "title": "app.terraform.io increased error rates",
+   "url": "https://status.hashicorp.com//incidents/01MADQB9K6CRMDT4VZCF2M012V",
+   "source": "HashiCorp status",
+   "source_category": "Cloud status",
+   "published": "2026-12-22T02:08:13.934000+00:00",
+   "summary": "Status: Monitoring Our Engineering team has implemented a fix to resolve the issue. We are monitoring the situation closely and will post an update as soon as the issue is fully resolved.",
+   "also_covered_by": [],
+   "topics": [
+    "DevOps & SRE",
+    "Cloud status"
+   ]
+  },
+  {
+   "id": "4f2c725546d3",
+   "title": "RHSA-2026:121280: Important: samba security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:121280",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-22T02:07:38+00:00",
+   "summary": "An update for samba is now available for Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
+   "id": "1db97fabba6f",
+   "title": "Another ServiceNow sandbox escape raises questions about platform security",
+   "url": "https://www.csoonline.com/article/4264176/another-servicenow-sandbox-escape-raises-questions-about-platform-security.html",
+   "source": "CSO Online",
+   "source_category": "Security",
+   "published": "2026-12-22T02:04:53+00:00",
+   "summary": "ServiceNow’s sandbox has broken again, and this time attackers pounced before the company could remediate. The company has disclosed CVE-2026-138442 , a critical sandbox escape that it said had “limited exploitation” before a fix was deployed. Affected customers were notified directly.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "ITSM"
+   ],
+   "cves": [
+    {
+     "id": "CVE-2026-138442",
+     "score": 9.3,
+     "severity": "Critical",
+     "version": "4.0",
+     "scored_by": "SN"
+    }
+   ],
+   "exploit": {
+    "epss": {
+     "id": "CVE-2026-138442",
+     "score": 0.01582,
+     "percentile": 0.76908,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "52d9b764689d",
+   "title": "RHSA-2026:121100: Important: samba security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:121100",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-22T02:02:58+00:00",
+   "summary": "An update for samba is now available for Red Hat Enterprise Linux 9.8 Extended Update Support. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
+   "id": "66f6e093624f",
+   "title": "Volcano Engine Launches veKnow Knowledge Engine to Compile Enterprise Data for AI Agents",
+   "url": "https://pandaily.com/volcano-engine-veknow-knowledge-engine-enterprise-context-ai-agents",
+   "source": "Pandaily",
+   "source_category": "IT industry",
+   "published": "2026-12-22T02:02:07+00:00",
+   "summary": "Volcano Engine launched veKnow on December 17, a knowledge engine that compiles enterprise documents and context into structured knowledge for AI agents.",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "id": "84ce7e25bb0c",
+   "title": "Meituan LongCat and Fudan University Release WBench-Long Benchmark for Hour-Long World Models",
+   "url": "https://pandaily.com/meituan-longcat-fudan-wbench-long-interactive-world-model-benchmark",
+   "source": "Pandaily",
+   "source_category": "IT industry",
+   "published": "2026-12-22T02:02:06+00:00",
+   "summary": "Meituan LongCat and Fudan University released WBench-Long, a benchmark that tests interactive world models over sessions of up to one hour across 120 scenes and 17 open-weight models.",
+   "also_covered_by": [],
+   "topics": [
+    "Higher education"
+   ]
+  },
+  {
+   "id": "a7b43fb2eccc",
+   "title": "Li Di's Startup Launches Tuanzi Consumer Multi-Agent App Built on a 4B On-Device Model",
+   "url": "https://pandaily.com/li-di-startup-tuanzi-consumer-multi-agent-app-on-device-model",
+   "source": "Pandaily",
+   "source_category": "IT industry",
+   "published": "2026-12-22T02:02:05+00:00",
+   "summary": "Li Di's startup launched Tuanzi, a consumer app where groups of AI agents live alongside users, built on a 4B on-device model. The team reports 30-day retention above 40%.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "AI"
+   ]
+  },
+  {
+   "id": "dcc2e830cfc1",
+   "title": "vLLM Tops 96,000 GitHub Stars as Huawei Ascend Becomes a Core Co-Maintainer",
+   "url": "https://pandaily.com/vllm-github-stars-huawei-ascend-core-co-maintainer-shanghai-meetup",
+   "source": "Pandaily",
+   "source_category": "IT industry",
+   "published": "2026-12-22T02:02:05+00:00",
+   "summary": "vLLM passed 96,000 GitHub stars and Ascend became a core co-maintainer, with 40 Ascend models and 164 combinations verified, maintainers said at the Shanghai meetup.",
+   "also_covered_by": [],
+   "topics": [
+    "AI",
+    "Development"
+   ]
+  },
+  {
+   "id": "50395edec7bd",
+   "title": "Linux 7.5 Prepares Attestation Subsystem",
+   "url": "https://www.phoronix.com/news/Linux-7.5-Attestation-Subsystem",
+   "source": "Phoronix",
+   "source_category": "Hardware",
+   "published": "2026-12-22T02:00:44+00:00",
+   "summary": "The Linux Trusted Security Module (TSM) changes merged today for the Linux 7.5 kernel have laid out the initial Attestation Subsystem...",
+   "also_covered_by": [],
+   "topics": [
+    "Linux & open source"
+   ]
+  },
+  {
    "id": "012d6d54ebf4",
    "title": "ISC Stormcast For Tuesday, December 22nd, 2026",
    "url": "https://isc.sans.edu/diary/rss/33646",
@@ -2714,6 +2906,19 @@
     "Vulnerabilities & patches",
     "TLS & PKI",
     "Networking"
+   ]
+  },
+  {
+   "id": "36e7a6819104",
+   "title": "Linux 7.5 FAT Fix Raises Average 3GiB Write Speed About 2.2x on a Cheap USB Drive",
+   "url": "https://joho-todai.com/en/linux-7-5-fat-fix-usb-memory-2-2x-faster/",
+   "source": "Joho no Todai (English)",
+   "source_category": "IT industry",
+   "published": "2026-12-22T01:54:00+00:00",
+   "summary": "A FAT writeback improvement is heading to Linux 7.5. With flush-on-close enabled, copying 3GiB to a cheap USB 3.0 drive and preparing it for removal took an average of 3 minutes 2 seconds, down from 7 minutes 21 seconds.",
+   "also_covered_by": [],
+   "topics": [
+    "Linux & open source"
    ]
   },
   {
@@ -5823,7 +6028,16 @@
    "source_category": "IT industry",
    "published": "2026-12-21T18:55:00+00:00",
    "summary": "Tripp Mickle / New York Times : In an end-of-the-year note to employees, Jensen Huang promises stricter oversight and says “we will work with policymakers to keep AI both open and safe” — In an end-of-year note, Jensen Huang promised stricter oversight after a scandal involving Chinese intelligence and urged employees…",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "e15f343398da",
+     "source": "Joho no Todai (English)",
+     "title": "NVIDIA CEO Huang Apologizes to Employees in Year-End Memo, Promises Stronger Board Oversight",
+     "url": "https://joho-todai.com/en/nvidia-ceo-apology-year-end-memo-board-oversight/",
+     "summary": "NVIDIA CEO Jensen Huang apologized for his mistakes in a year-end memo to all employees and pledged to regain their trust. The company is strengthening board oversight and reorganizing leadership responsible for compliance, security, and intelligence to protect its technology.",
+     "published": "2026-12-22T02:02:00+00:00"
+    }
+   ],
    "topics": [
     "AI"
    ]
@@ -15764,7 +15978,16 @@
    "source_category": "IT industry",
    "published": "2026-12-21T07:51:17+00:00",
    "summary": "Moonshot AI has reportedly begun testing Kimi K3.2 Flash, its first Flash-series AI model, with a small group of early users, according to information shared by tech tipster @lyraxana on X.",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "05b5b6349a62",
+     "source": "Hacker News",
+     "title": "Kimi K3.2 Flash",
+     "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+     "summary": "Comments",
+     "published": "2026-12-22T02:10:43+00:00"
+    }
+   ],
    "topics": [
     "AI"
    ]
