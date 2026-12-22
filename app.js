@@ -31,7 +31,7 @@
     tux: false, // Tux toggle (ind.tux): hide everything that isn't about open-source software
     dayData: null,
     hist: { range: WEEK, query: "", topic: "", kind: "news" }, // History tab picks
-    kev: { data: null, loading: false, range: "30", query: "", vendor: "", ransomware: false, showAll: false }, // KEV tab
+    kev: { data: null, dates: [], loading: false, range: "30", query: "", vendor: "", ransomware: false, showAll: false }, // KEV tab
     view: "news",
     topic: "",
     source: "",
@@ -572,11 +572,21 @@
     syncKevTabCount();
   }
   const daysAgoIso = (n) => { const d = new Date(); d.setDate(d.getDate() - n); return d.toLocaleDateString("en-CA"); };
-  // The tab shows how many entries CISA added in the last 7 days, once the catalog has loaded
+  // The tab count needs only the dates CISA added each entry, so it reads the small data/kev.json at page
+  // load; the full catalog (over 1 MB) still waits until the tab opens.
+  async function loadKevCount() {
+    try {
+      const res = await fetch(`data/kev.json?t=${Date.now()}`, { cache: "no-store" });
+      if (res.ok) state.kev.dates = Object.values((await res.json()).cves || {}).map((c) => c.added);
+    } catch { /* no count until the tab is opened */ }
+    syncKevTabCount();
+  }
+  // The tab shows how many entries CISA added in the last 7 days
   function syncKevTabCount() {
     const vulns = state.kev.data?.vulns || [];
+    const dates = vulns.length ? vulns.map((v) => v.added) : state.kev.dates;
     const since = daysAgoIso(7);
-    const n = vulns.filter((v) => v.added >= since).length;
+    const n = dates.filter((added) => added >= since).length;
     $("#kev-tab-count").textContent = n ? String(n) : "";
     $("#kev-tab-count").title = n ? `${n} added in the last 7 days` : "";
   }
@@ -1388,6 +1398,7 @@
     wire();
     trackTopbar();
     readUrl();
+    loadKevCount(); // not awaited: the stories don't wait for it
     // A link like ...#cves opens that tab; otherwise reopen the last tab used
     const fromHash = location.hash.slice(1);
     const saved = store.get(LS_VIEW, "news");
