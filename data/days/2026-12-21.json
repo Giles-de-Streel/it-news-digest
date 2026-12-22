@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "generated": "2026-12-22T02:16:14+00:00",
+ "generated": "2026-12-22T02:31:12+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -161,14 +161,14 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 109,
-   "recent": 109,
+   "fetched": 111,
+   "recent": 111,
    "error": null
   },
   {
    "source": "Tom's Hardware",
    "fetched": 50,
-   "recent": 34,
+   "recent": 33,
    "error": null
   },
   {
@@ -677,8 +677,8 @@
   },
   {
    "source": "Red Hat security advisories (Important/Critical)",
-   "fetched": 141,
-   "recent": 135,
+   "fetched": 142,
+   "recent": 136,
    "error": null
   },
   {
@@ -1680,7 +1680,7 @@
   {
    "source": "AhnLab ASEC",
    "fetched": 30,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -1884,7 +1884,7 @@
   {
    "source": "Calcalist Tech",
    "fetched": 100,
-   "recent": 21,
+   "recent": 22,
    "error": null
   },
   {
@@ -2058,7 +2058,7 @@
   {
    "source": "Akamai status",
    "fetched": 25,
-   "recent": 2,
+   "recent": 1,
    "error": null
   },
   {
@@ -2394,7 +2394,7 @@
   {
    "source": "Microsoft Defender XDR blog",
    "fetched": 20,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -2459,9 +2459,9 @@
   },
   {
    "source": "Google DeepMind blog",
-   "fetched": 100,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "ParseError: not well-formed (invalid token): line 1, column 0"
   },
   {
    "source": "SonicWall PSIRT",
@@ -2675,6 +2675,64 @@
   }
  ],
  "items": [
+  {
+   "id": "850f7a8ff00d",
+   "title": "RHSA-2026:121282: Important: samba security update",
+   "url": "https://access.redhat.com/errata/RHSA-2026:121282",
+   "source": "Red Hat security advisories (Important/Critical)",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-22T02:23:33+00:00",
+   "summary": "An update for samba is now available for Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support and Red Hat Enterprise Linux 8.6 Extended Update Support Long-Life Add-On. Red Hat Product Security has rated this update as having a security impact of Important.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
+   "id": "802ca9471698",
+   "title": "CVE-2026-156591: A vulnerability was detected in D-Link DCS-1100 and DCS-1130L 1.08.8707.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156591",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-22T02:19:13.507000+00:00",
+   "summary": "A vulnerability was detected in D-Link DCS-1100 and DCS-1130L 1.08.8707. This affects the function doIt of the file /var/www/infMain.sh of the component Web Interface. The manipulation of the argument QUERY_STRING results in os command injection. The attack can be launched remotely.",
+   "kind": "cve",
+   "cve": "CVE-2026-156591",
+   "cvss": {
+    "score": 9.9,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-156591",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "f482af442915",
+   "title": "CVE-2026-156590: A security vulnerability has been detected in D-Link DIR-868L 2.03B01/2.05B02.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156590",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-22T02:19:13.243000+00:00",
+   "summary": "A security vulnerability has been detected in D-Link DIR-868L 2.03B01/2.05B02. Affected by this issue is some unknown functionality of the file IPV4.DSLITE.php of the component DS-Lite DHCPv6 AFTR Configuration Scripts. The manipulation leads to os command injection. The attack can be initiated remotely.",
+   "kind": "cve",
+   "cve": "CVE-2026-156590",
+   "cvss": {
+    "score": 10.0,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-156590",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
   {
    "id": "d32bd973b93f",
    "title": "Attacks Using AI Agents to Exploit a .NET Framework Vulnerability (CVE-2026-142748)",
@@ -9927,6 +9985,19 @@
    ]
   },
   {
+   "id": "5e5ef4190a2b",
+   "title": "“Critical” for Three Consecutive Months Since PHP2Shell: Summary of 5 Critical Vulnerabilities in the December 17, 2026 PHP Security Release",
+   "url": "https://asec.ahnlab.com/en/97277/",
+   "source": "AhnLab ASEC",
+   "source_category": "Threat research",
+   "published": "2026-12-21T15:00:00+00:00",
+   "summary": "A Three-Line Summary for Those in a Hurry 1. PHP addressed 15 CVEs in security releases on February 17, 2026 (8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1) to address 15 CVEs.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
    "id": "38a026bfc420",
    "title": "The Anti-Singularity",
    "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
@@ -10014,6 +10085,19 @@
    "source_category": "Vendor advisories",
    "published": "2026-12-21T14:49:18+00:00",
    "summary": "Packages: proxmox-widget-toolkit. The combobox widget listing all users with items in their Spam Quarantine, and the widget listing users with entries in their User Block-/Welcomelist did not properly encode the e-mail address rendered, allowing for XSS.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "c4119be034c9",
+   "title": "Flashpoint Venture Growth",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xcTRFUDk0UFhzZTcybTJaRGl2MHpoS3Ezb0xVOE9wVDN3TnpuYlV0TDYwVW8wZzVoRldidXhXOHFpRERrY2U1bkVPbl9zZVNGUmo5ajR6enFXeG41Z0o5UThSSXUzeFlCTTEw?oc=5",
+   "source": "Calcalist Tech",
+   "source_category": "IT industry",
+   "published": "2026-12-21T14:48:52+00:00",
+   "summary": "Flashpoint Venture Growth calcalistech.com",
    "also_covered_by": [],
    "topics": [
     "General IT"
