@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "generated": "2026-12-23T06:16:44+00:00",
+ "generated": "2026-12-23T06:31:41+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -143,9 +143,9 @@
   },
   {
    "source": "SANS NewsBites",
-   "fetched": 1,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "Page fetched but no items found; the site's layout may have changed"
   },
   {
    "source": "MITRE ATT&CK Blog",
@@ -161,8 +161,8 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 127,
-   "recent": 127,
+   "fetched": 125,
+   "recent": 125,
    "error": null
   },
   {
@@ -234,7 +234,7 @@
   {
    "source": "InfoQ",
    "fetched": 15,
-   "recent": 7,
+   "recent": 6,
    "error": null
   },
   {
@@ -678,7 +678,7 @@
   {
    "source": "Red Hat security advisories (Important/Critical)",
    "fetched": 214,
-   "recent": 96,
+   "recent": 94,
    "error": null
   },
   {
@@ -750,7 +750,7 @@
   {
    "source": "Electronic Design",
    "fetched": 25,
-   "recent": 12,
+   "recent": 11,
    "error": null
   },
   {
@@ -852,7 +852,7 @@
   {
    "source": "AWS What's New",
    "fetched": 100,
-   "recent": 14,
+   "recent": 13,
    "error": null
   },
   {
@@ -912,7 +912,7 @@
   {
    "source": "Kubernetes Blog",
    "fetched": 50,
-   "recent": 2,
+   "recent": 1,
    "error": null
   },
   {
@@ -1386,7 +1386,7 @@
   {
    "source": "Chrome Releases",
    "fetched": 25,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -1620,7 +1620,7 @@
   {
    "source": "CNBC Technology",
    "fetched": 30,
-   "recent": 17,
+   "recent": 18,
    "error": null
   },
   {
@@ -1865,7 +1865,7 @@
   },
   {
    "source": "Sectigo",
-   "fetched": 11,
+   "fetched": 12,
    "recent": 1,
    "error": null
   },
@@ -1974,7 +1974,7 @@
   {
    "source": "Level Access blog",
    "fetched": 380,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -2178,7 +2178,7 @@
   {
    "source": "9to5Google",
    "fetched": 79,
-   "recent": 11,
+   "recent": 10,
    "error": null
   },
   {
@@ -3006,7 +3006,7 @@
   {
    "source": "Netflix Tech Blog",
    "fetched": 10,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -3072,6 +3072,42 @@
  ],
  "items": [
   {
+   "id": "51a3dc889938",
+   "title": "CVE-2026-139968: Movable Type contains a code injection vulnerability, which may allow a remote unauthenticated attacker to…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-23T06:18:08.570000+00:00",
+   "summary": "Movable Type contains a code injection vulnerability, which may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+   "kind": "cve",
+   "cve": "CVE-2026-139968",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-139968",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "4da859c2e722",
+   "title": "One ISS External Cooling Loop Shuts Down; NASA Plans Spacewalks to Replace Its Pump",
+   "url": "https://joho-todai.com/en/iss-cooling-system-failure-nasa-spacewalk-pump-replacement/",
+   "source": "Joho no Todai (English)",
+   "source_category": "IT industry",
+   "published": "2026-12-23T06:17:00+00:00",
+   "summary": "One of the International Space Station's two external cooling loops has stopped, while the other is working normally and the crew is safe. NASA plans up to three spacewalks starting on the morning of December 24, Eastern Standard Time, to replace the failed pump with a spare.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
    "id": "3b33bd3f305c",
    "title": "CVE-2026-156463: Apache APISIX Ingress Controller: Secret disclosure via Ingress and Gateway API resources",
    "url": "https://seclists.org/oss-sec/2026/q4/1294",
@@ -3101,6 +3137,19 @@
    ]
   },
   {
+   "id": "9d3db455452d",
+   "title": "Linux 7.3 Officially Becomes an LTS Kernel, With Support Planned Through October 2028",
+   "url": "https://joho-todai.com/en/linux-7-3-lts-support-until-2028/",
+   "source": "Joho no Todai (English)",
+   "source_category": "IT industry",
+   "published": "2026-12-23T06:13:00+00:00",
+   "summary": "Linux 7.3 has officially been designated the next long-term support (LTS) kernel, with support scheduled to end in October 2028 rather than the newer 7.4 being selected.",
+   "also_covered_by": [],
+   "topics": [
+    "Linux & open source"
+   ]
+  },
+  {
    "id": "79163cbb1e9b",
    "title": "CVE-2026-156462: Apache APISIX Ingress Controller: Unauthenticated access to admission webhook validation",
    "url": "https://seclists.org/oss-sec/2026/q4/1293",
@@ -3115,6 +3164,34 @@
     "Identity & access"
    ],
    "cves": []
+  },
+  {
+   "id": "37b9283921d9",
+   "title": "Windows 11 Paint and Notepad AI Features Demand a Paid Subscription Even After Sign-In",
+   "url": "https://joho-todai.com/en/windows-11-paint-notepad-ai-features-paid-subscription/",
+   "source": "Joho no Todai (English)",
+   "source_category": "IT industry",
+   "published": "2026-12-23T06:07:00+00:00",
+   "summary": "On Windows 11 signed in with a free Microsoft account, Paint's image generation and Notepad's writing features requested a Microsoft 365 subscription. Microsoft's explanations differ on whether Notepad requires sign-in on Copilot+ PCs.",
+   "also_covered_by": [],
+   "topics": [
+    "Microsoft & Windows",
+    "AI"
+   ]
+  },
+  {
+   "id": "fe2866f72a13",
+   "title": "NVIDIA's Huang Names No Successor: An Interim Team Will Cover a Sudden Absence",
+   "url": "https://joho-todai.com/en/nvidia-founder-ceo-no-successor-interim-team/",
+   "source": "Joho no Todai (English)",
+   "source_category": "IT industry",
+   "published": "2026-12-23T06:03:00+00:00",
+   "summary": "NVIDIA CEO Jensen Huang says he and the board have established an interim chief operating team to keep quarterly reporting and business running if he suddenly cannot continue. The CFO and leaders of sales and supply chains will serve on it, but no potential successor will be named.",
+   "also_covered_by": [],
+   "topics": [
+    "Hardware",
+    "Supply chain security"
+   ]
   },
   {
    "id": "bc277270a3ea",
@@ -3145,6 +3222,20 @@
    ]
   },
   {
+   "id": "7b2dcbb0e885",
+   "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
+   "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+   "source": "CNBC Technology",
+   "source_category": "IT industry",
+   "published": "2026-12-23T06:00:01+00:00",
+   "summary": "The chip giant has been given the nickname the \"central bank of AI.\"",
+   "also_covered_by": [],
+   "topics": [
+    "AI",
+    "Hardware"
+   ]
+  },
+  {
    "id": "c42e43aa51c3",
    "title": "When machines start making decisions (part 3)",
    "url": "https://www.itpro.com/artificial-intelligence/ai-governance/when-machines-act-alone-who-controls-the-autonomous-enterprise",
@@ -3156,6 +3247,37 @@
    "topics": [
     "AI"
    ]
+  },
+  {
+   "id": "619a369112c1",
+   "title": "Critical Node.js 26 Vulnerability CVE-2026-143945 Can Crash Apps With Malformed JSON",
+   "url": "https://joho-todai.com/en/nodejs-26-cve-2026-143945-json-vulnerability/",
+   "source": "Joho no Todai (English)",
+   "source_category": "IT industry",
+   "published": "2026-12-23T05:59:31+00:00",
+   "summary": "Node.js 26 can suffer memory corruption even when it correctly rejects certain malformed JSON, and public proof-of-concept code can crash an app with a single request. The vulnerability remained in security release 26.15.0 and was fixed in regular release 26.15.1.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Pen testing & red team"
+   ],
+   "cves": [
+    {
+     "id": "CVE-2026-143945",
+     "score": 9.8,
+     "severity": "Critical",
+     "version": "3.0",
+     "scored_by": "openjs"
+    }
+   ],
+   "exploit": {
+    "epss": {
+     "id": "CVE-2026-143945",
+     "score": 0.17675,
+     "percentile": 0.97308,
+     "date": "2026-12-22"
+    }
+   }
   },
   {
    "id": "a2deb21a1039",
@@ -3451,6 +3573,19 @@
    ]
   },
   {
+   "id": "175bd0a02ead",
+   "title": "JP Morgan AI Tracker report [pdf]",
+   "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-23T05:03:17+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
    "id": "635316672576",
    "title": "API Pagination: Methods, Examples, and Best Practices",
    "url": "https://blog.n8n.io/api-pagination/",
@@ -3703,6 +3838,42 @@
    "also_covered_by": [],
    "topics": [
     "AI"
+   ]
+  },
+  {
+   "id": "adfe9c36ba2d",
+   "title": "CVE-2026-146269: In the Linux kernel, the following vulnerability has been resolved: smb: client: don't use server->smbd_conn…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146269",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-22T14:19:32.770000+00:00",
+   "summary": "In the Linux kernel, the following vulnerability has been resolved: smb: client: don't use server->smbd_conn without a reference or lock smbd_get_parameters(), smbd_register_mr() and smbd_debug_proc_show() used server->smbd_conn without any locking, while cifs_abort_connection() can destroy it via smbd_destroy() at…",
+   "kind": "cve",
+   "cve": "CVE-2026-146269",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-146269",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source"
+   ]
+  },
+  {
+   "id": "6a94e5f03e2f",
+   "title": "Osaka Castle spent 266 years without a keep",
+   "url": "https://jivx.com/castles",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-22T11:33:43+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
    ]
   }
  ]
