@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "generated": "2026-12-23T18:16:13+00:00",
+ "generated": "2026-12-23T18:31:07+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -143,7 +143,7 @@
   },
   {
    "source": "SANS NewsBites",
-   "fetched": 2,
+   "fetched": 3,
    "recent": 0,
    "error": null
   },
@@ -161,8 +161,8 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 133,
-   "recent": 133,
+   "fetched": 130,
+   "recent": 130,
    "error": null
   },
   {
@@ -240,7 +240,7 @@
   {
    "source": "The New Stack",
    "fetched": 26,
-   "recent": 10,
+   "recent": 11,
    "error": null
   },
   {
@@ -396,7 +396,7 @@
   {
    "source": "Microsoft Security Blog",
    "fetched": 10,
-   "recent": 2,
+   "recent": 1,
    "error": null
   },
   {
@@ -618,7 +618,7 @@
   {
    "source": "CSO Online",
    "fetched": 20,
-   "recent": 10,
+   "recent": 11,
    "error": null
   },
   {
@@ -641,8 +641,8 @@
   },
   {
    "source": "Proxmox Security Advisories",
-   "fetched": 117,
-   "recent": 12,
+   "fetched": 118,
+   "recent": 13,
    "error": null
   },
   {
@@ -678,7 +678,7 @@
   {
    "source": "Red Hat security advisories (Important/Critical)",
    "fetched": 225,
-   "recent": 82,
+   "recent": 80,
    "error": null
   },
   {
@@ -1320,7 +1320,7 @@
   {
    "source": "CyberScoop",
    "fetched": 10,
-   "recent": 6,
+   "recent": 7,
    "error": null
   },
   {
@@ -1662,7 +1662,7 @@
   {
    "source": "TechNode",
    "fetched": 1998,
-   "recent": 14,
+   "recent": 13,
    "error": null
   },
   {
@@ -3072,6 +3072,88 @@
  ],
  "items": [
   {
+   "id": "c9a070789c9f",
+   "title": "Proxmox VE PSA-2026-00148-1: QEMU guest to host escape via vhost-net",
+   "url": "https://forum.proxmox.com/posts/879002/",
+   "source": "Proxmox Security Advisories",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-23T18:23:27+00:00",
+   "summary": "Packages: pve-qemu-kvm. A bug in QEMU's handling of vhost-net buffers shared between the guest and host could be exploited to modify arbitrary memory of the QEMU process, resulting in code execution as root on the host. The issue was privately reported by ozgun kultekin, wakefield (wakefield.co).",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "7f78444f4786",
+   "title": "CVE-2026-158987: goshs 2.0.0 before 2.1.9 contains a missing authentication vulnerability in the Check() startup guard that…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158987",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-23T18:19:26.753000+00:00",
+   "summary": "goshs 2.0.0 before 2.1.9 contains a missing authentication vulnerability in the Check() startup guard that allows unauthenticated attackers to reach command execution and catcher modes when basic auth credentials are empty.",
+   "kind": "cve",
+   "cve": "CVE-2026-158987",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-158987",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "7dd5ddf45603",
+   "title": "CVE-2026-158986: goshs 2.0.0 before 2.1.9 contains an authentication bypass vulnerability that allows unauthenticated…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158986",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-23T18:19:26.550000+00:00",
+   "summary": "goshs 2.0.0 before 2.1.9 contains an authentication bypass vulnerability that allows unauthenticated attackers to log in by supplying the stored bcrypt hash as the password.",
+   "kind": "cve",
+   "cve": "CVE-2026-158986",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-158986",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "ecf5bce196e8",
+   "title": "CVE-2026-158545: A vulnerability was identified in TOTOLINK A950RG up to 4.1.2cu.5268_B20221104.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158545",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-23T18:19:24.157000+00:00",
+   "summary": "A vulnerability was identified in TOTOLINK A950RG up to 4.1.2cu.5268_B20221104. This affects the function parse_upgserver_info of the file /bin/cloudupdate_check of the component Cloud Updater. The manipulation of the argument magicid/url leads to os command injection. Remote exploitation of the attack is possible.",
+   "kind": "cve",
+   "cve": "CVE-2026-158545",
+   "cvss": {
+    "score": 9.6,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-158545",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Cloud & infrastructure"
+   ]
+  },
+  {
    "id": "49e8f066494f",
    "title": "Village Roadshow fortifies entertainment empire with AI-powered cybersecurity",
    "url": "https://www.csoonline.com/article/4265011/village-roadshow-fortifies-entertainment-empire-with-ai-powered-cybersecurity.html",
@@ -3082,6 +3164,19 @@
    "also_covered_by": [],
    "topics": [
     "AI"
+   ]
+  },
+  {
+   "id": "644abaa87994",
+   "title": "House leaders press financial industry on quantum-era encryption",
+   "url": "https://cyberscoop.com/house-leaders-press-financial-industry-on-quantum-era-encryption/",
+   "source": "CyberScoop",
+   "source_category": "Security",
+   "published": "2026-12-23T18:15:10+00:00",
+   "summary": "Bipartisan leaders of the House Financial Services and Intelligence committees are urging 48 banking, payments, and digital asset trade groups to launch a \"cryptographic sprint\" toward post-quantum encryption.",
+   "also_covered_by": [],
+   "topics": [
+    "TLS & PKI"
    ]
   },
   {
@@ -3098,6 +3193,36 @@
    ]
   },
   {
+   "id": "7fbc0523e828",
+   "title": "Anthropic’s AI safeguards blocked just 15% of 861 simulated attacks in an independent security test",
+   "url": "https://thenewstack.io/metr-anthropic-agent-monitoring/",
+   "source": "The New Stack",
+   "source_category": "Development",
+   "published": "2026-12-23T18:11:58+00:00",
+   "summary": "“We are no longer confident that internally deployed agents aren’t capable of exploiting these vulnerabilities undetected,” researchers at METR wrote",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "AI"
+   ]
+  },
+  {
+   "id": "fc976bb262ce",
+   "title": "USN-9922-1: Linux kernel (NVIDIA Tegra) vulnerabilities",
+   "url": "https://ubuntu.com/security/notices/USN-9922-1",
+   "source": "Ubuntu security notices",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-23T18:09:56+00:00",
+   "summary": "Several security issues were discovered in the Linux kernel. An attacker could possibly use these to compromise the system. This update corrects flaws in the following subsystems: - Multiple devices driver; - File systems infrastructure; - Overlay file system; - Memory management; - eXpress Data Path; - ARM32…",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Ransomware & breaches",
+    "Linux & open source",
+    "Hardware"
+   ]
+  },
+  {
    "id": "1877fd11c9ca",
    "title": "YouTube Music rolling out fullscreen cover art, Library pinning",
    "url": "https://9to5google.com/2026/12/23/youtube-music-fullscreen-art-library-pins/",
@@ -3109,6 +3234,112 @@
    "topics": [
     "General IT"
    ]
+  },
+  {
+   "id": "7b8feada4092",
+   "title": "USN-9921-1: Linux kernel vulnerabilities",
+   "url": "https://ubuntu.com/security/notices/USN-9921-1",
+   "source": "Ubuntu security notices",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-23T18:08:03+00:00",
+   "summary": "Several security issues were discovered in the Linux kernel. An attacker could possibly use these to compromise the system. This update corrects flaws in the following subsystems: - Network drivers; - Ext4 file system; - JFS file system; (CVE-2022-49349, CVE-2025-39743, CVE-2026-68121)",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Ransomware & breaches",
+    "Linux & open source",
+    "Networking"
+   ],
+   "cves": [
+    {
+     "id": "CVE-2022-49349",
+     "score": 7.8,
+     "severity": "High",
+     "version": "3.1",
+     "scored_by": "Linux"
+    },
+    {
+     "id": "CVE-2026-68121",
+     "score": 7.8,
+     "severity": "High",
+     "version": "3.1",
+     "scored_by": "Linux"
+    }
+   ],
+   "exploit": {
+    "epss": {
+     "id": "CVE-2026-68121",
+     "score": 0.00713,
+     "percentile": 0.55489,
+     "date": "2026-12-23"
+    }
+   }
+  },
+  {
+   "id": "5761325499fb",
+   "title": "USN-9920-1: Linux kernel vulnerabilities",
+   "url": "https://ubuntu.com/security/notices/USN-9920-1",
+   "source": "Ubuntu security notices",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-23T18:07:49+00:00",
+   "summary": "Several security issues were discovered in the Linux kernel. An attacker could possibly use these to compromise the system. This update corrects flaws in the following subsystems: - Network drivers; - Ext4 file system; - Network file system (NFS) server daemon; - IPv6 networking; (CVE-2022-49349, CVE-2026-139281,…",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Ransomware & breaches",
+    "Linux & open source",
+    "Networking"
+   ],
+   "cves": [
+    {
+     "id": "CVE-2026-139281",
+     "score": 9.1,
+     "severity": "Critical",
+     "version": "3.1",
+     "scored_by": "Linux"
+    },
+    {
+     "id": "CVE-2022-49349",
+     "score": 7.8,
+     "severity": "High",
+     "version": "3.1",
+     "scored_by": "Linux"
+    }
+   ],
+   "exploit": {
+    "epss": {
+     "id": "CVE-2026-139281",
+     "score": 0.01625,
+     "percentile": 0.77588,
+     "date": "2026-12-23"
+    }
+   }
+  },
+  {
+   "id": "eba6359c57a7",
+   "title": "USN-9919-1: Linux kernel (Azure) vulnerabilities",
+   "url": "https://ubuntu.com/security/notices/USN-9919-1",
+   "source": "Ubuntu security notices",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-23T18:07:07+00:00",
+   "summary": "Several security issues were discovered in the Linux kernel. An attacker could possibly use these to compromise the system. This update corrects flaws in the following subsystems: - Network drivers; - JFS file system; - Network file system (NFS) server daemon; - OCFS2 file system; - IPv6 networking; (CVE-2025-39743,…",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Ransomware & breaches",
+    "Microsoft & Windows",
+    "Linux & open source",
+    "Networking"
+   ],
+   "cves": [],
+   "exploit": {
+    "epss": {
+     "id": "CVE-2025-39743",
+     "score": 0.00219,
+     "percentile": 0.12786,
+     "date": "2026-12-23"
+    }
+   }
   },
   {
    "id": "9da58d8e5cd0",
@@ -3134,6 +3365,39 @@
    "also_covered_by": [],
    "topics": [
     "Embedded & IoT"
+   ]
+  },
+  {
+   "id": "3baf7ac33b75",
+   "title": "USN-9918-1: Linux kernel (AWS FIPS) vulnerabilities",
+   "url": "https://ubuntu.com/security/notices/USN-9918-1",
+   "source": "Ubuntu security notices",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-23T18:06:29+00:00",
+   "summary": "Several security issues were discovered in the Linux kernel. An attacker could possibly use these to compromise the system. This update corrects flaws in the following subsystems: - ARM64 architecture; - Network drivers; - JFS file system; - Network file system (NFS) server daemon; - OCFS2 file system; - Bluetooth…",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Ransomware & breaches",
+    "Linux & open source",
+    "Cloud & infrastructure",
+    "Networking"
+   ]
+  },
+  {
+   "id": "f9b4395396f4",
+   "title": "USN-9917-1: Linux kernel vulnerabilities",
+   "url": "https://ubuntu.com/security/notices/USN-9917-1",
+   "source": "Ubuntu security notices",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-23T18:06:17+00:00",
+   "summary": "Several security issues were discovered in the Linux kernel. An attacker could possibly use these to compromise the system. This update corrects flaws in the following subsystems: - ARM64 architecture; - Network drivers; - JFS file system; - Network file system (NFS) server daemon; - OCFS2 file system; - IPv6…",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Ransomware & breaches",
+    "Linux & open source",
+    "Networking"
    ]
   },
   {
@@ -3245,6 +3509,19 @@
    "also_covered_by": [],
    "topics": [
     "General IT"
+   ]
+  },
+  {
+   "id": "dece009a35fa",
+   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+   "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-23T17:46:50+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
    ]
   },
   {
@@ -3584,6 +3861,28 @@
    "topics": [
     "Vulnerabilities & patches",
     "Identity & access"
+   ]
+  },
+  {
+   "id": "3918bae4cef0",
+   "title": "CVE-2026-158191: Source review identified a potential authorization concern in the PeerPod API exposed by Sandboxed Containers…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158191",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-23T17:18:14.817000+00:00",
+   "summary": "Source review identified a potential authorization concern in the PeerPod API exposed by Sandboxed Containers Operator. Tenant-controlled references may be processed by a separately included reconciler with authority beyond the tenant namespace.",
+   "kind": "cve",
+   "cve": "CVE-2026-158191",
+   "cvss": {
+    "score": 9.9,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-158191",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
    ]
   },
   {
@@ -5562,6 +5861,14 @@
      "url": "https://4sysops.com/archives/open-source-ai-backers-take-their-fight-to-washington-over-trace-act/",
      "summary": "Open-source AI advocates are building a Washington coalition to counter the political influence of Anthropic, OpenAI and proposed regulations they say could entrench large AI labs.",
      "published": "2026-12-23T16:30:15+00:00"
+    },
+    {
+     "id": "32b012b1a65e",
+     "source": "CSO Online",
+     "title": "How to fight AI with AI",
+     "url": "https://www.csoonline.com/article/4265016/how-to-fight-ai-with-ai.html",
+     "summary": "Threats have an unfair advantage. Today’s security operations center (SOC) was designed for a different era, where the adversary was human, moved at human speed, and made human mistakes. Today, AI-powered adversaries operate by different rules, unhindered by time, fatigue, or cognitive bandwidth.",
+     "published": "2026-12-23T18:24:17+00:00"
     }
    ],
    "topics": [
@@ -12320,6 +12627,36 @@
    "topics": [
     "AI"
    ]
+  },
+  {
+   "id": "620d6931764c",
+   "title": "CVE-2026-140326: CHI::Driver versions before 0.63 for Perl allow different keys to share a cache entry via inconsistent UTF-8…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140326",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-23T01:18:04.623000+00:00",
+   "summary": "CHI::Driver versions before 0.63 for Perl allow different keys to share a cache entry via inconsistent UTF-8 encoding in transform_key. CHI::Driver is the base class for all CHI cache drivers. A key is encoded as UTF-8 only when it contains a character above 0xFF, and any other string is used unchanged.",
+   "kind": "cve",
+   "cve": "CVE-2026-140326",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-140326",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ],
+   "exploit": {
+    "epss": {
+     "id": "CVE-2026-140326",
+     "score": 0.00198,
+     "percentile": 0.09573,
+     "date": "2026-12-23"
+    }
+   }
   },
   {
    "id": "bef28102e8c0",
