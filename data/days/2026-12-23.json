@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "generated": "2026-12-24T00:01:23+00:00",
+ "generated": "2026-12-24T00:16:14+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -12,7 +12,7 @@
   {
    "source": "The Hacker News",
    "fetched": 50,
-   "recent": 17,
+   "recent": 16,
    "error": null
   },
   {
@@ -60,7 +60,7 @@
   {
    "source": "The Register",
    "fetched": 50,
-   "recent": 18,
+   "recent": 17,
    "error": null
   },
   {
@@ -143,7 +143,7 @@
   },
   {
    "source": "SANS NewsBites",
-   "fetched": 1,
+   "fetched": 2,
    "recent": 0,
    "error": null
   },
@@ -168,7 +168,7 @@
   {
    "source": "Tom's Hardware",
    "fetched": 50,
-   "recent": 36,
+   "recent": 35,
    "error": null
   },
   {
@@ -618,7 +618,7 @@
   {
    "source": "CSO Online",
    "fetched": 20,
-   "recent": 11,
+   "recent": 10,
    "error": null
   },
   {
@@ -642,7 +642,7 @@
   {
    "source": "Proxmox Security Advisories",
    "fetched": 118,
-   "recent": 13,
+   "recent": 8,
    "error": null
   },
   {
@@ -852,7 +852,7 @@
   {
    "source": "AWS What's New",
    "fetched": 100,
-   "recent": 15,
+   "recent": 17,
    "error": null
   },
   {
@@ -1080,7 +1080,7 @@
   {
    "source": "Petri IT Knowledgebase",
    "fetched": 10,
-   "recent": 5,
+   "recent": 4,
    "error": null
   },
   {
@@ -1620,7 +1620,7 @@
   {
    "source": "CNBC Technology",
    "fetched": 30,
-   "recent": 22,
+   "recent": 23,
    "error": null
   },
   {
@@ -1632,7 +1632,7 @@
   {
    "source": "NASA News Releases",
    "fetched": 10,
-   "recent": 8,
+   "recent": 9,
    "error": null
   },
   {
@@ -1698,7 +1698,7 @@
   {
    "source": "9to5Mac",
    "fetched": 100,
-   "recent": 49,
+   "recent": 48,
    "error": null
   },
   {
@@ -1782,7 +1782,7 @@
   {
    "source": "Semafor Technology & Security",
    "fetched": 46,
-   "recent": 15,
+   "recent": 11,
    "error": null
   },
   {
@@ -1884,7 +1884,7 @@
   {
    "source": "Calcalist Tech",
    "fetched": 100,
-   "recent": 27,
+   "recent": 28,
    "error": null
   },
   {
@@ -2585,7 +2585,7 @@
   },
   {
    "source": "Anil Madhavapeddy",
-   "fetched": 50,
+   "fetched": 49,
    "recent": 0,
    "error": null
   },
@@ -2598,13 +2598,13 @@
   {
    "source": "ESA Top News",
    "fetched": 15,
-   "recent": 2,
+   "recent": 1,
    "error": null
   },
   {
    "source": "oss-security (Openwall)",
-   "fetched": 12,
-   "recent": 12,
+   "fetched": 11,
+   "recent": 11,
    "error": null
   },
   {
@@ -2652,7 +2652,7 @@
   {
    "source": "Mistral AI News",
    "fetched": 101,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -2838,7 +2838,7 @@
   {
    "source": "Windows Latest",
    "fetched": 10,
-   "recent": 5,
+   "recent": 4,
    "error": null
   },
   {
@@ -3072,6 +3072,83 @@
  ],
  "items": [
   {
+   "id": "bd2b7f14b8d2",
+   "title": "CVE-2026-158426: Dist::AutomationPolicy versions before 0.2.3 for Perl allow a policy file to set the path it is saved to via a filename key in from_json",
+   "url": "https://seclists.org/oss-sec/2026/q4/1303",
+   "source": "oss-security (Openwall)",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-24T00:13:10+00:00",
+   "summary": "Posted by Robert Rothenberg on Dec 23 ======================================================================== CVE-2026-158426 CPAN Security Group ======================================================================== CVE ID: CVE-2026-158426 Distribution: Dist-AutomationPolicy Versions: before 0.2.3 MetaCPAN:…",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ],
+   "cves": []
+  },
+  {
+   "id": "4df38e5707a8",
+   "title": "rsyslog: 4 security advisories published 2026-12-23",
+   "url": "https://seclists.org/oss-sec/2026/q4/1302",
+   "source": "oss-security (Openwall)",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-24T00:11:00+00:00",
+   "summary": "Posted by rgerhards on Dec 23 Hello, rsyslog has published the following security advisory(ies). Fix: https://github.com/rsyslog/rsyslog/commit/14174a2dba322b7b0f6c4b0bd71f1b8f2428327c GHSA-35qq-c6rv-vjmp: TCP inputs: malformed octet counts let a remote peer stop message reception for all senders Advisory:…",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Development"
+   ]
+  },
+  {
+   "id": "ad66de75a626",
+   "title": "rsyslog: TLS (OpenSSL driver): wildcard permitted peers match other certificate subject fields, letting non-permitted peers connect (GHSA-cgw2-vc9c-p4g9)",
+   "url": "https://seclists.org/oss-sec/2026/q4/1301",
+   "source": "oss-security (Openwall)",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-24T00:08:31+00:00",
+   "summary": "Posted by rgerhards on Dec 23 Hello, rsyslog has published the following security advisory(ies). Fix: https://github.com/rsyslog/rsyslog/commit/90227d14985a6c1f7a6ae4a3e0e834b7aa2911e9 GHSA-cgw2-vc9c-p4g9: TLS (OpenSSL driver): wildcard permitted peers match other certificate subject fields, letting non-permitted…",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source",
+    "Development",
+    "TLS & PKI"
+   ]
+  },
+  {
+   "id": "9a505fc2b398",
+   "title": "CVE-2026-146782: Apache Beam ElasticsearchIO: Java SDK ElasticsearchIO bulk request injection",
+   "url": "https://seclists.org/oss-sec/2026/q4/1300",
+   "source": "oss-security (Openwall)",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-24T00:06:11+00:00",
+   "summary": "Posted by Yi Hu on Dec 23 Severity: moderate Affected versions: - Apache Beam ElasticsearchIO 0.5.0 before 2.79.0 Description: Improper neutralization of CRLF sequences ('CRLF injection') vulnerability in Apache Beam Java SDK ElasticsearchIO (org.apache.beam:beam-sdks-java-io-elasticsearch).",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Development"
+   ],
+   "cves": []
+  },
+  {
+   "id": "81407aae44f0",
+   "title": "librelp: librelp 2.0.0: a failed TLS handshake can crash an OpenSSL listener when DNS lookups are enabled (GHSA-cw63-pvgg-6rvr (CVE-2026-151663))",
+   "url": "https://seclists.org/oss-sec/2026/q4/1299",
+   "source": "oss-security (Openwall)",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-24T00:04:01+00:00",
+   "summary": "Posted by rgerhards on Dec 23 Hello, librelp has published the following security advisory(ies). Fix: https://github.com/rsyslog/librelp/commit/475acb6b936d4bf08a63761ba2b1103a0e056f2e GHSA-cw63-pvgg-6rvr (CVE-2026-151663): librelp 2.0.0: a failed TLS handshake can crash an OpenSSL listener when DNS lookups are…",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source",
+    "Development",
+    "TLS & PKI",
+    "Networking"
+   ],
+   "cves": []
+  },
+  {
    "id": "82043e5f429b",
    "title": "Overengineering a Router to Show off to Friends",
    "url": "https://hackaday.com/2026/12/23/overengineering-a-router-to-show-off-to-friends/",
@@ -3082,6 +3159,32 @@
    "also_covered_by": [],
    "topics": [
     "Networking"
+   ]
+  },
+  {
+   "id": "5485111f993a",
+   "title": "Nvidia Chips Found in Iranian Drone That Attacked US Soldiers, Report Says",
+   "url": "https://hardware.slashdot.org/story/26/12/23/2141247/nvidia-chips-found-in-iranian-drone-that-attacked-us-soldiers-report-says?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "source": "Slashdot",
+   "source_category": "IT industry",
+   "published": "2026-12-24T00:00:00+00:00",
+   "summary": "\"U.S. intelligence agencies reportedly discovered Nvidia chips inside Iranian-made drones used in attacks against American military sites in the Middle East this year,\" reports The Independent, citing a report by The New York Times.",
+   "also_covered_by": [],
+   "topics": [
+    "Hardware"
+   ]
+  },
+  {
+   "id": "977df048ba1d",
+   "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
+   "url": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
+   "source": "CNBC Technology",
+   "source_category": "IT industry",
+   "published": "2026-12-23T23:58:09+00:00",
+   "summary": "Experts have warned that the proposed guidelines could be aligned with the Digital Personal Data Protection Act's penalties for children's data.",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
    ]
   },
   {
@@ -3210,6 +3313,19 @@
    ]
   },
   {
+   "id": "b8fb6712800a",
+   "title": "I Stand with ASML",
+   "url": "https://lithowar.com/stand-with-asml/",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-23T23:10:10+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
    "id": "eff1e3cd2885",
    "title": "Ono-Sendai Model 7",
    "url": "https://runbeyondreality.com/",
@@ -3317,6 +3433,19 @@
    ]
   },
   {
+   "id": "dcf77845e1f4",
+   "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+   "source": "NASA News Releases",
+   "source_category": "Science & space",
+   "published": "2026-12-23T22:42:08+00:00",
+   "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams.",
+   "also_covered_by": [],
+   "topics": [
+    "Higher education"
+   ]
+  },
+  {
    "id": "aac5d286d331",
    "title": "Lawrence Livermore Keeps Its Options Wide Open For “El Capitan” Successor",
    "url": "https://www.nextplatform.com/hpc/2026/12/23/lawrence-livermore-keeps-its-options-wide-open-for-el-capitan-successor/5318348",
@@ -3354,6 +3483,19 @@
    "topics": [
     "AI",
     "Hardware"
+   ]
+  },
+  {
+   "id": "918198f1baf4",
+   "title": "Amazon ECS Service Connect now supports FIPS mode for service-to-service communication",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/",
+   "source": "AWS What's New",
+   "source_category": "Cloud",
+   "published": "2026-12-23T22:23:00+00:00",
+   "summary": "Amazon Elastic Container Service (Amazon ECS) Service Connect now supports Federal Information Processing Standard (FIPS) mode on AWS Fargate, Amazon EC2, and Amazon ECS Managed Instances.",
+   "also_covered_by": [],
+   "topics": [
+    "Cloud & infrastructure"
    ]
   },
   {
@@ -3771,6 +3913,19 @@
    "also_covered_by": [],
    "topics": [
     "General IT"
+   ]
+  },
+  {
+   "id": "caaa454f5cda",
+   "title": "USN-9923-1: GNU C Library vulnerabilities",
+   "url": "https://ubuntu.com/security/notices/USN-9923-1",
+   "source": "Ubuntu security notices",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-23T21:12:00+00:00",
+   "summary": "It was discovered that the GNU C Library catopen function incorrectly handled the LANG environment variable. An attacker could possibly use this issue to make an affected program load a specially crafted message catalog and crash or execute arbitrary code.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
    ]
   },
   {
@@ -6404,6 +6559,19 @@
    ]
   },
   {
+   "id": "9bd005f7d715",
+   "title": "Israel Innovation Authority hit by cyberattack, sensitive data potentially exposed",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GWnRlRk9GRUk0eTVtdmMyWk1ZcGw4WHFhT2ZVOFBnS0xZZ1VtcGdPaVFWM3VUZUoydEZqb3NfTGFjTjJWWUt5NVlyM0tMUWpUMDJiMEJ5aklSUDhaN3pkaG4ySWlkMy1nMUE?oc=5",
+   "source": "Calcalist Tech",
+   "source_category": "IT industry",
+   "published": "2026-12-23T16:54:00+00:00",
+   "summary": "Israel Innovation Authority hit by cyberattack, sensitive data potentially exposed CTech",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
    "id": "8c199f247f37",
    "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
    "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
@@ -7588,6 +7756,19 @@
    "source_category": "Development",
    "published": "2026-12-23T16:00:00+00:00",
    "summary": "How Dropbox helped shape a draft standard for saving files from AI apps, put it to work with Claude, and proposed a way to make large uploads more reliable.",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "id": "0b430cb58528",
+   "title": "Claude Fable 5.2 and Mythos 5.2 now available on Amazon Bedrock with EU cross-Region inference",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/",
+   "source": "AWS What's New",
+   "source_category": "Cloud",
+   "published": "2026-12-23T16:00:00+00:00",
+   "summary": "We're excited to announce that Anthropic's Claude Fable 5.2 and Claude Mythos 5.2 are now available on Amazon Bedrock with Europe (EU) geographic cross-Region inference.",
    "also_covered_by": [],
    "topics": [
     "AI"
