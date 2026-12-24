@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "generated": "2026-12-24T13:31:10+00:00",
+ "generated": "2026-12-24T13:47:24+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -59,9 +59,9 @@
   },
   {
    "source": "The Register",
-   "fetched": 50,
-   "recent": 14,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "NotAFeed: Got a web page instead of the feed (page title \"Are we human?\"); likely a temporary error or bot-check page"
   },
   {
    "source": "Ars Technica IT",
@@ -101,9 +101,9 @@
   },
   {
    "source": "Slashdot",
-   "fetched": 0,
-   "recent": 0,
-   "error": "ParseError: no element found: line 67, column 315"
+   "fetched": 15,
+   "recent": 12,
+   "error": null
   },
   {
    "source": "CircleID",
@@ -143,9 +143,9 @@
   },
   {
    "source": "SANS NewsBites",
-   "fetched": 1,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "Page fetched but no items found; the site's layout may have changed"
   },
   {
    "source": "MITRE ATT&CK Blog",
@@ -179,9 +179,9 @@
   },
   {
    "source": "The Next Platform",
-   "fetched": 87,
-   "recent": 2,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "NotAFeed: Got a web page instead of the feed (page title \"Are we human?\"); likely a temporary error or bot-check page"
   },
   {
    "source": "Data Center Dynamics",
@@ -198,7 +198,7 @@
   {
    "source": "Phoronix",
    "fetched": 32,
-   "recent": 18,
+   "recent": 17,
    "error": null
   },
   {
@@ -341,9 +341,9 @@
   },
   {
    "source": "Mike Dietrich (Oracle upgrades)",
-   "fetched": 25,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "NotAFeed: Got a web page instead of the feed; likely a temporary error or bot-check page"
   },
   {
    "source": "Oracle-Base",
@@ -354,7 +354,7 @@
   {
    "source": "dbi services",
    "fetched": 10,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -378,7 +378,7 @@
   {
    "source": "Percona Blog",
    "fetched": 10,
-   "recent": 1,
+   "recent": 2,
    "error": null
   },
   {
@@ -678,7 +678,7 @@
   {
    "source": "Red Hat security advisories (Important/Critical)",
    "fetched": 143,
-   "recent": 16,
+   "recent": 14,
    "error": null
   },
   {
@@ -839,9 +839,9 @@
   },
   {
    "source": "Yellow Bricks",
-   "fetched": 10,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "URLError: <urlopen error timed out>"
   },
   {
    "source": "Nutanix.dev",
@@ -941,9 +941,9 @@
   },
   {
    "source": "Packet Pushers",
-   "fetched": 1878,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
   },
   {
    "source": "APNIC Blog",
@@ -1031,9 +1031,9 @@
   },
   {
    "source": "Johanna Rothman",
-   "fetched": 10,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
   },
   {
    "source": "Scrum Inc",
@@ -1158,7 +1158,7 @@
   {
    "source": "Linuxiac",
    "fetched": 10,
-   "recent": 7,
+   "recent": 8,
    "error": null
   },
   {
@@ -1493,9 +1493,9 @@
   },
   {
    "source": "Neowin",
-   "fetched": 40,
-   "recent": 33,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "source": "NIST Cybersecurity Insights",
@@ -1715,9 +1715,9 @@
   },
   {
    "source": "Terence Eden's Blog",
-   "fetched": 20,
-   "recent": 2,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
   },
   {
    "source": "David Bushell",
@@ -2633,9 +2633,9 @@
   },
   {
    "source": "Daniel Lemire",
-   "fetched": 40,
-   "recent": 1,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "NotAFeed: Got a web page instead of the feed; likely a temporary error or bot-check page"
   },
   {
    "source": "Armin Ronacher",
@@ -2891,9 +2891,9 @@
   },
   {
    "source": "Arch Linux news",
-   "fetched": 10,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
   },
   {
    "source": "Debian news",
@@ -3072,6 +3072,34 @@
  ],
  "items": [
   {
+   "id": "65b4914ef8b9",
+   "title": "Broken MongoDB monitoring after 9.0 upgrade",
+   "url": "https://www.dbi-services.com/blog/broken-mongodb-monitoring-after-9-0-upgrade/",
+   "source": "dbi services",
+   "source_category": "Databases",
+   "published": "2026-12-24T13:40:20+00:00",
+   "summary": "Before upgrading a MongoDB instance to 9.0, one needs to check monitoring, backups and everything surrounding the instance. So I ran the same monitoring operations on 8.0.40 and 9.0.9, the latest patches of both releases, and compared what a monitoring tool gets.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Databases",
+    "Backup & recovery"
+   ]
+  },
+  {
+   "id": "994045bca711",
+   "title": "CachyOS Quietly Releases Its First Server Edition Images",
+   "url": "https://linuxiac.com/cachyos-quietly-releases-its-first-server-edition-images/",
+   "source": "Linuxiac",
+   "source_category": "Linux admin",
+   "published": "2026-12-24T13:39:03+00:00",
+   "summary": "A year after announcing its plans, Arch-based CachyOS releases its first Server Edition images for cloud deployments, virtual machines, and containers.",
+   "also_covered_by": [],
+   "topics": [
+    "Cloud & infrastructure"
+   ]
+  },
+  {
    "id": "43f16e6a8142",
    "title": "Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent",
    "url": "https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323",
@@ -3082,6 +3110,19 @@
    "also_covered_by": [],
    "topics": [
     "General IT"
+   ]
+  },
+  {
+   "id": "13e293f82793",
+   "title": "Sources: Wu Yonghui, an ex-DeepMind researcher who joined ByteDance in 2025, is leaving after being replaced by ByteDance's CEO as the head of the AI unit Seed",
+   "url": "https://www.techmeme.com/261224/p17#a261224p17",
+   "source": "Techmeme",
+   "source_category": "IT industry",
+   "published": "2026-12-24T13:30:00+00:00",
+   "summary": "The Information : Sources: Wu Yonghui, an ex-DeepMind researcher who joined ByteDance in 2025, is leaving after being replaced by ByteDance's CEO as the head of the AI unit Seed — The executive who ran ByteDance's AI division until a leadership shakeup two weeks ago, Wu Yonghui, is leaving the company …",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
    ]
   },
   {
@@ -3364,6 +3405,20 @@
    ]
   },
   {
+   "id": "e51e40fdeaa1",
+   "title": "Delayed Replicas and PITR in PostgreSQL",
+   "url": "https://www.percona.com/blog/delayed-replicas-and-pitr-in-postgresql/",
+   "source": "Percona Blog",
+   "source_category": "Databases",
+   "published": "2026-12-24T12:42:00+00:00",
+   "summary": "Unfortunately, the orders table got deleted as autocomplete suggested the orders table instead of orders_backup. High availability won’t help here: streaming replicas dropped the table too, within milliseconds. Fixing such a mistake needs a way back in time.",
+   "also_covered_by": [],
+   "topics": [
+    "Databases",
+    "Backup & recovery"
+   ]
+  },
+  {
    "id": "b578f52c48c5",
    "title": "MariaDB’s Jira Has Moved: How to Get In",
    "url": "https://mariadb.org/mariadbs-jira-has-moved-how-to-get-in/",
@@ -3607,21 +3662,6 @@
    "also_covered_by": [],
    "topics": [
     "Hardware"
-   ]
-  },
-  {
-   "id": "698bde4025c5",
-   "title": "Windows 11 to Handle NVMe SSDs Without SCSI Translation: Microsoft Outlines Plans, With 27H2 a Possibility",
-   "url": "https://joho-todai.com/en/windows-11-nvme-ssd-direct-processing-27h2/",
-   "source": "Joho no Todai (English)",
-   "source_category": "IT industry",
-   "published": "2026-12-24T12:03:00+00:00",
-   "summary": "Microsoft has outlined plans to remove SCSI translation from NVMe SSD processing in Windows 11. It plans to bring the new stack introduced in Windows Server 2025 to Windows clients, targeting an Insider preview release in 2026.",
-   "also_covered_by": [],
-   "topics": [
-    "Microsoft & Windows",
-    "Hardware",
-    "System administration"
    ]
   },
   {
@@ -3922,6 +3962,14 @@
      "url": "https://www.techmeme.com/261224/p16#a261224p16",
      "summary": "Toby Sterling / Reuters : A Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face €100K/day fines — A Dutch court on Thursday ordered US tech giant Meta (META.O) to immediately halt sales of its smart glasses in the Netherlands …",
      "published": "2026-12-24T12:05:06+00:00"
+    },
+    {
+     "id": "c98f4926e21c",
+     "source": "The Next Web",
+     "title": "Dutch court bans Meta from selling its smart glasses over privacy",
+     "url": "https://thenextweb.com/news/dutch-court-bans-meta-smart-glasses-sales-netherlands",
+     "summary": "A Dutch court has banned Meta from selling its smart glasses in the Netherlands. The Amsterdam court ruled on Thursday that their design will foreseeably lead to large-scale violations of privacy. The ban applies at once.",
+     "published": "2026-12-24T13:37:06+00:00"
     }
    ],
    "topics": [
@@ -4674,6 +4722,14 @@
      "url": "https://www.windowslatest.com/2026/12/24/windows-11-to-get-a-free-ssd-speed-boost-with-a-native-nvme-driver-that-made-reads-34-faster-in-microsofts-windows-server-tests/",
      "summary": "If you’ve got a PC with an NVMe SSD, I’ve got some good news for you. At the Future of Memory and Storage (FMS) conference, Microsoft confirmed that it’ll be bringing over Native NVMe, a feature that made Windows Server faster in Microsoft’s tests, to consumer versions of Windows 11! “We’re not just bringing it […]",
      "published": "2026-12-24T13:19:26+00:00"
+    },
+    {
+     "id": "698bde4025c5",
+     "source": "Joho no Todai (English)",
+     "title": "Windows 11 to Handle NVMe SSDs Without SCSI Translation: Microsoft Outlines Plans, With 27H2 a Possibility",
+     "url": "https://joho-todai.com/en/windows-11-nvme-ssd-direct-processing-27h2/",
+     "summary": "Microsoft has outlined plans to remove SCSI translation from NVMe SSD processing in Windows 11. It plans to bring the new stack introduced in Windows Server 2025 to Windows clients, targeting an Insider preview release in 2026.",
+     "published": "2026-12-24T12:03:00+00:00"
     }
    ],
    "topics": [
