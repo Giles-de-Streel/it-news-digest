@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "generated": "2026-12-24T01:16:11+00:00",
+ "generated": "2026-12-24T01:31:37+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -60,7 +60,7 @@
   {
    "source": "The Register",
    "fetched": 50,
-   "recent": 15,
+   "recent": 13,
    "error": null
   },
   {
@@ -143,9 +143,9 @@
   },
   {
    "source": "SANS NewsBites",
-   "fetched": 1,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "Page fetched but no items found; the site's layout may have changed"
   },
   {
    "source": "MITRE ATT&CK Blog",
@@ -161,14 +161,14 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 118,
-   "recent": 118,
+   "fetched": 120,
+   "recent": 120,
    "error": null
   },
   {
    "source": "Tom's Hardware",
    "fetched": 50,
-   "recent": 32,
+   "recent": 31,
    "error": null
   },
   {
@@ -198,7 +198,7 @@
   {
    "source": "Phoronix",
    "fetched": 32,
-   "recent": 22,
+   "recent": 21,
    "error": null
   },
   {
@@ -222,7 +222,7 @@
   {
    "source": "Hacker News",
    "fetched": 30,
-   "recent": 29,
+   "recent": 28,
    "error": null
   },
   {
@@ -318,7 +318,7 @@
   {
    "source": "Brent Ozar",
    "fetched": 4,
-   "recent": 2,
+   "recent": 1,
    "error": null
   },
   {
@@ -432,7 +432,7 @@
   {
    "source": "Malwarebytes Labs",
    "fetched": 20,
-   "recent": 3,
+   "recent": 2,
    "error": null
   },
   {
@@ -564,7 +564,7 @@
   {
    "source": "SiliconANGLE",
    "fetched": 30,
-   "recent": 21,
+   "recent": 22,
    "error": null
   },
   {
@@ -678,7 +678,7 @@
   {
    "source": "Red Hat security advisories (Important/Critical)",
    "fetched": 227,
-   "recent": 51,
+   "recent": 50,
    "error": null
   },
   {
@@ -1002,7 +1002,7 @@
   {
    "source": "InvGate blog",
    "fetched": 10,
-   "recent": 5,
+   "recent": 4,
    "error": null
   },
   {
@@ -1344,7 +1344,7 @@
   {
    "source": "CrowdStrike Blog",
    "fetched": 10,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -1494,7 +1494,7 @@
   {
    "source": "Neowin",
    "fetched": 40,
-   "recent": 39,
+   "recent": 40,
    "error": null
   },
   {
@@ -1758,7 +1758,7 @@
   {
    "source": "Variety Digital",
    "fetched": 10,
-   "recent": 6,
+   "recent": 5,
    "error": null
   },
   {
@@ -1884,7 +1884,7 @@
   {
    "source": "Calcalist Tech",
    "fetched": 100,
-   "recent": 24,
+   "recent": 26,
    "error": null
   },
   {
@@ -2184,7 +2184,7 @@
   {
    "source": "NPR Technology",
    "fetched": 10,
-   "recent": 5,
+   "recent": 4,
    "error": null
   },
   {
@@ -2603,8 +2603,8 @@
   },
   {
    "source": "oss-security (Openwall)",
-   "fetched": 11,
-   "recent": 11,
+   "fetched": 12,
+   "recent": 12,
    "error": null
   },
   {
@@ -3071,6 +3071,108 @@
   }
  ],
  "items": [
+  {
+   "id": "33e4d161e3f3",
+   "title": "World Wide Web Consortium (W3C) suffers cyberattack after attacker exploits vulnerability",
+   "url": "https://www.neowin.net/news/world-wide-web-consortium-w3c-suffers-cyberattack-after-attacker-exploits-vulnerability/?utm_source=rss",
+   "source": "Neowin",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-24T01:26:01+00:00",
+   "summary": "The World Wide Web Consortium (W3C) has disclosed a data breach that affected account credentials and internal databases. Here's what you need to know.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Ransomware & breaches",
+    "Databases",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "af7929b26a9e",
+   "title": "CVE-2026-159194: Forgejo before 15.0.15 and 16.x before 17.0.5 allows execution of an attacker-supplied workflow with a…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159194",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-24T01:18:07.420000+00:00",
+   "summary": "Forgejo before 15.0.15 and 16.x before 17.0.5 allows execution of an attacker-supplied workflow with a pull_request_target event (with access to repository secrets) because a pull request can be created with an unintended Git reference as a base branch, as exploited in the wild in December 2026.",
+   "kind": "cve",
+   "cve": "CVE-2026-159194",
+   "cvss": {
+    "score": 9.9,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-159194",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Development"
+   ]
+  },
+  {
+   "id": "4d6ea64c277e",
+   "title": "CVE-2026-154786: Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154786",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-24T01:18:05.280000+00:00",
+   "summary": "Open WebUI is a self-hosted artificial intelligence platform designed to operate entirely offline. Starting in version 0.13.0 and prior to version 0.13.5, the Browser tab's terminal preview proxy normalizes the page path only after adding the preview-session prefix.",
+   "kind": "cve",
+   "cve": "CVE-2026-154786",
+   "cvss": {
+    "score": 9.6,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-154786",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "AI"
+   ]
+  },
+  {
+   "id": "e809b3217e10",
+   "title": "CVE-2026-102883: esm.sh is a no-build content delivery network (CDN) for web development.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102883",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-24T01:18:02.033000+00:00",
+   "summary": "esm.sh is a no-build content delivery network (CDN) for web development. In versions 137_4 and earlier, when esm.sh builds a malicious npm package, its JSON-module resolver can use an unchecked package entry path to read outside the package directory.",
+   "kind": "cve",
+   "cve": "CVE-2026-102883",
+   "cvss": {
+    "score": 9.2,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-102883",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Development",
+    "Supply chain security",
+    "Networking"
+   ]
+  },
+  {
+   "id": "1cee94cd9f2d",
+   "title": "JSON-Schema-Validate versions before 0.9.3 for Perl (5 CVEs)",
+   "url": "https://seclists.org/oss-sec/2026/q4/1310",
+   "source": "oss-security (Openwall)",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-24T01:15:31+00:00",
+   "summary": "Posted by Robert Rothenberg on Dec 23 CVE-2026-149376 JSON::Schema::Validate versions before 0.9.3 for Perl allow CPU exhaustion via exponential backtracking in the email format regular expression CVE-2026-149377 JSON::Schema::Validate versions from 0.9.2 before 0.9.3 for Perl allow quadratic CPU use by encoding the…",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Hardware"
+   ],
+   "cves": []
+  },
   {
    "id": "358e58c7e979",
    "title": "CVE-2026-158693: URI::Template versions from 0.14_01 before 0.25 for Perl allow checks on template values to be bypassed via NFKC normalization before percent-encoding",
@@ -4398,6 +4500,14 @@
      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
      "summary": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
      "published": "2026-12-23T21:27:38+00:00"
+    },
+    {
+     "id": "d5c640d08879",
+     "source": "Techmeme",
+     "title": "The US and China extend their 2025 trade truce, which caps tariffs and maintains supplies of rare earths and other minerals to the US, by six months to July 10",
+     "url": "https://www.techmeme.com/261223/p38#a261223p38",
+     "summary": "Reuters : The US and China extend their 2025 trade truce, which caps tariffs and maintains supplies of rare earths and other minerals to the US, by six months to July 10 — The United States and China agreed to a six-month extension of their trade truce, the Trump administration said on Wednesday …",
+     "published": "2026-12-24T01:20:01+00:00"
     }
    ],
    "topics": [
@@ -6794,7 +6904,7 @@
    "topics": [
     "Networking"
    ],
-   "follow_up_of": "893a39c53155"
+   "follow_up_of": "c9da1c837a76"
   },
   {
    "id": "36d3de2ab919",
@@ -9775,13 +9885,13 @@
    ]
   },
   {
-   "id": "893a39c53155",
-   "title": "Palo Alto Networks to buy offensive AI security startup Terra Security",
-   "url": "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/",
-   "source": "CyberScoop",
-   "source_category": "Security",
+   "id": "c9da1c837a76",
+   "title": "Palo Alto Networks to buy Terra Security, reportedly for $550m",
+   "url": "https://thenextweb.com/news/palo-alto-networks-terra-security-acquisition-550m",
+   "source": "The Next Web",
+   "source_category": "IT industry",
    "published": "2026-12-23T14:30:00+00:00",
-   "summary": "The deal would add software that attacks like a real adversary, testing for flaws faster than human teams can fix them.",
+   "summary": "Palo Alto Networks has agreed to buy Terra Security, an Israeli startup whose AI agents break into a company’s systems to show where they are weak. The US cybersecurity company announced the deal on Wednesday but did not give a price. Palo Alto will pay about $550m, Calcalist reported, without naming its source.",
    "also_covered_by": [
     {
      "id": "17c9f7ead7ac",
@@ -9800,12 +9910,20 @@
      "published": "2026-12-23T19:25:01+00:00"
     },
     {
-     "id": "c9da1c837a76",
-     "source": "The Next Web",
-     "title": "Palo Alto Networks to buy Terra Security, reportedly for $550m",
-     "url": "https://thenextweb.com/news/palo-alto-networks-terra-security-acquisition-550m",
-     "summary": "Palo Alto Networks has agreed to buy Terra Security, an Israeli startup whose AI agents break into a company’s systems to show where they are weak. The US cybersecurity company announced the deal on Wednesday but did not give a price. Palo Alto will pay about $550m, Calcalist reported, without naming its source.",
-     "published": "2026-12-23T19:44:19+00:00"
+     "id": "893a39c53155",
+     "source": "CyberScoop",
+     "title": "Palo Alto Networks to buy offensive AI security startup Terra Security",
+     "url": "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/",
+     "summary": "The deal would add software that attacks like a real adversary, testing for flaws faster than human teams can fix them.",
+     "published": "2026-12-23T14:30:00+00:00"
+    },
+    {
+     "id": "4eb4e4fdb201",
+     "source": "SiliconANGLE",
+     "title": "Palo Alto Networks to buy cybersecurity testing startup Terra for reported $550M",
+     "url": "https://siliconangle.com/2026/12/23/palo-alto-networks-to-buy-cybersecurity-testing-startup-terra-for-reported-550m/",
+     "summary": "Palo Alto Networks Inc. today announced plans to acquire Terra Security Inc., a startup that uses simulated cyberattacks to find software vulnerabilities. The companies didn’t disclose the acquisition price. CTech cited sources as saying that the transaction is worth about $550 million.",
+     "published": "2026-12-24T01:27:59+00:00"
     }
    ],
    "topics": [
@@ -16116,6 +16234,40 @@
     "Linux & open source",
     "Development"
    ]
+  },
+  {
+   "id": "18b75e3441d7",
+   "title": "CVE-2026-155099: A memory-safety weakness in a third-party Java runtime bundled with Ops Manager may be reachable through…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155099",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-22T18:19:38.893000+00:00",
+   "summary": "A memory-safety weakness in a third-party Java runtime bundled with Ops Manager may be reachable through Base64 decoding of input supplied by an unauthenticated party over the network, on certain CPU hardware.",
+   "kind": "cve",
+   "cve": "CVE-2026-155099",
+   "cvss": {
+    "score": 9.5,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-155099",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Hardware",
+    "Development",
+    "Networking",
+    "Identity & access"
+   ],
+   "exploit": {
+    "epss": {
+     "id": "CVE-2026-155099",
+     "score": 0.00356,
+     "percentile": 0.31048,
+     "date": "2026-12-23"
+    }
+   }
   },
   {
    "id": "643bba9e54c0",
