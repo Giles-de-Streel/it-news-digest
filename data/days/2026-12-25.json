@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "generated": "2026-12-25T11:47:10+00:00",
+ "generated": "2026-12-25T12:01:08+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -41,9 +41,9 @@
   },
   {
    "source": "SANS ISC",
-   "fetched": 10,
-   "recent": 1,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "NotAFeed: Got a web page instead of the feed (page title \"SANS.edu Internet Storm Center - SANS Internet Storm Center\"); likely a temporary error or bot-check page"
   },
   {
    "source": "The Record",
@@ -102,7 +102,7 @@
   {
    "source": "Slashdot",
    "fetched": 15,
-   "recent": 8,
+   "recent": 7,
    "error": null
   },
   {
@@ -143,7 +143,7 @@
   },
   {
    "source": "SANS NewsBites",
-   "fetched": 1,
+   "fetched": 2,
    "recent": 0,
    "error": null
   },
@@ -161,14 +161,14 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 0,
-   "recent": 0,
-   "error": "TimeoutError: The read operation timed out"
+   "fetched": 31,
+   "recent": 31,
+   "error": null
   },
   {
    "source": "Tom's Hardware",
    "fetched": 50,
-   "recent": 21,
+   "recent": 22,
    "error": null
   },
   {
@@ -180,7 +180,7 @@
   {
    "source": "The Next Platform",
    "fetched": 87,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -222,13 +222,13 @@
   {
    "source": "Hacker News",
    "fetched": 30,
-   "recent": 23,
+   "recent": 22,
    "error": null
   },
   {
    "source": "Lobsters",
    "fetched": 25,
-   "recent": 22,
+   "recent": 23,
    "error": null
   },
   {
@@ -282,7 +282,7 @@
   {
    "source": "Rust Blog",
    "fetched": 10,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -294,7 +294,7 @@
   {
    "source": "Simon Willison",
    "fetched": 30,
-   "recent": 3,
+   "recent": 2,
    "error": null
   },
   {
@@ -372,7 +372,7 @@
   {
    "source": "Planet PostgreSQL",
    "fetched": 30,
-   "recent": 5,
+   "recent": 4,
    "error": null
   },
   {
@@ -678,7 +678,7 @@
   {
    "source": "Red Hat security advisories (Important/Critical)",
    "fetched": 52,
-   "recent": 2,
+   "recent": 1,
    "error": null
   },
   {
@@ -1092,7 +1092,7 @@
   {
    "source": "Microsoft 365 Roadmap",
    "fetched": 2421,
-   "recent": 2,
+   "recent": 1,
    "error": null
   },
   {
@@ -1200,13 +1200,13 @@
   {
    "source": "Debian security advisories",
    "fetched": 30,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
    "source": "CNCF Blog",
    "fetched": 10,
-   "recent": 1,
+   "recent": 2,
    "error": null
   },
   {
@@ -1620,7 +1620,7 @@
   {
    "source": "CNBC Technology",
    "fetched": 30,
-   "recent": 9,
+   "recent": 8,
    "error": null
   },
   {
@@ -1884,7 +1884,7 @@
   {
    "source": "Calcalist Tech",
    "fetched": 100,
-   "recent": 19,
+   "recent": 20,
    "error": null
   },
   {
@@ -2952,7 +2952,7 @@
   {
    "source": "Spring blog",
    "fetched": 4,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -3071,6 +3071,60 @@
   }
  ],
  "items": [
+  {
+   "id": "579e7f368cb1",
+   "title": "When OpenTelemetry context survives a message broker, and when it doesn’t",
+   "url": "https://www.cncf.io/blog/2026/12/25/when-opentelemetry-context-survives-a-message-broker-and-when-it-doesnt/",
+   "source": "CNCF Blog",
+   "source_category": "DevOps & automation",
+   "published": "2026-12-25T12:00:00+00:00",
+   "summary": "A request comes in over HTTP, a service publishes a message to Kafka, and another service picks it up. Both services create spans and nothing logs an error. But the consumer’s spans are in a different...",
+   "also_covered_by": [],
+   "topics": [
+    "DevOps & SRE"
+   ]
+  },
+  {
+   "id": "4da91ed61ab9",
+   "title": "AI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M users and 8K business customers",
+   "url": "https://www.techmeme.com/261225/p6#a261225p6",
+   "source": "Techmeme",
+   "source_category": "IT industry",
+   "published": "2026-12-25T11:50:00+00:00",
+   "summary": "Aaron Mok / Inc : AI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M users and 8K business customers — Exclusive: Plaud has raised a $73 million series A. Can its hardware-first approach compete with apps like Granola?",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "id": "3362d6e722eb",
+   "title": "AMD Zen 1 to Zen 4 CPUs to get performance boost after 67 lines of Linux code deleted — certain memory operations up to 8% faster with no new code added",
+   "url": "https://www.tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added",
+   "source": "Tom's Hardware",
+   "source_category": "Hardware",
+   "published": "2026-12-25T11:44:57+00:00",
+   "summary": "Linux 7.5 is set to benefit from a patch that makes certain memory management operations up to 8% faster on AMD Zen CPUs.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source",
+    "Hardware"
+   ]
+  },
+  {
+   "id": "a68c0afeb0cd",
+   "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
+   "url": "https://yle.fi/a/74-20264001",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-25T11:44:04+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
   {
    "id": "c867dfd24e1c",
    "title": "The Truth About AI and the Firing of Scrum Masters",
