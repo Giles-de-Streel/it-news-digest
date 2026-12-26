@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "generated": "2026-12-26T18:16:18+00:00",
+ "generated": "2026-12-26T18:31:56+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -35,9 +35,9 @@
   },
   {
    "source": "Help Net Security",
-   "fetched": 0,
+   "fetched": 10,
    "recent": 0,
-   "error": "HTTPError: HTTP Error 301: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Permanently"
+   "error": null
   },
   {
    "source": "SANS ISC",
@@ -78,7 +78,7 @@
   {
    "source": "eWeek",
    "fetched": 10,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -341,9 +341,9 @@
   },
   {
    "source": "Mike Dietrich (Oracle upgrades)",
-   "fetched": 0,
+   "fetched": 25,
    "recent": 0,
-   "error": "NotAFeed: Got a web page instead of the feed; likely a temporary error or bot-check page"
+   "error": null
   },
   {
    "source": "Oracle-Base",
@@ -564,7 +564,7 @@
   {
    "source": "SiliconANGLE",
    "fetched": 30,
-   "recent": 0,
+   "recent": 2,
    "error": null
   },
   {
@@ -2003,9 +2003,9 @@
   },
   {
    "source": "Accessibility news (Google News)",
-   "fetched": 6,
-   "recent": 1,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "source": "Microsoft 365 status",
@@ -2633,9 +2633,9 @@
   },
   {
    "source": "Daniel Lemire",
-   "fetched": 0,
+   "fetched": 40,
    "recent": 0,
-   "error": "NotAFeed: Got a web page instead of the feed; likely a temporary error or bot-check page"
+   "error": null
   },
   {
    "source": "Armin Ronacher",
@@ -2838,7 +2838,7 @@
   {
    "source": "Windows Latest",
    "fetched": 10,
-   "recent": 3,
+   "recent": 4,
    "error": null
   },
   {
@@ -3071,6 +3071,43 @@
   }
  ],
  "items": [
+  {
+   "id": "a88d30b96a4e",
+   "title": "CVE-2026-156691: Joomla Extension - joomsky.com - Unauthenticated SQL injection in custom job field filters on PHP below 8.1…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156691",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-26T18:18:59.147000+00:00",
+   "summary": "Joomla Extension - joomsky.com - Unauthenticated SQL injection in custom job field filters on PHP below 8.1 in JS Jobs extension 1.0.0-1.5.9 - Values of checkbox and multi-select custom job fields were inserted into the job list query with HTML escaping only, which does not escape single quotes on PHP versions below…",
+   "kind": "cve",
+   "cve": "CVE-2026-156691",
+   "cvss": {
+    "score": 9.2,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-156691",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Databases",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "8dcc1f9abef9",
+   "title": "Old Win32 still beats WinUI in one big way, as Microsoft confirms Windows 11’s legacy tools fit more on screen than its modern apps",
+   "url": "https://www.windowslatest.com/2026/12/26/old-win32-still-beats-winui-in-one-big-way-as-microsoft-confirms-windows-11s-legacy-tools-fit-more-on-screen-than-its-modern-apps/",
+   "source": "Windows Latest",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-26T18:15:24+00:00",
+   "summary": "In our comparison, the old Registry Editor fits 29 rows in its tree, while Microsoft’s WinUI sample fits just 14. WinUI’s compact sizing cuts rows to 24 pixels, but the old app uses about 18. Microsoft’s March Rogers says refinements are coming, without naming the controls or a date.",
+   "also_covered_by": [],
+   "topics": [
+    "Microsoft & Windows"
+   ]
+  },
   {
    "id": "cbf7c0925168",
    "title": "Canadian telecom Rogers warns of its second customer data breach this year",
@@ -3334,6 +3371,21 @@
     "Hardware",
     "Development",
     "System administration"
+   ]
+  },
+  {
+   "id": "da131f10bd19",
+   "title": "SpaceX Eyes $250B in Nvidia Chips in 2027: What the Filings Reveal",
+   "url": "https://www.eweek.com/news/spacex-nvidia-250-billion-ai-chip-purchases-2027/",
+   "source": "eWeek",
+   "source_category": "IT industry",
+   "published": "2026-12-26T17:11:00.606000+00:00",
+   "summary": "SpaceX may spend $250 billion on Nvidia AI chips in 2027. SEC filings show how the reported estimate differs from the company’s disclosed GPU financing.",
+   "also_covered_by": [],
+   "topics": [
+    "AI",
+    "Hardware",
+    "Policy & regulation"
    ]
   },
   {
@@ -3786,6 +3838,20 @@
    ]
   },
   {
+   "id": "22de3aca461d",
+   "title": "Your security budget shouldn’t be set by the people who feel safest",
+   "url": "https://siliconangle.com/2026/12/26/your-security-budget-shouldnt-be-set-by-the-people-who-feel-safest/",
+   "source": "SiliconANGLE",
+   "source_category": "IT industry",
+   "published": "2026-12-26T16:00:47+00:00",
+   "summary": "Threat actors are launching artificial intelligence-enabled cyberattacks faster and more broadly than ever, and shadow AI is proliferating across the enterprise, but one of the most overlooked cybersecurity gaps lies between executives and cybersecurity practitioners.",
+   "also_covered_by": [],
+   "topics": [
+    "Threats & malware",
+    "AI"
+   ]
+  },
+  {
    "id": "092e970d1321",
    "title": "The year the big tech backlash got real",
    "url": "https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
@@ -3797,6 +3863,19 @@
    "topics": [
     "AI",
     "Policy & regulation"
+   ]
+  },
+  {
+   "id": "f8cc26780fdd",
+   "title": "Don’t suppress the Jevons paradox. In the AI era, own it instead",
+   "url": "https://siliconangle.com/2026/12/26/dont-suppress-the-jevons-paradox-in-the-ai-era-own-it-instead/",
+   "source": "SiliconANGLE",
+   "source_category": "IT industry",
+   "published": "2026-12-26T16:00:20+00:00",
+   "summary": "The Jevons paradox dictates that the more efficient a resource’s usage becomes, the more the demand for it grows. Economist William Stanley Jevons observed this in 1865, when steam engines became more efficient and Britain’s coal consumption surged as a result.",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
    ]
   },
   {
@@ -5423,6 +5502,19 @@
    ]
   },
   {
+   "id": "e5aa7e4c1e58",
+   "title": "Logic Theorist",
+   "url": "https://en.wikipedia.org/wiki/Logic_Theorist",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-26T10:52:03+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
    "id": "30a7453fa864",
    "title": "Freenet 1.0 gives a decades-old vision for the web a fresh start",
    "url": "https://www.neowin.net/news/freenet-10-gives-a-decades-old-vision-for-the-web-a-fresh-start/?utm_source=rss",
@@ -6562,6 +6654,19 @@
    "also_covered_by": [],
    "topics": [
     "Development"
+   ]
+  },
+  {
+   "id": "9966fe78a6ed",
+   "title": "HORNET: High-Speed Onion Routing at the Network Layer (2016)",
+   "url": "https://arxiv.org/abs/1507.05724",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-25T22:33:15+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "Networking"
    ]
   },
   {
