@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "generated": "2026-12-26T13:16:07+00:00",
+ "generated": "2026-12-26T13:31:00+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -143,9 +143,9 @@
   },
   {
    "source": "SANS NewsBites",
-   "fetched": 2,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "Page fetched but no items found; the site's layout may have changed"
   },
   {
    "source": "MITRE ATT&CK Blog",
@@ -161,8 +161,8 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 23,
-   "recent": 23,
+   "fetched": 24,
+   "recent": 24,
    "error": null
   },
   {
@@ -198,7 +198,7 @@
   {
    "source": "Phoronix",
    "fetched": 32,
-   "recent": 13,
+   "recent": 14,
    "error": null
   },
   {
@@ -294,7 +294,7 @@
   {
    "source": "Simon Willison",
    "fetched": 30,
-   "recent": 3,
+   "recent": 4,
    "error": null
   },
   {
@@ -1865,7 +1865,7 @@
   },
   {
    "source": "Sectigo",
-   "fetched": 3,
+   "fetched": 2,
    "recent": 0,
    "error": null
   },
@@ -1884,7 +1884,7 @@
   {
    "source": "Calcalist Tech",
    "fetched": 100,
-   "recent": 13,
+   "recent": 14,
    "error": null
   },
   {
@@ -2003,7 +2003,7 @@
   },
   {
    "source": "Accessibility news (Google News)",
-   "fetched": 8,
+   "fetched": 7,
    "recent": 0,
    "error": null
   },
@@ -2280,7 +2280,7 @@
   {
    "source": "Virtualization Howto",
    "fetched": 10,
-   "recent": 1,
+   "recent": 2,
    "error": null
   },
   {
@@ -2772,7 +2772,7 @@
   {
    "source": "DataBreaches.net",
    "fetched": 10,
-   "recent": 3,
+   "recent": 5,
    "error": null
   },
   {
@@ -3072,6 +3072,71 @@
  ],
  "items": [
   {
+   "id": "73deab7c5e83",
+   "title": "CVE-2026-160205: dots.ocr through commit 36d7248 contains a code injection vulnerability in demo/demo_gradio_batch.py that…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160205",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-26T13:18:02.250000+00:00",
+   "summary": "dots.ocr through commit 36d7248 contains a code injection vulnerability in demo/demo_gradio_batch.py that allows unauthenticated attackers to run Python via the advanced script panel passed to exec().",
+   "kind": "cve",
+   "cve": "CVE-2026-160205",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-160205",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Development",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "75f9f3a17498",
+   "title": "Blackboard takes its learning platform offline worldwide over security incident, cutting off universities",
+   "url": "https://databreaches.net/2026/12/26/blackboard-takes-its-learning-platform-offline-worldwide-over-security-incident-cutting-off-universities/",
+   "source": "DataBreaches.net",
+   "source_category": "Security",
+   "published": "2026-12-26T13:17:20+00:00",
+   "summary": "CASRAI reports: Blackboard took its learning platform offline worldwide on 26 December 2026 while it investigates a security incident affecting Blackboard LMS. The shutdown cuts universities off from course materials held in the system.",
+   "also_covered_by": [],
+   "topics": [
+    "Higher education"
+   ]
+  },
+  {
+   "id": "b1a74f3d4bc5",
+   "title": "Linux 7.5 Crypto Improvements For Modern Intel & AMD CPUs",
+   "url": "https://www.phoronix.com/news/Linux-7.5-Crypto",
+   "source": "Phoronix",
+   "source_category": "Hardware",
+   "published": "2026-12-26T13:16:51+00:00",
+   "summary": "The cryptographic subsystem updates and libcrypto code bring some nice performance improvements in Linux 7.5 for modern Intel and AMD CPUs with the latest ISA capabilities...",
+   "also_covered_by": [],
+   "topics": [
+    "Linux & open source",
+    "Hardware",
+    "TLS & PKI"
+   ]
+  },
+  {
+   "id": "3b5000f7e0ab",
+   "title": "The 2026 Public Breach Census",
+   "url": "https://databreaches.net/2026/12/26/the-2026-public-breach-census/",
+   "source": "DataBreaches.net",
+   "source_category": "Security",
+   "published": "2026-12-26T13:06:03+00:00",
+   "summary": "Push Security writes: Read three breach reports and you’ll get at least three different answers. Each one tells you which techniques and tradecraft should be top of your list. Most of those conclusions are based on private datasets that can’t be checked. We took a different approach.",
+   "also_covered_by": [],
+   "topics": [
+    "Ransomware & breaches"
+   ]
+  },
+  {
    "id": "a92f8cf63000",
    "title": "8 Open Source Projects That Were Discontinued in 2026",
    "url": "https://feed.itsfoss.com/link/24361/17577156/discontinued-open-source-projects-26",
@@ -3286,6 +3351,19 @@
     "AI",
     "Hardware",
     "Development"
+   ]
+  },
+  {
+   "id": "46630aefd8bd",
+   "title": "A Year of GrapheneOS",
+   "url": "https://mossward.li/articles/a-year-of-grapheneos/",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-26T12:09:13+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
    ]
   },
   {
@@ -4623,6 +4701,19 @@
    "also_covered_by": [],
    "topics": [
     "AI"
+   ]
+  },
+  {
+   "id": "e1d75e375dd7",
+   "title": "datasette-sparklines 0.1",
+   "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+   "source": "Simon Willison",
+   "source_category": "Development",
+   "published": "2026-12-25T08:57:27+00:00",
+   "summary": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
    ]
   }
  ]
