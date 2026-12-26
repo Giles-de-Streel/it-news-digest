@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "generated": "2026-12-26T12:16:02+00:00",
+ "generated": "2026-12-26T12:31:12+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -143,7 +143,7 @@
   },
   {
    "source": "SANS NewsBites",
-   "fetched": 3,
+   "fetched": 2,
    "recent": 0,
    "error": null
   },
@@ -161,14 +161,14 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 21,
-   "recent": 21,
+   "fetched": 23,
+   "recent": 23,
    "error": null
   },
   {
    "source": "Tom's Hardware",
    "fetched": 50,
-   "recent": 16,
+   "recent": 17,
    "error": null
   },
   {
@@ -198,7 +198,7 @@
   {
    "source": "Phoronix",
    "fetched": 32,
-   "recent": 14,
+   "recent": 13,
    "error": null
   },
   {
@@ -743,9 +743,9 @@
   },
   {
    "source": "Embedded Computing Design",
-   "fetched": 100,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "source": "Electronic Design",
@@ -1620,7 +1620,7 @@
   {
    "source": "CNBC Technology",
    "fetched": 30,
-   "recent": 3,
+   "recent": 2,
    "error": null
   },
   {
@@ -1865,7 +1865,7 @@
   },
   {
    "source": "Sectigo",
-   "fetched": 3,
+   "fetched": 2,
    "recent": 0,
    "error": null
   },
@@ -1884,7 +1884,7 @@
   {
    "source": "Calcalist Tech",
    "fetched": 100,
-   "recent": 11,
+   "recent": 13,
    "error": null
   },
   {
@@ -2178,7 +2178,7 @@
   {
    "source": "9to5Google",
    "fetched": 78,
-   "recent": 5,
+   "recent": 4,
    "error": null
   },
   {
@@ -3072,6 +3072,77 @@
  ],
  "items": [
   {
+   "id": "7247b90fe972",
+   "title": "CVE-2026-160191: Use of hard-coded cryptographic key vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160191",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-26T12:18:31.300000+00:00",
+   "summary": "Use of hard-coded cryptographic key vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass. This issue affects Apinizer API GW: before 2027.01.02.",
+   "kind": "cve",
+   "cve": "CVE-2026-160191",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-160191",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "TLS & PKI",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "d721673a4057",
+   "title": "CVE-2026-160190: Missing authentication for critical function vulnerability in PruvaSoft Apinizer API GW allows Authentication…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160190",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-26T12:18:31.133000+00:00",
+   "summary": "Missing authentication for critical function vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass. This issue affects Apinizer API GW: before 2027.01.02.",
+   "kind": "cve",
+   "cve": "CVE-2026-160190",
+   "cvss": {
+    "score": 9.4,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-160190",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "613e174d7336",
+   "title": "CVE-2026-160189: Improper verification of cryptographic signature vulnerability in PruvaSoft Apinizer API GW allows…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160189",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-26T12:18:30.337000+00:00",
+   "summary": "Improper verification of cryptographic signature vulnerability in PruvaSoft Apinizer API GW allows Authentication Bypass. This issue affects Apinizer API GW: before 2027.01.02.",
+   "kind": "cve",
+   "cve": "CVE-2026-160189",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-160189",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "TLS & PKI",
+    "Identity & access"
+   ]
+  },
+  {
    "id": "aac2c8bce043",
    "title": "27 SUEZ Water Websites Unavailable in France, With 26 Announcing Suspensions After a Cyberattack",
    "url": "https://joho-todai.com/en/suez-water-27-sites-unavailable-cyberattack/",
@@ -3082,6 +3153,22 @@
    "also_covered_by": [],
    "topics": [
     "General IT"
+   ]
+  },
+  {
+   "id": "4023268988ae",
+   "title": "Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’ — Open-IOV dev alleges conflict of interest, is told to ‘stop harassing this project’",
+   "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project",
+   "source": "Tom's Hardware",
+   "source_category": "Hardware",
+   "published": "2026-12-26T12:15:00+00:00",
+   "summary": "Nova maintainer Alexandre Courbot rejects Open-IOV’s in-kernel GPU-sharing driver for GeForce cards, saying it belongs in user space.",
+   "also_covered_by": [],
+   "topics": [
+    "Linux & open source",
+    "AI",
+    "Hardware",
+    "Development"
    ]
   },
   {
@@ -3542,6 +3629,19 @@
    "also_covered_by": [],
    "topics": [
     "AI"
+   ]
+  },
+  {
+   "id": "ec3e9f9e102f",
+   "title": "Glibc cbrt is not monotonic",
+   "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-26T08:55:13+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
    ]
   },
   {
