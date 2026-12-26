@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "generated": "2026-12-26T17:16:25+00:00",
+ "generated": "2026-12-26T17:31:16+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -35,9 +35,9 @@
   },
   {
    "source": "Help Net Security",
-   "fetched": 10,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 301: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Permanently"
   },
   {
    "source": "SANS ISC",
@@ -143,7 +143,7 @@
   },
   {
    "source": "SANS NewsBites",
-   "fetched": 4,
+   "fetched": 1,
    "recent": 0,
    "error": null
   },
@@ -161,8 +161,8 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 27,
-   "recent": 27,
+   "fetched": 28,
+   "recent": 28,
    "error": null
   },
   {
@@ -329,9 +329,9 @@
   },
   {
    "source": "SQLServerCentral",
-   "fetched": 0,
+   "fetched": 10,
    "recent": 0,
-   "error": "HTTPError: HTTP Error 502: Bad Gateway"
+   "error": null
   },
   {
    "source": "Oracle Security Alerts",
@@ -1884,7 +1884,7 @@
   {
    "source": "Calcalist Tech",
    "fetched": 100,
-   "recent": 14,
+   "recent": 12,
    "error": null
   },
   {
@@ -2772,7 +2772,7 @@
   {
    "source": "DataBreaches.net",
    "fetched": 10,
-   "recent": 5,
+   "recent": 7,
    "error": null
   },
   {
@@ -3072,6 +3072,73 @@
  ],
  "items": [
   {
+   "id": "6e2ef90daa71",
+   "title": "Japan government hack may have exposed data of 300,000 people",
+   "url": "https://thenextweb.com/news/japan-government-hack-mynaportal-300000-people",
+   "source": "The Next Web",
+   "source_category": "IT industry",
+   "published": "2026-12-26T17:19:43+00:00",
+   "summary": "Hackers broke into two Japanese government application systems and may have taken personal data of about 300,000 people, Japan’s Digital Agency said in a notice on Friday. Names and addresses make up most of the data in the Japan government hack.",
+   "also_covered_by": [],
+   "topics": [
+    "Policy & regulation"
+   ]
+  },
+  {
+   "id": "60214c112e2b",
+   "title": "CVE-2026-156692: Joomla Extension - stackideas.com - Unauthenticated SQL injection in comment loading in EasyDiscuss extension…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156692",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-26T17:17:24.077000+00:00",
+   "summary": "Joomla Extension - stackideas.com - Unauthenticated SQL injection in comment loading in EasyDiscuss extension 1.0.0-5.0.20 - The list of excluded comment ids of the comment loading request was inserted into the database query without sanitization. Unauthenticated users can execute arbitrary SQL statements.",
+   "kind": "cve",
+   "cve": "CVE-2026-156692",
+   "cvss": {
+    "score": 9.3,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-156692",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Databases",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "217d05769cea",
+   "title": "JPN: My Number data from 300,000 accounts possibly leaked in cyberattack",
+   "url": "https://databreaches.net/2026/12/26/jpn-my-number-data-from-300000-accounts-possibly-leaked-in-cyberattack/",
+   "source": "DataBreaches.net",
+   "source_category": "Security",
+   "published": "2026-12-26T17:13:17+00:00",
+   "summary": "Ariana King reports: Personal information from approximately 300,000 people might have been leaked in a cyberattack on Mynaportal, Japan’s official online portal for personal administrative services authenticated with My Number personal identification cards, the Digital Agency announced Friday.",
+   "also_covered_by": [],
+   "topics": [
+    "Ransomware & breaches",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "74ef7b03f1a0",
+   "title": "Windows 11 Retained Camera Records From Eight Months Ago: Five Things PowerShell Can Reveal",
+   "url": "https://joho-todai.com/en/windows-11-camera-usage-history-powershell-5-things/",
+   "source": "Joho no Todai (English)",
+   "source_category": "IT industry",
+   "published": "2026-12-26T17:12:00+00:00",
+   "summary": "Checking a laptop's camera records in December revealed an April entry for PowerPoint, while its last boot date was nine days earlier despite nightly shutdowns. These were among five checks of Windows 11 records and settings using PowerShell.",
+   "also_covered_by": [],
+   "topics": [
+    "Microsoft & Windows",
+    "Hardware",
+    "Development",
+    "System administration"
+   ]
+  },
+  {
    "id": "fd135e4f8e60",
    "title": "Iberia breach exposes passenger data through its lost-luggage system",
    "url": "https://thenextweb.com/news/iberia-data-breach-lost-luggage-system",
@@ -3082,6 +3149,19 @@
    "also_covered_by": [],
    "topics": [
     "Ransomware & breaches"
+   ]
+  },
+  {
+   "id": "7b4a629ccedf",
+   "title": "Charles County Schools: Apptegy Hack Touched Web Forms Used by School",
+   "url": "https://databreaches.net/2026/12/26/charles-county-schools-apptegy-hack-touched-web-forms-used-by-school/",
+   "source": "DataBreaches.net",
+   "source_category": "Security",
+   "published": "2026-12-26T17:08:16+00:00",
+   "summary": "David M. Higgins II reports: Families and others who used certain contact or enrollment forms on Charles County Public Schools websites are learning that an outside party got into the forms section of the school system’s website platform.",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
    ]
   },
   {
@@ -3190,6 +3270,19 @@
     "Identity & access"
    ],
    "cves": []
+  },
+  {
+   "id": "8fa88aba7f82",
+   "title": "Ask HN: What is with the whole stop reading code posts?",
+   "url": "https://news.ycombinator.com/item?id=51063238",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-26T16:42:17+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
   },
   {
    "id": "4b9dbe54d6e1",
