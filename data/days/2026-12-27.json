@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "generated": "2026-12-27T17:16:10+00:00",
+ "generated": "2026-12-27T17:32:21+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -59,9 +59,9 @@
   },
   {
    "source": "The Register",
-   "fetched": 50,
-   "recent": 3,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "NotAFeed: Got a web page instead of the feed (page title \"Are we human?\"); likely a temporary error or bot-check page"
   },
   {
    "source": "Ars Technica IT",
@@ -143,9 +143,9 @@
   },
   {
    "source": "SANS NewsBites",
-   "fetched": 2,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "Page fetched but no items found; the site's layout may have changed"
   },
   {
    "source": "MITRE ATT&CK Blog",
@@ -161,8 +161,8 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 23,
-   "recent": 23,
+   "fetched": 24,
+   "recent": 24,
    "error": null
   },
   {
@@ -179,9 +179,9 @@
   },
   {
    "source": "The Next Platform",
-   "fetched": 87,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "NotAFeed: Got a web page instead of the feed (page title \"Are we human?\"); likely a temporary error or bot-check page"
   },
   {
    "source": "Data Center Dynamics",
@@ -222,7 +222,7 @@
   {
    "source": "Hacker News",
    "fetched": 30,
-   "recent": 21,
+   "recent": 20,
    "error": null
   },
   {
@@ -341,9 +341,9 @@
   },
   {
    "source": "Mike Dietrich (Oracle upgrades)",
-   "fetched": 25,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "NotAFeed: Got a web page instead of the feed; likely a temporary error or bot-check page"
   },
   {
    "source": "Oracle-Base",
@@ -839,9 +839,9 @@
   },
   {
    "source": "Yellow Bricks",
-   "fetched": 10,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "URLError: <urlopen error timed out>"
   },
   {
    "source": "Nutanix.dev",
@@ -941,9 +941,9 @@
   },
   {
    "source": "Packet Pushers",
-   "fetched": 1878,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
   },
   {
    "source": "APNIC Blog",
@@ -1031,9 +1031,9 @@
   },
   {
    "source": "Johanna Rothman",
-   "fetched": 10,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
   },
   {
    "source": "Scrum Inc",
@@ -1164,7 +1164,7 @@
   {
    "source": "It's FOSS",
    "fetched": 15,
-   "recent": 3,
+   "recent": 4,
    "error": null
   },
   {
@@ -1470,7 +1470,7 @@
   {
    "source": "GeekWire",
    "fetched": 35,
-   "recent": 2,
+   "recent": 3,
    "error": null
   },
   {
@@ -1493,9 +1493,9 @@
   },
   {
    "source": "Neowin",
-   "fetched": 40,
-   "recent": 18,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "source": "NIST Cybersecurity Insights",
@@ -1715,9 +1715,9 @@
   },
   {
    "source": "Terence Eden's Blog",
-   "fetched": 20,
-   "recent": 2,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
   },
   {
    "source": "David Bushell",
@@ -2633,9 +2633,9 @@
   },
   {
    "source": "Daniel Lemire",
-   "fetched": 40,
-   "recent": 1,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "NotAFeed: Got a web page instead of the feed; likely a temporary error or bot-check page"
   },
   {
    "source": "Armin Ronacher",
@@ -2663,9 +2663,9 @@
   },
   {
    "source": "StatusGator outage reports",
-   "fetched": 1,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "NotAFeed: Got a web page instead of the feed; likely a temporary error or bot-check page"
   },
   {
    "source": "Platform Weekly",
@@ -3072,6 +3072,28 @@
  ],
  "items": [
   {
+   "id": "72769a279069",
+   "title": "CVE-2026-160196: A vulnerability was found in OrchestratorInc agent-orchestrator up to 0.14.5.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160196",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-27T17:18:00.140000+00:00",
+   "summary": "A vulnerability was found in OrchestratorInc agent-orchestrator up to 0.14.5. This impacts the function terminalMuxHandler of the file backend/internal/httpd/terminal_mux.go of the component Terminal Mux WebSocket. Performing a manipulation results in missing authorization.",
+   "kind": "cve",
+   "cve": "CVE-2026-160196",
+   "cvss": {
+    "score": 9.6,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-160196",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
    "id": "c2cf22a31f9a",
    "title": "Luxury yachts face a surge in cyber attacks, including hacked CCTV used for blackmail — navigation and onboard system hacks can prove dangerous",
    "url": "https://www.tomshardware.com/tech-industry/cyber-security/luxury-yachts-face-a-surge-in-cyber-attacks-including-hacked-cctv-used-for-blackmail-navigation-and-onboard-system-hacks-can-prove-dangerous",
@@ -3100,6 +3122,19 @@
    ]
   },
   {
+   "id": "d683a8f730cc",
+   "title": "What the dot-com frenzy looked like up close, and what it says about AI",
+   "url": "https://www.geekwire.com/2026/what-the-dot-com-frenzy-looked-like-up-close-and-what-it-says-about-ai/",
+   "source": "GeekWire",
+   "source_category": "IT industry",
+   "published": "2026-12-27T17:06:59+00:00",
+   "summary": "Seattle went all in on the dot-com boom at the end of 1999, and most of its high flyers crashed in 2000. IPOs set another record in 2026, led by AI company Anthropic, and the dot-com era may offer some lessons for today. Read More",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
    "id": "fa5bb7cd5707",
    "title": "Spooky False Sharing at a Distance",
    "url": "https://orlp.net/blog/spooky-false-sharing/",
@@ -3123,6 +3158,19 @@
    "also_covered_by": [],
    "topics": [
     "General IT"
+   ]
+  },
+  {
+   "id": "97d732cbbf68",
+   "title": "YourFlix Gives Your Local Movie Collection a Media Server Look, Minus the Server",
+   "url": "https://feed.itsfoss.com/link/24361/17577468/yourflix",
+   "source": "It's FOSS",
+   "source_category": "Linux admin",
+   "published": "2026-12-27T17:01:12+00:00",
+   "summary": "An open source Linux desktop app that turns your folders of movies and TV shows into a poster-filled library, without setting up Jellyfin or Plex.",
+   "also_covered_by": [],
+   "topics": [
+    "Linux & open source"
    ]
   },
   {
