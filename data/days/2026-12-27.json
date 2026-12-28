@@ -1,12 +1,12 @@
 {
  "date": "2026-12-27",
- "generated": "2026-12-28T03:32:12+00:00",
+ "generated": "2026-12-28T03:46:14+00:00",
  "window_hours": 36,
  "sources": [
   {
    "source": "BleepingComputer",
    "fetched": 15,
-   "recent": 4,
+   "recent": 3,
    "error": null
   },
   {
@@ -102,7 +102,7 @@
   {
    "source": "Slashdot",
    "fetched": 15,
-   "recent": 15,
+   "recent": 14,
    "error": null
   },
   {
@@ -143,9 +143,9 @@
   },
   {
    "source": "SANS NewsBites",
-   "fetched": 1,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "Page fetched but no items found; the site's layout may have changed"
   },
   {
    "source": "MITRE ATT&CK Blog",
@@ -161,9 +161,9 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 0,
-   "recent": 0,
-   "error": "TimeoutError: The read operation timed out"
+   "fetched": 30,
+   "recent": 30,
+   "error": null
   },
   {
    "source": "Tom's Hardware",
@@ -174,7 +174,7 @@
   {
    "source": "ServeTheHome",
    "fetched": 6,
-   "recent": 2,
+   "recent": 1,
    "error": null
   },
   {
@@ -228,7 +228,7 @@
   {
    "source": "Lobsters",
    "fetched": 25,
-   "recent": 22,
+   "recent": 23,
    "error": null
   },
   {
@@ -1074,7 +1074,7 @@
   {
    "source": "4sysops",
    "fetched": 20,
-   "recent": 6,
+   "recent": 8,
    "error": null
   },
   {
@@ -1674,7 +1674,7 @@
   {
    "source": "VnExpress International (Tech)",
    "fetched": 60,
-   "recent": 1,
+   "recent": 2,
    "error": null
   },
   {
@@ -3071,6 +3071,85 @@
   }
  ],
  "items": [
+  {
+   "id": "6350f3781f98",
+   "title": "cargo-portable: Cross-compile portable Rust binaries without Docker, gcc, or preinstalled cross-compiler sysroot",
+   "url": "https://cargo-portable.netlify.app/",
+   "source": "Lobsters",
+   "source_category": "Development",
+   "published": "2026-12-28T03:42:03+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "Development",
+    "DevOps & SRE"
+   ]
+  },
+  {
+   "id": "188e33f91a22",
+   "title": "ByteDance's former AI chief returns to US after leadership reshuffle",
+   "url": "https://e.vnexpress.net/news/tech/personalities/bytedance-s-former-ai-chief-returns-to-us-after-leadership-reshuffle-5160903.html",
+   "source": "VnExpress International (Tech)",
+   "source_category": "IT industry",
+   "published": "2026-12-28T03:35:21+00:00",
+   "summary": "Chinese AI scientist Wu Yonghui has reportedly departed ByteDance less than two years after leaving Google DeepMind to join the Chinese technology giant.",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "id": "bdf3011b046c",
+   "title": "ChatGPT Search still personalizes results with Memory off",
+   "url": "https://4sysops.com/archives/chatgpt-search-still-personalizes-results-with-memory-off/",
+   "source": "4sysops",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-28T03:34:20+00:00",
+   "summary": "Turning off Memory doesn’t give ChatGPT amnesia: web results can still be shaped by your approximate location, earlier messages, custom instructions and connected apps. Source",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "id": "d2c92d3e138d",
+   "title": "Proxmox VE spiceterm and vncterm flaws allow root code execution",
+   "url": "https://4sysops.com/archives/proxmox-ve-spiceterm-and-vncterm-flaws-allow-root-code-execution/",
+   "source": "4sysops",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-28T03:33:24+00:00",
+   "summary": "Proxmox VE, a Linux-based virtualization platform, uses spiceterm and vncterm to provide SPICE and VNC virtual consoles. Advisory PSA-2026-00144-1 warns that five flaws in these services let an authenticated console user execute arbitrary code as root on the host. Administrators should install the fixed packages.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source",
+    "Cloud & infrastructure",
+    "System administration",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "76e00db17185",
+   "title": "CVE-2026-160487: A security vulnerability has been detected in TRENDnet TEW-632BRP 1.10B32.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160487",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-28T03:18:03.160000+00:00",
+   "summary": "A security vulnerability has been detected in TRENDnet TEW-632BRP 1.10B32. Impacted is the function httpd_main of the file /sbin/httpd of the component HNAP Handler. Such manipulation leads to missing authorization. It is possible to launch the attack remotely. The exploit has been disclosed publicly and may be used.",
+   "kind": "cve",
+   "cve": "CVE-2026-160487",
+   "cvss": {
+    "score": 10.0,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-160487",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
   {
    "id": "8fdb64811b65",
    "title": "PowerPoint Copilot now turns slide decks into narrated videos",
