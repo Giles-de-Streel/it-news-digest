@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated": "2026-12-28T22:16:44+00:00",
+ "generated": "2026-12-28T22:31:17+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -143,9 +143,9 @@
   },
   {
    "source": "SANS NewsBites",
-   "fetched": 0,
+   "fetched": 3,
    "recent": 0,
-   "error": "Page fetched but no items found; the site's layout may have changed"
+   "error": null
   },
   {
    "source": "MITRE ATT&CK Blog",
@@ -161,8 +161,8 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 58,
-   "recent": 58,
+   "fetched": 66,
+   "recent": 66,
    "error": null
   },
   {
@@ -240,7 +240,7 @@
   {
    "source": "The New Stack",
    "fetched": 26,
-   "recent": 3,
+   "recent": 4,
    "error": null
   },
   {
@@ -637,7 +637,7 @@
    "source": "VMware Security Advisories (Broadcom)",
    "fetched": 0,
    "recent": 0,
-   "error": "TimeoutError: The read operation timed out"
+   "error": "RuntimeError: robots.txt disallows the Broadcom advisory list"
   },
   {
    "source": "Proxmox Security Advisories",
@@ -1104,7 +1104,7 @@
   {
    "source": "Core Infrastructure and Security Blog",
    "fetched": 20,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -1158,7 +1158,7 @@
   {
    "source": "Linuxiac",
    "fetched": 10,
-   "recent": 6,
+   "recent": 7,
    "error": null
   },
   {
@@ -1331,9 +1331,9 @@
   },
   {
    "source": "Graham Cluley",
-   "fetched": 0,
+   "fetched": 20,
    "recent": 0,
-   "error": "NotAFeed: Got a web page instead of the feed (page title \"Bot Verification\"); likely a temporary error or bot-check page"
+   "error": null
   },
   {
    "source": "Have I Been Pwned breaches",
@@ -1781,8 +1781,8 @@
   },
   {
    "source": "Semafor Technology & Security",
-   "fetched": 29,
-   "recent": 1,
+   "fetched": 30,
+   "recent": 2,
    "error": null
   },
   {
@@ -1884,7 +1884,7 @@
   {
    "source": "Calcalist Tech",
    "fetched": 100,
-   "recent": 29,
+   "recent": 27,
    "error": null
   },
   {
@@ -2465,9 +2465,9 @@
   },
   {
    "source": "SonicWall PSIRT",
-   "fetched": 0,
+   "fetched": 229,
    "recent": 0,
-   "error": "RemoteDisconnected: Remote end closed connection without response"
+   "error": null
   },
   {
    "source": "Zoom security bulletins",
@@ -2585,7 +2585,7 @@
   },
   {
    "source": "Anil Madhavapeddy",
-   "fetched": 50,
+   "fetched": 51,
    "recent": 0,
    "error": null
   },
@@ -3072,6 +3072,231 @@
  ],
  "items": [
   {
+   "id": "00dd5308ba8f",
+   "title": "LinkedIn is increasingly being used as a dating site",
+   "url": "https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site",
+   "source": "Semafor Technology & Security",
+   "source_category": "IT industry",
+   "published": "2026-12-28T22:26:03+00:00",
+   "summary": "Despite the company’s attempts to dissuade matchmaking on its platform, a survey this year showed that about one in four professionals believe LinkedIn is an acceptable dating tool.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "e10505f5635b",
+   "title": "CVE-2026-161281: ArangoDB is a native multi-model database for documents, graphs, and key-values.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161281",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-28T22:19:32.227000+00:00",
+   "summary": "ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to 3.12.11, POST /_api/tasks accepts a client-controlled isSystem flag and uses it to select the unrestricted internal JavaScript security context without checking that the caller is internal.",
+   "kind": "cve",
+   "cve": "CVE-2026-161281",
+   "cvss": {
+    "score": 9.9,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-161281",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Development",
+    "Databases"
+   ]
+  },
+  {
+   "id": "dd90d6905a60",
+   "title": "CVE-2026-161273: ArangoDB is a native multi-model database for documents, graphs, and key-values.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161273",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-28T22:19:30.977000+00:00",
+   "summary": "ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to 3.12.9, self-hosted deployments that do not explicitly configure JavaScript security allowlists permit server-side JavaScript, including user-defined functions, to access files, environment variables, startup options, and…",
+   "kind": "cve",
+   "cve": "CVE-2026-161273",
+   "cvss": {
+    "score": 9.9,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-161273",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Development",
+    "Databases"
+   ]
+  },
+  {
+   "id": "456b1273e6c2",
+   "title": "CVE-2026-161269: ArangoDB is a native multi-model database for documents, graphs, and key-values.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161269",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-28T22:19:30.467000+00:00",
+   "summary": "ArangoDB is a native multi-model database for documents, graphs, and key-values. From 3.12.8 until 3.12.11, ES256 JWT folder mode trusts the token's algorithm header and can use an EC public-key PEM as an HS256 HMAC key.",
+   "kind": "cve",
+   "cve": "CVE-2026-161269",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-161269",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Databases"
+   ]
+  },
+  {
+   "id": "6a28943d7988",
+   "title": "CVE-2026-161268: ArangoDB is a native multi-model database for documents, graphs, and key-values.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161268",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-28T22:19:30.280000+00:00",
+   "summary": "ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to 3.12.12, Foxx management actions under /_admin/foxx/ lack an authorization check for running service JavaScript in the unrestricted internal context.",
+   "kind": "cve",
+   "cve": "CVE-2026-161268",
+   "cvss": {
+    "score": 9.9,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-161268",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Development",
+    "Databases"
+   ]
+  },
+  {
+   "id": "6f05bc44f269",
+   "title": "CVE-2026-161262: ArangoDB is a native multi-model database for documents, graphs, and key-values.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161262",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-28T22:19:29.247000+00:00",
+   "summary": "ArangoDB is a native multi-model database for documents, graphs, and key-values. From 3.12.0 until 3.12.10, requests under /_admin/aardvark/ receive an internal superuser context before authorization.",
+   "kind": "cve",
+   "cve": "CVE-2026-161262",
+   "cvss": {
+    "score": 9.9,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-161262",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Databases"
+   ]
+  },
+  {
+   "id": "143d119f8339",
+   "title": "CVE-2026-161211: The Nu Html Checker (vnu) checks HTML, CSS, and SVG documents for conformance.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-28T22:19:27.943000+00:00",
+   "summary": "The Nu Html Checker (vnu) checks HTML, CSS, and SVG documents for conformance. Prior to 26.12.22, web-service deployments using nu.validator.servlet.Main, vnu.war, or the Docker image accepted untrusted schema locations through the schema and preset request parameters.",
+   "kind": "cve",
+   "cve": "CVE-2026-161211",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-161211",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "DevOps & SRE"
+   ]
+  },
+  {
+   "id": "0150c9f42789",
+   "title": "CVE-2026-160778: HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains a missing authorization vulnerability…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160778",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-28T22:19:27.337000+00:00",
+   "summary": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains a missing authorization vulnerability in the anonymous /api/kbarticle/vote endpoint, where the ticket created from negative knowledge base article feedback accepts additional actions supplied in the request and processes them with permission checks…",
+   "kind": "cve",
+   "cve": "CVE-2026-160778",
+   "cvss": {
+    "score": 9.2,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-160778",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "7c4eb3f8741a",
+   "title": "CVE-2026-160777: HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-28T22:19:27.153000+00:00",
+   "summary": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slack import flags _isimport and _importtype to slack causes an anonymous request to be treated as a trusted import.",
+   "kind": "cve",
+   "cve": "CVE-2026-160777",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-160777",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "b21333ec0de9",
+   "title": "Claude Code’s creator asked AI to prevent 90% of past bugs. It got to 40% overnight.",
+   "url": "https://thenewstack.io/claude-generated-ci-checks/",
+   "source": "The New Stack",
+   "source_category": "Development",
+   "published": "2026-12-28T22:18:29+00:00",
+   "summary": "Claude Code creator Boris Cherny prompted Claude to review a project’s entire bug history and to write CI checks that",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "id": "fb1dc8713324",
+   "title": "Rsync 3.5.3 Released With Security Fixes, SHA-3 Checksum Support",
+   "url": "https://linuxiac.com/rsync-3-5-3-released-with-security-fixes-sha-3-checksum-support/",
+   "source": "Linuxiac",
+   "source_category": "",
+   "published": "2026-12-28T22:17:21+00:00",
+   "summary": "Rsync 3.5.3 fixes two daemon security vulnerabilities, addresses multiple data loss bugs, and adds SHA-256 and SHA-3 transfer checksums.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
    "id": "2b13c1caf71e",
    "title": "Department of Defense removes potential Apple memory supplier from military blocklist",
    "url": "https://9to5mac.com/2026/12/28/department-of-defense-removes-potential-apple-memory-supplier-from-military-blocklist/",
@@ -3125,6 +3350,19 @@
    ]
   },
   {
+   "id": "cd3b29de1a5f",
+   "title": "Show HN: Domegle – A decentralized, open-source Omegle alternative",
+   "url": "https://news.ycombinator.com/item?id=51095001",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-28T21:52:42+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
    "id": "09452bc48f9c",
    "title": "Springer Nature Cyberattack: Article Access Expected to Begin Recovering the Week of December 28",
    "url": "https://joho-todai.com/en/springer-nature-cyberattack-papers-recovery-december-28/",
@@ -3132,6 +3370,19 @@
    "source_category": "IT industry",
    "published": "2026-12-28T21:45:00+00:00",
    "summary": "Access to papers in Nature and other journals remains disrupted. Publisher Springer Nature expects to begin gradually restoring services the week of December 28 and says it has so far found no evidence of an impact on the scholarly record.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "cdacaf022345",
+   "title": "Hollywood Might Be Doomed",
+   "url": "https://moritz.so/thoughts/hollywood-might-be-doomed/",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-28T21:43:25+00:00",
+   "summary": "Comments",
    "also_covered_by": [],
    "topics": [
     "General IT"
@@ -3322,6 +3573,19 @@
    "also_covered_by": [],
    "topics": [
     "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "0ee1ce9f9388",
+   "title": "Fraude – Anthropic Wall of Shame",
+   "url": "https://edison-land.github.io/fraude/?lang=en",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-28T20:39:57+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
    ]
   },
   {
