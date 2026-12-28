@@ -1,12 +1,12 @@
 {
  "date": "2026-12-28",
- "generated": "2026-12-28T15:16:19+00:00",
+ "generated": "2026-12-28T15:31:14+00:00",
  "window_hours": 36,
  "sources": [
   {
    "source": "BleepingComputer",
    "fetched": 15,
-   "recent": 5,
+   "recent": 6,
    "error": null
   },
   {
@@ -143,7 +143,7 @@
   },
   {
    "source": "SANS NewsBites",
-   "fetched": 3,
+   "fetched": 1,
    "recent": 0,
    "error": null
   },
@@ -161,8 +161,8 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 36,
-   "recent": 36,
+   "fetched": 39,
+   "recent": 39,
    "error": null
   },
   {
@@ -228,7 +228,7 @@
   {
    "source": "Lobsters",
    "fetched": 25,
-   "recent": 21,
+   "recent": 23,
    "error": null
   },
   {
@@ -372,13 +372,13 @@
   {
    "source": "Planet PostgreSQL",
    "fetched": 30,
-   "recent": 3,
+   "recent": 4,
    "error": null
   },
   {
    "source": "Percona Blog",
    "fetched": 10,
-   "recent": 1,
+   "recent": 2,
    "error": null
   },
   {
@@ -600,7 +600,7 @@
   {
    "source": "TechRepublic",
    "fetched": 20,
-   "recent": 1,
+   "recent": 2,
    "error": null
   },
   {
@@ -1908,7 +1908,7 @@
   {
    "source": "GameDev.net",
    "fetched": 10,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -2027,8 +2027,8 @@
   },
   {
    "source": "AWS Health Dashboard",
-   "fetched": 39,
-   "recent": 1,
+   "fetched": 40,
+   "recent": 2,
    "error": null
   },
   {
@@ -2051,8 +2051,8 @@
   },
   {
    "source": "Cloudflare status",
-   "fetched": 9,
-   "recent": 1,
+   "fetched": 10,
+   "recent": 2,
    "error": null
   },
   {
@@ -2603,8 +2603,8 @@
   },
   {
    "source": "oss-security (Openwall)",
-   "fetched": 13,
-   "recent": 9,
+   "fetched": 15,
+   "recent": 15,
    "error": null
   },
   {
@@ -2723,8 +2723,8 @@
   },
   {
    "source": "VulnCheck",
-   "fetched": 225,
-   "recent": 0,
+   "fetched": 226,
+   "recent": 1,
    "error": null
   },
   {
@@ -3072,6 +3072,237 @@
  ],
  "items": [
   {
+   "id": "2150466e67ea",
+   "title": "CVE-2026-146959: Apache Karaf: Viewer can persist shell aliases that run with other users' roles",
+   "url": "https://seclists.org/oss-sec/2026/q4/1370",
+   "source": "oss-security (Openwall)",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-28T15:29:32+00:00",
+   "summary": "Posted by Jean-Baptiste Onofré on Dec 28 Severity: important Affected versions: - Apache Karaf before 4.4.14 - Apache Karaf 4.5.0 before 4.5.1 Description: The shell:alias command has no entry in the default shell command ACL. Its --persist option appends the given text, unchecked, to etc/shell.init.script.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ],
+   "cves": []
+  },
+  {
+   "id": "49d417fade4f",
+   "title": "CVE-2026-139910: Apache Karaf: console file-access built-ins are not restricted by RBAC",
+   "url": "https://seclists.org/oss-sec/2026/q4/1369",
+   "source": "oss-security (Openwall)",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-28T15:27:37+00:00",
+   "summary": "Posted by Jean-Baptiste Onofré on Dec 28 Severity: important Affected versions: - Apache Karaf 4.5.0 - Apache Karaf through 4.4.13 Description: Apache Karaf registers a number of Gogo shell \"POSIX\" and built-in commands (cat, grep, sort, head, tail, wc, less, ls, tac, source and history) in the shell command scope.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ],
+   "cves": []
+  },
+  {
+   "id": "ac0a7d44fd61",
+   "title": "AI Search Billing",
+   "url": "https://www.cloudflarestatus.com/incidents/4m4ump8uy66q",
+   "source": "Cloudflare status",
+   "source_category": "Cloud status",
+   "published": "2026-12-28T15:27:09+00:00",
+   "summary": "Dec 28 , 15:27 UTC Investigating - We are investigating reports of AI Search customers reporting overcharging in their statements.",
+   "also_covered_by": [],
+   "topics": [
+    "AI",
+    "Cloud status"
+   ]
+  },
+  {
+   "id": "666d1e687f90",
+   "title": "CVE-2026-135274: Apache Karaf: viewer-role console user bypasses shell ACL via Gogo reflection redirection (RCE arbitrary file write)",
+   "url": "https://seclists.org/oss-sec/2026/q4/1368",
+   "source": "oss-security (Openwall)",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-28T15:25:40+00:00",
+   "summary": "Posted by Jean-Baptiste Onofré on Dec 28 Severity: moderate Affected versions: - Apache Karaf through 4.4.13 - Apache Karaf 4.5.0 Description: An authorization bypass in the Apache Karaf shell allows an authenticated console user holding only the viewer (and ssh) role to execute arbitrary operating system commands as…",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "System administration",
+    "Identity & access"
+   ],
+   "cves": []
+  },
+  {
+   "id": "df4b9dea2782",
+   "title": "CVE-2026-137904: Apache HttpComponents Core: HTTP/2 rapid-reset protection bypassed via server-triggered stream resets",
+   "url": "https://seclists.org/oss-sec/2026/q4/1367",
+   "source": "oss-security (Openwall)",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-28T15:23:35+00:00",
+   "summary": "Posted by Arturo Bernal on Dec 28 Severity: moderate Affected versions: - Apache HttpComponents Core 5.5 Description: HttpCore 5.5 added a per-connection limit on rapid HTTP/2 stream resets (commit 930711091) to defend against the rapid-reset class of denial-of-service attack (CVE-2023-44487).",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ],
+   "cves": [
+    {
+     "id": "CVE-2023-44487",
+     "score": 7.5,
+     "severity": "High",
+     "version": "3.1",
+     "scored_by": "CISA-ADP"
+    }
+   ],
+   "exploit": {
+    "kev": [
+     {
+      "id": "CVE-2023-44487",
+      "added": "2023-10-10",
+      "ransomware": false
+     }
+    ],
+    "epss": {
+     "id": "CVE-2023-44487",
+     "score": 0.99999,
+     "percentile": 0.99998,
+     "date": "2026-12-28"
+    }
+   }
+  },
+  {
+   "id": "e2fdb383befb",
+   "title": "CVE-2026-135461: Apache HttpClient: SpkiPinningClientTlsStrategy pinning bypass via trailing-dot hostname",
+   "url": "https://seclists.org/oss-sec/2026/q4/1366",
+   "source": "oss-security (Openwall)",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-28T15:21:38+00:00",
+   "summary": "Posted by Arturo Bernal on Dec 28 Severity: moderate Affected versions: - Apache HttpClient 5.6 through 5.6.5 - Apache HttpClient 5.7-alpha1, 5.7-beta1 Description: SpkiPinningClientTlsStrategy did not normalize a trailing dot in the hostname (the absolute, fully-qualified form, e.g.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ],
+   "cves": []
+  },
+  {
+   "id": "6bb27dc60f06",
+   "title": "CVE-2026-135460: Apache HttpClient: SpkiPinningClientTlsStrategy matches pins against any certificate sent by the peer",
+   "url": "https://seclists.org/oss-sec/2026/q4/1365",
+   "source": "oss-security (Openwall)",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-28T15:19:22+00:00",
+   "summary": "Posted by Arturo Bernal on Dec 28 Severity: moderate Affected versions: - Apache HttpClient 5.6 through 5.6.5 - Apache HttpClient 5.7-alpha1, 5.7-beta1 Description: SpkiPinningClientTlsStrategy matched a configured SPKI pin against every certificate returned by SSLSession.getPeerCertificates(), not only the peer's…",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ],
+   "cves": []
+  },
+  {
+   "id": "afdd775ae4d9",
+   "title": "CVE-2026-145722: Local file inclusion in the mediation server of Systancia CyberElements Gate (formerly IPdiva) through 8.9.1…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145722",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-28T15:18:11.833000+00:00",
+   "summary": "Local file inclusion in the mediation server of Systancia CyberElements Gate (formerly IPdiva) through 8.9.1 and CyberElements Cleanroom through 4.6.1. A remote attacker could exploit it in order to execute arbitrary commands on the server with \"zope\" user privileges.",
+   "kind": "cve",
+   "cve": "CVE-2026-145722",
+   "cvss": {
+    "score": 10.0,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-145722",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "5a33425c7bd4",
+   "title": "CVE-2026-140889: In HCL Digital Experience and HCL Digital Experience Compose, Web Content Manager presentation templates are…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140889",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-28T15:18:11.497000+00:00",
+   "summary": "In HCL Digital Experience and HCL Digital Experience Compose, Web Content Manager presentation templates are vulnerable to stored cross-site scripting (XSS).",
+   "kind": "cve",
+   "cve": "CVE-2026-140889",
+   "cvss": {
+    "score": 9.3,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-140889",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "87ef2cef9db5",
+   "title": "CVE-2026-140888: Insufficient encryption controls in HCL Digital Experience Compose could enable user impersonation, including…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140888",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-28T15:18:11.340000+00:00",
+   "summary": "Insufficient encryption controls in HCL Digital Experience Compose could enable user impersonation, including of administrators, under specific conditions.",
+   "kind": "cve",
+   "cve": "CVE-2026-140888",
+   "cvss": {
+    "score": 9.0,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-140888",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "System administration"
+   ]
+  },
+  {
+   "id": "132f357166f5",
+   "title": "CVE-2026-154398: Apache Perl: Apache2::Status: arbitrary file overwrite through B::Xref option injection (noh_xref)",
+   "url": "https://seclists.org/oss-sec/2026/q4/1364",
+   "source": "oss-security (Openwall)",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-28T15:17:25+00:00",
+   "summary": "Posted by Steve Hay on Dec 28 Severity: moderate Affected versions: - Apache Perl 1.99_09 through 2.0.14 Description: Arbitrary file overwrite vulnerability in Apache Perl. This issue affects Apache Perl: from 1.99_09 through 2.0.14. Users are recommended to upgrade to version 2.0.15, which fixes the issue.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ],
+   "cves": []
+  },
+  {
+   "id": "565a5b5f5229",
+   "title": "Logical Failover Slots for Subscriptions a PostgreSQL-Part1-Built-in Features",
+   "url": "https://www.percona.com/blog/logical-failover-slots-for-subscriptions-a-postgresql-part1-built-in-features/",
+   "source": "Percona Blog",
+   "source_category": "Databases",
+   "published": "2026-12-28T15:16:45+00:00",
+   "summary": "Part 1 — PostgreSQL Built-in Features (this post) Part 2 — PostgreSQL cluster managed by Patroni 4.1.5 (latest stable) Part 3 — PostgreSQL cluster managed by Patroni 5.0+ with [crayon-6b327ef548a91744972433-i/] Introduction Logical replication is everywhere today: subscriptions between PostgreSQL clusters, CDC…",
+   "also_covered_by": [],
+   "topics": [
+    "Databases"
+   ]
+  },
+  {
+   "id": "96151000827d",
+   "title": "CVE-2026-154397: Apache Perl: Apache2::Status: shell command injection in the dot pipe (noh_b_graph)",
+   "url": "https://seclists.org/oss-sec/2026/q4/1363",
+   "source": "oss-security (Openwall)",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-28T15:15:28+00:00",
+   "summary": "Posted by Steve Hay on Dec 28 Severity: moderate Affected versions: - Apache Perl 1.99_09 through 2.0.14 Description: Arbitrary shell command execution vulnerability in Apache Perl. This issue affects Apache Perl: from 1.99_09 through 2.0.14. Users are recommended to upgrade to version 2.0.15, which fixes the issue.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ],
+   "cves": []
+  },
+  {
    "id": "0a087c821152",
    "title": "Users could be liable for what AI agents do, even when they have little control over them",
    "url": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
@@ -3112,6 +3343,19 @@
     "Vulnerabilities & patches"
    ],
    "cves": []
+  },
+  {
+   "id": "f7ebecdcb3f4",
+   "title": "Why you can't get into big marathons anymore",
+   "url": "https://cannyrun.com/evidence/why-you-cant-get-into-big-marathons/",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-28T15:13:28+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
   },
   {
    "id": "8950de45d920",
@@ -3327,6 +3571,20 @@
    "also_covered_by": [],
    "topics": [
     "AI"
+   ]
+  },
+  {
+   "id": "ebd7085f2674",
+   "title": "SHRIDHAR KHANAL: Why statement_timeout Can’t Stop a Query Stuck in ClientWrite",
+   "url": "https://postgr.es/p/9JT",
+   "source": "Planet PostgreSQL",
+   "source_category": "Databases",
+   "published": "2026-12-28T15:00:00+00:00",
+   "summary": "What this covers: why a PostgreSQL query waiting on ClientWrite keeps running even after statement_timeout , pg_cancel_backend() , and transaction_timeout , what does end it, and a Docker test that shows it. We set statement_timeout to five minutes so that no query can run longer than that.",
+   "also_covered_by": [],
+   "topics": [
+    "Databases",
+    "DevOps & SRE"
    ]
   },
   {
@@ -3964,7 +4222,16 @@
    "source_category": "IT industry",
    "published": "2026-12-28T13:55:00+00:00",
    "summary": "Zvi Mowshowitz / Don't Worry About the Vase : Claude Opus 5.6 is highly capable, but users report that it invents rules and silently alters data, which an Anthropic staffer calls “a serious alignment issue” — I am a fan of both Opus 5.6 and Astra 6.3. They are excellent models.",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "2a82a7ecf9fb",
+     "source": "The Next Web",
+     "title": "Claude Opus 5.6 invents rules that nobody asked for, users say",
+     "url": "https://thenextweb.com/news/claude-opus-5-6-invents-rules-anthropic-report",
+     "summary": "Claude Opus 5.6 makes up rules that its users never asked for, and some say it follows them without telling anyone. The complaint stands out in a review of the model that AI writer Zvi Mowshowitz published on Monday.",
+     "published": "2026-12-28T15:17:26+00:00"
+    }
+   ],
    "topics": [
     "AI"
    ]
@@ -6579,6 +6846,14 @@
      "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic",
      "summary": "Anthropic has switched off a hidden check in Claude Desktop that could examine a user’s computer in detail. Addy Osmani, who works on Claude Code at the company, confirmed it on X on Sunday. By then, outside developers had taken the app apart and published what they found.",
      "published": "2026-12-28T09:24:43+00:00"
+    },
+    {
+     "id": "910e7be0eff1",
+     "source": "BleepingComputer",
+     "title": "Anthropic removes Claude app system scanner after backlash",
+     "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+     "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
+     "published": "2026-12-28T15:23:54+00:00"
     }
    ],
    "topics": [
@@ -7496,6 +7771,19 @@
    "topics": [
     "Vulnerabilities & patches",
     "Identity & access"
+   ]
+  },
+  {
+   "id": "5e16f957371a",
+   "title": "How to Export VulnCheck Canary Data to VictoriaLogs",
+   "url": "https://www.vulncheck.com/blog/vlogs_tutorial",
+   "source": "VulnCheck",
+   "source_category": "Threat research",
+   "published": "2026-12-28T00:00:00+00:00",
+   "summary": "The amount of attack data our Canaries see is vast. Read on to lear how to install VictoriaLogs and import VulnCheck Canary backups to do all kinds analysis.",
+   "also_covered_by": [],
+   "topics": [
+    "Backup & recovery"
    ]
   },
   {
