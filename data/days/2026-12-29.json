@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "generated": "2026-12-29T18:17:06+00:00",
+ "generated": "2026-12-29T18:31:09+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -36,7 +36,7 @@
   {
    "source": "Help Net Security",
    "fetched": 10,
-   "recent": 6,
+   "recent": 5,
    "error": null
   },
   {
@@ -143,7 +143,7 @@
   },
   {
    "source": "SANS NewsBites",
-   "fetched": 1,
+   "fetched": 2,
    "recent": 0,
    "error": null
   },
@@ -234,7 +234,7 @@
   {
    "source": "InfoQ",
    "fetched": 15,
-   "recent": 8,
+   "recent": 9,
    "error": null
   },
   {
@@ -719,9 +719,9 @@
   },
   {
    "source": "Industrial Cyber",
-   "fetched": 0,
+   "fetched": 9,
    "recent": 0,
-   "error": "TimeoutError: The read operation timed out"
+   "error": null
   },
   {
    "source": "Siemens ProductCERT advisories",
@@ -1158,7 +1158,7 @@
   {
    "source": "Linuxiac",
    "fetched": 10,
-   "recent": 7,
+   "recent": 8,
    "error": null
   },
   {
@@ -1422,7 +1422,7 @@
   {
    "source": "EdTech Magazine Higher Ed",
    "fetched": 10,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -1494,7 +1494,7 @@
   {
    "source": "Neowin",
    "fetched": 40,
-   "recent": 33,
+   "recent": 34,
    "error": null
   },
   {
@@ -1710,7 +1710,7 @@
   {
    "source": "NBC News Tech",
    "fetched": 25,
-   "recent": 6,
+   "recent": 7,
    "error": null
   },
   {
@@ -1865,9 +1865,9 @@
   },
   {
    "source": "Sectigo",
-   "fetched": 0,
-   "recent": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "fetched": 3,
+   "recent": 1,
+   "error": null
   },
   {
    "source": "Terence Tao",
@@ -3072,6 +3072,128 @@
  ],
  "items": [
   {
+   "id": "fafbdcaf70be",
+   "title": "Calibre-Web Automated 5.0 Gives Its Self-Hosted E-Book Server a Major Overhaul",
+   "url": "https://linuxiac.com/calibre-web-automated-5-0-gives-its-self-hosted-e-book-server-a-major-overhaul/",
+   "source": "Linuxiac",
+   "source_category": "Linux admin",
+   "published": "2026-12-29T18:27:26+00:00",
+   "summary": "Calibre-Web Automated 5.0 revamps its self-hosted e-book server with a new interface, automatic series tracking, and significantly faster imports.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "25523c2f734c",
+   "title": "DateTime versions before 1.69 for Perl (2 CVEs)",
+   "url": "https://seclists.org/oss-sec/2026/q4/1385",
+   "source": "oss-security (Openwall)",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-29T18:19:53+00:00",
+   "summary": "Posted by Robert Rothenberg on Dec 29 CVE-2026-161367 DateTime versions before 1.69 for Perl allow CPU exhaustion via a per-day loop when adding or subtracting seconds CVE-2026-161368 DateTime versions before 1.69 for Perl return wrong dates and read out of bounds via integer overflow for very large years…",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Hardware"
+   ],
+   "cves": [
+    {
+     "id": "CVE-2026-161367",
+     "score": 5.9,
+     "severity": "Medium",
+     "version": "3.1",
+     "scored_by": "CISA-ADP"
+    },
+    {
+     "id": "CVE-2026-161368",
+     "score": 3.7,
+     "severity": "Low",
+     "version": "3.1",
+     "scored_by": "CISA-ADP"
+    }
+   ]
+  },
+  {
+   "id": "8710491bfea2",
+   "title": "CVE-2026-161499: A vulnerability was detected in Netis WF2419E 2.2.40982/3.2.40537.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161499",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-29T18:19:19.600000+00:00",
+   "summary": "A vulnerability was detected in Netis WF2419E 2.2.40982/3.2.40537. This issue affects the function network_test_sh of the file /bin/cscripts of the component Diagnostic Tools. The manipulation of the argument tools_ip_url results in os command injection. The attack can be launched remotely.",
+   "kind": "cve",
+   "cve": "CVE-2026-161499",
+   "cvss": {
+    "score": 9.9,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-161499",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Networking"
+   ]
+  },
+  {
+   "id": "eaea51e43d54",
+   "title": "CVE-2026-161366: MIME::Lite versions from 3.039 before 3.040 for Perl send mail to an address hidden after an escaped quote in a display name when Mail::Address is not installed",
+   "url": "https://seclists.org/oss-sec/2026/q4/1384",
+   "source": "oss-security (Openwall)",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-29T18:18:04+00:00",
+   "summary": "Posted by Robert Rothenberg on Dec 29 ======================================================================== CVE-2026-161366 CPAN Security Group ======================================================================== CVE ID: CVE-2026-161366 Distribution: MIME-Lite Versions: from 3.039 before 3.040 MetaCPAN:…",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ],
+   "cves": []
+  },
+  {
+   "id": "07defd08aabd",
+   "title": "Starbucks planning new food items in a bid to boost afternoon sales",
+   "url": "https://www.nbcnews.com/business/business-news/starbucks-planning-new-food-items-bid-boost-afternoon-sales-rcna616938",
+   "source": "NBC News Tech",
+   "source_category": "IT industry",
+   "published": "2026-12-29T18:17:21+00:00",
+   "summary": "Starbucks said Tuesday it will soon be testing a new array of food items, including pizza-inspired bites and revamped sandwiches, in an effort to boost its afternoon sales.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "9e94834990b8",
+   "title": "HBCU Enrollment Is Booming: How Campus IT Infrastructure Is Keeping Up",
+   "url": "https://edtechmagazine.com/higher/article/2026/12/hbcu-enrollment-booming-how-campus-it-infrastructure-keeping-perfcon",
+   "source": "EdTech Magazine Higher Ed",
+   "source_category": "Higher ed",
+   "published": "2026-12-29T18:16:40+00:00",
+   "summary": "As higher ed comes to terms with the impact of declining enrollment and grapples with merging universities and shuttering doors, nearly half of HBCUs are navigating an entirely different reality: scaling in real time for the overflow that has been record enrollment numbers.",
+   "also_covered_by": [],
+   "topics": [
+    "AI",
+    "Higher education"
+   ]
+  },
+  {
+   "id": "0ca529976e1a",
+   "title": "rsyslog: 5 security advisories published 2026-12-29",
+   "url": "https://seclists.org/oss-sec/2026/q4/1383",
+   "source": "oss-security (Openwall)",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-29T18:16:05+00:00",
+   "summary": "Posted by rgerhards on Dec 29 Hello, rsyslog has published the following security advisory(ies). Fix: https://github.com/rsyslog/rsyslog/commit/bb9ba91adcd25b9720acabc82c1b742dccebb89c GHSA-wff6-g33m-whhp: imdtls: closed sessions stay open, which can use a full CPU core and lock out new clients Advisory:…",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Hardware",
+    "Development"
+   ]
+  },
+  {
    "id": "60beefcb5a2f",
    "title": "CVE-2026-144985: Tie::RangeHash versions through 1.05 for Perl return the value of an arbitrary range when a numeric range hash is given a NaN key",
    "url": "https://seclists.org/oss-sec/2026/q4/1382",
@@ -3132,6 +3254,20 @@
    "also_covered_by": [],
    "topics": [
     "AI"
+   ]
+  },
+  {
+   "id": "9968b5238e24",
+   "title": "QCon AI New York 2026: The Future of the Engineering Org",
+   "url": "https://www.infoq.com/news/2026/12/future-engineering-org/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "source": "InfoQ",
+   "source_category": "Development",
+   "published": "2026-12-29T18:06:00+00:00",
+   "summary": "At QCon AI New York 2026, Peter Bell, Founder and CTO of Gather.dev, presented how AI coding agents are reshaping the software development lifecycle, organizational knowledge, team structures, and engineering careers. By Daniel Dominguez",
+   "also_covered_by": [],
+   "topics": [
+    "AI",
+    "Development"
    ]
   },
   {
@@ -4744,7 +4880,16 @@
    "source_category": "Hardware",
    "published": "2026-12-29T15:25:41+00:00",
    "summary": "The LG gram Pro 17-inch is light for a laptop with discrete graphics, but a few details remain unknown.",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "dffe011087cf",
+     "source": "Neowin",
+     "title": "LG announces its 2027 gram Pro lineup, including a 17-inch RTX 5060 laptop",
+     "url": "https://www.neowin.net/news/lg-announces-its-2027-gram-pro-lineup-including-a-17-inch-rtx-5060-laptop/?utm_source=rss",
+     "summary": "LG is expanding its ultralight laptop portfolio ahead of CES 2027 with four new gram Pro models built using Aerominum, a new material offering 56% higher yield strength than standard aluminum.",
+     "published": "2026-12-29T18:16:01+00:00"
+    }
+   ],
    "topics": [
     "Hardware"
    ]
@@ -10129,6 +10274,19 @@
    "also_covered_by": [],
    "topics": [
     "Cloud status"
+   ]
+  },
+  {
+   "id": "3600000b0495",
+   "title": "Building a C++ Build System with C++ Modules Support",
+   "url": "https://ozgurakkurt.com/blog/cpp-build-system/",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-28T13:58:56+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "Development"
    ]
   },
   {
