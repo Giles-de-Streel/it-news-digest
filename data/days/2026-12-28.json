@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated": "2026-12-29T03:02:21+00:00",
+ "generated": "2026-12-29T03:16:46+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -12,7 +12,7 @@
   {
    "source": "The Hacker News",
    "fetched": 50,
-   "recent": 10,
+   "recent": 11,
    "error": null
   },
   {
@@ -84,7 +84,7 @@
   {
    "source": "The Decoder",
    "fetched": 10,
-   "recent": 9,
+   "recent": 8,
    "error": null
   },
   {
@@ -378,7 +378,7 @@
   {
    "source": "Percona Blog",
    "fetched": 10,
-   "recent": 3,
+   "recent": 4,
    "error": null
   },
   {
@@ -635,9 +635,9 @@
   },
   {
    "source": "VMware Security Advisories (Broadcom)",
-   "fetched": 20,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "TimeoutError: The read operation timed out"
   },
   {
    "source": "Proxmox Security Advisories",
@@ -1331,9 +1331,9 @@
   },
   {
    "source": "Graham Cluley",
-   "fetched": 0,
+   "fetched": 20,
    "recent": 0,
-   "error": "NotAFeed: Got a web page instead of the feed (page title \"Bot Verification\"); likely a temporary error or bot-check page"
+   "error": null
   },
   {
    "source": "Have I Been Pwned breaches",
@@ -1344,7 +1344,7 @@
   {
    "source": "CrowdStrike Blog",
    "fetched": 10,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -1494,7 +1494,7 @@
   {
    "source": "Neowin",
    "fetched": 40,
-   "recent": 25,
+   "recent": 26,
    "error": null
   },
   {
@@ -2597,9 +2597,9 @@
   },
   {
    "source": "ESA Top News",
-   "fetched": 0,
-   "recent": 0,
-   "error": "TimeoutError: The read operation timed out"
+   "fetched": 15,
+   "recent": 1,
+   "error": null
   },
   {
    "source": "oss-security (Openwall)",
@@ -3042,7 +3042,7 @@
   {
    "source": "Tech Policy Press",
    "fetched": 4285,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -3071,6 +3071,45 @@
   }
  ],
  "items": [
+  {
+   "id": "02f577df0603",
+   "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+   "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+   "source": "The Hacker News",
+   "source_category": "Security",
+   "published": "2026-12-29T03:01:25+00:00",
+   "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "8933437361e2",
+   "title": "Measuring 20-Nanometer Displacements with an Opto-Interrupter",
+   "url": "https://hackaday.com/2026/12/28/measuring-20-nanometer-displacements-with-an-opto-interrupter/",
+   "source": "Hackaday",
+   "source_category": "Embedded",
+   "published": "2026-12-29T03:00:50+00:00",
+   "summary": "The hardest part of making a highly precise displacement sensor isn’t getting the raw precision – a sensitive ADC makes that easy – but eliminating enough error to make that …read more",
+   "also_covered_by": [],
+   "topics": [
+    "Networking"
+   ]
+  },
+  {
+   "id": "4d5ac89fc699",
+   "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+   "url": "https://facebookresearch.github.io/DeFormer/",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-29T02:34:20+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
   {
    "id": "baad4067961d",
    "title": "CVE-2026-161356: DRYTRIX TimeTracker 5.20.0 before 5.23.0 contains an authentication bypass vulnerability in the login() view…",
@@ -5084,21 +5123,29 @@
    ]
   },
   {
-   "id": "cd6e52ff6d82",
-   "title": "Claude Desktop Secretly Collected 136 Device Data Fields, Researchers Find",
-   "url": "https://securityaffairs.com/206760/ai/claude-desktop-secretly-collected-136-device-data-fields-researchers-find.html",
-   "source": "Security Affairs",
-   "source_category": "Security",
+   "id": "d3302e1877f6",
+   "title": "Anthropic removes Claude Desktop module that collected user device data",
+   "url": "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/",
+   "source": "SiliconANGLE",
+   "source_category": "IT industry",
    "published": "2026-12-28T19:18:30+00:00",
-   "summary": "Anthropic removed a hidden Claude Desktop scanner that collected 136 device data fields after researchers exposed the undisclosed feature. Anthropic included a hidden scanner in Claude Desktop, and outside researchers had to examine the app’s code to discover how much information it collected.",
+   "summary": "Anthropic PBC today removed a component of Claude’s desktop client that collected data about users’ computers without informing them. The module, which the company reportedly referred to as Umber Finch, was flagged by an anonymous X user on Sunday.",
    "also_covered_by": [
     {
-     "id": "d3302e1877f6",
-     "source": "SiliconANGLE",
-     "title": "Anthropic removes Claude Desktop module that collected user device data",
-     "url": "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/",
-     "summary": "Anthropic PBC today removed a component of Claude’s desktop client that collected data about users’ computers without informing them. The module, which the company reportedly referred to as Umber Finch, was flagged by an anonymous X user on Sunday.",
-     "published": "2026-12-28T23:14:19+00:00"
+     "id": "cd6e52ff6d82",
+     "source": "Security Affairs",
+     "title": "Claude Desktop Secretly Collected 136 Device Data Fields, Researchers Find",
+     "url": "https://securityaffairs.com/206760/ai/claude-desktop-secretly-collected-136-device-data-fields-researchers-find.html",
+     "summary": "Anthropic removed a hidden Claude Desktop scanner that collected 136 device data fields after researchers exposed the undisclosed feature. Anthropic included a hidden scanner in Claude Desktop, and outside researchers had to examine the app’s code to discover how much information it collected.",
+     "published": "2026-12-28T19:18:30+00:00"
+    },
+    {
+     "id": "94028355b163",
+     "source": "Neowin",
+     "title": "Claude Android and iOS apps were collecting data too, Anthropic admits",
+     "url": "https://www.neowin.net/news/claude-android-and-ios-apps-were-collecting-data-too-anthropic-admits/?utm_source=rss",
+     "summary": "Claude on Android and iPhone was also part of Anthropic's anti-fraud testing. Collection has now stopped, and upcoming app updates will remove the code for good.",
+     "published": "2026-12-29T03:08:29+00:00"
     }
    ],
    "topics": [
