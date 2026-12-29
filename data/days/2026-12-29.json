@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "generated": "2026-12-29T15:16:27+00:00",
+ "generated": "2026-12-29T15:32:18+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -143,9 +143,9 @@
   },
   {
    "source": "SANS NewsBites",
-   "fetched": 1,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "Page fetched but no items found; the site's layout may have changed"
   },
   {
    "source": "MITRE ATT&CK Blog",
@@ -161,8 +161,8 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 60,
-   "recent": 60,
+   "fetched": 61,
+   "recent": 61,
    "error": null
   },
   {
@@ -228,7 +228,7 @@
   {
    "source": "Lobsters",
    "fetched": 25,
-   "recent": 24,
+   "recent": 25,
    "error": null
   },
   {
@@ -341,9 +341,9 @@
   },
   {
    "source": "Mike Dietrich (Oracle upgrades)",
-   "fetched": 0,
+   "fetched": 25,
    "recent": 0,
-   "error": "NotAFeed: Got a web page instead of the feed; likely a temporary error or bot-check page"
+   "error": null
   },
   {
    "source": "Oracle-Base",
@@ -408,7 +408,7 @@
   {
    "source": "ESET WeLiveSecurity",
    "fetched": 100,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -635,9 +635,9 @@
   },
   {
    "source": "VMware Security Advisories (Broadcom)",
-   "fetched": 0,
+   "fetched": 20,
    "recent": 0,
-   "error": "RuntimeError: robots.txt disallows the Broadcom advisory list"
+   "error": null
   },
   {
    "source": "Proxmox Security Advisories",
@@ -1152,13 +1152,13 @@
   {
    "source": "9to5Linux",
    "fetched": 10,
-   "recent": 2,
+   "recent": 3,
    "error": null
   },
   {
    "source": "Linuxiac",
    "fetched": 10,
-   "recent": 6,
+   "recent": 7,
    "error": null
   },
   {
@@ -1589,9 +1589,9 @@
   },
   {
    "source": "Adrian Roselli",
-   "fetched": 10,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "URLError: <urlopen error timed out>"
   },
   {
    "source": "OpenSSL News",
@@ -1865,9 +1865,9 @@
   },
   {
    "source": "Sectigo",
-   "fetched": 3,
-   "recent": 1,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "source": "Terence Tao",
@@ -1884,7 +1884,7 @@
   {
    "source": "Calcalist Tech",
    "fetched": 100,
-   "recent": 30,
+   "recent": 31,
    "error": null
   },
   {
@@ -1967,9 +1967,9 @@
   },
   {
    "source": "Aras Pranckevičius",
-   "fetched": 50,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "URLError: <urlopen error timed out>"
   },
   {
    "source": "Level Access blog",
@@ -2633,9 +2633,9 @@
   },
   {
    "source": "Daniel Lemire",
-   "fetched": 0,
-   "recent": 0,
-   "error": "NotAFeed: Got a web page instead of the feed; likely a temporary error or bot-check page"
+   "fetched": 40,
+   "recent": 1,
+   "error": null
   },
   {
    "source": "Armin Ronacher",
@@ -2772,7 +2772,7 @@
   {
    "source": "DataBreaches.net",
    "fetched": 10,
-   "recent": 6,
+   "recent": 7,
    "error": null
   },
   {
@@ -3066,11 +3066,105 @@
   {
    "source": "404 Media",
    "fetched": 14,
-   "recent": 1,
+   "recent": 2,
    "error": null
   }
  ],
  "items": [
+  {
+   "id": "580c9eb2349f",
+   "title": "Sure looks like insider trading",
+   "url": "https://www.404media.co/sure-looks-like-insider-trading/",
+   "source": "404 Media",
+   "source_category": "Privacy & compliance",
+   "published": "2026-12-29T15:22:03+00:00",
+   "summary": "A bunch of fresh Polymarket accounts made bets on the U.S. striking Cuba. What amazing timing.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "cacf6fd1e1cf",
+   "title": "The next wave of software innovation will come from removing layers",
+   "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+   "source": "Lobsters",
+   "source_category": "Development",
+   "published": "2026-12-29T15:20:08+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "7f332b728948",
+   "title": "Labwc 0.20.4 Wayland Compositor Adds Cursor Auto-Hiding, New Fullscreen Controls",
+   "url": "https://linuxiac.com/labwc-0-20-4-wayland-compositor-adds-cursor-auto-hiding-new-fullscreen-controls/",
+   "source": "Linuxiac",
+   "source_category": "Linux admin",
+   "published": "2026-12-29T15:19:29+00:00",
+   "summary": "Labwc 0.20.4 Wayland compositor adds automatic cursor hiding, new fullscreen actions, configurable drop indicators, and multiple stability fixes.",
+   "also_covered_by": [
+    {
+     "id": "04208e9170dd",
+     "source": "9to5Linux",
+     "title": "Labwc 0.20.4 Wayland Compositor Released with New Options and Bug Fixes",
+     "url": "https://9to5linux.com/labwc-0-20-4-wayland-compositor-released-with-new-options-and-bug-fixes",
+     "summary": "Labwc 0.20.4 wlroots-based window-stacking compositor for Waylan is now available for download with new abilities and several bug fixes.",
+     "published": "2026-12-29T15:22:12+00:00"
+    }
+   ],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "475ee506ad45",
+   "title": "CVE-2026-160370: Joomla Extension - joomboost.com - Unrestricted file upload in uploads and imports in JoomVideos extension…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160370",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-29T15:18:17.153000+00:00",
+   "summary": "Joomla Extension - joomboost.com - Unrestricted file upload in uploads and imports in JoomVideos extension 1.0.0-6.1.8 - Uploads and imports did not consistently check the form token, the rights of the member, the allowed file types, the file size and the quotas, allowing the upload of files of unintended types.",
+   "kind": "cve",
+   "cve": "CVE-2026-160370",
+   "cvss": {
+    "score": 9.0,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-160370",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "bd9658928181",
+   "title": "CVE-2026-160368: Joomla Extension - joomboost.com - SQL injection in list sorting in JoomVideos extension 1.0.0-6.1.7 - The…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160368",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-29T15:18:16.887000+00:00",
+   "summary": "Joomla Extension - joomboost.com - SQL injection in list sorting in JoomVideos extension 1.0.0-6.1.7 - The sort column of lists on the site and in the administrator was used in database queries without being limited to known columns, allowing the execution of arbitrary SQL statements.",
+   "kind": "cve",
+   "cve": "CVE-2026-160368",
+   "cvss": {
+    "score": 9.3,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-160368",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Databases",
+    "System administration"
+   ]
+  },
   {
    "id": "2512090bb693",
    "title": "The House Energy and Commerce Committee says Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman, and Elon Musk agreed to testify on AI safety on Feb. 9",
@@ -3079,9 +3173,31 @@
    "source_category": "IT industry",
    "published": "2026-12-29T15:15:01+00:00",
    "summary": "Cecilia Kang / New York Times : The House Energy and Commerce Committee says Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman, and Elon Musk agreed to testify on AI safety on Feb.",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "645ce19ca49c",
+     "source": "The Next Web",
+     "title": "Musk, Altman, and Zuckerberg agree to testify on AI safety, NYT reports",
+     "url": "https://thenextweb.com/news/ai-ceos-testify-congress-february-9-musk-altman-zuckerberg",
+     "summary": "The heads of five big AI companies have agreed to answer questions in the US Congress on 9 February, The New York Times reported on Tuesday. They are Elon Musk of SpaceX, Sam Altman of OpenAI, Mark Zuckerberg of Meta, Sundar Pichai of Google, and Dario Amodei of Anthropic.",
+     "published": "2026-12-29T15:25:59+00:00"
+    }
+   ],
    "topics": [
     "AI"
+   ]
+  },
+  {
+   "id": "cb82c3f1cb55",
+   "title": "Attorney General James Secures $7 Million From Yale New Haven Health for Failing to Protect Patients’ Data; Settlement Requires Security Improvements",
+   "url": "https://databreaches.net/2026/12/29/attorney-general-james-secures-7-million-from-yale-new-haven-health-for-failing-to-protect-patients-data-settlement-requires-security-improvements/",
+   "source": "DataBreaches.net",
+   "source_category": "Security",
+   "published": "2026-12-29T15:14:38+00:00",
+   "summary": "Another data breach enforcement action by New York’s Attorney General. Note the cybersecurity improvements required by the settlement. December 28, 2026 NEW YORK – New York Attorney General Letitia James today joined the attorneys general of Connecticut and Massachusetts in securing $7 million from Yale New Haven…",
+   "also_covered_by": [],
+   "topics": [
+    "Ransomware & breaches"
    ]
   },
   {
@@ -3472,6 +3588,19 @@
    ]
   },
   {
+   "id": "267d9a2dafc2",
+   "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+   "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-29T14:26:54+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
    "id": "50503c68a22f",
    "title": "Microsoft Data Center Could Use Equivalent of 16% of Malmö's Annual Electricity, City Leaders Raise Price Concerns",
    "url": "https://joho-todai.com/en/microsoft-data-center-malmo-16-percent-annual-electricity/",
@@ -3757,13 +3886,13 @@
    ]
   },
   {
-   "id": "b8640839a61f",
-   "title": "Google says an attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code",
-   "url": "https://www.techmeme.com/261229/p7#a261229p7",
-   "source": "Techmeme",
+   "id": "7d5f5ad8a6ec",
+   "title": "Google says an attacker stole code from two Gemini AI models",
+   "url": "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach",
+   "source": "The Next Web",
    "source_category": "IT industry",
    "published": "2026-12-29T14:00:00+00:00",
-   "summary": "Google : Google says an attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code — Security teams recently identified unauthorized external access to a standalone testing environment. Here's what we know.",
+   "summary": "An attacker broke into a Google testing environment over Christmas and copied code from two of its Gemini AI models. The company disclosed the theft in a blog post on Tuesday. The models are Gemini 4 Hydrogen and Gemini 4 Carbon. The intrusion took place on 24 and 25 December.",
    "also_covered_by": [
     {
      "id": "d67f36dfc85e",
@@ -3780,13 +3909,18 @@
      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
      "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
      "published": "2026-12-29T15:00:16+00:00"
+    },
+    {
+     "id": "b8640839a61f",
+     "source": "Techmeme",
+     "title": "Google says an attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code",
+     "url": "https://www.techmeme.com/261229/p7#a261229p7",
+     "summary": "Google : Google says an attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code — Security teams recently identified unauthorized external access to a standalone testing environment. Here's what we know.",
+     "published": "2026-12-29T14:00:00+00:00"
     }
    ],
    "topics": [
-    "Vulnerabilities & patches",
-    "Ransomware & breaches",
-    "AI",
-    "Identity & access"
+    "AI"
    ]
   },
   {
