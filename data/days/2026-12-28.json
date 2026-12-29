@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated": "2026-12-29T02:17:15+00:00",
+ "generated": "2026-12-29T02:32:28+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -61,7 +61,7 @@
    "source": "The Register",
    "fetched": 0,
    "recent": 0,
-   "error": "NotAFeed: Got a web page instead of the feed (page title \"Are we human?\"); likely a temporary error or bot-check page"
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "source": "Ars Technica IT",
@@ -83,9 +83,9 @@
   },
   {
    "source": "The Decoder",
-   "fetched": 10,
-   "recent": 10,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "URLError: <urlopen error timed out>"
   },
   {
    "source": "InfoWorld",
@@ -143,7 +143,7 @@
   },
   {
    "source": "SANS NewsBites",
-   "fetched": 1,
+   "fetched": 2,
    "recent": 0,
    "error": null
   },
@@ -161,14 +161,14 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 67,
-   "recent": 67,
+   "fetched": 64,
+   "recent": 64,
    "error": null
   },
   {
    "source": "Tom's Hardware",
    "fetched": 50,
-   "recent": 40,
+   "recent": 39,
    "error": null
   },
   {
@@ -179,9 +179,9 @@
   },
   {
    "source": "The Next Platform",
-   "fetched": 0,
+   "fetched": 87,
    "recent": 0,
-   "error": "NotAFeed: Got a web page instead of the feed (page title \"Are we human?\"); likely a temporary error or bot-check page"
+   "error": null
   },
   {
    "source": "Data Center Dynamics",
@@ -743,9 +743,9 @@
   },
   {
    "source": "Embedded Computing Design",
-   "fetched": 100,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Electronic Design",
@@ -1033,7 +1033,7 @@
    "source": "Johanna Rothman",
    "fetched": 0,
    "recent": 0,
-   "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
+   "error": "URLError: <urlopen error timed out>"
   },
   {
    "source": "Scrum Inc",
@@ -1331,9 +1331,9 @@
   },
   {
    "source": "Graham Cluley",
-   "fetched": 20,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "NotAFeed: Got a web page instead of the feed (page title \"Bot Verification\"); likely a temporary error or bot-check page"
   },
   {
    "source": "Have I Been Pwned breaches",
@@ -1344,7 +1344,7 @@
   {
    "source": "CrowdStrike Blog",
    "fetched": 10,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -1493,9 +1493,9 @@
   },
   {
    "source": "Neowin",
-   "fetched": 0,
-   "recent": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "fetched": 40,
+   "recent": 25,
+   "error": null
   },
   {
    "source": "NIST Cybersecurity Insights",
@@ -1583,9 +1583,9 @@
   },
   {
    "source": "Prajwal Desai",
-   "fetched": 10,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "source": "Adrian Roselli",
@@ -1620,7 +1620,7 @@
   {
    "source": "CNBC Technology",
    "fetched": 30,
-   "recent": 7,
+   "recent": 6,
    "error": null
   },
   {
@@ -1710,7 +1710,7 @@
   {
    "source": "NBC News Tech",
    "fetched": 25,
-   "recent": 6,
+   "recent": 5,
    "error": null
   },
   {
@@ -1865,9 +1865,9 @@
   },
   {
    "source": "Sectigo",
-   "fetched": 3,
-   "recent": 1,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Terence Tao",
@@ -1883,9 +1883,9 @@
   },
   {
    "source": "Calcalist Tech",
-   "fetched": 100,
-   "recent": 19,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Game Developer",
@@ -1937,9 +1937,9 @@
   },
   {
    "source": "Steam news",
-   "fetched": 10,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "source": "AMD GPUOpen",
@@ -2003,9 +2003,9 @@
   },
   {
    "source": "Accessibility news (Google News)",
-   "fetched": 3,
-   "recent": 2,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Microsoft 365 status",
@@ -3042,7 +3042,7 @@
   {
    "source": "Tech Policy Press",
    "fetched": 4285,
-   "recent": 2,
+   "recent": 1,
    "error": null
   },
   {
@@ -3072,6 +3072,90 @@
  ],
  "items": [
   {
+   "id": "baad4067961d",
+   "title": "CVE-2026-161356: DRYTRIX TimeTracker 5.20.0 before 5.23.0 contains an authentication bypass vulnerability in the login() view…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161356",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-29T02:25:34.437000+00:00",
+   "summary": "DRYTRIX TimeTracker 5.20.0 before 5.23.0 contains an authentication bypass vulnerability in the login() view of app/routes/auth.py when AUTH_METHOD is saml. Unauthenticated attackers can send POST /login with a valid username such as admin and no password to obtain an authenticated session for accounts without…",
+   "kind": "cve",
+   "cve": "CVE-2026-161356",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-161356",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "System administration",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "4cbf96fcfc10",
+   "title": "CVE-2026-161355: Tunarr before 2026.12.1 contains an insufficiently protected credentials vulnerability that allows…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161355",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-29T02:25:34.220000+00:00",
+   "summary": "Tunarr before 2026.12.1 contains an insufficiently protected credentials vulnerability that allows unauthenticated attackers to change a media source uri without supplying a new accessToken.",
+   "kind": "cve",
+   "cve": "CVE-2026-161355",
+   "cvss": {
+    "score": 9.2,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-161355",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "e5b8ca18ac80",
+   "title": "CVE-2026-161347: Unmark before 2026.2 contains an SQL injection vulnerability in Plain_Controller::getUserInfo() that allows…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161347",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-29T02:25:32.563000+00:00",
+   "summary": "Unmark before 2026.2 contains an SQL injection vulnerability in Plain_Controller::getUserInfo() that allows unauthenticated attackers to inject SQL through the user_token parameter. Attackers can read any database data, including private bookmarks and password reset tokens, and use reset tokens to take over accounts.",
+   "kind": "cve",
+   "cve": "CVE-2026-161347",
+   "cvss": {
+    "score": 9.3,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-161347",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Databases",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "1b3dce3864be",
+   "title": "Garmin Instinct 3 Solar 50mm rugged smartwatch is now $200 off",
+   "url": "https://www.neowin.net/deals/garmin-instinct-3-solar-drops-to-29999-in-this-40-off-deal/?utm_source=rss",
+   "source": "Neowin",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-29T02:18:02+00:00",
+   "summary": "If you're looking for a watch that can achieve unlimited battery life in certain conditions, check out the Garmin Instict 3 Solar, which is currently on a discount.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
    "id": "f76234abac8e",
    "title": "Using Merkle trees as a final line of defense (and a challenge!)",
    "url": "https://blog.magnolia-ca.eu/signer/",
@@ -3082,6 +3166,19 @@
    "also_covered_by": [],
    "topics": [
     "General IT"
+   ]
+  },
+  {
+   "id": "7ee8c60b0804",
+   "title": "Here are the 10 best features Windows 11 received in 2026",
+   "url": "https://www.neowin.net/news/here-are-the-10-best-features-windows-11-received-in-2026/?utm_source=rss",
+   "source": "Neowin",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-29T02:02:01+00:00",
+   "summary": "Despite all the trouble Windows 11 had this year, Microsoft actually delivered quite a few welcome improvements. Here are the best ones.",
+   "also_covered_by": [],
+   "topics": [
+    "Microsoft & Windows"
    ]
   },
   {

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated": "2026-12-29T02:17:15+00:00",
+ "generated": "2026-12-29T02:32:28+00:00",
  "window_hours": 24,
  "sources": [
   {
@@ -61,7 +61,7 @@
    "source": "The Register",
    "fetched": 0,
    "recent": 0,
-   "error": "NotAFeed: Got a web page instead of the feed (page title \"Are we human?\"); likely a temporary error or bot-check page"
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "source": "Ars Technica IT",
@@ -83,9 +83,9 @@
   },
   {
    "source": "The Decoder",
-   "fetched": 10,
-   "recent": 10,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "URLError: <urlopen error timed out>"
   },
   {
    "source": "InfoWorld",
@@ -143,7 +143,7 @@
   },
   {
    "source": "SANS NewsBites",
-   "fetched": 1,
+   "fetched": 2,
    "recent": 0,
    "error": null
   },
@@ -161,14 +161,14 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 67,
-   "recent": 67,
+   "fetched": 64,
+   "recent": 64,
    "error": null
   },
   {
    "source": "Tom's Hardware",
    "fetched": 50,
-   "recent": 40,
+   "recent": 39,
    "error": null
   },
   {
@@ -179,9 +179,9 @@
   },
   {
    "source": "The Next Platform",
-   "fetched": 0,
+   "fetched": 87,
    "recent": 0,
-   "error": "NotAFeed: Got a web page instead of the feed (page title \"Are we human?\"); likely a temporary error or bot-check page"
+   "error": null
   },
   {
    "source": "Data Center Dynamics",
@@ -743,9 +743,9 @@
   },
   {
    "source": "Embedded Computing Design",
-   "fetched": 100,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Electronic Design",
@@ -1033,7 +1033,7 @@
    "source": "Johanna Rothman",
    "fetched": 0,
    "recent": 0,
-   "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
+   "error": "URLError: <urlopen error timed out>"
   },
   {
    "source": "Scrum Inc",
@@ -1331,9 +1331,9 @@
   },
   {
    "source": "Graham Cluley",
-   "fetched": 20,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "NotAFeed: Got a web page instead of the feed (page title \"Bot Verification\"); likely a temporary error or bot-check page"
   },
   {
    "source": "Have I Been Pwned breaches",
@@ -1344,7 +1344,7 @@
   {
    "source": "CrowdStrike Blog",
    "fetched": 10,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -1493,9 +1493,9 @@
   },
   {
    "source": "Neowin",
-   "fetched": 0,
-   "recent": 0,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "fetched": 40,
+   "recent": 25,
+   "error": null
   },
   {
    "source": "NIST Cybersecurity Insights",
@@ -1583,9 +1583,9 @@
   },
   {
    "source": "Prajwal Desai",
-   "fetched": 10,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "source": "Adrian Roselli",
@@ -1620,7 +1620,7 @@
   {
    "source": "CNBC Technology",
    "fetched": 30,
-   "recent": 7,
+   "recent": 6,
    "error": null
   },
   {
@@ -1710,7 +1710,7 @@
   {
    "source": "NBC News Tech",
    "fetched": 25,
-   "recent": 6,
+   "recent": 5,
    "error": null
   },
   {
@@ -1865,9 +1865,9 @@
   },
   {
    "source": "Sectigo",
-   "fetched": 3,
-   "recent": 1,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Terence Tao",
@@ -1883,9 +1883,9 @@
   },
   {
    "source": "Calcalist Tech",
-   "fetched": 100,
-   "recent": 19,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Game Developer",
@@ -1937,9 +1937,9 @@
   },
   {
    "source": "Steam news",
-   "fetched": 10,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "source": "AMD GPUOpen",
@@ -2003,9 +2003,9 @@
   },
   {
    "source": "Accessibility news (Google News)",
-   "fetched": 3,
-   "recent": 2,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Microsoft 365 status",
@@ -3042,7 +3042,7 @@
   {
    "source": "Tech Policy Press",
    "fetched": 4285,
-   "recent": 2,
+   "recent": 1,
    "error": null
   },
   {
@@ -3072,6 +3072,92 @@
  ],
  "items": [
   {
+   "id": "baad4067961d",
+   "title": "CVE-2026-161356: DRYTRIX TimeTracker 5.20.0 before 5.23.0 contains an authentication bypass vulnerability in the login() view…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161356",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-29T02:25:34.437000+00:00",
+   "summary": "DRYTRIX TimeTracker 5.20.0 before 5.23.0 contains an authentication bypass vulnerability in the login() view of app/routes/auth.py when AUTH_METHOD is saml. Unauthenticated attackers can send POST /login with a valid username such as admin and no password to obtain an authenticated session for accounts without…",
+   "kind": "cve",
+   "cve": "CVE-2026-161356",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-161356",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "System administration",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "4cbf96fcfc10",
+   "title": "CVE-2026-161355: Tunarr before 2026.12.1 contains an insufficiently protected credentials vulnerability that allows…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161355",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-29T02:25:34.220000+00:00",
+   "summary": "Tunarr before 2026.12.1 contains an insufficiently protected credentials vulnerability that allows unauthenticated attackers to change a media source uri without supplying a new accessToken.",
+   "kind": "cve",
+   "cve": "CVE-2026-161355",
+   "cvss": {
+    "score": 9.2,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-161355",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "e5b8ca18ac80",
+   "title": "CVE-2026-161347: Unmark before 2026.2 contains an SQL injection vulnerability in Plain_Controller::getUserInfo() that allows…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161347",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-29T02:25:32.563000+00:00",
+   "summary": "Unmark before 2026.2 contains an SQL injection vulnerability in Plain_Controller::getUserInfo() that allows unauthenticated attackers to inject SQL through the user_token parameter. Attackers can read any database data, including private bookmarks and password reset tokens, and use reset tokens to take over accounts.",
+   "kind": "cve",
+   "cve": "CVE-2026-161347",
+   "cvss": {
+    "score": 9.3,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-161347",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Databases",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "1b3dce3864be",
+   "title": "Garmin Instinct 3 Solar 50mm rugged smartwatch is now $200 off",
+   "url": "https://www.neowin.net/deals/garmin-instinct-3-solar-drops-to-29999-in-this-40-off-deal/?utm_source=rss",
+   "source": "Neowin",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-29T02:18:02+00:00",
+   "summary": "If you're looking for a watch that can achieve unlimited battery life in certain conditions, check out the Garmin Instict 3 Solar, which is currently on a discount.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ],
+   "outlets": 1.0,
+   "score": 0.9862
+  },
+  {
    "id": "f76234abac8e",
    "title": "Using Merkle trees as a final line of defense (and a challenge!)",
    "url": "https://blog.magnolia-ca.eu/signer/",
@@ -3084,7 +3170,22 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.4962
+   "score": 0.489
+  },
+  {
+   "id": "7ee8c60b0804",
+   "title": "Here are the 10 best features Windows 11 received in 2026",
+   "url": "https://www.neowin.net/news/here-are-the-10-best-features-windows-11-received-in-2026/?utm_source=rss",
+   "source": "Neowin",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-29T02:02:01+00:00",
+   "summary": "Despite all the trouble Windows 11 had this year, Microsoft actually delivered quite a few welcome improvements. Here are the best ones.",
+   "also_covered_by": [],
+   "topics": [
+    "Microsoft & Windows"
+   ],
+   "outlets": 1.0,
+   "score": 0.9711
   },
   {
    "id": "336047790add",
@@ -3099,7 +3200,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.9772
+   "score": 0.963
   },
   {
    "id": "2c3482ee4312",
@@ -3115,7 +3216,7 @@
     "Development"
    ],
    "outlets": 1.0,
-   "score": 0.9772
+   "score": 0.963
   },
   {
    "id": "d1e847aab02e",
@@ -3132,7 +3233,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.9772
+   "score": 0.963
   },
   {
    "id": "1d03a7ec9f5b",
@@ -3148,7 +3249,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.9722
+   "score": 0.9581
   },
   {
    "id": "6e27557d147e",
@@ -3165,7 +3266,7 @@
    ],
    "cves": [],
    "outlets": 1.0,
-   "score": 0.9712
+   "score": 0.9571
   },
   {
    "id": "7b5397fcf82c",
@@ -3180,7 +3281,7 @@
     "Game development"
    ],
    "outlets": 1.0,
-   "score": 0.9694
+   "score": 0.9553
   },
   {
    "id": "10b70a1b1880",
@@ -3197,7 +3298,7 @@
    ],
    "cves": [],
    "outlets": 1.0,
-   "score": 0.9693
+   "score": 0.9552
   },
   {
    "id": "765ee2a326f2",
@@ -3213,7 +3314,7 @@
    ],
    "cves": [],
    "outlets": 1.0,
-   "score": 0.9673
+   "score": 0.9533
   },
   {
    "id": "b76f4a1e6678",
@@ -3228,7 +3329,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.4835
+   "score": 0.4764
   },
   {
    "id": "84b861e983ab",
@@ -3252,7 +3353,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.9559
+   "score": 0.942
   },
   {
    "id": "40d74f78daf6",
@@ -3267,7 +3368,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.9538
+   "score": 0.9399
   },
   {
    "id": "038818db1cad",
@@ -3283,7 +3384,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.9411
+   "score": 0.9274
   },
   {
    "id": "3d2199d80106",
@@ -3298,7 +3399,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.4704
+   "score": 0.4635
   },
   {
    "id": "a37c4b687c6d",
@@ -3313,7 +3414,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.4696
+   "score": 0.4628
   },
   {
    "id": "fe5519906ba7",
@@ -3328,7 +3429,7 @@
     "AI"
    ],
    "outlets": 0.5,
-   "score": 0.4502
+   "score": 0.4437
   },
   {
    "id": "e628589146d0",
@@ -3343,7 +3444,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.8943
+   "score": 0.8813
   },
   {
    "id": "f2045e9afba3",
@@ -3358,7 +3459,7 @@
     "Development"
    ],
    "outlets": 0.5,
-   "score": 0.4463
+   "score": 0.4398
   },
   {
    "id": "7a2c01255566",
@@ -3373,7 +3474,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.4461
+   "score": 0.4396
   },
   {
    "id": "5f9b37f9c862",
@@ -3436,7 +3537,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.8892
+   "score": 0.8762
   },
   {
    "id": "981620f22fe4",
@@ -3451,7 +3552,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.8892
+   "score": 0.8762
   },
   {
    "id": "b2b70db693bf",
@@ -3467,7 +3568,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.8892
+   "score": 0.8762
   },
   {
    "id": "c641e922446b",
@@ -3483,7 +3584,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.8892
+   "score": 0.8762
   },
   {
    "id": "e89d1dfefbe5",
@@ -3499,7 +3600,7 @@
     "System administration"
    ],
    "outlets": 1.0,
-   "score": 0.8892
+   "score": 0.8762
   },
   {
    "id": "26267d25097e",
@@ -3514,7 +3615,7 @@
     "Microsoft & Windows"
    ],
    "outlets": 1.0,
-   "score": 0.8892
+   "score": 0.8762
   },
   {
    "id": "3c0829603f4a",
@@ -3529,7 +3630,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.8825
+   "score": 0.8696
   },
   {
    "id": "1c8286e479c5",
@@ -3544,7 +3645,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.881
+   "score": 0.8682
   },
   {
    "id": "aba58c3f7935",
@@ -3559,7 +3660,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.8809
+   "score": 0.8681
   },
   {
    "id": "a1f0207d720b",
@@ -3575,7 +3676,7 @@
     "Development"
    ],
    "outlets": 1.0,
-   "score": 0.8798
+   "score": 0.867
   },
   {
    "id": "d848a17c45bd",
@@ -3590,7 +3691,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.8796
+   "score": 0.8668
   },
   {
    "id": "7984aafb3c8d",
@@ -3605,7 +3706,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.8795
+   "score": 0.8667
   },
   {
    "id": "5be920b2ce74",
@@ -3620,7 +3721,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.8793
+   "score": 0.8665
   },
   {
    "id": "f18a16a77b48",
@@ -3636,7 +3737,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.8766
+   "score": 0.8639
   },
   {
    "id": "670496227fc2",
@@ -3652,7 +3753,7 @@
     "Policy & regulation"
    ],
    "outlets": 1.0,
-   "score": 0.8762
+   "score": 0.8635
   },
   {
    "id": "90253346c85d",
@@ -3668,7 +3769,7 @@
     "Development"
    ],
    "outlets": 1.0,
-   "score": 0.8658
+   "score": 0.8532
   },
   {
    "id": "689bf0d0deb9",
@@ -3683,7 +3784,7 @@
     "Development"
    ],
    "outlets": 1.0,
-   "score": 0.8582
+   "score": 0.8457
   },
   {
    "id": "16b4883614f7",
@@ -3698,7 +3799,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.8522
+   "score": 0.8398
   },
   {
    "id": "cee4318db08c",
@@ -3713,7 +3814,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.4173
+   "score": 0.4113
   },
   {
    "id": "19f3f98774ec",
@@ -3729,7 +3830,7 @@
     "Development"
    ],
    "outlets": 1.0,
-   "score": 0.8315
+   "score": 0.8194
   },
   {
    "id": "7394f1700893",
@@ -3745,7 +3846,7 @@
     "Policy & regulation"
    ],
    "outlets": 1.0,
-   "score": 0.82
+   "score": 0.8081
   },
   {
    "id": "654eeb5af325",
@@ -3760,7 +3861,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.4096
+   "score": 0.4037
   },
   {
    "id": "cdf327fc9e8c",
@@ -3775,7 +3876,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.4037
+   "score": 0.3978
   },
   {
    "id": "00dd5308ba8f",
@@ -3790,7 +3891,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.8004
+   "score": 0.7888
   },
   {
    "id": "ceb3969782cf",
@@ -3805,7 +3906,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.4002
+   "score": 0.3944
   },
   {
    "id": "640087ae2e3d",
@@ -3820,7 +3921,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.7958
+   "score": 0.7842
   },
   {
    "id": "e10505f5635b",
@@ -4021,7 +4122,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.7946
+   "score": 0.7831
   },
   {
    "id": "fb1dc8713324",
@@ -4036,7 +4137,7 @@
     "Vulnerabilities & patches"
    ],
    "outlets": 1.0,
-   "score": 0.7938
+   "score": 0.7822
   },
   {
    "id": "2b13c1caf71e",
@@ -4051,7 +4152,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.7922
+   "score": 0.7807
   },
   {
    "id": "3222956589fe",
@@ -4066,7 +4167,7 @@
     "Development"
    ],
    "outlets": 0.5,
-   "score": 0.3954
+   "score": 0.3896
   },
   {
    "id": "73f70141773d",
@@ -4081,7 +4182,7 @@
     "Policy & regulation"
    ],
    "outlets": 1.0,
-   "score": 0.7897
+   "score": 0.7782
   },
   {
    "id": "5bb0c92a476f",
@@ -4096,7 +4197,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.7897
+   "score": 0.7782
   },
   {
    "id": "8ab70bb03a0d",
@@ -4111,7 +4212,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.3919
+   "score": 0.3862
   },
   {
    "id": "44b89d9f6b0b",
@@ -4126,7 +4227,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.783
+   "score": 0.7716
   },
   {
    "id": "70a59f9b27a6",
@@ -4141,7 +4242,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.7806
+   "score": 0.7693
   },
   {
    "id": "cd3b29de1a5f",
@@ -4156,7 +4257,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.3876
+   "score": 0.3819
   },
   {
    "id": "09452bc48f9c",
@@ -4171,7 +4272,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.7694
+   "score": 0.7582
   },
   {
    "id": "cdacaf022345",
@@ -4186,7 +4287,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.3841
+   "score": 0.3785
   },
   {
    "id": "d7d0253fd6f7",
@@ -4201,7 +4302,7 @@
     "Development"
    ],
    "outlets": 1.0,
-   "score": 0.7657
+   "score": 0.7546
   },
   {
    "id": "2a48b3e683c2",
@@ -4216,7 +4317,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.3788
+   "score": 0.3732
   },
   {
    "id": "dbc77f590dfa",
@@ -4232,7 +4333,7 @@
     "Development"
    ],
    "outlets": 1.0,
-   "score": 0.754
+   "score": 0.7431
   },
   {
    "id": "c85e105b1eac",
@@ -4247,7 +4348,7 @@
     "Policy & regulation"
    ],
    "outlets": 0.5,
-   "score": 0.3765
+   "score": 0.371
   },
   {
    "id": "3cefd62bddbf",
@@ -4262,7 +4363,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.7482
+   "score": 0.7374
   },
   {
    "id": "cc5e08077108",
@@ -4277,7 +4378,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.3732
+   "score": 0.3677
   },
   {
    "id": "740768174591",
@@ -4292,7 +4393,7 @@
     "Vulnerabilities & patches"
    ],
    "outlets": 1.0,
-   "score": 0.7397
+   "score": 0.7289
   },
   {
    "id": "682bab654c1d",
@@ -4310,7 +4411,7 @@
     "Development"
    ],
    "outlets": 1.0,
-   "score": 0.7375
+   "score": 0.7268
   },
   {
    "id": "748926cbd392",
@@ -4325,7 +4426,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.7369
+   "score": 0.7262
   },
   {
    "id": "58b7d0a8d4b9",
@@ -4340,7 +4441,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.7368
+   "score": 0.7261
   },
   {
    "id": "2cc2989901b9",
@@ -4355,7 +4456,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.7359
+   "score": 0.7252
   },
   {
    "id": "1b9794188798",
@@ -4370,7 +4471,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.7302
+   "score": 0.7196
   },
   {
    "id": "e5ff746777c2",
@@ -4385,7 +4486,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.7279
+   "score": 0.7174
   },
   {
    "id": "7ff74435e1a4",
@@ -4401,7 +4502,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.7258
+   "score": 0.7153
   },
   {
    "id": "db3f02326516",
@@ -4416,7 +4517,7 @@
     "Vulnerabilities & patches"
    ],
    "outlets": 1.0,
-   "score": 0.7232
+   "score": 0.7127
   },
   {
    "id": "0ee1ce9f9388",
@@ -4431,7 +4532,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.3614
+   "score": 0.3561
   },
   {
    "id": "1ade9793ca89",
@@ -4446,7 +4547,7 @@
     "Policy & regulation"
    ],
    "outlets": 0.5,
-   "score": 0.3612
+   "score": 0.3559
   },
   {
    "id": "f0143b45719d",
@@ -4461,7 +4562,7 @@
     "Development"
    ],
    "outlets": 0.5,
-   "score": 0.3602
+   "score": 0.355
   },
   {
    "id": "4534ed39f70b",
@@ -4476,7 +4577,7 @@
     "AI"
    ],
    "outlets": 0.5,
-   "score": 0.36
+   "score": 0.3548
   },
   {
    "id": "6a21c6f1d84f",
@@ -4491,7 +4592,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.3599
+   "score": 0.3546
   },
   {
    "id": "1f67270cae3a",
@@ -4509,7 +4610,7 @@
     "DevOps & SRE"
    ],
    "outlets": 0.5,
-   "score": 0.3598
+   "score": 0.3545
   },
   {
    "id": "80d6537a038f",
@@ -4525,7 +4626,7 @@
     "Pen testing & red team"
    ],
    "outlets": 0.5,
-   "score": 0.3589
+   "score": 0.3537
   },
   {
    "id": "892f73b0636a",
@@ -4540,7 +4641,7 @@
     "Supply chain security"
    ],
    "outlets": 1.0,
-   "score": 0.7164
+   "score": 0.706
   },
   {
    "id": "bfb30e6623c8",
@@ -4555,7 +4656,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.3561
+   "score": 0.3509
   },
   {
    "id": "4cec0e4182fd",
@@ -4570,7 +4671,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.3556
+   "score": 0.3504
   },
   {
    "id": "0eef9dbf88f2",
@@ -4617,7 +4718,7 @@
     "Linux & open source"
    ],
    "outlets": 1.0,
-   "score": 0.8215
+   "score": 0.8095
   },
   {
    "id": "d8b863809ce5",
@@ -4634,7 +4735,7 @@
     "Cloud status"
    ],
    "outlets": 1.0,
-   "score": 0.706
+   "score": 0.6957
   },
   {
    "id": "c47fdff204bd",
@@ -4649,7 +4750,7 @@
     "AI"
    ],
    "outlets": 0.5,
-   "score": 0.353
+   "score": 0.3479
   },
   {
    "id": "63a38dd04285",
@@ -4664,7 +4765,7 @@
     "Linux & open source"
    ],
    "outlets": 1.0,
-   "score": 0.7056
+   "score": 0.6954
   },
   {
    "id": "544e60ba092a",
@@ -4679,7 +4780,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.7034
+   "score": 0.6932
   },
   {
    "id": "96d22f173d77",
@@ -4694,7 +4795,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.7033
+   "score": 0.6931
   },
   {
    "id": "05d2a3ad1cc1",
@@ -4709,7 +4810,7 @@
     "Linux & open source"
    ],
    "outlets": 1.0,
-   "score": 0.7015
+   "score": 0.6913
   },
   {
    "id": "cf5682d05392",
@@ -4724,7 +4825,7 @@
     "Databases"
    ],
    "outlets": 1.0,
-   "score": 0.7002
+   "score": 0.69
   },
   {
    "id": "ffe619cd4b05",
@@ -4739,7 +4840,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.697
+   "score": 0.6869
   },
   {
    "id": "1403b63687d0",
@@ -4756,7 +4857,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.6955
+   "score": 0.6853
   },
   {
    "id": "39a55c4b65cd",
@@ -4771,7 +4872,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.3477
+   "score": 0.3427
   },
   {
    "id": "13ed3187de75",
@@ -4786,7 +4887,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.6955
+   "score": 0.6853
   },
   {
    "id": "a41e1a68bebf",
@@ -4801,7 +4902,7 @@
     "Vulnerabilities & patches"
    ],
    "outlets": 1.0,
-   "score": 0.6952
+   "score": 0.6851
   },
   {
    "id": "78c9d1d9533e",
@@ -4816,7 +4917,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.3461
+   "score": 0.3411
   },
   {
    "id": "db39918ef1f7",
@@ -4832,7 +4933,7 @@
    ],
    "cves": [],
    "outlets": 1.0,
-   "score": 0.6907
+   "score": 0.6807
   },
   {
    "id": "e2333778a880",
@@ -4847,7 +4948,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.3451
+   "score": 0.34
   },
   {
    "id": "a802fb74f532",
@@ -4862,7 +4963,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.6894
+   "score": 0.6794
   },
   {
    "id": "031b028b326e",
@@ -4878,7 +4979,7 @@
     "Policy & regulation"
    ],
    "outlets": 1.0,
-   "score": 0.6888
+   "score": 0.6788
   },
   {
    "id": "00f43aeed659",
@@ -4893,7 +4994,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.344
+   "score": 0.339
   },
   {
    "id": "5761a2dc450a",
@@ -4908,7 +5009,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.6875
+   "score": 0.6775
   },
   {
    "id": "003e1a772aa8",
@@ -4924,7 +5025,7 @@
     "Development"
    ],
    "outlets": 1.0,
-   "score": 0.6862
+   "score": 0.6762
   },
   {
    "id": "37e4c1e42d5e",
@@ -4939,7 +5040,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.6862
+   "score": 0.6762
   },
   {
    "id": "020bf6c7304f",
@@ -4956,7 +5057,7 @@
     "Policy & regulation"
    ],
    "outlets": 1.0,
-   "score": 0.6861
+   "score": 0.6762
   },
   {
    "id": "9db24fa2ec6a",
@@ -4971,7 +5072,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.6835
+   "score": 0.6736
   },
   {
    "id": "d07916855ac0",
@@ -4986,7 +5087,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.3409
+   "score": 0.336
   },
   {
    "id": "2063189fbf20",
@@ -5001,7 +5102,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.6812
+   "score": 0.6713
   },
   {
    "id": "ff35f5b5a199",
@@ -5016,7 +5117,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.6812
+   "score": 0.6713
   },
   {
    "id": "8ba1d283fedd",
@@ -5031,7 +5132,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.3401
+   "score": 0.3351
   },
   {
    "id": "9a95ca207a88",
@@ -5046,7 +5147,7 @@
     "Networking"
    ],
    "outlets": 1.0,
-   "score": 0.6776
+   "score": 0.6678
   },
   {
    "id": "724a1b6f347e",
@@ -5061,7 +5162,7 @@
     "Databases"
    ],
    "outlets": 0.5,
-   "score": 0.3383
+   "score": 0.3334
   },
   {
    "id": "5d856bc5a3bd",
@@ -5086,7 +5187,7 @@
     "AI"
    ],
    "outlets": 2.0,
-   "score": 1.3786
+   "score": 1.3585
   },
   {
    "id": "2111c7684c5b",
@@ -5101,7 +5202,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.6757
+   "score": 0.6658
   },
   {
    "id": "29fc38524ae6",
@@ -5117,7 +5218,7 @@
     "Policy & regulation"
    ],
    "outlets": 1.0,
-   "score": 0.675
+   "score": 0.6652
   },
   {
    "id": "555a67047e05",
@@ -5132,7 +5233,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.3374
+   "score": 0.3325
   },
   {
    "id": "c83fccdc324f",
@@ -5164,7 +5265,7 @@
     "AI"
    ],
    "outlets": 2.5,
-   "score": 1.8043
+   "score": 1.7781
   },
   {
    "id": "cd6e52ff6d82",
@@ -5188,7 +5289,7 @@
     "AI"
    ],
    "outlets": 2.0,
-   "score": 1.5067
+   "score": 1.4848
   },
   {
    "id": "87b131454a36",
@@ -5203,7 +5304,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.6647
+   "score": 0.655
   },
   {
    "id": "56f37b15846f",
@@ -5218,7 +5319,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.662
+   "score": 0.6524
   },
   {
    "id": "e3ab953c8df9",
@@ -5243,7 +5344,7 @@
     "AI"
    ],
    "outlets": 1.5,
-   "score": 1.0662
+   "score": 1.0507
   },
   {
    "id": "c354d21ee96b",
@@ -5259,7 +5360,7 @@
     "Development"
    ],
    "outlets": 1.0,
-   "score": 0.6564
+   "score": 0.6469
   },
   {
    "id": "e2abfa7d8e9c",
@@ -5276,7 +5377,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.6564
+   "score": 0.6469
   },
   {
    "id": "2a7cb7799eac",
@@ -5291,7 +5392,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.6564
+   "score": 0.6469
   },
   {
    "id": "1565bc601899",
@@ -5306,7 +5407,7 @@
     "Ransomware & breaches"
    ],
    "outlets": 1.0,
-   "score": 0.6558
+   "score": 0.6463
   },
   {
    "id": "08682fe14f54",
@@ -5321,7 +5422,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.6538
+   "score": 0.6443
   },
   {
    "id": "b8a46a2bc415",
@@ -5336,7 +5437,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.6533
+   "score": 0.6438
   },
   {
    "id": "025d873f23a2",
@@ -5352,7 +5453,7 @@
     "Endpoint management"
    ],
    "outlets": 1.0,
-   "score": 0.6527
+   "score": 0.6432
   },
   {
    "id": "eb92f4eb7f0c",
@@ -5368,7 +5469,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.6516
+   "score": 0.6421
   },
   {
    "id": "ce73286281f0",
@@ -5383,7 +5484,7 @@
     "Accessibility"
    ],
    "outlets": 1.0,
-   "score": 0.6508
+   "score": 0.6413
   },
   {
    "id": "80eafe1f4f33",
@@ -5398,7 +5499,7 @@
     "ITSM"
    ],
    "outlets": 1.0,
-   "score": 0.6502
+   "score": 0.6408
   },
   {
    "id": "e52a35d256fd",
@@ -5413,7 +5514,7 @@
     "Accessibility"
    ],
    "outlets": 1.0,
-   "score": 0.6452
+   "score": 0.6358
   },
   {
    "id": "dd0a9142e869",
@@ -5429,7 +5530,7 @@
     "Development"
    ],
    "outlets": 1.0,
-   "score": 0.6447
+   "score": 0.6353
   },
   {
    "id": "395610435555",
@@ -5444,7 +5545,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.3218
+   "score": 0.3171
   },
   {
    "id": "7582e0a27e49",
@@ -5461,7 +5562,7 @@
     "Game development"
    ],
    "outlets": 1.0,
-   "score": 0.6435
+   "score": 0.6341
   },
   {
    "id": "83ab2b866d6f",
@@ -5477,7 +5578,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.6405
+   "score": 0.6312
   },
   {
    "id": "febfa3155aac",
@@ -5494,7 +5595,7 @@
     "TLS & PKI"
    ],
    "outlets": 1.0,
-   "score": 0.6384
+   "score": 0.6291
   },
   {
    "id": "179c72e34c4f",
@@ -5509,7 +5610,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.6377
+   "score": 0.6285
   },
   {
    "id": "f4c3b0ff6a88",
@@ -5524,7 +5625,7 @@
     "TLS & PKI"
    ],
    "outlets": 1.0,
-   "score": 0.6372
+   "score": 0.628
   },
   {
    "id": "8a90e117d191",
@@ -5539,7 +5640,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.3183
+   "score": 0.3137
   },
   {
    "id": "c97bc78dd250",
@@ -5554,7 +5655,7 @@
     "Ransomware & breaches"
    ],
    "outlets": 1.0,
-   "score": 0.6341
+   "score": 0.6249
   },
   {
    "id": "93e09ab33e85",
@@ -5619,7 +5720,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.6308
+   "score": 0.6216
   },
   {
    "id": "0c7d126fa3d3",
@@ -5636,7 +5737,7 @@
     "DevOps & SRE"
    ],
    "outlets": 1.0,
-   "score": 0.628
+   "score": 0.6188
   },
   {
    "id": "817bd44eaca5",
@@ -5654,7 +5755,7 @@
     "Networking"
    ],
    "outlets": 1.0,
-   "score": 0.6256
+   "score": 0.6165
   },
   {
    "id": "b7fb7df337b6",
@@ -5669,7 +5770,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.312
+   "score": 0.3075
   },
   {
    "id": "130407778b8e",
@@ -5684,7 +5785,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.6226
+   "score": 0.6135
   },
   {
    "id": "687f88e4c734",
@@ -5699,7 +5800,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.6208
+   "score": 0.6117
   },
   {
    "id": "a6584e321cc8",
@@ -5714,7 +5815,7 @@
     "Microsoft & Windows"
    ],
    "outlets": 1.0,
-   "score": 0.6196
+   "score": 0.6106
   },
   {
    "id": "c9ea186031fd",
@@ -5730,7 +5831,7 @@
     "Policy & regulation"
    ],
    "outlets": 1.0,
-   "score": 0.6196
+   "score": 0.6106
   },
   {
    "id": "fa7477ebe0f6",
@@ -5745,7 +5846,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.6196
+   "score": 0.6106
   },
   {
    "id": "4723a002ee92",
@@ -5762,7 +5863,7 @@
     "DevOps & SRE"
    ],
    "outlets": 1.0,
-   "score": 0.6196
+   "score": 0.6106
   },
   {
    "id": "38249e9081ce",
@@ -5777,7 +5878,7 @@
     "AI"
    ],
    "outlets": 0.5,
-   "score": 0.3098
+   "score": 0.3053
   },
   {
    "id": "3a3677ff719c",
@@ -5792,7 +5893,7 @@
     "Embedded & IoT"
    ],
    "outlets": 1.0,
-   "score": 0.6196
+   "score": 0.6106
   },
   {
    "id": "e38c097f0ae0",
@@ -5807,7 +5908,7 @@
     "TLS & PKI"
    ],
    "outlets": 1.0,
-   "score": 0.6191
+   "score": 0.6101
   },
   {
    "id": "293dfdd87723",
@@ -5822,7 +5923,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.3092
+   "score": 0.3047
   },
   {
    "id": "ee48afa40b26",
@@ -5837,7 +5938,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.3071
+   "score": 0.3027
   },
   {
    "id": "abc773190fcd",
@@ -5852,7 +5953,7 @@
     "Policy & regulation"
    ],
    "outlets": 0.5,
-   "score": 0.3054
+   "score": 0.3009
   },
   {
    "id": "8211c951e821",
@@ -5867,7 +5968,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.6107
+   "score": 0.6018
   },
   {
    "id": "18380f6809eb",
@@ -5883,7 +5984,7 @@
     "Backup & recovery"
    ],
    "outlets": 1.0,
-   "score": 0.6054
+   "score": 0.5965
   },
   {
    "id": "0c85f5150b4f",
@@ -5900,7 +6001,7 @@
     "Supply chain security"
    ],
    "outlets": 1.0,
-   "score": 0.6048
+   "score": 0.5961
   },
   {
    "id": "73e52a189ba8",
@@ -5915,7 +6016,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.6027
+   "score": 0.5939
   },
   {
    "id": "13f2e27d1ad9",
@@ -5930,7 +6031,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.6026
+   "score": 0.5939
   },
   {
    "id": "92c3f03c87eb",
@@ -5954,7 +6055,7 @@
     "General IT"
    ],
    "outlets": 1.5,
-   "score": 1.0156
+   "score": 1.0008
   },
   {
    "id": "9f0d77d14a5a",
@@ -5978,7 +6079,7 @@
     "AI"
    ],
    "outlets": 2.0,
-   "score": 1.2361
+   "score": 1.2181
   },
   {
    "id": "22957e922798",
@@ -5993,7 +6094,7 @@
     "Policy & regulation"
    ],
    "outlets": 1.0,
-   "score": 0.6002
+   "score": 0.5915
   },
   {
    "id": "259f944d8be0",
@@ -6008,7 +6109,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.6002
+   "score": 0.5915
   },
   {
    "id": "20c50e81baa0",
@@ -6023,7 +6124,7 @@
     "Ransomware & breaches"
    ],
    "outlets": 1.0,
-   "score": 0.5996
+   "score": 0.5908
   },
   {
    "id": "88f44e220a5f",
@@ -6038,7 +6139,7 @@
     "Game development"
    ],
    "outlets": 1.0,
-   "score": 0.5995
+   "score": 0.5907
   },
   {
    "id": "c1c7fd0255d8",
@@ -6148,7 +6249,7 @@
     "Development"
    ],
    "outlets": 1.0,
-   "score": 0.5991
+   "score": 0.5903
   },
   {
    "id": "b1f5bb8ea878",
@@ -6163,7 +6264,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.5985
+   "score": 0.5898
   },
   {
    "id": "24aa4a944ae6",
@@ -6178,7 +6279,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.2992
+   "score": 0.2949
   },
   {
    "id": "e2a17479684b",
@@ -6193,7 +6294,7 @@
     "Policy & regulation"
    ],
    "outlets": 0.5,
-   "score": 0.2992
+   "score": 0.2948
   },
   {
    "id": "88f8a0d44499",
@@ -6210,7 +6311,7 @@
     "Policy & regulation"
    ],
    "outlets": 1.0,
-   "score": 0.5979
+   "score": 0.5892
   },
   {
    "id": "142775eb4dd8",
@@ -6225,7 +6326,7 @@
     "Agile & delivery"
    ],
    "outlets": 1.0,
-   "score": 0.5971
+   "score": 0.5884
   },
   {
    "id": "46ce3b5c5472",
@@ -6240,7 +6341,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.5968
+   "score": 0.5881
   },
   {
    "id": "cc794371447f",
@@ -6255,7 +6356,7 @@
     "Policy & regulation"
    ],
    "outlets": 1.0,
-   "score": 0.5933
+   "score": 0.5847
   },
   {
    "id": "336d38b2501d",
@@ -6272,7 +6373,7 @@
     "System administration"
    ],
    "outlets": 1.0,
-   "score": 0.5895
+   "score": 0.581
   },
   {
    "id": "83bccfd65151",
@@ -6288,7 +6389,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.5888
+   "score": 0.5802
   },
   {
    "id": "f16de5463b27",
@@ -6303,7 +6404,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.5871
+   "score": 0.5785
   },
   {
    "id": "919cf138cf12",
@@ -6329,7 +6430,7 @@
     "DevOps & SRE"
    ],
    "outlets": 1.5,
-   "score": 1.2389
+   "score": 1.2209
   },
   {
    "id": "7eaa7eb58abd",
@@ -6346,7 +6447,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.5852
+   "score": 0.5767
   },
   {
    "id": "c3783fcb935d",
@@ -6361,7 +6462,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.585
+   "score": 0.5765
   },
   {
    "id": "9ab535bd3b5d",
@@ -6376,7 +6477,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.2924
+   "score": 0.2882
   },
   {
    "id": "7d68c1486173",
@@ -6391,7 +6492,7 @@
     "Identity & access"
    ],
    "outlets": 1.0,
-   "score": 0.5848
+   "score": 0.5763
   },
   {
    "id": "81d7b07c50c6",
@@ -6406,7 +6507,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.5846
+   "score": 0.5761
   },
   {
    "id": "93a38e838dc9",
@@ -6422,7 +6523,7 @@
     "Databases"
    ],
    "outlets": 1.0,
-   "score": 0.5843
+   "score": 0.5758
   },
   {
    "id": "50b6e3da1bb0",
@@ -6437,7 +6538,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.5838
+   "score": 0.5753
   },
   {
    "id": "f6f041806159",
@@ -6452,7 +6553,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.5837
+   "score": 0.5752
   },
   {
    "id": "be6a1558db0b",
@@ -6467,7 +6568,7 @@
     "ITSM"
    ],
    "outlets": 1.0,
-   "score": 0.5837
+   "score": 0.5752
   },
   {
    "id": "50cbf3fdf395",
@@ -6482,7 +6583,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.5831
+   "score": 0.5746
   },
   {
    "id": "0e56fd330ecc",
@@ -6497,7 +6598,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.5821
+   "score": 0.5737
   },
   {
    "id": "c2f0c56c57f7",
@@ -6515,7 +6616,7 @@
     "Development"
    ],
    "outlets": 1.0,
-   "score": 0.5815
+   "score": 0.573
   },
   {
    "id": "844d796ff9b9",
@@ -6530,7 +6631,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.5809
+   "score": 0.5724
   },
   {
    "id": "3fc564507c07",
@@ -6545,7 +6646,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.2904
+   "score": 0.2862
   },
   {
    "id": "e64703ba53f0",
@@ -6561,7 +6662,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.5802
+   "score": 0.5717
   },
   {
    "id": "4531c517be55",
@@ -6576,7 +6677,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.5798
+   "score": 0.5713
   },
   {
    "id": "35a5397b69ac",
@@ -6592,7 +6693,7 @@
     "Game development"
    ],
    "outlets": 1.0,
-   "score": 0.5792
+   "score": 0.5708
   },
   {
    "id": "52359c578c73",
@@ -6607,7 +6708,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.5792
+   "score": 0.5708
   },
   {
    "id": "f63f463cd750",
@@ -6622,7 +6723,7 @@
     "TLS & PKI"
    ],
    "outlets": 1.0,
-   "score": 0.5781
+   "score": 0.5697
   },
   {
    "id": "b312e68e8a3c",
@@ -6637,7 +6738,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.578
+   "score": 0.5695
   },
   {
    "id": "352a7ef0228a",
@@ -6652,7 +6753,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.5779
+   "score": 0.5695
   },
   {
    "id": "6a4479715787",
@@ -6667,7 +6768,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.5775
+   "score": 0.5691
   },
   {
    "id": "8aadd59b9e68",
@@ -6683,7 +6784,7 @@
     "Embedded & IoT"
    ],
    "outlets": 1.0,
-   "score": 0.5775
+   "score": 0.5691
   },
   {
    "id": "6618ed31b53f",
@@ -6699,7 +6800,7 @@
     "Databases"
    ],
    "outlets": 1.0,
-   "score": 0.5773
+   "score": 0.5689
   },
   {
    "id": "446e1f524b89",
@@ -6714,7 +6815,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.5772
+   "score": 0.5688
   },
   {
    "id": "d9a283849d38",
@@ -6738,7 +6839,7 @@
     "Ransomware & breaches"
    ],
    "outlets": 2.0,
-   "score": 1.1562
+   "score": 1.1394
   },
   {
    "id": "5346b7537227",
@@ -6753,7 +6854,7 @@
     "Policy & regulation"
    ],
    "outlets": 1.0,
-   "score": 0.5753
+   "score": 0.5669
   },
   {
    "id": "2e6854704d36",
@@ -6770,7 +6871,7 @@
     "Policy & regulation"
    ],
    "outlets": 1.0,
-   "score": 0.5748
+   "score": 0.5664
   },
   {
    "id": "0933f91ec2d8",
@@ -6785,7 +6886,7 @@
     "Ransomware & breaches"
    ],
    "outlets": 1.0,
-   "score": 0.5744
+   "score": 0.566
   },
   {
    "id": "4dbf2d4f440d",
@@ -6800,7 +6901,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.5742
+   "score": 0.5659
   },
   {
    "id": "fad3b564db6c",
@@ -6815,7 +6916,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.2868
+   "score": 0.2827
   },
   {
    "id": "9a5893e4fa9f",
@@ -6830,7 +6931,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.5734
+   "score": 0.565
   },
   {
    "id": "fd29f10ad44c",
@@ -6845,7 +6946,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.5733
+   "score": 0.565
   },
   {
    "id": "523e38bd3bbe",
@@ -6860,7 +6961,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.5726
+   "score": 0.5642
   },
   {
    "id": "78ac16a2760e",
@@ -6875,7 +6976,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.572
+   "score": 0.5637
   },
   {
    "id": "2ce6c34d201e",
@@ -6890,7 +6991,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.5682
+   "score": 0.5599
   },
   {
    "id": "9077f78836cd",
@@ -6905,7 +7006,7 @@
     "AI"
    ],
    "outlets": 0.5,
-   "score": 0.284
+   "score": 0.2798
   },
   {
    "id": "c060963d14da",
@@ -6920,7 +7021,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.5675
+   "score": 0.5592
   },
   {
    "id": "9a1e48027e23",
@@ -6939,7 +7040,7 @@
     "Identity & access"
    ],
    "outlets": 1.0,
-   "score": 0.5669
+   "score": 0.5586
   },
   {
    "id": "ed97eebce0c8",
@@ -6954,7 +7055,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.5643
+   "score": 0.5561
   },
   {
    "id": "8170d75dab0e",
@@ -6969,7 +7070,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.5636
+   "score": 0.5554
   },
   {
    "id": "f68b4e3c3dfb",
@@ -7237,7 +7338,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.2812
+   "score": 0.2771
   },
   {
    "id": "e1cf5bddb341",
@@ -7252,7 +7353,7 @@
     "Cloud & infrastructure"
    ],
    "outlets": 1.0,
-   "score": 0.5617
+   "score": 0.5535
   },
   {
    "id": "b5298dc3fac0",
@@ -7276,7 +7377,7 @@
     "General IT"
    ],
    "outlets": 1.5,
-   "score": 0.8535
+   "score": 0.8411
   },
   {
    "id": "d7bb14067db2",
@@ -7291,7 +7392,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.5576
+   "score": 0.5495
   },
   {
    "id": "9b7b9b9f1b1d",
@@ -7309,7 +7410,7 @@
     "Identity & access"
    ],
    "outlets": 1.0,
-   "score": 0.557
+   "score": 0.5489
   },
   {
    "id": "79314947bbb5",
@@ -7327,7 +7428,7 @@
     "Supply chain security"
    ],
    "outlets": 1.0,
-   "score": 0.5546
+   "score": 0.5465
   },
   {
    "id": "d144a079b0e4",
@@ -7343,7 +7444,7 @@
     "Policy & regulation"
    ],
    "outlets": 1.0,
-   "score": 0.5541
+   "score": 0.5461
   },
   {
    "id": "92f29ccc638d",
@@ -7358,7 +7459,7 @@
     "Networking"
    ],
    "outlets": 1.0,
-   "score": 0.553
+   "score": 0.545
   },
   {
    "id": "4890372225dd",
@@ -7374,7 +7475,7 @@
     "Linux & open source"
    ],
    "outlets": 1.0,
-   "score": 0.5525
+   "score": 0.5445
   },
   {
    "id": "55f3299329e6",
@@ -7389,7 +7490,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.5525
+   "score": 0.5445
   },
   {
    "id": "dec7c6929b40",
@@ -7405,7 +7506,7 @@
     "Identity & access"
    ],
    "outlets": 1.0,
-   "score": 0.5524
+   "score": 0.5444
   },
   {
    "id": "ae808d776194",
@@ -7420,7 +7521,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.5523
+   "score": 0.5443
   },
   {
    "id": "26a265d1a5f1",
@@ -7435,7 +7536,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.552
+   "score": 0.544
   },
   {
    "id": "fd9c32f41659",
@@ -7451,7 +7552,7 @@
     "Networking"
    ],
    "outlets": 1.0,
-   "score": 0.552
+   "score": 0.544
   },
   {
    "id": "0a54398d5b39",
@@ -7467,7 +7568,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.552
+   "score": 0.544
   },
   {
    "id": "1710eb37c656",
@@ -7482,7 +7583,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.552
+   "score": 0.544
   },
   {
    "id": "1f714b4e0082",
@@ -7497,7 +7598,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.2748
+   "score": 0.2708
   },
   {
    "id": "efc59dfe0a92",
@@ -7512,7 +7613,7 @@
     "AI"
    ],
    "outlets": 0.5,
-   "score": 0.2732
+   "score": 0.2692
   },
   {
    "id": "a177cf95ae74",
@@ -7527,7 +7628,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.5459
+   "score": 0.5379
   },
   {
    "id": "10d1112b02bc",
@@ -7542,7 +7643,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.2716
+   "score": 0.2677
   },
   {
    "id": "72cdde409a96",
@@ -7557,7 +7658,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.271
+   "score": 0.267
   },
   {
    "id": "f1f251c66859",
@@ -7589,7 +7690,7 @@
     "Hardware"
    ],
    "outlets": 2.5,
-   "score": 1.4135
+   "score": 1.3929
   },
   {
    "id": "219b09c6a635",
@@ -7604,7 +7705,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.5415
+   "score": 0.5336
   },
   {
    "id": "9cf159ded2b4",
@@ -7620,7 +7721,7 @@
     "Networking"
    ],
    "outlets": 1.0,
-   "score": 0.5412
+   "score": 0.5333
   },
   {
    "id": "4c2bf6d81e16",
@@ -7635,7 +7736,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.5406
+   "score": 0.5327
   },
   {
    "id": "26fe6e9f362f",
@@ -7652,7 +7753,7 @@
     "Game development"
    ],
    "outlets": 1.0,
-   "score": 0.539
+   "score": 0.5311
   },
   {
    "id": "08ae8c860c1a",
@@ -7668,7 +7769,7 @@
    ],
    "cves": [],
    "outlets": 1.0,
-   "score": 0.5381
+   "score": 0.5302
   },
   {
    "id": "8681e1b4af17",
@@ -7684,7 +7785,7 @@
    ],
    "cves": [],
    "outlets": 1.0,
-   "score": 0.537
+   "score": 0.5292
   },
   {
    "id": "46dfb2539eb9",
@@ -7700,7 +7801,7 @@
     "Agile & delivery"
    ],
    "outlets": 1.0,
-   "score": 0.5366
+   "score": 0.5288
   },
   {
    "id": "b4d071d319ed",
@@ -7715,7 +7816,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.5365
+   "score": 0.5287
   },
   {
    "id": "224d4f728797",
@@ -7730,7 +7831,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.5363
+   "score": 0.5285
   },
   {
    "id": "5bc731050f14",
@@ -7747,7 +7848,7 @@
     "Networking"
    ],
    "outlets": 1.0,
-   "score": 0.5363
+   "score": 0.5285
   },
   {
    "id": "33ce72a9f109",
@@ -7762,7 +7863,7 @@
     "ITSM"
    ],
    "outlets": 1.0,
-   "score": 0.5363
+   "score": 0.5285
   },
   {
    "id": "56a21d39bcc7",
@@ -7786,7 +7887,7 @@
     "Hardware"
    ],
    "outlets": 1.5,
-   "score": 0.9045
+   "score": 0.8914
   },
   {
    "id": "2150466e67ea",
@@ -7802,7 +7903,7 @@
    ],
    "cves": [],
    "outlets": 1.0,
-   "score": 0.536
+   "score": 0.5282
   },
   {
    "id": "da29f59c12fa",
@@ -7817,7 +7918,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.5357
+   "score": 0.5279
   },
   {
    "id": "49d417fade4f",
@@ -7833,7 +7934,7 @@
    ],
    "cves": [],
    "outlets": 1.0,
-   "score": 0.535
+   "score": 0.5273
   },
   {
    "id": "ac0a7d44fd61",
@@ -7849,7 +7950,7 @@
     "Cloud status"
    ],
    "outlets": 1.0,
-   "score": 0.5348
+   "score": 0.527
   },
   {
    "id": "c82ca3c54573",
@@ -7865,7 +7966,7 @@
     "TLS & PKI"
    ],
    "outlets": 1.0,
-   "score": 0.5347
+   "score": 0.527
   },
   {
    "id": "cef15e19a685",
@@ -7880,7 +7981,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.5341
+   "score": 0.5264
   },
   {
    "id": "666d1e687f90",
@@ -7898,7 +7999,7 @@
    ],
    "cves": [],
    "outlets": 1.0,
-   "score": 0.534
+   "score": 0.5263
   },
   {
    "id": "df4b9dea2782",
@@ -7937,7 +8038,7 @@
     }
    },
    "outlets": 1.0,
-   "score": 0.533
+   "score": 0.5252
   },
   {
    "id": "e2fdb383befb",
@@ -7953,7 +8054,7 @@
    ],
    "cves": [],
    "outlets": 1.0,
-   "score": 0.532
+   "score": 0.5242
   },
   {
    "id": "6bb27dc60f06",
@@ -7969,7 +8070,7 @@
    ],
    "cves": [],
    "outlets": 1.0,
-   "score": 0.5308
+   "score": 0.5231
   },
   {
    "id": "3bce526a7dc0",
@@ -7984,7 +8085,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.2652
+   "score": 0.2613
   },
   {
    "id": "afdd775ae4d9",
@@ -8067,7 +8168,7 @@
    ],
    "cves": [],
    "outlets": 1.0,
-   "score": 0.5298
+   "score": 0.5221
   },
   {
    "id": "565a5b5f5229",
@@ -8091,7 +8192,7 @@
     "Databases"
    ],
    "outlets": 2.0,
-   "score": 1.0589
+   "score": 1.0435
   },
   {
    "id": "96151000827d",
@@ -8107,7 +8208,7 @@
    ],
    "cves": [],
    "outlets": 1.0,
-   "score": 0.5288
+   "score": 0.5211
   },
   {
    "id": "0a087c821152",
@@ -8122,7 +8223,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.5286
+   "score": 0.5209
   },
   {
    "id": "f50f3f2e34c6",
@@ -8139,7 +8240,7 @@
     "DevOps & SRE"
    ],
    "outlets": 0.5,
-   "score": 0.2642
+   "score": 0.2603
   },
   {
    "id": "d328b7aabc14",
@@ -8155,7 +8256,7 @@
    ],
    "cves": [],
    "outlets": 1.0,
-   "score": 0.5279
+   "score": 0.5202
   },
   {
    "id": "f7ebecdcb3f4",
@@ -8170,7 +8271,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.2639
+   "score": 0.2601
   },
   {
    "id": "8d750b266973",
@@ -8185,7 +8286,7 @@
     "Cloud & infrastructure"
    ],
    "outlets": 1.0,
-   "score": 0.5276
+   "score": 0.5199
   },
   {
    "id": "8950de45d920",
@@ -8201,7 +8302,7 @@
    ],
    "cves": [],
    "outlets": 1.0,
-   "score": 0.5268
+   "score": 0.5191
   },
   {
    "id": "b4860ef8b9fc",
@@ -8217,7 +8318,7 @@
    ],
    "cves": [],
    "outlets": 1.0,
-   "score": 0.5258
+   "score": 0.5181
   },
   {
    "id": "a92ed5e6d98d",
@@ -8232,7 +8333,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.5251
+   "score": 0.5174
   },
   {
    "id": "0119303cab09",
@@ -8247,7 +8348,7 @@
     "Vulnerabilities & patches"
    ],
    "outlets": 1.0,
-   "score": 0.525
+   "score": 0.5173
   },
   {
    "id": "d1de3d720cb8",
@@ -8263,7 +8364,7 @@
     "System administration"
    ],
    "outlets": 1.0,
-   "score": 0.5249
+   "score": 0.5173
   },
   {
    "id": "cd9072db7254",
@@ -8278,7 +8379,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.524
+   "score": 0.5164
   },
   {
    "id": "77d75e908901",
@@ -8303,7 +8404,7 @@
     "TLS & PKI"
    ],
    "outlets": 2.0,
-   "score": 1.3389
+   "score": 1.3194
   },
   {
    "id": "cbbeb6328f47",
@@ -8319,7 +8420,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.5235
+   "score": 0.5159
   },
   {
    "id": "71e41627d6af",
@@ -8337,7 +8438,7 @@
     "Identity & access"
    ],
    "outlets": 1.0,
-   "score": 0.5234
+   "score": 0.5158
   },
   {
    "id": "26ae52f5f270",
@@ -8352,7 +8453,7 @@
     "Vulnerabilities & patches"
    ],
    "outlets": 1.0,
-   "score": 0.5223
+   "score": 0.5147
   },
   {
    "id": "653c0a8190c7",
@@ -8370,7 +8471,7 @@
     "TLS & PKI"
    ],
    "outlets": 1.0,
-   "score": 0.5214
+   "score": 0.5138
   },
   {
    "id": "c0fd037ba0b5",
@@ -8395,7 +8496,7 @@
     }
    },
    "outlets": 1.0,
-   "score": 0.5212
+   "score": 0.5136
   },
   {
    "id": "c86209dea419",
@@ -8411,7 +8512,7 @@
     "Threats & malware"
    ],
    "outlets": 1.0,
-   "score": 0.5211
+   "score": 0.5135
   },
   {
    "id": "e4f45ab82bef",
@@ -8426,7 +8527,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.521
+   "score": 0.5135
   },
   {
    "id": "8de75756fa30",
@@ -8474,7 +8575,7 @@
     "AI"
    ],
    "outlets": 5.0,
-   "score": 2.8352
+   "score": 2.794
   },
   {
    "id": "0ffa5ea050a7",
@@ -8489,7 +8590,7 @@
     "Identity & access"
    ],
    "outlets": 1.0,
-   "score": 0.521
+   "score": 0.5134
   },
   {
    "id": "5874abf4abcb",
@@ -8505,7 +8606,7 @@
     "Networking"
    ],
    "outlets": 1.0,
-   "score": 0.521
+   "score": 0.5134
   },
   {
    "id": "ebd7085f2674",
@@ -8521,7 +8622,7 @@
     "DevOps & SRE"
    ],
    "outlets": 1.0,
-   "score": 0.521
+   "score": 0.5134
   },
   {
    "id": "4c42898c9a12",
@@ -8536,7 +8637,7 @@
     "Cloud & infrastructure"
    ],
    "outlets": 1.0,
-   "score": 0.521
+   "score": 0.5134
   },
   {
    "id": "1f414ce96535",
@@ -8551,7 +8652,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.5209
+   "score": 0.5134
   },
   {
    "id": "7300b8df369e",
@@ -8566,7 +8667,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.519
+   "score": 0.5115
   },
   {
    "id": "d4d9c8ad92f6",
@@ -8581,7 +8682,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.5185
+   "score": 0.511
   },
   {
    "id": "51ebb8d86ea5",
@@ -8596,7 +8697,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.5175
+   "score": 0.51
   },
   {
    "id": "44abdfee4bc2",
@@ -8612,7 +8713,7 @@
     "Ransomware & breaches"
    ],
    "outlets": 1.0,
-   "score": 0.5162
+   "score": 0.5087
   },
   {
    "id": "e7b8bbd98fd5",
@@ -8627,7 +8728,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.2581
+   "score": 0.2543
   },
   {
    "id": "e25fe37d262e",
@@ -8643,7 +8744,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.516
+   "score": 0.5085
   },
   {
    "id": "7d4bb8c47898",
@@ -8658,7 +8759,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.5139
+   "score": 0.5065
   },
   {
    "id": "777d214dbed7",
@@ -8674,7 +8775,7 @@
     "Policy & regulation"
    ],
    "outlets": 1.0,
-   "score": 0.5135
+   "score": 0.5061
   },
   {
    "id": "ee03a2330ca4",
@@ -8700,7 +8801,7 @@
     "Networking"
    ],
    "outlets": 2.0,
-   "score": 1.0908
+   "score": 1.0749
   },
   {
    "id": "941e3c49c67b",
@@ -8715,7 +8816,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.2561
+   "score": 0.2524
   },
   {
    "id": "72532303c9b9",
@@ -8732,7 +8833,7 @@
     "Identity & access"
    ],
    "outlets": 1.0,
-   "score": 0.5107
+   "score": 0.5033
   },
   {
    "id": "da73eb191604",
@@ -8747,7 +8848,7 @@
     "Policy & regulation"
    ],
    "outlets": 1.0,
-   "score": 0.5106
+   "score": 0.5032
   },
   {
    "id": "f43be5c49ccf",
@@ -8762,7 +8863,7 @@
     "Policy & regulation"
    ],
    "outlets": 1.0,
-   "score": 0.5101
+   "score": 0.5027
   },
   {
    "id": "dcf013419fb4",
@@ -8779,7 +8880,7 @@
     "Identity & access"
    ],
    "outlets": 1.0,
-   "score": 0.5096
+   "score": 0.5022
   },
   {
    "id": "1a78eb5b4f15",
@@ -8797,7 +8898,7 @@
     "System administration"
    ],
    "outlets": 1.0,
-   "score": 0.5077
+   "score": 0.5003
   },
   {
    "id": "6b72b90c970e",
@@ -8813,7 +8914,7 @@
     "Embedded & IoT"
    ],
    "outlets": 1.0,
-   "score": 0.5071
+   "score": 0.4998
   },
   {
    "id": "c0abe0891eee",
@@ -8828,7 +8929,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.5071
+   "score": 0.4998
   },
   {
    "id": "a24939665b56",
@@ -8843,7 +8944,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.2533
+   "score": 0.2496
   },
   {
    "id": "6c8df53c5065",
@@ -8859,7 +8960,7 @@
     "Game development"
    ],
    "outlets": 1.0,
-   "score": 0.5064
+   "score": 0.499
   },
   {
    "id": "2aa7200c4501",
@@ -8874,7 +8975,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.5062
+   "score": 0.4988
   },
   {
    "id": "54c849906fe9",
@@ -8889,7 +8990,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.5062
+   "score": 0.4988
   },
   {
    "id": "e934e5b4be88",
@@ -8904,7 +9005,7 @@
     "ITSM"
    ],
    "outlets": 1.0,
-   "score": 0.5062
+   "score": 0.4988
   },
   {
    "id": "21c9f39503be",
@@ -8919,7 +9020,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.5062
+   "score": 0.4988
   },
   {
    "id": "cf2349e15397",
@@ -8934,7 +9035,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.5042
+   "score": 0.4969
   },
   {
    "id": "1a75cd92eeec",
@@ -8949,7 +9050,7 @@
     "Microsoft & Windows"
    ],
    "outlets": 1.0,
-   "score": 0.5028
+   "score": 0.4955
   },
   {
    "id": "0b227b8155e4",
@@ -8964,7 +9065,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.2508
+   "score": 0.2471
   },
   {
    "id": "40111d68ff9b",
@@ -9050,7 +9151,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.4991
+   "score": 0.4918
   },
   {
    "id": "90024693ded6",
@@ -9065,7 +9166,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.4989
+   "score": 0.4917
   },
   {
    "id": "fab533abf025",
@@ -9080,7 +9181,7 @@
     "Cloud status"
    ],
    "outlets": 1.0,
-   "score": 0.4988
+   "score": 0.4915
   },
   {
    "id": "6d6b9d17a3a1",
@@ -9098,7 +9199,7 @@
     "Identity & access"
    ],
    "outlets": 1.0,
-   "score": 0.4982
+   "score": 0.491
   },
   {
    "id": "078bcf90df67",
@@ -9113,7 +9214,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.4956
+   "score": 0.4884
   },
   {
    "id": "5119adecda35",
@@ -9128,7 +9229,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.4956
+   "score": 0.4884
   },
   {
    "id": "83ed63d2f824",
@@ -9144,7 +9245,7 @@
     "Forensics & IR"
    ],
    "outlets": 1.0,
-   "score": 0.4941
+   "score": 0.4869
   },
   {
    "id": "12937d703cce",
@@ -9177,7 +9278,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.4976
+   "score": 0.4904
   },
   {
    "id": "7acc3a7aa5f0",
@@ -9192,7 +9293,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.4922
+   "score": 0.4851
   },
   {
    "id": "c1607aa62f7a",
@@ -9209,7 +9310,7 @@
     "Databases"
    ],
    "outlets": 1.0,
-   "score": 0.492
+   "score": 0.4848
   },
   {
    "id": "ea99494b9c3f",
@@ -9227,7 +9328,7 @@
     "DevOps & SRE"
    ],
    "outlets": 1.0,
-   "score": 0.4918
+   "score": 0.4846
   },
   {
    "id": "a75b247d2a73",
@@ -9242,7 +9343,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.4918
+   "score": 0.4846
   },
   {
    "id": "a3b23399a203",
@@ -9257,7 +9358,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.4918
+   "score": 0.4846
   },
   {
    "id": "5ae6b7b8f429",
@@ -9272,7 +9373,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.4918
+   "score": 0.4846
   },
   {
    "id": "4a3cd4f2e274",
@@ -9288,7 +9389,7 @@
     "Databases"
    ],
    "outlets": 1.0,
-   "score": 0.4918
+   "score": 0.4846
   },
   {
    "id": "f15fb7e13e71",
@@ -9304,7 +9405,7 @@
     "DevOps & SRE"
    ],
    "outlets": 1.0,
-   "score": 0.4918
+   "score": 0.4846
   },
   {
    "id": "97aaab849b25",
@@ -9319,7 +9420,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.4918
+   "score": 0.4846
   },
   {
    "id": "a0a453f03025",
@@ -9334,7 +9435,7 @@
     "Ransomware & breaches"
    ],
    "outlets": 1.0,
-   "score": 0.4911
+   "score": 0.484
   },
   {
    "id": "045fd9ef1c85",
@@ -9349,7 +9450,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.4909
+   "score": 0.4838
   },
   {
    "id": "1e27037ff3e7",
@@ -9364,7 +9465,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.4903
+   "score": 0.4832
   },
   {
    "id": "eb8e5027a3f5",
@@ -9380,7 +9481,7 @@
     "Game development"
    ],
    "outlets": 1.0,
-   "score": 0.49
+   "score": 0.4829
   },
   {
    "id": "940090b17a8e",
@@ -9404,7 +9505,7 @@
     "AI"
    ],
    "outlets": 1.5,
-   "score": 0.7745
+   "score": 0.7633
   },
   {
    "id": "ec2bdc6560d2",
@@ -9421,7 +9522,7 @@
     "System administration"
    ],
    "outlets": 1.0,
-   "score": 0.4891
+   "score": 0.482
   },
   {
    "id": "c786582eee5f",
@@ -9437,7 +9538,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.4881
+   "score": 0.481
   },
   {
    "id": "b71a5f6a683d",
@@ -9452,7 +9553,7 @@
     "Microsoft & Windows"
    ],
    "outlets": 1.0,
-   "score": 0.488
+   "score": 0.4809
   },
   {
    "id": "214edd5499ee",
@@ -9468,7 +9569,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.4871
+   "score": 0.48
   },
   {
    "id": "25ec097f9089",
@@ -9483,7 +9584,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.4843
+   "score": 0.4772
   },
   {
    "id": "a3d05e4765b3",
@@ -9498,7 +9599,7 @@
     "Microsoft & Windows"
    ],
    "outlets": 1.0,
-   "score": 0.4842
+   "score": 0.4772
   },
   {
    "id": "99ba3674da2d",
@@ -9513,7 +9614,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.2417
+   "score": 0.2382
   },
   {
    "id": "b3a5f02cf741",
@@ -9569,7 +9670,7 @@
     "General IT"
    ],
    "outlets": 5.5,
-   "score": 3.012
+   "score": 2.9682
   },
   {
    "id": "b6d3259fa7a3",
@@ -9586,7 +9687,7 @@
     "Policy & regulation"
    ],
    "outlets": 1.0,
-   "score": 0.4829
+   "score": 0.4759
   },
   {
    "id": "05d9df22621d",
@@ -9601,7 +9702,7 @@
     "Identity & access"
    ],
    "outlets": 1.0,
-   "score": 0.4823
+   "score": 0.4753
   },
   {
    "id": "051caa595361",
@@ -9616,7 +9717,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.4787
+   "score": 0.4718
   },
   {
    "id": "bc9a940b67d7",
@@ -9632,7 +9733,7 @@
     "System administration"
    ],
    "outlets": 1.0,
-   "score": 0.4773
+   "score": 0.4703
   },
   {
    "id": "59847627a595",
@@ -9647,7 +9748,7 @@
     "AI"
    ],
    "outlets": 0.5,
-   "score": 0.2377
+   "score": 0.2343
   },
   {
    "id": "a7421e4fbf31",
@@ -9663,7 +9764,7 @@
     "Hardware"
    ],
    "outlets": 0.5,
-   "score": 0.2377
+   "score": 0.2343
   },
   {
    "id": "6283f00f9ff6",
@@ -9679,7 +9780,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.4753
+   "score": 0.4684
   },
   {
    "id": "3bddc6d7b424",
@@ -9695,7 +9796,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.4732
+   "score": 0.4663
   },
   {
    "id": "af9a90a20e19",
@@ -9712,7 +9813,7 @@
     "Databases"
    ],
    "outlets": 1.0,
-   "score": 0.4713
+   "score": 0.4644
   },
   {
    "id": "2ef34d1d76ce",
@@ -9728,7 +9829,7 @@
     "Backup & recovery"
    ],
    "outlets": 1.0,
-   "score": 0.4709
+   "score": 0.4641
   },
   {
    "id": "842e8b66bf8b",
@@ -9743,7 +9844,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.47
+   "score": 0.4632
   },
   {
    "id": "e95d5dcc5302",
@@ -9767,7 +9868,7 @@
     "General IT"
    ],
    "outlets": 1.5,
-   "score": 0.8362
+   "score": 0.824
   },
   {
    "id": "f872b92655f8",
@@ -9784,7 +9885,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.4668
+   "score": 0.4601
   },
   {
    "id": "c31255950974",
@@ -9808,7 +9909,7 @@
     "AI"
    ],
    "outlets": 2.0,
-   "score": 1.1111
+   "score": 1.0949
   },
   {
    "id": "c70401b1931f",
@@ -9823,7 +9924,7 @@
     "Embedded & IoT"
    ],
    "outlets": 1.0,
-   "score": 0.4642
+   "score": 0.4574
   },
   {
    "id": "58845bd0ddd8",
@@ -9838,7 +9939,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.4642
+   "score": 0.4574
   },
   {
    "id": "1b31355d5490",
@@ -9853,7 +9954,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.4642
+   "score": 0.4574
   },
   {
    "id": "b2e8e05b6f5c",
@@ -9868,7 +9969,7 @@
     "Policy & regulation"
    ],
    "outlets": 1.0,
-   "score": 0.4642
+   "score": 0.4574
   },
   {
    "id": "3c156704c244",
@@ -9883,7 +9984,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.4642
+   "score": 0.4574
   },
   {
    "id": "d6ef0c266364",
@@ -9898,7 +9999,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.4642
+   "score": 0.4574
   },
   {
    "id": "da4c0ddcba59",
@@ -9913,7 +10014,7 @@
     "Ransomware & breaches"
    ],
    "outlets": 1.0,
-   "score": 0.4627
+   "score": 0.456
   },
   {
    "id": "37e8046c981e",
@@ -9928,7 +10029,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.4598
+   "score": 0.4531
   },
   {
    "id": "388fd33d94db",
@@ -9943,7 +10044,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.4597
+   "score": 0.453
   },
   {
    "id": "d5cb24db60dc",
@@ -9983,7 +10084,7 @@
     }
    },
    "outlets": 1.0,
-   "score": 0.4579
+   "score": 0.4513
   },
   {
    "id": "473ea33d62d1",
@@ -9998,7 +10099,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.2288
+   "score": 0.2254
   },
   {
    "id": "6803e2b7a538",
@@ -10013,7 +10114,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.4575
+   "score": 0.4509
   },
   {
    "id": "a7d7e940886d",
@@ -10028,7 +10129,7 @@
     "Cloud & infrastructure"
    ],
    "outlets": 1.0,
-   "score": 0.4575
+   "score": 0.4509
   },
   {
    "id": "014f70315948",
@@ -10043,7 +10144,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.2284
+   "score": 0.2251
   },
   {
    "id": "d0d5a3e6a3e7",
@@ -10060,7 +10161,7 @@
     "DevOps & SRE"
    ],
    "outlets": 1.0,
-   "score": 0.4557
+   "score": 0.4491
   },
   {
    "id": "fc4b1a397af4",
@@ -10075,7 +10176,7 @@
     "AI"
    ],
    "outlets": 0.5,
-   "score": 0.2276
+   "score": 0.2243
   },
   {
    "id": "b5ded3646b57",
@@ -10090,7 +10191,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.2268
+   "score": 0.2235
   },
   {
    "id": "08c8bc8e2e75",
@@ -10105,7 +10206,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.4528
+   "score": 0.4462
   },
   {
    "id": "0bc7c1be5f68",
@@ -10121,7 +10222,7 @@
     "Policy & regulation"
    ],
    "outlets": 0.5,
-   "score": 0.2263
+   "score": 0.2231
   },
   {
    "id": "e2687db3e4d8",
@@ -10136,7 +10237,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.4521
+   "score": 0.4455
   },
   {
    "id": "cfe0e0d0c9dd",
@@ -10152,7 +10253,7 @@
     "Policy & regulation"
    ],
    "outlets": 1.0,
-   "score": 0.4516
+   "score": 0.445
   },
   {
    "id": "b4272d45dd05",
@@ -10167,7 +10268,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.451
+   "score": 0.4445
   },
   {
    "id": "dee69ccdbd97",
@@ -10183,7 +10284,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.4509
+   "score": 0.4444
   },
   {
    "id": "111e52eed530",
@@ -10198,7 +10299,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.4509
+   "score": 0.4444
   },
   {
    "id": "f228ba2f6436",
@@ -10213,7 +10314,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.4509
+   "score": 0.4444
   },
   {
    "id": "bd3dada8b617",
@@ -10228,7 +10329,7 @@
     "Ransomware & breaches"
    ],
    "outlets": 1.0,
-   "score": 0.4504
+   "score": 0.4439
   },
   {
    "id": "78fd6b6e40b3",
@@ -10254,7 +10355,7 @@
     "Hardware"
    ],
    "outlets": 2.0,
-   "score": 1.2232
+   "score": 1.2054
   },
   {
    "id": "665b1b985df9",
@@ -10271,7 +10372,7 @@
     "ITSM"
    ],
    "outlets": 1.0,
-   "score": 0.4484
+   "score": 0.4419
   },
   {
    "id": "70c82b26d1d0",
@@ -10295,7 +10396,7 @@
     "General IT"
    ],
    "outlets": 1.5,
-   "score": 0.915
+   "score": 0.9017
   },
   {
    "id": "01d7f646bf8f",
@@ -10313,7 +10414,7 @@
     "Policy & regulation"
    ],
    "outlets": 1.0,
-   "score": 0.4461
+   "score": 0.4396
   },
   {
    "id": "475800fd9864",
@@ -10329,7 +10430,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.4423
+   "score": 0.4359
   },
   {
    "id": "706309c2b23b",
@@ -10345,7 +10446,7 @@
     "Linux & open source"
    ],
    "outlets": 1.0,
-   "score": 0.4418
+   "score": 0.4354
   },
   {
    "id": "901d15b8dcf0",
@@ -10369,7 +10470,7 @@
     "AI"
    ],
    "outlets": 1.5,
-   "score": 0.7241
+   "score": 0.7136
   },
   {
    "id": "937886ff9992",
@@ -10385,7 +10486,7 @@
     "Backup & recovery"
    ],
    "outlets": 1.0,
-   "score": 0.4398
+   "score": 0.4334
   },
   {
    "id": "ef8ecf3107ab",
@@ -10401,7 +10502,7 @@
     "Linux & open source"
    ],
    "outlets": 1.0,
-   "score": 0.4397
+   "score": 0.4333
   },
   {
    "id": "66924267f77c",
@@ -10416,7 +10517,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.4384
+   "score": 0.432
   },
   {
    "id": "fa502ca499fe",
@@ -10431,7 +10532,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.4382
+   "score": 0.4319
   },
   {
    "id": "2bc2be5798fb",
@@ -10448,7 +10549,7 @@
     "DevOps & SRE"
    ],
    "outlets": 1.0,
-   "score": 0.4381
+   "score": 0.4317
   },
   {
    "id": "cbba37d53d11",
@@ -10463,7 +10564,7 @@
     "Backup & recovery"
    ],
    "outlets": 1.0,
-   "score": 0.4381
+   "score": 0.4317
   },
   {
    "id": "acc37c769dd8",
@@ -10479,7 +10580,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.4381
+   "score": 0.4317
   },
   {
    "id": "9f0a968452b8",
@@ -10494,7 +10595,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.4381
+   "score": 0.4317
   },
   {
    "id": "3eb1044f221c",
@@ -10509,7 +10610,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.4381
+   "score": 0.4317
   },
   {
    "id": "fe58b6acde62",
@@ -10551,7 +10652,7 @@
     }
    },
    "outlets": 1.0,
-   "score": 0.4381
+   "score": 0.4317
   },
   {
    "id": "b00665d20cca",
@@ -10592,7 +10693,7 @@
     }
    },
    "outlets": 1.0,
-   "score": 0.4381
+   "score": 0.4317
   },
   {
    "id": "538006770148",
@@ -10645,7 +10746,7 @@
     }
    },
    "outlets": 1.0,
-   "score": 0.4381
+   "score": 0.4317
   },
   {
    "id": "46b1497944c2",
@@ -10660,7 +10761,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.4345
+   "score": 0.4282
   },
   {
    "id": "5d56d8631455",
@@ -10675,7 +10776,7 @@
     "Policy & regulation"
    ],
    "outlets": 1.0,
-   "score": 0.4343
+   "score": 0.428
   },
   {
    "id": "9dc40accd888",
@@ -10691,7 +10792,7 @@
     "Development"
    ],
    "outlets": 1.0,
-   "score": 0.4342
+   "score": 0.4279
   },
   {
    "id": "e9c35453d23d",
@@ -10707,7 +10808,7 @@
     "Game development"
    ],
    "outlets": 1.0,
-   "score": 0.4339
+   "score": 0.4276
   },
   {
    "id": "1484ade36fa3",
@@ -10722,7 +10823,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.4323
+   "score": 0.426
   },
   {
    "id": "73558217ed27",
@@ -10737,7 +10838,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.432
+   "score": 0.4257
   },
   {
    "id": "252875d15aab",
@@ -10752,7 +10853,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.4307
+   "score": 0.4244
   },
   {
    "id": "66d66c08a0d4",
@@ -10784,7 +10885,7 @@
     "Cloud & infrastructure"
    ],
    "outlets": 3.0,
-   "score": 1.6653
+   "score": 1.6411
   },
   {
    "id": "e8f5a3eb4aef",
@@ -10799,7 +10900,7 @@
     "Higher education"
    ],
    "outlets": 1.0,
-   "score": 0.43
+   "score": 0.4237
   },
   {
    "id": "756125e60d00",
@@ -10815,7 +10916,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.4293
+   "score": 0.4231
   },
   {
    "id": "1cc7953e9113",
@@ -10839,7 +10940,7 @@
     "General IT"
    ],
    "outlets": 2.0,
-   "score": 1.2096
+   "score": 1.192
   },
   {
    "id": "e91a20f8eefa",
@@ -10855,7 +10956,7 @@
     "Hardware"
    ],
    "outlets": 0.5,
-   "score": 0.2139
+   "score": 0.2107
   },
   {
    "id": "d8e83d95ffb6",
@@ -10888,7 +10989,7 @@
     }
    },
    "outlets": 1.0,
-   "score": 0.4264
+   "score": 0.4202
   },
   {
    "id": "b230b77779e7",
@@ -10903,7 +11004,7 @@
     "Policy & regulation"
    ],
    "outlets": 1.0,
-   "score": 0.426
+   "score": 0.4199
   },
   {
    "id": "5bfe2416a645",
@@ -10918,7 +11019,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.4256
+   "score": 0.4194
   },
   {
    "id": "84589e98d2f3",
@@ -10934,7 +11035,7 @@
     "Development"
    ],
    "outlets": 1.0,
-   "score": 0.424
+   "score": 0.4178
   },
   {
    "id": "ebe2b6c73048",
@@ -10951,7 +11052,7 @@
     "Game development"
    ],
    "outlets": 1.0,
-   "score": 0.4226
+   "score": 0.4165
   },
   {
    "id": "3e69d0123b58",
@@ -10966,7 +11067,7 @@
     "AI"
    ],
    "outlets": 0.5,
-   "score": 0.2108
+   "score": 0.2077
   },
   {
    "id": "35e7fe8d34dc",
@@ -10982,7 +11083,7 @@
     "Development"
    ],
    "outlets": 1.0,
-   "score": 0.4216
+   "score": 0.4154
   },
   {
    "id": "c673aec25c52",
@@ -11020,7 +11121,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.4203
+   "score": 0.4142
   },
   {
    "id": "1225d52f7aa5",
@@ -11035,7 +11136,7 @@
     "Microsoft & Windows"
    ],
    "outlets": 1.0,
-   "score": 0.4203
+   "score": 0.4142
   },
   {
    "id": "f1cf3ccd038d",
@@ -11060,7 +11161,7 @@
     "Policy & regulation"
    ],
    "outlets": 1.5,
-   "score": 0.9696
+   "score": 0.9555
   },
   {
    "id": "8e44f8f6efe6",
@@ -11075,7 +11176,7 @@
     "Microsoft & Windows"
    ],
    "outlets": 1.0,
-   "score": 0.4191
+   "score": 0.413
   },
   {
    "id": "a2afe7469b2a",
@@ -11090,7 +11191,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.418
+   "score": 0.4119
   },
   {
    "id": "92a15eaca05a",
@@ -11105,7 +11206,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.2087
+   "score": 0.2056
   },
   {
    "id": "fe06cc391c6d",
@@ -11121,7 +11222,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.4171
+   "score": 0.4111
   },
   {
    "id": "57dfde052218",
@@ -11136,7 +11237,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.2085
+   "score": 0.2055
   },
   {
    "id": "e74f430d4467",
@@ -11152,7 +11253,7 @@
     "Development"
    ],
    "outlets": 1.0,
-   "score": 0.4163
+   "score": 0.4103
   },
   {
    "id": "944487472b2e",
@@ -11168,7 +11269,7 @@
     "Development"
    ],
    "outlets": 1.0,
-   "score": 0.4161
+   "score": 0.4101
   },
   {
    "id": "f4ea563426fc",
@@ -11200,7 +11301,7 @@
     }
    },
    "outlets": 1.0,
-   "score": 0.4149
+   "score": 0.4089
   },
   {
    "id": "9566c8114931",
@@ -11217,7 +11318,7 @@
     "Policy & regulation"
    ],
    "outlets": 1.0,
-   "score": 0.4146
+   "score": 0.4086
   },
   {
    "id": "4cfd053dd3b3",
@@ -11232,7 +11333,7 @@
     "Game development"
    ],
    "outlets": 1.0,
-   "score": 0.4139
+   "score": 0.4079
   },
   {
    "id": "45946b4a730b",
@@ -11248,7 +11349,7 @@
     "Pen testing & red team"
    ],
    "outlets": 1.0,
-   "score": 0.4136
+   "score": 0.4076
   },
   {
    "id": "0c2ca3c440dd",
@@ -11265,7 +11366,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.4136
+   "score": 0.4075
   },
   {
    "id": "5ed1cb59762c",
@@ -11280,7 +11381,7 @@
     "Development"
    ],
    "outlets": 1.0,
-   "score": 0.4135
+   "score": 0.4075
   },
   {
    "id": "47e40d23a048",
@@ -11295,7 +11396,7 @@
     "Development"
    ],
    "outlets": 1.0,
-   "score": 0.4135
+   "score": 0.4075
   },
   {
    "id": "fa2262409587",
@@ -11311,7 +11412,7 @@
     "Embedded & IoT"
    ],
    "outlets": 1.0,
-   "score": 0.4135
+   "score": 0.4075
   },
   {
    "id": "157dda479e60",
@@ -11326,7 +11427,7 @@
     "Linux & open source"
    ],
    "outlets": 1.0,
-   "score": 0.4121
+   "score": 0.4061
   },
   {
    "id": "84b2ac2835c7",
@@ -11342,7 +11443,7 @@
     "AI"
    ],
    "outlets": 0.5,
-   "score": 0.2058
+   "score": 0.2028
   },
   {
    "id": "a83a632d6d77",
@@ -11357,7 +11458,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.4104
+   "score": 0.4044
   },
   {
    "id": "8c631c8e7bd1",
@@ -11372,7 +11473,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.2048
+   "score": 0.2018
   },
   {
    "id": "abe59d93bcfa",
@@ -11388,7 +11489,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.4084
+   "score": 0.4024
   },
   {
    "id": "de3f13b52149",
@@ -11421,7 +11522,7 @@
     "Hardware"
    ],
    "outlets": 3.0,
-   "score": 1.5356
+   "score": 1.5133
   },
   {
    "id": "161e93b81721",
@@ -11445,7 +11546,7 @@
     "AI"
    ],
    "outlets": 1.5,
-   "score": 0.6221
+   "score": 0.6131
   },
   {
    "id": "7442a41da8a3",
@@ -11460,7 +11561,7 @@
     "Hardware"
    ],
    "outlets": 0.5,
-   "score": 0.201
+   "score": 0.1981
   },
   {
    "id": "e971694737ff",
@@ -11475,7 +11576,7 @@
     "Vulnerabilities & patches"
    ],
    "outlets": 1.0,
-   "score": 0.4019
+   "score": 0.3961
   },
   {
    "id": "496b5ec87a3c",
@@ -11490,7 +11591,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.3997
+   "score": 0.3939
   },
   {
    "id": "042503b4b8de",
@@ -11505,7 +11606,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.1989
+   "score": 0.196
   },
   {
    "id": "b4bf97cd6063",
@@ -11522,7 +11623,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.3964
+   "score": 0.3906
   },
   {
    "id": "9d76d2b5ee0c",
@@ -11537,7 +11638,7 @@
     "Microsoft & Windows"
    ],
    "outlets": 1.0,
-   "score": 0.3918
+   "score": 0.3861
   },
   {
    "id": "a1f285421280",
@@ -11553,7 +11654,7 @@
     "Development"
    ],
    "outlets": 1.0,
-   "score": 0.3911
+   "score": 0.3854
   },
   {
    "id": "17b637a419f7",
@@ -11568,7 +11669,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.3904
+   "score": 0.3847
   },
   {
    "id": "c1750fc43a2d",
@@ -11583,7 +11684,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.3903
+   "score": 0.3846
   },
   {
    "id": "dae6babe4a64",
@@ -11598,7 +11699,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.3903
+   "score": 0.3846
   },
   {
    "id": "cae799be58bd",
@@ -11613,7 +11714,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.3903
+   "score": 0.3846
   },
   {
    "id": "1b7605a94d01",
@@ -11628,7 +11729,7 @@
     "Higher education"
    ],
    "outlets": 1.0,
-   "score": 0.3903
+   "score": 0.3846
   },
   {
    "id": "c112095b172c",
@@ -11643,7 +11744,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.3893
+   "score": 0.3837
   },
   {
    "id": "df8718254bbd",
@@ -11658,7 +11759,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.3869
+   "score": 0.3813
   },
   {
    "id": "0f1ed323e839",
@@ -11674,7 +11775,7 @@
    ],
    "follow_up_of": "22f3acf175fb",
    "outlets": 1.0,
-   "score": 0.3805
+   "score": 0.375
   },
   {
    "id": "4a0c5ef92b4d",
@@ -11690,7 +11791,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.3769
+   "score": 0.3714
   },
   {
    "id": "03ed791e0948",
@@ -11705,7 +11806,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.1881
+   "score": 0.1853
   },
   {
    "id": "a3934d60b75a",
@@ -11721,7 +11822,7 @@
     "Backup & recovery"
    ],
    "outlets": 1.0,
-   "score": 0.3755
+   "score": 0.37
   },
   {
    "id": "405753e035bf",
@@ -11736,7 +11837,7 @@
     "AI"
    ],
    "outlets": 0.5,
-   "score": 0.187
+   "score": 0.1843
   },
   {
    "id": "56dcd82109b3",
@@ -11753,7 +11854,7 @@
     "Policy & regulation"
    ],
    "outlets": 1.0,
-   "score": 0.374
+   "score": 0.3686
   },
   {
    "id": "228c9267733c",
@@ -11768,7 +11869,7 @@
     "AI"
    ],
    "outlets": 0.5,
-   "score": 0.1866
+   "score": 0.1839
   },
   {
    "id": "76e5d67dc180",
@@ -11784,7 +11885,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.372
+   "score": 0.3666
   },
   {
    "id": "00b3e1b238e3",
@@ -11799,7 +11900,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.1858
+   "score": 0.1831
   },
   {
    "id": "69c4b4789783",
@@ -11814,7 +11915,7 @@
     "AI"
    ],
    "outlets": 0.5,
-   "score": 0.1851
+   "score": 0.1824
   },
   {
    "id": "0d1d9dadc5cb",
@@ -11842,7 +11943,7 @@
     "Policy & regulation"
    ],
    "outlets": 2.0,
-   "score": 1.1342
+   "score": 1.1177
   },
   {
    "id": "fefcfb1c080c",
@@ -11857,7 +11958,7 @@
     "Development"
    ],
    "outlets": 1.0,
-   "score": 0.3688
+   "score": 0.3634
   },
   {
    "id": "b1ee354cd801",
@@ -11872,7 +11973,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.3686
+   "score": 0.3633
   },
   {
    "id": "70c7dbec882a",
@@ -11887,7 +11988,7 @@
     "Reverse engineering"
    ],
    "outlets": 1.0,
-   "score": 0.3686
+   "score": 0.3633
   },
   {
    "id": "9d80d06762bf",
@@ -11902,7 +12003,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.3685
+   "score": 0.3632
   },
   {
    "id": "e03bf48239a2",
@@ -11917,7 +12018,7 @@
     "Development"
    ],
    "outlets": 1.0,
-   "score": 0.3677
+   "score": 0.3623
   },
   {
    "id": "56b870f1e714",
@@ -11932,7 +12033,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.3669
+   "score": 0.3616
   },
   {
    "id": "00581d89d4f0",
@@ -11947,7 +12048,7 @@
     "Microsoft & Windows"
    ],
    "outlets": 1.0,
-   "score": 0.3652
+   "score": 0.3599
   },
   {
    "id": "165a4d5f2a74",
@@ -11963,7 +12064,7 @@
     "Policy & regulation"
    ],
    "outlets": 1.0,
-   "score": 0.3635
+   "score": 0.3582
   },
   {
    "id": "3dbecf4ba00e",
@@ -11979,7 +12080,7 @@
     "Policy & regulation"
    ],
    "outlets": 1.0,
-   "score": 0.3631
+   "score": 0.3579
   },
   {
    "id": "bdf5833cc791",
@@ -11996,7 +12097,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.3629
+   "score": 0.3576
   },
   {
    "id": "9f94c8053d1c",
@@ -12014,7 +12115,7 @@
     "Game development"
    ],
    "outlets": 1.0,
-   "score": 0.3628
+   "score": 0.3575
   },
   {
    "id": "a05fed9bcbba",
@@ -12029,7 +12130,7 @@
     "Development"
    ],
    "outlets": 1.0,
-   "score": 0.3628
+   "score": 0.3575
   },
   {
    "id": "0111dfb89011",
@@ -12065,7 +12166,7 @@
     "DevOps & SRE"
    ],
    "outlets": 3.0,
-   "score": 1.6723
+   "score": 1.648
   },
   {
    "id": "74db29f6c012",
@@ -12080,7 +12181,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.1812
+   "score": 0.1785
   },
   {
    "id": "e653b75c5214",
@@ -12095,7 +12196,7 @@
     "Development"
    ],
    "outlets": 1.0,
-   "score": 0.3621
+   "score": 0.3568
   },
   {
    "id": "0bcc14f3d265",
@@ -12110,7 +12211,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.3617
+   "score": 0.3565
   },
   {
    "id": "a3393f086042",
@@ -12134,7 +12235,7 @@
     "Hardware"
    ],
    "outlets": 2.0,
-   "score": 0.8565
+   "score": 0.8441
   },
   {
    "id": "10e3d9aa412a",
@@ -12149,7 +12250,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.1792
+   "score": 0.1766
   },
   {
    "id": "db2df3a9e3c9",
@@ -12166,7 +12267,7 @@
     "Policy & regulation"
    ],
    "outlets": 1.0,
-   "score": 0.3579
+   "score": 0.3527
   },
   {
    "id": "b2ee6a409c66",
@@ -12182,7 +12283,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.3568
+   "score": 0.3517
   },
   {
    "id": "dd583b7b18be",
@@ -12198,7 +12299,7 @@
     "Forensics & IR"
    ],
    "outlets": 1.0,
-   "score": 0.3559
+   "score": 0.3507
   },
   {
    "id": "6df6fce6a5d6",
@@ -12213,7 +12314,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.3555
+   "score": 0.3503
   },
   {
    "id": "0c62c38113c0",
@@ -12228,7 +12329,7 @@
     "Cloud & infrastructure"
    ],
    "outlets": 1.0,
-   "score": 0.3545
+   "score": 0.3493
   },
   {
    "id": "f89067209b96",
@@ -12245,7 +12346,7 @@
     "Microsoft & Windows"
    ],
    "outlets": 1.0,
-   "score": 0.3542
+   "score": 0.349
   },
   {
    "id": "ce5ddb6b7bed",
@@ -12262,7 +12363,7 @@
     "Development"
    ],
    "outlets": 1.0,
-   "score": 0.3535
+   "score": 0.3483
   },
   {
    "id": "362071b5ebb1",
@@ -12277,7 +12378,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.3528
+   "score": 0.3477
   },
   {
    "id": "591d2b00f7bc",
@@ -12294,7 +12395,7 @@
     "Networking"
    ],
    "outlets": 1.0,
-   "score": 0.3518
+   "score": 0.3467
   },
   {
    "id": "19bbcc5235c6",
@@ -12309,7 +12410,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.3512
+   "score": 0.3461
   },
   {
    "id": "49e30c516877",
@@ -12324,7 +12425,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.3511
+   "score": 0.3459
   },
   {
    "id": "d86e560b713c",
@@ -12339,7 +12440,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.3509
+   "score": 0.3458
   },
   {
    "id": "cf03d036fad2",
@@ -12354,7 +12455,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.3507
+   "score": 0.3456
   },
   {
    "id": "bca8862c3984",
@@ -12369,7 +12470,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.3506
+   "score": 0.3455
   },
   {
    "id": "79402cb96f9a",
@@ -12385,7 +12486,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.3506
+   "score": 0.3455
   },
   {
    "id": "7e8153996109",
@@ -12401,7 +12502,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.3505
+   "score": 0.3454
   },
   {
    "id": "04a1841f3d21",
@@ -12416,7 +12517,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.3502
+   "score": 0.3451
   },
   {
    "id": "408d3778a66b",
@@ -12431,7 +12532,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.3502
+   "score": 0.3451
   },
   {
    "id": "db01044983a3",
@@ -12447,7 +12548,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.3486
+   "score": 0.3435
   },
   {
    "id": "ceeb8b33e29d",
@@ -12462,7 +12563,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.3481
+   "score": 0.343
   },
   {
    "id": "16e6da9f7afe",
@@ -12486,7 +12587,7 @@
     "Threats & malware"
    ],
    "outlets": 1.5,
-   "score": 0.5469
+   "score": 0.5389
   },
   {
    "id": "a8331014a39e",
@@ -12510,7 +12611,7 @@
     "AI"
    ],
    "outlets": 2.0,
-   "score": 1.1317
+   "score": 1.1152
   },
   {
    "id": "1ea05356ae1a",
@@ -12525,7 +12626,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.3477
+   "score": 0.3427
   },
   {
    "id": "4bf415dcbcfd",
@@ -12540,7 +12641,7 @@
     "Higher education"
    ],
    "outlets": 1.0,
-   "score": 0.3476
+   "score": 0.3426
   },
   {
    "id": "b84dc7ff7984",
@@ -12555,7 +12656,7 @@
     "Higher education"
    ],
    "outlets": 1.0,
-   "score": 0.3476
+   "score": 0.3426
   },
   {
    "id": "af36909da36c",
@@ -12572,7 +12673,7 @@
     "Development"
    ],
    "outlets": 1.0,
-   "score": 0.3464
+   "score": 0.3414
   },
   {
    "id": "d549574e0ab7",
@@ -12644,7 +12745,7 @@
     "AI"
    ],
    "outlets": 6.5,
-   "score": 2.8965
+   "score": 2.8544
   },
   {
    "id": "bf229be5eb64",
@@ -12668,7 +12769,7 @@
     "Ransomware & breaches"
    ],
    "outlets": 1.5,
-   "score": 0.5241
+   "score": 0.5165
   },
   {
    "id": "18fd4e93590b",
@@ -12683,7 +12784,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.1705
+   "score": 0.168
   },
   {
    "id": "174b930821be",
@@ -12698,7 +12799,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.1705
+   "score": 0.168
   },
   {
    "id": "d026d5f2b16f",
@@ -12713,7 +12814,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.1703
+   "score": 0.1679
   },
   {
    "id": "ebe12ea806ed",
@@ -12728,7 +12829,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.3398
+   "score": 0.3348
   },
   {
    "id": "f4f75c4fee62",
@@ -12743,7 +12844,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.3378
+   "score": 0.3329
   },
   {
    "id": "e17436cc015d",
@@ -12758,7 +12859,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.3378
+   "score": 0.3329
   },
   {
    "id": "7e39551283f1",
@@ -12773,7 +12874,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.3375
+   "score": 0.3326
   },
   {
    "id": "edcdd6404ebe",
@@ -12789,7 +12890,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.3369
+   "score": 0.332
   },
   {
    "id": "6b897eeed2f2",
@@ -12814,7 +12915,7 @@
     "Development"
    ],
    "outlets": 2.0,
-   "score": 0.7031
+   "score": 0.6929
   },
   {
    "id": "737a57e4663b",
@@ -12859,7 +12960,7 @@
     "Development"
    ],
    "outlets": 1.0,
-   "score": 0.3333
+   "score": 0.3285
   },
   {
    "id": "3cc0118feaae",
@@ -12874,7 +12975,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.3295
+   "score": 0.3247
   },
   {
    "id": "67ab1e15f026",
@@ -12889,7 +12990,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.3279
+   "score": 0.3232
   },
   {
    "id": "351f14a9f98b",
@@ -12905,7 +13006,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.3279
+   "score": 0.3232
   },
   {
    "id": "5e8f0e5d0158",
@@ -12934,7 +13035,7 @@
     "Identity & access"
    ],
    "outlets": 2.0,
-   "score": 0.7426
+   "score": 0.7318
   },
   {
    "id": "0838cd672383",
@@ -12949,7 +13050,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.3279
+   "score": 0.3231
   },
   {
    "id": "29319357d1ee",
@@ -12964,7 +13065,7 @@
     "AI"
    ],
    "outlets": 0.5,
-   "score": 0.1602
+   "score": 0.1579
   },
   {
    "id": "12063c03b267",
@@ -12989,7 +13090,7 @@
     "System administration"
    ],
    "outlets": 2.0,
-   "score": 0.67
+   "score": 0.6603
   },
   {
    "id": "5e1e35f9b7b7",
@@ -13004,7 +13105,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.3172
+   "score": 0.3126
   },
   {
    "id": "f531137d8b21",
@@ -13053,7 +13154,7 @@
     "Backup & recovery"
    ],
    "outlets": 1.0,
-   "score": 0.314
+   "score": 0.3094
   },
   {
    "id": "05d4c7a99456",
@@ -13068,7 +13169,7 @@
     "AI"
    ],
    "outlets": 0.5,
-   "score": 0.1564
+   "score": 0.1541
   },
   {
    "id": "bd12ecead03b",
@@ -13084,7 +13185,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.3116
+   "score": 0.3071
   },
   {
    "id": "503d2d679901",
@@ -13099,7 +13200,7 @@
     "Policy & regulation"
    ],
    "outlets": 1.0,
-   "score": 0.3102
+   "score": 0.3057
   },
   {
    "id": "f7ef36b0d694",
@@ -13115,7 +13216,7 @@
     "Identity & access"
    ],
    "outlets": 1.0,
-   "score": 0.31
+   "score": 0.3055
   },
   {
    "id": "c77997723e8e",
@@ -13130,7 +13231,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.31
+   "score": 0.3054
   },
   {
    "id": "704f1133c670",
@@ -13145,7 +13246,7 @@
     "Game development"
    ],
    "outlets": 1.0,
-   "score": 0.3099
+   "score": 0.3053
   },
   {
    "id": "ebbd21dbb85f",
@@ -13178,7 +13279,7 @@
     "Networking"
    ],
    "outlets": 2.5,
-   "score": 0.8979
+   "score": 0.8849
   },
   {
    "id": "d85f8325dbf0",
@@ -13202,7 +13303,7 @@
     "General IT"
    ],
    "outlets": 2.0,
-   "score": 0.8933
+   "score": 0.8803
   },
   {
    "id": "b9487b52107f",
@@ -13217,7 +13318,7 @@
     "Ransomware & breaches"
    ],
    "outlets": 1.0,
-   "score": 0.3042
+   "score": 0.2998
   },
   {
    "id": "a3ee3ad16a8b",
@@ -13233,7 +13334,7 @@
    ],
    "follow_up_of": "1e5e5fc74eb2",
    "outlets": 0.5,
-   "score": 0.1512
+   "score": 0.149
   },
   {
    "id": "ffdce0451462",
@@ -13248,7 +13349,7 @@
     "AI"
    ],
    "outlets": 0.5,
-   "score": 0.1511
+   "score": 0.1489
   },
   {
    "id": "594086fc74dd",
@@ -13263,7 +13364,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.3011
+   "score": 0.2967
   },
   {
    "id": "fea7f6038b14",
@@ -13278,7 +13379,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.3007
+   "score": 0.2963
   },
   {
    "id": "d267355bd59e",
@@ -13388,7 +13489,7 @@
     "Policy & regulation"
    ],
    "outlets": 0.5,
-   "score": 0.1476
+   "score": 0.1455
   },
   {
    "id": "9eb57b800376",
@@ -13412,7 +13513,7 @@
     "Hardware"
    ],
    "outlets": 2.0,
-   "score": 0.8467
+   "score": 0.8343
   },
   {
    "id": "d884a8a05f27",
@@ -13427,7 +13528,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.2938
+   "score": 0.2895
   },
   {
    "id": "5f1d6312a91d",
@@ -13442,7 +13543,7 @@
     "DevOps & SRE"
    ],
    "outlets": 1.0,
-   "score": 0.2935
+   "score": 0.2892
   },
   {
    "id": "7ef0fda18596",
@@ -13457,7 +13558,7 @@
     "Linux & open source"
    ],
    "outlets": 0.5,
-   "score": 0.1466
+   "score": 0.1444
   },
   {
    "id": "908b42877351",
@@ -13472,7 +13573,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.2927
+   "score": 0.2884
   },
   {
    "id": "80ae2794fa7a",
@@ -13487,7 +13588,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.2925
+   "score": 0.2883
   },
   {
    "id": "022d36d5e6e5",
@@ -13502,7 +13603,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.2924
+   "score": 0.2882
   },
   {
    "id": "5f788e69d234",
@@ -13517,7 +13618,7 @@
     "Cloud & infrastructure"
    ],
    "outlets": 0.5,
-   "score": 0.1452
+   "score": 0.1431
   },
   {
    "id": "4e566bef8e24",
@@ -13532,7 +13633,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.2868
+   "score": 0.2827
   },
   {
    "id": "21c4d14e6093",
@@ -13547,7 +13648,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.1433
+   "score": 0.1413
   },
   {
    "id": "b8ecf05da1d9",
@@ -13590,7 +13691,7 @@
     "Development"
    ],
    "outlets": 4.0,
-   "score": 1.6254
+   "score": 1.6018
   },
   {
    "id": "c424dcb3301b",
@@ -13605,7 +13706,7 @@
     "Accessibility"
    ],
    "outlets": 1.0,
-   "score": 0.2844
+   "score": 0.2803
   },
   {
    "id": "547a6b0cc0f4",
@@ -13621,7 +13722,7 @@
     "Higher education"
    ],
    "outlets": 0.5,
-   "score": 0.142
+   "score": 0.14
   },
   {
    "id": "450857ddf630",
@@ -13636,7 +13737,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.2841
+   "score": 0.2799
   },
   {
    "id": "95be862587d2",
@@ -13661,7 +13762,7 @@
     "AI"
    ],
    "outlets": 1.5,
-   "score": 0.4241
+   "score": 0.4179
   },
   {
    "id": "a46a6168a798",
@@ -13677,7 +13778,7 @@
     "Microsoft & Windows"
    ],
    "outlets": 1.0,
-   "score": 0.2814
+   "score": 0.2773
   },
   {
    "id": "b8aaf10bdcf3",
@@ -13773,7 +13874,7 @@
     "Identity & access"
    ],
    "outlets": 2.0,
-   "score": 0.6314
+   "score": 0.6223
   },
   {
    "id": "1fb010730d1a",
@@ -13788,7 +13889,7 @@
     "Cloud status"
    ],
    "outlets": 1.0,
-   "score": 0.2797
+   "score": 0.2757
   },
   {
    "id": "8f2ee31f4791",
@@ -13803,7 +13904,7 @@
     "Hardware"
    ],
    "outlets": 1.0,
-   "score": 0.2761
+   "score": 0.2721
   },
   {
    "id": "daa9afdc49cb",
@@ -13818,7 +13919,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.1377
+   "score": 0.1357
   },
   {
    "id": "923b27a3dfc4",
@@ -13833,7 +13934,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.1375
+   "score": 0.1355
   },
   {
    "id": "5994b3868261",
@@ -13848,7 +13949,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.1373
+   "score": 0.1353
   },
   {
    "id": "e0e651f89c24",
@@ -13864,7 +13965,7 @@
     "Pen testing & red team"
    ],
    "outlets": 1.0,
-   "score": 0.2732
+   "score": 0.2692
   },
   {
    "id": "fbba19c6832d",
@@ -13888,7 +13989,7 @@
     "Higher education"
    ],
    "outlets": 1.5,
-   "score": 0.8021
+   "score": 0.7904
   },
   {
    "id": "6350f3781f98",
@@ -13904,7 +14005,7 @@
     "DevOps & SRE"
    ],
    "outlets": 0.5,
-   "score": 0.1356
+   "score": 0.1337
   },
   {
    "id": "188e33f91a22",
@@ -13919,7 +14020,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.2695
+   "score": 0.2656
   },
   {
    "id": "bdf3011b046c",
@@ -13934,7 +14035,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.2693
+   "score": 0.2653
   },
   {
    "id": "d2c92d3e138d",
@@ -13953,7 +14054,7 @@
     "Identity & access"
    ],
    "outlets": 1.0,
-   "score": 0.269
+   "score": 0.2651
   },
   {
    "id": "ed2bbdf87589",
@@ -13968,7 +14069,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.1332
+   "score": 0.1313
   },
   {
    "id": "76e00db17185",
@@ -14006,7 +14107,7 @@
     "AI"
    ],
    "outlets": 1.0,
-   "score": 0.265
+   "score": 0.2612
   },
   {
    "id": "6c95b38cd953",
@@ -14021,7 +14122,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.1325
+   "score": 0.1305
   },
   {
    "id": "c206799fb365",
@@ -14037,7 +14138,7 @@
    ],
    "follow_up_of": "1e5e5fc74eb2",
    "outlets": 0.5,
-   "score": 0.1315
+   "score": 0.1296
   },
   {
    "id": "205964596f52",
@@ -14078,7 +14179,7 @@
     }
    },
    "outlets": 2.0,
-   "score": 0.5233
+   "score": 0.5156
   },
   {
    "id": "25d032fa7a60",
@@ -14093,7 +14194,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.2606
+   "score": 0.2568
   },
   {
    "id": "dacc5e3bd5e0",
@@ -14109,7 +14210,7 @@
     "AI"
    ],
    "outlets": 0.5,
-   "score": 0.1303
+   "score": 0.1284
   },
   {
    "id": "5885f4111c95",
@@ -14124,7 +14225,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.1301
+   "score": 0.1282
   },
   {
    "id": "1e5e5fc74eb2",
@@ -14231,7 +14332,7 @@
     }
    ],
    "outlets": 9.5,
-   "score": 3.966
+   "score": 3.9083
   },
   {
    "id": "fb98b9d6c032",
@@ -14247,7 +14348,7 @@
     "Policy & regulation"
    ],
    "outlets": 0.5,
-   "score": 0.1284
+   "score": 0.1265
   },
   {
    "id": "51d8bfedd670",
@@ -14262,7 +14363,7 @@
     "General IT"
    ],
    "outlets": 0.5,
-   "score": 0.128
+   "score": 0.1262
   },
   {
    "id": "50b896db0f28",
@@ -14277,7 +14378,7 @@
     "General IT"
    ],
    "outlets": 1.0,
-   "score": 0.2555
+   "score": 0.2518
   },
   {
    "id": "522784e822cb",
@@ -14292,147 +14393,7 @@
     "AI"
    ],
    "outlets": 0.5,
-   "score": 0.1274
-  },
-  {
-   "id": "5837efec41d7",
-   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-   "source": "Hacker News",
-   "source_category": "Development",
-   "published": "2026-12-28T02:32:15+00:00",
-   "summary": "Comments",
-   "also_covered_by": [],
-   "topics": [
-    "Threats & malware",
-    "AI"
-   ],
-   "outlets": 0.5,
-   "score": 0.1268
-  },
-  {
-   "id": "66147e048e99",
-   "title": "Apple Music Club will air 12 exclusive DJ mixes for free on New Year’s Eve",
-   "url": "https://9to5mac.com/2026/12/27/apple-music-club-free-new-years-eve-dj-mixes/",
-   "source": "9to5Mac",
-   "source_category": "IT industry",
-   "published": "2026-12-28T02:25:44+00:00",
-   "summary": "Apple Music Club will air 12 exclusive DJ mixes on New Year’s Eve. You can listen live for free, even if you don’t subscribe to Apple Music. more…",
-   "also_covered_by": [],
-   "topics": [
-    "General IT"
-   ],
-   "outlets": 1.0,
-   "score": 0.252
-  },
-  {
-   "id": "865787071998",
-   "title": "Seagate Sends Another Cyberpunk 2077 Limited-Edition SSD: Five Improvements the Owner Wants",
-   "url": "https://joho-todai.com/en/cyberpunk-2077-seagate-ssd-5-improvements/",
-   "source": "Joho no Todai (English)",
-   "source_category": "IT industry",
-   "published": "2026-12-28T02:21:00+00:00",
-   "summary": "Seagate sent the same limited-edition SSD to a customer who said the company had disposed of the Cyberpunk 2077 drive submitted for data recovery. Grateful for the compensation, the owner nevertheless asked whether the same response would have come without a viral video.",
-   "also_covered_by": [],
-   "topics": [
-    "Hardware",
-    "Forensics & IR"
-   ],
-   "outlets": 1.0,
-   "score": 0.2509
-  },
-  {
-   "id": "6b7821704b07",
-   "title": "CVE-2026-160675: Magic before 24.5.19 contains an unverified password change vulnerability in the magic.auth.change-password…",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160675",
-   "source": "NVD new CVEs",
-   "source_category": "Vulnerabilities",
-   "published": "2026-12-28T02:19:24.430000+00:00",
-   "summary": "Magic before 24.5.19 contains an unverified password change vulnerability in the magic.auth.change-password slot that allows attackers to reset passwords without the old password or role verification.",
-   "kind": "cve",
-   "cve": "CVE-2026-160675",
-   "cvss": {
-    "score": 9.8,
-    "severity": "Critical",
-    "version": "3.1",
-    "scored_by": "NVD"
-   },
-   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-160675",
-   "also_covered_by": [],
-   "topics": [
-    "Vulnerabilities & patches",
-    "Identity & access"
-   ]
-  },
-  {
-   "id": "ce2dce237389",
-   "title": "CVE-2026-160657: Papercut SMTP 8.0.0 before 8.1.1 contains a missing authentication vulnerability in the PUT /api/rules…",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160657",
-   "source": "NVD new CVEs",
-   "source_category": "Vulnerabilities",
-   "published": "2026-12-28T02:19:20.943000+00:00",
-   "summary": "Papercut SMTP 8.0.0 before 8.1.1 contains a missing authentication vulnerability in the PUT /api/rules handler that allows unauthenticated attackers to store Invoke Process rules.",
-   "kind": "cve",
-   "cve": "CVE-2026-160657",
-   "cvss": {
-    "score": 9.8,
-    "severity": "Critical",
-    "version": "3.1",
-    "scored_by": "NVD"
-   },
-   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-160657",
-   "also_covered_by": [],
-   "topics": [
-    "Vulnerabilities & patches",
-    "Identity & access"
-   ]
-  },
-  {
-   "id": "285d3f625b00",
-   "title": "CVE-2026-160651: sshpiper before 1.6.4 contains an authentication bypass vulnerability in the kubernetes and yaml plugins,…",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160651",
-   "source": "NVD new CVEs",
-   "source_category": "Vulnerabilities",
-   "published": "2026-12-28T02:19:19.840000+00:00",
-   "summary": "sshpiper before 1.6.4 contains an authentication bypass vulnerability in the kubernetes and yaml plugins, whose TestPassword() functions return true without configured htpasswd or authorized_keys.",
-   "kind": "cve",
-   "cve": "CVE-2026-160651",
-   "cvss": {
-    "score": 10.0,
-    "severity": "Critical",
-    "version": "4.0",
-    "scored_by": "CNA"
-   },
-   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-160651",
-   "also_covered_by": [],
-   "topics": [
-    "Vulnerabilities & patches",
-    "Cloud & infrastructure",
-    "DevOps & SRE",
-    "Identity & access"
-   ]
-  },
-  {
-   "id": "674703975f1a",
-   "title": "CVE-2026-138599: Pexip Infinity before 41.2, plus 42.0, is affected by improper input validation that allows a remote attacker…",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138599",
-   "source": "NVD new CVEs",
-   "source_category": "Vulnerabilities",
-   "published": "2026-12-28T02:19:18.320000+00:00",
-   "summary": "Pexip Infinity before 41.2, plus 42.0, is affected by improper input validation that allows a remote attacker to execute code remotely as an unprivileged user on a Pexip Infinity Conferencing Node.",
-   "kind": "cve",
-   "cve": "CVE-2026-138599",
-   "cvss": {
-    "score": 9.8,
-    "severity": "Critical",
-    "version": "3.1",
-    "scored_by": "CNA"
-   },
-   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-138599",
-   "also_covered_by": [],
-   "topics": [
-    "Vulnerabilities & patches"
-   ]
+   "score": 0.1256
   },
   {
    "id": "fa632684ecea",
@@ -14467,7 +14428,7 @@
     "Policy & regulation"
    ],
    "outlets": 2.5,
-   "score": 0.9844
+   "score": 0.9701
   },
   {
    "id": "22f3acf175fb",
@@ -14548,7 +14509,7 @@
     "Policy & regulation"
    ],
    "outlets": 8.0,
-   "score": 1.2468
+   "score": 1.2287
   },
   {
    "id": "4e6c566bfdcc",
@@ -14572,47 +14533,7 @@
     "Vulnerabilities & patches"
    ],
    "outlets": 1.5,
-   "score": 0.2254
-  },
-  {
-   "id": "226a64ec7896",
-   "title": "Asahi Linux Ending Out 2026 With Trackpad Improvements, KVM On Apple M3",
-   "url": "https://www.phoronix.com/news/Asahi-Linux-EOY2026",
-   "source": "Phoronix",
-   "source_category": "Hardware",
-   "published": "2026-12-27T09:31:59+00:00",
-   "summary": "Asahi Linux is marking the end of 2026 with a fresh progress report on their Apple Silicon efforts and highlighting their accomplishments of the year...",
-   "also_covered_by": [
-    {
-     "id": "53fdb9ebe7e8",
-     "source": "Lobsters",
-     "title": "Asahi Linux Progress Report: Linux 7.4",
-     "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-     "summary": "Comments",
-     "published": "2026-12-27T09:33:17+00:00"
-    },
-    {
-     "id": "ac4493fdd62d",
-     "source": "Linuxiac",
-     "title": "Asahi Linux Gets Linux Booting on Apple M5 Macs",
-     "url": "https://linuxiac.com/asahi-linux-gets-linux-booting-on-apple-m5-macs/",
-     "summary": "Asahi Linux reports early Apple M5 boot support, hardware-accelerated virtualization on M3 Macs, and improved MacBook trackpad handling.",
-     "published": "2026-12-27T09:31:59+00:00"
-    },
-    {
-     "id": "92033381cdf0",
-     "source": "Joho no Todai (English)",
-     "title": "Asahi Linux Adds KVM Support Across Apple’s M3 Series and Improves MacBook Trackpads",
-     "url": "https://joho-todai.com/en/asahi-linux-apple-m3-kvm-macbook-trackpad/",
-     "summary": "Asahi Linux now supports CPU-assisted virtualization across Apple’s M3 series. On MacBooks, it also uses the trackpad’s distinction between fingers and palms to reduce accidental input while typing.",
-     "published": "2026-12-28T02:27:00+00:00"
-    }
-   ],
-   "topics": [
-    "Linux & open source"
-   ],
-   "outlets": 3.5,
-   "score": 0.4899
+   "score": 0.2221
   }
  ],
  "front_page": true
