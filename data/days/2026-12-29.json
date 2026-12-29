@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "generated": "2026-12-29T20:16:49+00:00",
+ "generated": "2026-12-29T20:31:17+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -60,7 +60,7 @@
   {
    "source": "The Register",
    "fetched": 50,
-   "recent": 9,
+   "recent": 8,
    "error": null
   },
   {
@@ -161,8 +161,8 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 69,
-   "recent": 69,
+   "fetched": 80,
+   "recent": 80,
    "error": null
   },
   {
@@ -294,7 +294,7 @@
   {
    "source": "Simon Willison",
    "fetched": 30,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -401,9 +401,9 @@
   },
   {
    "source": "Check Point Research",
-   "fetched": 0,
-   "recent": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "fetched": 15,
+   "recent": 1,
+   "error": null
   },
   {
    "source": "ESET WeLiveSecurity",
@@ -618,7 +618,7 @@
   {
    "source": "CSO Online",
    "fetched": 20,
-   "recent": 3,
+   "recent": 2,
    "error": null
   },
   {
@@ -637,7 +637,7 @@
    "source": "VMware Security Advisories (Broadcom)",
    "fetched": 0,
    "recent": 0,
-   "error": "TimeoutError: The read operation timed out"
+   "error": "RuntimeError: robots.txt disallows the Broadcom advisory list"
   },
   {
    "source": "Proxmox Security Advisories",
@@ -1326,7 +1326,7 @@
   {
    "source": "Security Affairs",
    "fetched": 10,
-   "recent": 9,
+   "recent": 8,
    "error": null
   },
   {
@@ -2622,7 +2622,7 @@
   {
    "source": "Joshua Rogers",
    "fetched": 10,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -2790,7 +2790,7 @@
   {
    "source": "Microsoft Entra blog",
    "fetched": 20,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -3072,6 +3072,76 @@
  ],
  "items": [
   {
+   "id": "6dcb883e8d2b",
+   "title": "Datasette video advent calendar retrospective",
+   "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+   "source": "Simon Willison",
+   "source_category": "Development",
+   "published": "2026-12-29T20:24:35+00:00",
+   "summary": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "d8c53c046078",
+   "title": "Bringing virtual production to live television",
+   "url": "https://thenextweb.com/news/ajinkya-hukerikar-virtual-production-live-television",
+   "source": "The Next Web",
+   "source_category": "IT industry",
+   "published": "2026-12-29T20:22:06+00:00",
+   "summary": "During preparations for the 2024 US presidential election, a national television network in New York connected two studios in real time to create one continuous virtual space.",
+   "also_covered_by": [],
+   "topics": [
+    "Networking"
+   ]
+  },
+  {
+   "id": "a6f522b75b3b",
+   "title": "CVE-2026-161295: Rocket Terminal Emulator Web Edition (RTE Web) and Rocket Web Deployment Manager (WDM) store a hard-coded…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161295",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-29T20:19:18.727000+00:00",
+   "summary": "Rocket Terminal Emulator Web Edition (RTE Web) and Rocket Web Deployment Manager (WDM) store a hard-coded secret service token in plaintext or in an easily recoverable format. The same token is shared across installations.",
+   "kind": "cve",
+   "cve": "CVE-2026-161295",
+   "cvss": {
+    "score": 9.2,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-161295",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "fb243c37853e",
+   "title": "CVE-2026-126502: The Omada Controller contains an arbitrary code execution vulnerability in its internal cluster-coordination…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126502",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-29T20:19:08.787000+00:00",
+   "summary": "The Omada Controller contains an arbitrary code execution vulnerability in its internal cluster-coordination service due to insufficient validation of class and method names during reflective method invocation.",
+   "kind": "cve",
+   "cve": "CVE-2026-126502",
+   "cvss": {
+    "score": 9.3,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-126502",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
    "id": "685915f5e3b4",
    "title": "Enabling Next-Generation Industrial Robotics",
    "url": "https://www.eetimes.com/enabling-next-generation-industrial-robotics/",
@@ -3098,6 +3168,19 @@
    ]
   },
   {
+   "id": "ed1854ceff03",
+   "title": "5.4M Solar Panels",
+   "url": "https://tech.marksblogg.com/american-solar-farms-v3.html",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-29T20:13:52+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
    "id": "4c12fce3c9ef",
    "title": "watchOS 27 has three new updates for Apple Watch faces",
    "url": "https://9to5mac.com/2026/12/29/watchos-27-has-three-new-updates-for-apple-watch-faces/",
@@ -3108,6 +3191,32 @@
    "also_covered_by": [],
    "topics": [
     "General IT"
+   ]
+  },
+  {
+   "id": "394b2b4d3118",
+   "title": "I won Fabraix's (YC S26) $10k red-teaming challenge. I haven't been paid",
+   "url": "https://www.lovethatforyou.blog/article/fabraix-10000-is-the-cheap-part",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-29T20:05:44+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "8aff43deddca",
+   "title": "A 26-year-old glibc bug that gives you root without a password",
+   "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-29T20:01:30+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "Identity & access"
    ]
   },
   {
@@ -3443,7 +3552,16 @@
    "source_category": "Vulnerabilities",
    "published": "2026-12-29T19:20:20+00:00",
    "summary": "Posted by Juan Agustin Niccolini on Dec 29 Hello everyone, I am writing to inform you about CVE-2026-157840, \"ConfusedTCP\", a flaw in the Linux IP/TCP stack that allows a remote unauthenticated attacker to trigger an out-of-bounds read of a value that the kernel uses as a pointer for an increment.",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "e14ef341ecf1",
+     "source": "Hacker News",
+     "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+     "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+     "summary": "Comments",
+     "published": "2026-12-29T20:17:47+00:00"
+    }
+   ],
    "topics": [
     "Vulnerabilities & patches",
     "Linux & open source",
@@ -11214,6 +11332,118 @@
    }
   },
   {
+   "id": "5e2ea26249d8",
+   "title": "CVE-2026-155617: Template::Plugin::Dumper versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155617",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-28T22:19:26.313000+00:00",
+   "summary": "Template::Plugin::Dumper versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled via a Sortkeys code reference. Template::Plugin::Dumper is the plugin interface to Data::Dumper.",
+   "kind": "cve",
+   "cve": "CVE-2026-155617",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-155617",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ],
+   "exploit": {
+    "epss": {
+     "id": "CVE-2026-155617",
+     "score": 0.00365,
+     "percentile": 0.31832,
+     "date": "2026-12-29"
+    }
+   }
+  },
+  {
+   "id": "6c90a79f41b3",
+   "title": "CVE-2026-155614: Template::Filters versions before 3.107 for Perl allow templates to write files outside OUTPUT_PATH via a…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155614",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-28T22:19:26.007000+00:00",
+   "summary": "Template::Filters versions before 3.107 for Perl allow templates to write files outside OUTPUT_PATH via a redirect file name that changes after its check. Template::Filters implements the post-processing filters for template blocks, including redirect, which writes the output of a FILTER block to a file below…",
+   "kind": "cve",
+   "cve": "CVE-2026-155614",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-155614",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ],
+   "exploit": {
+    "epss": {
+     "id": "CVE-2026-155614",
+     "score": 0.00292,
+     "percentile": 0.22634,
+     "date": "2026-12-29"
+    }
+   }
+  },
+  {
+   "id": "dde099636ef7",
+   "title": "CVE-2026-136273: Mojo::UserAgent versions before 9.54 for Perl accept truncated responses as complete when the connection is…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136273",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-28T21:18:07.563000+00:00",
+   "summary": "Mojo::UserAgent versions before 9.54 for Perl accept truncated responses as complete when the connection is closed early. Mojo::UserAgent is a non-blocking HTTP and WebSocket user agent. A closed connection is only reported as an error if no status line has been received.",
+   "kind": "cve",
+   "cve": "CVE-2026-136273",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-136273",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ],
+   "exploit": {
+    "epss": {
+     "id": "CVE-2026-136273",
+     "score": 0.00378,
+     "percentile": 0.33311,
+     "date": "2026-12-29"
+    }
+   }
+  },
+  {
+   "id": "0dfdb3976559",
+   "title": "CVE-2026-110271: Mojo::Server::Daemon versions before 9.51 for Perl do not emit the finish event of WebSockets when data is…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110271",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-28T21:18:07.110000+00:00",
+   "summary": "Mojo::Server::Daemon versions before 9.51 for Perl do not emit the finish event of WebSockets when data is sent together with the handshake. Mojo::Server::Daemon is a non-blocking HTTP and WebSocket server.",
+   "kind": "cve",
+   "cve": "CVE-2026-110271",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-110271",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
    "id": "0374cc744a59",
    "title": "90+ Data Breach Statistics for 2027 (+ What They Mean)",
    "url": "https://www.huntress.com/blog/data-breach-statistics",
@@ -11278,6 +11508,29 @@
    ]
   },
   {
+   "id": "505b8fc51b7c",
+   "title": "CVE-2026-135460: Improper Certificate Validation in SpkiPinningClientTlsStrategy in Apache HttpClient 5.6 through 5.6.5, and…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135460",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-28T14:19:22.497000+00:00",
+   "summary": "Improper Certificate Validation in SpkiPinningClientTlsStrategy in Apache HttpClient 5.6 through 5.6.5, and 5.7.0-alpha1 through 5.7.0-beta1, allows a server already trusted for the target host to defeat certificate pinning via an appended certificate.",
+   "kind": "cve",
+   "cve": "CVE-2026-135460",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-135460",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "TLS & PKI"
+   ]
+  },
+  {
    "id": "3600000b0495",
    "title": "Building a C++ Build System with C++ Modules Support",
    "url": "https://ozgurakkurt.com/blog/cpp-build-system/",
@@ -11317,6 +11570,41 @@
    ]
   },
   {
+   "id": "e6ce2c96aa81",
+   "title": "CVE-2026-151086: Heap-based buffer overflow vulnerability in Apache Perl.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151086",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-28T13:18:08.370000+00:00",
+   "summary": "Heap-based buffer overflow vulnerability in Apache Perl. This issue affects Apache Perl: from 1.99_11 through 2.0.14. Users are recommended to upgrade to version 2.0.15, which fixes the issue.",
+   "kind": "cve",
+   "cve": "CVE-2026-151086",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-151086",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "c0c34ee7a3b2",
+   "title": "macOS 27 swallows clicks on the leftmost pixel of fullscreen windows",
+   "url": "https://joshua.hu/macos-27-fullscreen-left-edge-clicks-swallowed",
+   "source": "Joshua Rogers",
+   "source_category": "Security",
+   "published": "2026-12-28T13:00:00+00:00",
+   "summary": "On macOS 27, AppKit treats the outermost point of a fullscreen window as a resize handle and drops clicks there, so Firefox's back button stops working at the screen edge.",
+   "also_covered_by": [],
+   "topics": [
+    "Microsoft & Windows"
+   ]
+  },
+  {
    "id": "0b48d2eba35a",
    "title": "Sinclair's Mysterious Japanese Laptop",
    "url": "https://nemanjatrifunovic.substack.com/p/sinclairs-mysterious-japanese-laptop",
@@ -11341,6 +11629,92 @@
    "topics": [
     "General IT"
    ]
+  },
+  {
+   "id": "fbb31513b616",
+   "title": "CVE-2026-156475: Missing critical step in authentication vulnerability in Apache Answer.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156475",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-28T11:18:20.773000+00:00",
+   "summary": "Missing critical step in authentication vulnerability in Apache Answer. This issue affects Apache Answer: through 2.0.3. In private mode, insufficient account status validation allows users with existing sessions to continue accessing private content after their accounts have been suspended or deleted in the…",
+   "kind": "cve",
+   "cve": "CVE-2026-156475",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-156475",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ],
+   "exploit": {
+    "epss": {
+     "id": "CVE-2026-156475",
+     "score": 0.00305,
+     "percentile": 0.24301,
+     "date": "2026-12-29"
+    }
+   }
+  },
+  {
+   "id": "62d1c782e8e6",
+   "title": "CVE-2026-135274: An authorization bypass in the Apache Karaf shell allows an authenticated console user holding only…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135274",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-28T11:18:07.347000+00:00",
+   "summary": "An authorization bypass in the Apache Karaf shell allows an authenticated console user holding only the viewer (and ssh) role to execute arbitrary operating system commands as the Karaf process user, write arbitrary files, and escalate privileges to \"admin\" (for example by modifying etc/users.properties).",
+   "kind": "cve",
+   "cve": "CVE-2026-135274",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-135274",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "System administration",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "16068e416856",
+   "title": "CVE-2026-128840: Server-Side request forgery (SSRF) vulnerability in Apache Answer.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128840",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-28T11:18:07.097000+00:00",
+   "summary": "Server-Side request forgery (SSRF) vulnerability in Apache Answer. This issue affects Apache Answer: through 2.0.3. An authenticated user could configure an official notification integration to send a server-side request to an unintended destination.",
+   "kind": "cve",
+   "cve": "CVE-2026-128840",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-128840",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ],
+   "exploit": {
+    "epss": {
+     "id": "CVE-2026-128840",
+     "score": 0.00215,
+     "percentile": 0.1195,
+     "date": "2026-12-29"
+    }
+   }
   },
   {
    "id": "849c8b0cc5fd",
