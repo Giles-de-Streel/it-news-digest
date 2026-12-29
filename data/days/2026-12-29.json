@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "generated": "2026-12-29T19:16:14+00:00",
+ "generated": "2026-12-29T19:31:45+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -161,8 +161,8 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 62,
-   "recent": 62,
+   "fetched": 69,
+   "recent": 69,
    "error": null
   },
   {
@@ -222,7 +222,7 @@
   {
    "source": "Hacker News",
    "fetched": 30,
-   "recent": 27,
+   "recent": 26,
    "error": null
   },
   {
@@ -354,7 +354,7 @@
   {
    "source": "dbi services",
    "fetched": 10,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -635,9 +635,9 @@
   },
   {
    "source": "VMware Security Advisories (Broadcom)",
-   "fetched": 20,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "TimeoutError: The read operation timed out"
   },
   {
    "source": "Proxmox Security Advisories",
@@ -1386,7 +1386,7 @@
   {
    "source": "Chrome Releases",
    "fetched": 25,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -1494,7 +1494,7 @@
   {
    "source": "Neowin",
    "fetched": 40,
-   "recent": 35,
+   "recent": 36,
    "error": null
   },
   {
@@ -1884,7 +1884,7 @@
   {
    "source": "Calcalist Tech",
    "fetched": 100,
-   "recent": 32,
+   "recent": 28,
    "error": null
   },
   {
@@ -2178,7 +2178,7 @@
   {
    "source": "9to5Google",
    "fetched": 82,
-   "recent": 15,
+   "recent": 16,
    "error": null
   },
   {
@@ -2676,7 +2676,7 @@
   {
    "source": "CISA cybersecurity advisories",
    "fetched": 30,
-   "recent": 1,
+   "recent": 2,
    "error": null
   },
   {
@@ -3072,6 +3072,225 @@
  ],
  "items": [
   {
+   "id": "8e3f90c5beb0",
+   "title": "CVE-2026-162081: CoAI through 4.0.0 contains an improper certificate validation vulnerability in newClient() in utils/net.go…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162081",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-29T19:25:57.523000+00:00",
+   "summary": "CoAI through 4.0.0 contains an improper certificate validation vulnerability in newClient() in utils/net.go that disables TLS verification by setting InsecureSkipVerify to true for all outbound provider HTTP clients and http.DefaultTransport.",
+   "kind": "cve",
+   "cve": "CVE-2026-162081",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-162081",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "TLS & PKI"
+   ]
+  },
+  {
+   "id": "4c195fbc6952",
+   "title": "CVE-2026-162078: UVdesk core-framework through 1.1.7 contains a path traversal vulnerability in…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162078",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-29T19:25:56.797000+00:00",
+   "summary": "UVdesk core-framework through 1.1.7 contains a path traversal vulnerability in TicketService::saveThreadEmailAttachments() that allows unauthenticated attackers to write files using unsanitized Microsoft 365 attachment names.",
+   "kind": "cve",
+   "cve": "CVE-2026-162078",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-162078",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Microsoft & Windows",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "df486fbea4e0",
+   "title": "CVE-2026-162076: Rasa through 3.6.21 contains a path traversal vulnerability in _pull_model_and_fingerprint() in…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162076",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-29T19:25:56.340000+00:00",
+   "summary": "Rasa through 3.6.21 contains a path traversal vulnerability in _pull_model_and_fingerprint() in rasa/core/agent.py that allows arbitrary file writes via unsanitized model server filename headers.",
+   "kind": "cve",
+   "cve": "CVE-2026-162076",
+   "cvss": {
+    "score": 9.2,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-162076",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "737f9fb6d838",
+   "title": "CVE-2026-162065: jiuwenswarm through 0.2.11 contains a missing authentication vulnerability in the JiuwenBox sandbox server,…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162065",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-29T19:25:53.527000+00:00",
+   "summary": "jiuwenswarm through 0.2.11 contains a missing authentication vulnerability in the JiuwenBox sandbox server, which listens on all interfaces and skips token checks when JIUWENBOX_API_TOKEN is unset.",
+   "kind": "cve",
+   "cve": "CVE-2026-162065",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-162065",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "dd05bfd28767",
+   "title": "CVE-2026-162058: Nebulynk before 0.8.6 contains an authentication bypass vulnerability in backend/src/authentication.js that…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162058",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-29T19:25:51.843000+00:00",
+   "summary": "Nebulynk before 0.8.6 contains an authentication bypass vulnerability in backend/src/authentication.js that exposes the Feathers local strategy without the second-factor challenge enforced by POST /auth/login.",
+   "kind": "cve",
+   "cve": "CVE-2026-162058",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-162058",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "f3f0a4128d07",
+   "title": "CVE-2026-162051: NocoBase @nocobase/plugin-ai 2.1.0 before 2.2.66 contains a missing authorization vulnerability that allows…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162051",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-29T19:25:50.030000+00:00",
+   "summary": "NocoBase @nocobase/plugin-ai 2.1.0 before 2.2.66 contains a missing authorization vulnerability that allows logged-in users to escalate privileges via the aiWorkflowTasks resource.",
+   "kind": "cve",
+   "cve": "CVE-2026-162051",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-162051",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "AI"
+   ]
+  },
+  {
+   "id": "05aa6431a212",
+   "title": "CVE-2026-162050: dj-rest-auth 7.2.0 before 7.3.2 contains an authentication bypass by capture-replay vulnerability in…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162050",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-29T19:25:49.577000+00:00",
+   "summary": "dj-rest-auth 7.2.0 before 7.3.2 contains an authentication bypass by capture-replay vulnerability in TOTP.validate_code() that lets attackers reuse previously used TOTP codes.",
+   "kind": "cve",
+   "cve": "CVE-2026-162050",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-162050",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "8948307aa59b",
+   "title": "OpenSSL: 4 Low severity fixes merged publicly",
+   "url": "https://seclists.org/oss-sec/2026/q4/1387",
+   "source": "oss-security (Openwall)",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-29T19:22:26+00:00",
+   "summary": "Posted by Tomas Mraz on Dec 29 OpenSSL Security Advisory [29th December 2026] ============================================== The issues listed below have been fixed in the public openssl/openssl repository on GitHub. Releases containing these fixes are scheduled for 26th January 2027.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source",
+    "Development",
+    "TLS & PKI"
+   ]
+  },
+  {
+   "id": "11e3d0ed0c3b",
+   "title": "CVE-2026-157840 \"ConfusedTCP\": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4",
+   "url": "https://seclists.org/oss-sec/2026/q4/1386",
+   "source": "oss-security (Openwall)",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-29T19:20:20+00:00",
+   "summary": "Posted by Juan Agustin Niccolini on Dec 29 Hello everyone, I am writing to inform you about CVE-2026-157840, \"ConfusedTCP\", a flaw in the Linux IP/TCP stack that allows a remote unauthenticated attacker to trigger an out-of-bounds read of a value that the kernel uses as a pointer for an increment.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source",
+    "Identity & access"
+   ],
+   "cves": []
+  },
+  {
+   "id": "0e9439f2a3c5",
+   "title": "Unofficial \"WinDroid\" project can run Windows 10 Mobile on your Android phone",
+   "url": "https://www.neowin.net/news/unofficial-windroid-project-can-run-windows-10-mobile-on-your-android-phone/?utm_source=rss",
+   "source": "Neowin",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-29T19:18:01+00:00",
+   "summary": "Miss the Windows Phone experience? A new Android project revives Windows 10 Mobile, although its experimental nature comes with some big limitations.",
+   "also_covered_by": [],
+   "topics": [
+    "Microsoft & Windows"
+   ]
+  },
+  {
+   "id": "0ccacd740e04",
+   "title": "SBCL 2.7.0 Released",
+   "url": "https://sbcl.org/news.html#2.7.0",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-29T19:14:39+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
    "id": "1515c0593a61",
    "title": "6 Things That Help Stop Today’s Fastest Attacks, Our New Year’s Gift to You",
    "url": "https://arcticwolf.com/resources/blog-uk/6-things-that-help-stop-todays-fastest-attacks-our-new-years-gift-to-you-2/",
@@ -3134,6 +3353,19 @@
    "source_category": "IT industry",
    "published": "2026-12-29T19:00:00+00:00",
    "summary": "Sam Altman and Elon Musk have long championed \"the merge,\" the idea that humans must integrate with AI to remain relevant as machine intelligence advances. Both have co-founded companies developing brain-computer interfaces (BCIs) that could allow people to interact with AI through thought alone, joining a growing…",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "id": "9705894cc88f",
+   "title": "Ask HN: What is the end game of AI?",
+   "url": "https://news.ycombinator.com/item?id=51108165",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-29T18:59:30+00:00",
+   "summary": "Comments",
    "also_covered_by": [],
    "topics": [
     "AI"
@@ -3208,6 +3440,19 @@
    ]
   },
   {
+   "id": "27b3d4fe2c06",
+   "title": "Discovery of radio emission from the exoplanet β Pictoris b",
+   "url": "https://arxiv.org/abs/2609.16720",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-29T18:48:53+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
    "id": "6320db1fcb3f",
    "title": "The year in Amazon: New highs, record layoffs and a $220 billion spending spree",
    "url": "https://www.geekwire.com/2026/the-year-in-amazon-new-highs-record-layoffs-and-a-220-billion-spending-spree/",
@@ -3242,6 +3487,19 @@
    "source_category": "IT industry",
    "published": "2026-12-29T18:39:50+00:00",
    "summary": "Last week we learned that Apple TV quietly canceled nearly 10 series over the last couple years that went unreported. And while most of the canceled series are unsurprising, there’s one big exception. more…",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "8e51f37ae379",
+   "title": "Beta Channel Update for ChromeOS / ChromeOS Flex",
+   "url": "http://chromereleases.googleblog.com/2026/12/beta-channel-update-for-chromeos_01972317161.html",
+   "source": "Chrome Releases",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-29T18:38:43.974000+00:00",
+   "summary": "The Beta channel is being updated to OS version 16905.31.0 (Browser version 160.0.8195.88) for most ChromeOS devices. If you find new issues, please let us know one of the following ways: File a bug Visit our ChromeOS communities General: Chromebook Help Community Beta Specific: ChromeOS Beta Help Community Report an…",
    "also_covered_by": [],
    "topics": [
     "General IT"
@@ -8360,6 +8618,14 @@
      "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of…",
      "published": "2026-12-29T12:03:05+00:00"
+    },
+    {
+     "id": "d93225689c76",
+     "source": "CISA cybersecurity advisories",
+     "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+     "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability CVE-2026-52728 pluginsGLPI GenericObject Improper Control of Generation of Code…",
+     "published": "2026-12-29T12:00:00+00:00"
     }
    ],
    "topics": [
@@ -9149,6 +9415,14 @@
      "url": "https://4sysops.com/archives/cvss-10-0-bytedance-ui-tars-flaw-under-active-attack-on-npm/",
      "summary": "Attackers are actively exploiting a maximum-severity vulnerability in UI-TARS, ByteDance’s open-source AI agent, whose desktop Model Context Protocol (MCP) servers allow AI tools to run commands and access files on the host.",
      "published": "2026-12-29T12:15:10+00:00"
+    },
+    {
+     "id": "e3cdec87d993",
+     "source": "BleepingComputer",
+     "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+     "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+     "published": "2026-12-29T19:17:32+00:00"
     }
    ],
    "topics": [
@@ -10699,6 +10973,36 @@
    "topics": [
     "General IT"
    ]
+  },
+  {
+   "id": "d38cf0fad425",
+   "title": "CVE-2026-61395: A Key management weakness vulnerability discovered in CMM versions prior to CMM25.7.0.15/ CMM26.7.0.4.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61395",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-28T10:18:02.963000+00:00",
+   "summary": "A Key management weakness vulnerability discovered in CMM versions prior to CMM25.7.0.15/ CMM26.7.0.4. Successful exploitation may result in disclosure or modification of administrative session content.",
+   "kind": "cve",
+   "cve": "CVE-2026-61395",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-61395",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ],
+   "exploit": {
+    "epss": {
+     "id": "CVE-2026-61395",
+     "score": 0.00246,
+     "percentile": 0.16225,
+     "date": "2026-12-29"
+    }
+   }
   },
   {
    "id": "703b0a3798f5",
