@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated": "2026-12-29T00:01:10+00:00",
+ "generated": "2026-12-29T00:16:43+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -143,9 +143,9 @@
   },
   {
    "source": "SANS NewsBites",
-   "fetched": 2,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "Page fetched but no items found; the site's layout may have changed"
   },
   {
    "source": "MITRE ATT&CK Blog",
@@ -762,7 +762,7 @@
   {
    "source": "CNX Software",
    "fetched": 32,
-   "recent": 4,
+   "recent": 5,
    "error": null
   },
   {
@@ -948,7 +948,7 @@
   {
    "source": "APNIC Blog",
    "fetched": 30,
-   "recent": 1,
+   "recent": 2,
    "error": null
   },
   {
@@ -1494,7 +1494,7 @@
   {
    "source": "Neowin",
    "fetched": 40,
-   "recent": 24,
+   "recent": 23,
    "error": null
   },
   {
@@ -1884,7 +1884,7 @@
   {
    "source": "Calcalist Tech",
    "fetched": 100,
-   "recent": 26,
+   "recent": 24,
    "error": null
   },
   {
@@ -3071,6 +3071,20 @@
   }
  ],
  "items": [
+  {
+   "id": "f18a16a77b48",
+   "title": "Rockchip RK3588 gets more open-source Windows 11 GPU & VPU drivers",
+   "url": "https://www.cnx-software.com/2026/12/29/rockchip-rk3588-gets-more-open-source-windows-11-gpu-vpu-drivers/",
+   "source": "CNX Software",
+   "source_category": "Embedded",
+   "published": "2026-12-29T00:00:29+00:00",
+   "summary": "Last month, we wrote about Windows 10/11 Arm on Rockchip RK3576 boards using open-source drivers. However, I can now see that both the GPU and VPU drivers from Jiaxing Hu (Ga Hing Woo) have been updated to support Rockchip RK3588 and RK3566, and you’ll find his work in the woa-rockchip (video decode and other drivers)…",
+   "also_covered_by": [],
+   "topics": [
+    "Microsoft & Windows",
+    "Hardware"
+   ]
+  },
   {
    "id": "670496227fc2",
    "title": "40c3: Liberating Distance Measurement on the ESP32-C3",
@@ -7217,7 +7231,16 @@
    "source_category": "Linux admin",
    "published": "2026-12-28T15:05:19+00:00",
    "summary": "OpenSSH 10.7 open-source implementation of the SSH protocol is now available for download with important security fixes, post-quantum cryptography enhancements, and more.",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "d53d43370d65",
+     "source": "APNIC Blog",
+     "title": "Three of the best: Post-quantum cryptography",
+     "url": "https://blog.apnic.net/2026/12/29/three-of-the-best-post-quantum-cryptography/",
+     "summary": "In 2026, PQC moved closer to real networks and started appearing in DNSSEC, TLS handshakes, and vendor pilots. These three posts examine what that means for operators.",
+     "published": "2026-12-28T22:45:00+00:00"
+    }
+   ],
    "topics": [
     "System administration",
     "TLS & PKI"
@@ -11019,13 +11042,13 @@
    ]
   },
   {
-   "id": "028d0ca1fc67",
-   "title": "Anthropic Claude Desktop caught spying on users’ PCs",
-   "url": "https://4sysops.com/archives/anthropic-claude-desktop-caught-spying-on-users-pcs/",
-   "source": "4sysops",
-   "source_category": "Windows & M365 admin",
+   "id": "d549574e0ab7",
+   "title": "Claude Desktop Quietly Ran Hidden System Checks On Users' PCs",
+   "url": "https://yro.slashdot.org/story/26/12/28/2224211/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+   "source": "Slashdot",
+   "source_category": "IT industry",
    "published": "2026-12-28T07:52:01+00:00",
-   "summary": "Anthropic has switched off Umber Finch, a hidden device-inspection module found in its Claude Desktop AI app for Windows and Mac, after researchers revealed the extent of its system probes. The company confirmed that the check ran on some accounts as a test to catch account farms and people reselling access.",
+   "summary": "Anthropic's Addy Osmani, who works on Claude Code, has confirmed that the company quietly shipped a device inspection module called \"Umber Finch\" to some Claude Desktop users to help \"catch account farms and people who resell access to Claude.\" Osmani said the module doesn't read users' Claude conversations and has…",
    "also_covered_by": [
     {
      "id": "b5370b29243f",
@@ -11074,10 +11097,17 @@
      "url": "https://github.com/LayoutXML/Umber-Finch-check",
      "summary": "Comments",
      "published": "2026-12-28T20:36:56+00:00"
+    },
+    {
+     "id": "028d0ca1fc67",
+     "source": "4sysops",
+     "title": "Anthropic Claude Desktop caught spying on users’ PCs",
+     "url": "https://4sysops.com/archives/anthropic-claude-desktop-caught-spying-on-users-pcs/",
+     "summary": "Anthropic has switched off Umber Finch, a hidden device-inspection module found in its Claude Desktop AI app for Windows and Mac, after researchers revealed the extent of its system probes. The company confirmed that the check ran on some accounts as a test to catch account farms and people reselling access.",
+     "published": "2026-12-28T07:52:01+00:00"
     }
    ],
    "topics": [
-    "Microsoft & Windows",
     "AI"
    ]
   },
