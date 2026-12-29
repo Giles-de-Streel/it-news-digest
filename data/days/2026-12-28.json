@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated": "2026-12-29T00:16:43+00:00",
+ "generated": "2026-12-29T00:31:46+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -143,9 +143,9 @@
   },
   {
    "source": "SANS NewsBites",
-   "fetched": 0,
+   "fetched": 2,
    "recent": 0,
-   "error": "Page fetched but no items found; the site's layout may have changed"
+   "error": null
   },
   {
    "source": "MITRE ATT&CK Blog",
@@ -161,14 +161,14 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 66,
-   "recent": 66,
+   "fetched": 68,
+   "recent": 68,
    "error": null
   },
   {
    "source": "Tom's Hardware",
    "fetched": 50,
-   "recent": 45,
+   "recent": 44,
    "error": null
   },
   {
@@ -228,7 +228,7 @@
   {
    "source": "Lobsters",
    "fetched": 25,
-   "recent": 22,
+   "recent": 23,
    "error": null
   },
   {
@@ -294,7 +294,7 @@
   {
    "source": "Simon Willison",
    "fetched": 30,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -635,9 +635,9 @@
   },
   {
    "source": "VMware Security Advisories (Broadcom)",
-   "fetched": 20,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "TimeoutError: The read operation timed out"
   },
   {
    "source": "Proxmox Security Advisories",
@@ -1091,8 +1091,8 @@
   },
   {
    "source": "Microsoft 365 Roadmap",
-   "fetched": 2410,
-   "recent": 0,
+   "fetched": 2423,
+   "recent": 13,
    "error": null
   },
   {
@@ -1158,7 +1158,7 @@
   {
    "source": "Linuxiac",
    "fetched": 10,
-   "recent": 7,
+   "recent": 6,
    "error": null
   },
   {
@@ -1884,7 +1884,7 @@
   {
    "source": "Calcalist Tech",
    "fetched": 100,
-   "recent": 24,
+   "recent": 23,
    "error": null
   },
   {
@@ -3071,6 +3071,240 @@
   }
  ],
  "items": [
+  {
+   "id": "f2045e9afba3",
+   "title": "ReFlex: Verifying Real-World Distributed Systems in Rust through Refinement",
+   "url": "https://arxiv.org/abs/2612.17672",
+   "source": "Lobsters",
+   "source_category": "Development",
+   "published": "2026-12-29T00:19:08+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "Development"
+   ]
+  },
+  {
+   "id": "5f9b37f9c862",
+   "title": "CVE-2026-160620: PaperCut MF/NG determines a user's access rights from a normalized form of their username rather than from…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160620",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-29T00:18:45.910000+00:00",
+   "summary": "PaperCut MF/NG determines a user's access rights from a normalized form of their username rather than from the authenticated account. This allows an attacker to register a user, whose name normalizes to that of an administrator.",
+   "kind": "cve",
+   "cve": "CVE-2026-160620",
+   "cvss": {
+    "score": 9.2,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-160620",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "System administration",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "24b75653f9c3",
+   "title": "CVE-2026-160619: Under some circumstances, a PaperCut MF device integration will deserialize untrusted data.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-29T00:18:45.793000+00:00",
+   "summary": "Under some circumstances, a PaperCut MF device integration will deserialize untrusted data. This allows an unauthenticated attacker with network access and the ability to write a crafted file into a sensitive location to execute arbitrary code with the privileges of the application server.",
+   "kind": "cve",
+   "cve": "CVE-2026-160619",
+   "cvss": {
+    "score": 9.2,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-160619",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Networking",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "a04bf32adbbc",
+   "title": "Copilot Studio: Share workflows with co-owners for collaborative editing in GCC High",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583881",
+   "source": "Microsoft 365 Roadmap",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-29T00:15:13+00:00",
+   "summary": "Makers can share a workflow with other users as co-owners so they can view, edit, and manage it. Share from the workflows page or the designer. Review the connections the workflow uses and their permissions before sharing. See who the workflow is shared with when reopening Share.",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "id": "981620f22fe4",
+   "title": "Copilot Studio: Share workflows with co-owners for collaborative editing in GCC",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583880",
+   "source": "Microsoft 365 Roadmap",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-29T00:15:13+00:00",
+   "summary": "Makers can share a workflow with other users as co-owners so they can view, edit, and manage it. Share from the workflows page or the designer. Review the connections the workflow uses and their permissions before sharing. See who the workflow is shared with when reopening Share.",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "id": "b2b70db693bf",
+   "title": "Copilot Studio: Service principal owner for workflows in GCC High",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583879",
+   "source": "Microsoft 365 Roadmap",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-29T00:15:13+00:00",
+   "summary": "Workflows can now be owned by a service principal (a Microsoft Entra app registration) instead of a named user account. GA date: February CY2027",
+   "also_covered_by": [],
+   "topics": [
+    "Microsoft & Windows",
+    "AI"
+   ]
+  },
+  {
+   "id": "c641e922446b",
+   "title": "Copilot Studio: Service principal owner for workflows in GCC",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583878",
+   "source": "Microsoft 365 Roadmap",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-29T00:15:13+00:00",
+   "summary": "In GCC, workflows can now be owned by a service principal, a Microsoft Entra app registration, instead of a named user account. GA date: January CY2027",
+   "also_covered_by": [],
+   "topics": [
+    "Microsoft & Windows",
+    "AI"
+   ]
+  },
+  {
+   "id": "e89d1dfefbe5",
+   "title": "Viva Glint: View and export deleted users",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583497",
+   "source": "Microsoft 365 Roadmap",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-29T00:15:13+00:00",
+   "summary": "Glint service admins can view and export a list of eligible deleted users, including deletion details, to support user management, auditing, and reconciliation. The view is read-only and does not restore users. GA date: February CY2027",
+   "also_covered_by": [],
+   "topics": [
+    "Backup & recovery",
+    "System administration"
+   ]
+  },
+  {
+   "id": "26267d25097e",
+   "title": "Outlook: Select a range of cells in a table column in received email on Outlook on the web and new Outlook for Windows",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583235",
+   "source": "Microsoft 365 Roadmap",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-29T00:15:13+00:00",
+   "summary": "When you receive a table in an email on Outlook Web or New Outlook for Windows, your ability to select content will be much improved. Soon, you will be able to use your mouse to select content in a column, not just content across a row or the whole table. GA date: January CY2027",
+   "also_covered_by": [],
+   "topics": [
+    "Microsoft & Windows"
+   ]
+  },
+  {
+   "id": "3c0829603f4a",
+   "title": "Dynamics 365 Contact Center: Personalized overflow and transfer experiences for DID overflows",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=580878",
+   "source": "Microsoft 365 Roadmap",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-29T00:07:22+00:00",
+   "summary": "Enhance DID overflow with more flexible, context-aware actions when a dialed-in user is unable to accept a call. Using Conversation Orchestration playbooks, organizations can tailor the overflow experience based on the dialed user and give callers multiple paths to continue their interaction.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "1c8286e479c5",
+   "title": "Dynamics 365 Project Operations: Enable Scheduled Vendor Invoices Auto-Matching and Confirmation",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582577",
+   "source": "Microsoft 365 Roadmap",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-29T00:05:42+00:00",
+   "summary": "This feature supports reliable subcontract vendor invoice processing in environments that use asynchronous dual-write. When the feature is enabled, vendor invoice line matching and vendor invoice confirmation are performed through scheduled processing instead of being triggered immediately when records are created in…",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "aba58c3f7935",
+   "title": "Outlook: Quick Actions for Calendar Events",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582580",
+   "source": "Microsoft 365 Roadmap",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-29T00:05:34+00:00",
+   "summary": "Enable users to quickly edit, duplicate, RSVP to, and manage events directly from the calendar grid without opening event details. Simply long-press an event when viewing your calendar, and select the action from the context menu. GA date: January CY2027",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "a1f0207d720b",
+   "title": "Power Automate: Build and maintain desktop flows with AI coding assistants using the Power Automate for desktop MCP server",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582581",
+   "source": "Microsoft 365 Roadmap",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-29T00:04:11+00:00",
+   "summary": "We're introducing the Power Automate for desktop MCP server in public preview, enabling makers to create, troubleshoot, and maintain desktop flows using their preferred AI coding assistants, including GitHub Copilot CLI , Claude Code , Codex , Cursor , and OpenCode .",
+   "also_covered_by": [],
+   "topics": [
+    "AI",
+    "Development"
+   ]
+  },
+  {
+   "id": "d848a17c45bd",
+   "title": "Power Automate: Replay desktop flow runs in the designer",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582582",
+   "source": "Microsoft 365 Roadmap",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-29T00:03:59+00:00",
+   "summary": "We're introducing a new debugging experience in Power Automate for desktop that enables makers to open previously executed desktop flow runs directly from the Power Automate portal and replay them in the designer.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "7984aafb3c8d",
+   "title": "Power Automate: Access desktop flow execution logs from external logging systems",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582583",
+   "source": "Microsoft 365 Roadmap",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-29T00:03:53+00:00",
+   "summary": "We're introducing a new capability that allows organizations to access desktop flow execution logs stored in their own external logging systems directly from Power Automate. Organizations can configure an external logging URL at the environment level.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "5be920b2ce74",
+   "title": "Dynamics 365 Contact Center: Enhanced conversation supervision",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582958",
+   "source": "Microsoft 365 Roadmap",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-29T00:03:36+00:00",
+   "summary": "Conversation supervision and actions are now built into the new supervisor application. Supervisors can see what is happening in any ongoing conversation and take action without switching to another app.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
   {
    "id": "f18a16a77b48",
    "title": "Rockchip RK3588 gets more open-source Windows 11 GPU & VPU drivers",
