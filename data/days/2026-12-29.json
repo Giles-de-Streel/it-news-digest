@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "generated": "2026-12-29T14:01:10+00:00",
+ "generated": "2026-12-29T14:16:28+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -72,7 +72,7 @@
   {
    "source": "Computerworld",
    "fetched": 20,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -143,7 +143,7 @@
   },
   {
    "source": "SANS NewsBites",
-   "fetched": 1,
+   "fetched": 4,
    "recent": 0,
    "error": null
   },
@@ -222,7 +222,7 @@
   {
    "source": "Hacker News",
    "fetched": 30,
-   "recent": 25,
+   "recent": 24,
    "error": null
   },
   {
@@ -246,7 +246,7 @@
   {
    "source": "LWN.net",
    "fetched": 15,
-   "recent": 4,
+   "recent": 5,
    "error": null
   },
   {
@@ -324,7 +324,7 @@
   {
    "source": "Erik Darling",
    "fetched": 10,
-   "recent": 1,
+   "recent": 2,
    "error": null
   },
   {
@@ -564,7 +564,7 @@
   {
    "source": "SiliconANGLE",
    "fetched": 30,
-   "recent": 10,
+   "recent": 9,
    "error": null
   },
   {
@@ -635,9 +635,9 @@
   },
   {
    "source": "VMware Security Advisories (Broadcom)",
-   "fetched": 20,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "RuntimeError: robots.txt disallows the Broadcom advisory list"
   },
   {
    "source": "Proxmox Security Advisories",
@@ -1698,7 +1698,7 @@
   {
    "source": "9to5Mac",
    "fetched": 100,
-   "recent": 16,
+   "recent": 17,
    "error": null
   },
   {
@@ -1764,7 +1764,7 @@
   {
    "source": "Google Blog",
    "fetched": 20,
-   "recent": 1,
+   "recent": 2,
    "error": null
   },
   {
@@ -2400,7 +2400,7 @@
   {
    "source": "FortiGuard Labs",
    "fetched": 10,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -3072,6 +3072,78 @@
  ],
  "items": [
   {
+   "id": "10b473ec1742",
+   "title": "Chrome Graphite Bug Breaks Thin SVG Lines, Game Developer Replaces Hexagonal Borders With WebP",
+   "url": "https://joho-todai.com/en/chrome-graphite-svg-thin-line-bug-hexagon-webp/",
+   "source": "Joho no Todai (English)",
+   "source_category": "IT industry",
+   "published": "2026-12-29T14:12:00+00:00",
+   "summary": "When a diagram is scaled down, lines connecting boxes disappear, leaving a few dots on Windows Chrome systems using the new Graphite renderer. A game developer facing jagged diagonals rebuilt its border images.",
+   "also_covered_by": [],
+   "topics": [
+    "Microsoft & Windows",
+    "Development",
+    "Game development"
+   ]
+  },
+  {
+   "id": "4f8033918d16",
+   "title": "Security updates for Tuesday",
+   "url": "https://lwn.net/Articles/1116900/",
+   "source": "LWN.net",
+   "source_category": "Development",
+   "published": "2026-12-29T14:10:09+00:00",
+   "summary": "Security updates have been issued by Debian (condor, imagemagick, mariadb, pound, and xen), Fedora (apitrace, atari800, fgrun, FlightGear, FlightGear-Atlas, FlightGear-data, git-credential-oauth, grype, librabbitmq, mingw-glib2, mingw-LibRaw, mingw-qt5-qtbase, mingw-qt6-qtbase, prometheus-podman-exporter, SimGear, and…",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source",
+    "Development",
+    "Databases",
+    "DevOps & SRE",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "27d13cd8cf51",
+   "title": "Three new iPhones will launch early next year, here’s what’s coming",
+   "url": "https://9to5mac.com/2026/12/29/three-new-iphones-will-launch-early-next-year-heres-whats-coming/",
+   "source": "9to5Mac",
+   "source_category": "IT industry",
+   "published": "2026-12-29T14:10:09+00:00",
+   "summary": "Apple launched the iPhone 18 Pro, Pro Max, and iPhone Duo this fall, but three more new iPhone models are set to debut in early 2027. Here’s what’s coming. more…",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "988a9ad0e1f8",
+   "title": "Claude Code Sends the Same Device ID Across API Keys When They Share a Configuration File",
+   "url": "https://joho-todai.com/en/claude-code-same-terminal-id-different-api-key/",
+   "source": "Joho no Todai (English)",
+   "source_category": "IT industry",
+   "published": "2026-12-29T14:05:00+00:00",
+   "summary": "Even when separate work and personal API keys are used in Claude Code, requests can be matched by device ID if they share a configuration file. Tests with two dummy keys produced different conversation IDs but identical 64-character device IDs.",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "id": "4ac39f63b94e",
+   "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+   "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+   "source": "The Decoder",
+   "source_category": "IT industry",
+   "published": "2026-12-29T14:02:07+00:00",
+   "summary": "After a backlash over a hidden testing module called \"Umber Finch,\" Anthropic is deleting the data it collected. The company says the code it quietly added to Claude Desktop to test a fraud prevention measure affected fewer than 10 percent of personal accounts.",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
    "id": "b83171799849",
    "title": "Panic, Prepare & Nothing Happens: The Paradox of Crisis Prevention",
    "url": "https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention",
@@ -3098,6 +3170,48 @@
    ]
   },
   {
+   "id": "05b31c96e204",
+   "title": "SQL Server Performance Office Hours Episode 101",
+   "url": "https://erikdarling.com/sql-server-performance-office-hours-episode-101/",
+   "source": "Erik Darling",
+   "source_category": "Databases",
+   "published": "2026-12-29T14:00:00+00:00",
+   "summary": "SQL Server Performance Office Hours Episode 101 To ask your questions, head over here. Chapters 00:00:00 – Introduction 00:04:22 – What’s New in the Monitoring Tool 00:05:41 – PerfCast: Forecasting Performance Cliffs 00:08:30 – Asking Brent for ConstantCare’s Source Code 00:09:53 – Distributed Availability Groups…",
+   "also_covered_by": [],
+   "topics": [
+    "Microsoft & Windows",
+    "Development",
+    "Databases"
+   ]
+  },
+  {
+   "id": "d67f36dfc85e",
+   "title": "Unauthorized exfiltration from a testing environment",
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "source": "Google Blog",
+   "source_category": "Vendor",
+   "published": "2026-12-29T14:00:00+00:00",
+   "summary": "Security teams recently identified unauthorized external access to a standalone testing environment. Here's what we know.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "0feb8c0f3bb4",
+   "title": "Portuguese Pop-Up Campaign Uses Browser Extensions to Steal Financial Data",
+   "url": "https://feeds.fortinet.com/~/978196715/0/fortinet/blog/threat-research~Portuguese-PopUp-Campaign-Uses-Browser-Extensions-to-Steal-Financial-Data",
+   "source": "FortiGuard Labs",
+   "source_category": "Threat research",
+   "published": "2026-12-29T14:00:00+00:00",
+   "summary": "FortiGuard Labs examines a multistage Windows malware campaign that uses Microsoft impersonation and malicious browser extensions to steal financial data",
+   "also_covered_by": [],
+   "topics": [
+    "Threats & malware",
+    "Microsoft & Windows"
+   ]
+  },
+  {
    "id": "5b2e84265250",
    "title": "PlayStation tells players months later that it can train AI on their data",
    "url": "https://thenextweb.com/news/playstation-privacy-policy-ai-training-no-opt-out",
@@ -3109,6 +3223,33 @@
    "topics": [
     "AI",
     "Game development"
+   ]
+  },
+  {
+   "id": "f90ada625584",
+   "title": "MIT Mathematician Independently Verifies OpenAI's Strong BSD Formal Proof, All 88 Checks Pass",
+   "url": "https://joho-todai.com/en/mit-mathematician-validates-openai-bsd-conjecture-proof-88-checks/",
+   "source": "Joho no Todai (English)",
+   "source_category": "IT industry",
+   "published": "2026-12-29T13:53:00+00:00",
+   "summary": "OpenAI's formal proofs of the strong BSD conjecture and related results passed all 88 checks, with two of 11 challenges passing as originally published. Checks on the other nine ran out of memory and were repeated after the authors changed how the proofs were written.",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "id": "8252324eada7",
+   "title": "Ohio State Brings AI Education to Every Major: Will Students Learn to Think for Themselves?",
+   "url": "https://joho-todai.com/en/ohio-state-university-ai-education-critical-thinking/",
+   "source": "Joho no Todai (English)",
+   "source_category": "IT industry",
+   "published": "2026-12-29T13:41:00+00:00",
+   "summary": "Ohio State University is expanding AI education across its undergraduate programs, where some students photograph classroom questions for AI to answer while others use it to generate practice problems they solve themselves. Faculty and students also worry about losing opportunities to think independently.",
+   "also_covered_by": [],
+   "topics": [
+    "AI",
+    "Higher education"
    ]
   },
   {
@@ -3237,6 +3378,19 @@
    "also_covered_by": [],
    "topics": [
     "Policy & regulation"
+   ]
+  },
+  {
+   "id": "607b9275a0ae",
+   "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
+   "url": "https://github.com/constantterm/gln/tree/main",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-29T13:22:29+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
    ]
   },
   {
