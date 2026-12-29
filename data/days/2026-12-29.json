@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "generated": "2026-12-29T18:01:39+00:00",
+ "generated": "2026-12-29T18:17:06+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -36,7 +36,7 @@
   {
    "source": "Help Net Security",
    "fetched": 10,
-   "recent": 7,
+   "recent": 6,
    "error": null
   },
   {
@@ -192,7 +192,7 @@
   {
    "source": "StorageReview",
    "fetched": 30,
-   "recent": 3,
+   "recent": 4,
    "error": null
   },
   {
@@ -234,7 +234,7 @@
   {
    "source": "InfoQ",
    "fetched": 15,
-   "recent": 9,
+   "recent": 8,
    "error": null
   },
   {
@@ -341,9 +341,9 @@
   },
   {
    "source": "Mike Dietrich (Oracle upgrades)",
-   "fetched": 0,
+   "fetched": 25,
    "recent": 0,
-   "error": "NotAFeed: Got a web page instead of the feed; likely a temporary error or bot-check page"
+   "error": null
   },
   {
    "source": "Oracle-Base",
@@ -635,9 +635,9 @@
   },
   {
    "source": "VMware Security Advisories (Broadcom)",
-   "fetched": 0,
+   "fetched": 20,
    "recent": 0,
-   "error": "RuntimeError: robots.txt disallows the Broadcom advisory list"
+   "error": null
   },
   {
    "source": "Proxmox Security Advisories",
@@ -719,9 +719,9 @@
   },
   {
    "source": "Industrial Cyber",
-   "fetched": 9,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "TimeoutError: The read operation timed out"
   },
   {
    "source": "Siemens ProductCERT advisories",
@@ -750,7 +750,7 @@
   {
    "source": "Electronic Design",
    "fetched": 25,
-   "recent": 6,
+   "recent": 8,
    "error": null
   },
   {
@@ -1104,7 +1104,7 @@
   {
    "source": "Core Infrastructure and Security Blog",
    "fetched": 20,
-   "recent": 2,
+   "recent": 1,
    "error": null
   },
   {
@@ -1134,7 +1134,7 @@
   {
    "source": "AskWoody",
    "fetched": 10,
-   "recent": 4,
+   "recent": 5,
    "error": null
   },
   {
@@ -1230,7 +1230,7 @@
   {
    "source": "Container Journal",
    "fetched": 10,
-   "recent": 3,
+   "recent": 4,
    "error": null
   },
   {
@@ -1494,7 +1494,7 @@
   {
    "source": "Neowin",
    "fetched": 40,
-   "recent": 34,
+   "recent": 33,
    "error": null
   },
   {
@@ -1542,7 +1542,7 @@
   {
    "source": "TechTarget News",
    "fetched": 10,
-   "recent": 3,
+   "recent": 4,
    "error": null
   },
   {
@@ -1674,7 +1674,7 @@
   {
    "source": "VnExpress International (Tech)",
    "fetched": 60,
-   "recent": 3,
+   "recent": 2,
    "error": null
   },
   {
@@ -1865,9 +1865,9 @@
   },
   {
    "source": "Sectigo",
-   "fetched": 3,
-   "recent": 1,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "source": "Terence Tao",
@@ -2051,7 +2051,7 @@
   },
   {
    "source": "Cloudflare status",
-   "fetched": 9,
+   "fetched": 8,
    "recent": 2,
    "error": null
   },
@@ -2633,9 +2633,9 @@
   },
   {
    "source": "Daniel Lemire",
-   "fetched": 0,
-   "recent": 0,
-   "error": "NotAFeed: Got a web page instead of the feed; likely a temporary error or bot-check page"
+   "fetched": 40,
+   "recent": 1,
+   "error": null
   },
   {
    "source": "Armin Ronacher",
@@ -2790,7 +2790,7 @@
   {
    "source": "Microsoft Entra blog",
    "fetched": 20,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -3072,6 +3072,96 @@
  ],
  "items": [
   {
+   "id": "60beefcb5a2f",
+   "title": "CVE-2026-144985: Tie::RangeHash versions through 1.05 for Perl return the value of an arbitrary range when a numeric range hash is given a NaN key",
+   "url": "https://seclists.org/oss-sec/2026/q4/1382",
+   "source": "oss-security (Openwall)",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-29T18:13:58+00:00",
+   "summary": "Posted by Robert Rothenberg on Dec 29 ======================================================================== CVE-2026-144985 CPAN Security Group ======================================================================== CVE ID: CVE-2026-144985 Distribution: Tie-RangeHash Versions: through 1.05 MetaCPAN:…",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ],
+   "cves": [
+    {
+     "id": "CVE-2026-144985",
+     "score": 6.5,
+     "severity": "Medium",
+     "version": "3.1",
+     "scored_by": "CISA-ADP"
+    }
+   ]
+  },
+  {
+   "id": "b4497c89249e",
+   "title": "Multiple terminal emulators: Kitty Graphics protocol size/existence oracle",
+   "url": "https://seclists.org/oss-sec/2026/q4/1381",
+   "source": "oss-security (Openwall)",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-29T18:10:11+00:00",
+   "summary": "Posted by Ryan Castellucci on Dec 29 Multiple terminal emulators implement the kitty graphics protocol. The file-based image display option has a design error that allows it to be used as a file existence/size oracle. I have built a service that demonstrates this via SSH.",
+   "also_covered_by": [],
+   "topics": [
+    "System administration"
+   ]
+  },
+  {
+   "id": "4467d9f5640c",
+   "title": "AWS ends discounts on new AI chip bookings, The Register reports",
+   "url": "https://thenextweb.com/news/aws-discounts-new-ai-chip-bookings-capacity-blocks",
+   "source": "The Next Web",
+   "source_category": "IT industry",
+   "published": "2026-12-29T18:09:42+00:00",
+   "summary": "Amazon Web Services has stopped its biggest customers from using their negotiated discounts on new bookings of AI chips. It made the change on Monday by adding two lines to a list that its contracts refer to, The Register reported. Corey Quinn, a cloud economist who writes a column for the site, spotted it.",
+   "also_covered_by": [],
+   "topics": [
+    "Cloud & infrastructure",
+    "AI",
+    "Hardware"
+   ]
+  },
+  {
+   "id": "41c3e907969f",
+   "title": "Wand AI buys Quantillium to feed company filings to its AI agents",
+   "url": "https://thenextweb.com/news/wand-ai-acquires-quantillium-financial-data-ai-agents",
+   "source": "The Next Web",
+   "source_category": "IT industry",
+   "published": "2026-12-29T18:06:51+00:00",
+   "summary": "Wand AI has acquired Quantillium, which standardises corporate filings from more than 50,000 listed companies in 58 countries, for an undisclosed price. Wand plans to use the data so its autonomous AI agents can do financial research, credit checks and due diligence, within set permissions.",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "id": "6f70bb0fddcf",
+   "title": "Goose v1.61.0 Hands-On: Running Local LLMs on Windows",
+   "url": "https://www.storagereview.com/review/goose-v1-61-0-hands-on-running-local-llms-on-windows",
+   "source": "StorageReview",
+   "source_category": "Hardware",
+   "published": "2026-12-29T18:05:47+00:00",
+   "summary": "Most of the local LLM applications we’ve tested focus on getting a model running and making it easy to chat with. Goose takes a different approach, combining a desktop chat interface with tools that let AI models work with files, applications, and other parts of your computer.",
+   "also_covered_by": [],
+   "topics": [
+    "Microsoft & Windows",
+    "AI"
+   ]
+  },
+  {
+   "id": "7d6417da9cb0",
+   "title": "Two factor to an email",
+   "url": "https://www.askwoody.com/2026/two-factor-to-an-email/",
+   "source": "AskWoody",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-29T18:04:02+00:00",
+   "summary": "Passing along a story told to me by a youngster not afraid of AI and not into privacy. He wanted to download past bank statements to save them for offline use. Admirable thing to do. He uses Grok to assist him with personal tasks and has it hooked into his gmail account. Not unusual for […]",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
    "id": "f7b74cea326f",
    "title": "Pick up Babbel Language Learning lifetime subscription for cheap with a code",
    "url": "https://www.neowin.net/deals/pick-up-babbel-language-learning-lifetime-subscription-for-cheap-with-a-code/?utm_source=rss",
@@ -3082,6 +3172,48 @@
    "also_covered_by": [],
    "topics": [
     "General IT"
+   ]
+  },
+  {
+   "id": "319975c27509",
+   "title": "VTT Report on Donut Lab’s Solid-State Battery is a Nothingburger (Best of 2026)",
+   "url": "https://www.electronicdesign.com/markets/automotive/article/55359349/electronic-design-vtt-report-on-donut-labs-solid-state-battery-is-a-nothingburger",
+   "source": "Electronic Design",
+   "source_category": "Embedded",
+   "published": "2026-12-29T18:00:00+00:00",
+   "summary": "Independent lab testing of a Donut Lab “Solid-State Battery” cell by Finland’s VTT shows it’s indistinguishable from the NMC cell it may very well be.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "1dd2603e3943",
+   "title": "Engineering on Friday ‘toons (Best of 2026)",
+   "url": "https://www.electronicdesign.com/blogs/engineering-on-friday/article/55376589/electronic-design-engineering-on-friday-toons-by-cabe-atwell",
+   "source": "Electronic Design",
+   "source_category": "Embedded",
+   "published": "2026-12-29T18:00:00+00:00",
+   "summary": "Engineering is a creative field that never ceases to inspire. Art from Cabe Atwell. Check out the collection.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "94a0b94abd1e",
+   "title": "Best of 2026: What to Expect From Kubernetes 1.36",
+   "url": "https://cloudnativenow.com/features/best-of-2026-what-to-expect-from-kubernetes-1-36/",
+   "source": "Container Journal",
+   "source_category": "DevOps & automation",
+   "published": "2026-12-29T18:00:00+00:00",
+   "summary": "Kubernetes 1.36 launches April 22, 2026, marking a major shift in networking as Ingress-Nginx retires in favor of the more scalable Gateway API. Key updates include bolstered Linux User Namespaces for better isolation and Dynamic Resource Allocation (DRA) enhancements for hardware maintenance.",
+   "also_covered_by": [],
+   "topics": [
+    "Linux & open source",
+    "Cloud & infrastructure",
+    "DevOps & SRE",
+    "Networking"
    ]
   },
   {
@@ -3137,6 +3269,20 @@
    ]
   },
   {
+   "id": "1090b6aa18d6",
+   "title": "3 data protection and identity security predictions for 2027",
+   "url": "https://www.techtarget.com/news/3-data-protection-and-identity-security-predictions-for-2027/886795/",
+   "source": "TechTarget News",
+   "source_category": "IT industry",
+   "published": "2026-12-29T17:50:02+00:00",
+   "summary": "Read Omdia analyst predictions for data protection and identity security, including what's to come for AI resilience and crypto-agility.",
+   "also_covered_by": [],
+   "topics": [
+    "AI",
+    "Identity & access"
+   ]
+  },
+  {
    "id": "25598e3701aa",
    "title": "Filing: SpaceX seeks FCC approval to launch Lunarlink, a 605-satellite constellation to provide communication services for operations on and near the moon",
    "url": "https://www.techmeme.com/261229/p14#a261229p14",
@@ -3162,6 +3308,19 @@
    "topics": [
     "Networking",
     "Policy & regulation"
+   ]
+  },
+  {
+   "id": "f676811c1bd3",
+   "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+   "url": "https://github.com/kpdyer/dualcoll",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-29T17:38:47+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
    ]
   },
   {
@@ -7242,6 +7401,14 @@
      "url": "https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/",
      "summary": "As cyber and privacy experts questioned the breadth of information being collected on users, Anthropic apologized and said it’s deleting the data.",
      "published": "2026-12-29T17:34:19+00:00"
+    },
+    {
+     "id": "c7d26f4f861c",
+     "source": "Slashdot",
+     "title": "Anthropic Removes Claude Feature That Silently Scanned Your Devices",
+     "url": "https://slashdot.org/story/26/12/29/1636241/anthropic-removes-claude-feature-that-silently-scanned-your-devices?utm_source=rss1.0mainlinkanon&utm_medium=feed",
+     "summary": "Anthropic has removed an undocumented module from Claude Desktop called \"Umber Finch\" that silently collected information about users' hardware, antivirus software, disk encryption, and VPN usage.",
+     "published": "2026-12-29T18:00:00+00:00"
     }
    ],
    "topics": [
