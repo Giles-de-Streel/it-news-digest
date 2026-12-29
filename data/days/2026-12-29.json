@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "generated": "2026-12-29T23:16:47+00:00",
+ "generated": "2026-12-29T23:31:11+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -30,7 +30,7 @@
   {
    "source": "Krebs on Security",
    "fetched": 10,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -143,9 +143,9 @@
   },
   {
    "source": "SANS NewsBites",
-   "fetched": 0,
+   "fetched": 1,
    "recent": 0,
-   "error": "Page fetched but no items found; the site's layout may have changed"
+   "error": null
   },
   {
    "source": "MITRE ATT&CK Blog",
@@ -161,14 +161,14 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 111,
-   "recent": 111,
+   "fetched": 110,
+   "recent": 110,
    "error": null
   },
   {
    "source": "Tom's Hardware",
    "fetched": 50,
-   "recent": 45,
+   "recent": 44,
    "error": null
   },
   {
@@ -198,7 +198,7 @@
   {
    "source": "Phoronix",
    "fetched": 32,
-   "recent": 13,
+   "recent": 12,
    "error": null
   },
   {
@@ -564,7 +564,7 @@
   {
    "source": "SiliconANGLE",
    "fetched": 30,
-   "recent": 13,
+   "recent": 14,
    "error": null
   },
   {
@@ -637,7 +637,7 @@
    "source": "VMware Security Advisories (Broadcom)",
    "fetched": 0,
    "recent": 0,
-   "error": "TimeoutError: The read operation timed out"
+   "error": "RuntimeError: robots.txt disallows the Broadcom advisory list"
   },
   {
    "source": "Proxmox Security Advisories",
@@ -1104,7 +1104,7 @@
   {
    "source": "Core Infrastructure and Security Blog",
    "fetched": 20,
-   "recent": 1,
+   "recent": 2,
    "error": null
   },
   {
@@ -1158,7 +1158,7 @@
   {
    "source": "Linuxiac",
    "fetched": 10,
-   "recent": 8,
+   "recent": 7,
    "error": null
   },
   {
@@ -1638,7 +1638,7 @@
   {
    "source": "ScienceDaily Computers & Math",
    "fetched": 60,
-   "recent": 2,
+   "recent": 3,
    "error": null
   },
   {
@@ -1884,7 +1884,7 @@
   {
    "source": "Calcalist Tech",
    "fetched": 100,
-   "recent": 28,
+   "recent": 27,
    "error": null
   },
   {
@@ -2178,7 +2178,7 @@
   {
    "source": "9to5Google",
    "fetched": 81,
-   "recent": 17,
+   "recent": 18,
    "error": null
   },
   {
@@ -3072,6 +3072,65 @@
  ],
  "items": [
   {
+   "id": "241c7f360a90",
+   "title": "CVE-2026-63468: Open Access Management (OpenAM) is an access management solution.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63468",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-29T23:18:20.830000+00:00",
+   "summary": "Open Access Management (OpenAM) is an access management solution. Prior to 16.1.2, the /xacml/policies import endpoint allows a realm administrator to select Java classes through the DataType attribute of AttributeValue elements in an imported XACML policy.",
+   "kind": "cve",
+   "cve": "CVE-2026-63468",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-63468",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Development",
+    "System administration"
+   ]
+  },
+  {
+   "id": "b517c6decc0b",
+   "title": "CVE-2026-161531: A vulnerability was determined in TRENDnet TEW-673GRU 1.00B40.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161531",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-29T23:18:09.977000+00:00",
+   "summary": "A vulnerability was determined in TRENDnet TEW-673GRU 1.00B40. The affected element is an unknown function of the component httpd HNAP handler. This manipulation causes missing authorization. Remote exploitation of the attack is possible. The exploit has been publicly disclosed and may be utilized.",
+   "kind": "cve",
+   "cve": "CVE-2026-161531",
+   "cvss": {
+    "score": 10.0,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-161531",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "1c432229f396",
+   "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+   "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+   "source": "Krebs on Security",
+   "source_category": "Security",
+   "published": "2026-12-29T23:17:21+00:00",
+   "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a record number of eyeballs in 2026.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
    "id": "b7376901a146",
    "title": "“Dismantling Net Neutrality Again”: Critique of the planned Digital Networks Act",
    "url": "https://www.heise.de/en/news/Dismantling-Net-Neutrality-Again-Critique-of-the-planned-Digital-Networks-Act-11573180.html?wt_mc=rss.red.ho.ho.rdf.beitrag.beitrag",
@@ -3083,6 +3142,19 @@
    "topics": [
     "Networking",
     "Policy & regulation"
+   ]
+  },
+  {
+   "id": "79f53fa444ad",
+   "title": "The “impossible” LED breakthrough that could change everything",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm",
+   "source": "ScienceDaily Computers & Math",
+   "source_category": "Science & space",
+   "published": "2026-12-29T23:07:29+00:00",
+   "summary": "Scientists have overcome a fundamental barrier in electronics by using tiny molecular antennas to make electrically insulating nanoparticles emit exceptionally pure light. The breakthrough could unlock powerful new technologies for cancer detection, deep-tissue imaging, and high-speed data transmission.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
    ]
   },
   {
@@ -6776,7 +6848,8 @@
     "Ransomware & breaches",
     "Cloud & infrastructure",
     "AI"
-   ]
+   ],
+   "follow_up_of": "223a96e7e41b"
   },
   {
    "id": "6b0b50f1f5c4",
@@ -8365,6 +8438,14 @@
      "url": "https://www.semafor.com/article/12/29/2026/google-says-some-gemini-code-stolen",
      "summary": "Google said Tuesday that hackers stole code from two of its Gemini AI models, marking an extraordinary instance of a leading technology firm suffering a significant cyber breach.",
      "published": "2026-12-29T22:26:24+00:00"
+    },
+    {
+     "id": "c09b9042b5d3",
+     "source": "SiliconANGLE",
+     "title": "Hackers steal code of Google’s Carbon and Hydrogen models",
+     "url": "https://siliconangle.com/2026/12/29/hackers-steal-code-of-googles-carbon-and-hydrogen-models/",
+     "summary": "Hackers have stolen the code of two large language models developed by Google LLC. Gemini 4 Carbon, one of the affected algorithms, is the company’s most advanced publicly available LLM.",
+     "published": "2026-12-29T23:24:25+00:00"
     }
    ],
    "topics": [
@@ -9494,6 +9575,28 @@
     "scored_by": "CNA"
    },
    "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-161543",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "d85738d7d070",
+   "title": "CVE-2026-155693: In proxygen prior to v2026.12.28.00, a use-after-free vulnerability existed in the coroutine HTTP/3…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155693",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-29T12:19:04.793000+00:00",
+   "summary": "In proxygen prior to v2026.12.28.00, a use-after-free vulnerability existed in the coroutine HTTP/3 stream-codec lifecycle. A remote HTTP/3 peer could trigger callback-driven removal of a stream codec while that codec was still processing input or completing header decoding.",
+   "kind": "cve",
+   "cve": "CVE-2026-155693",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-155693",
    "also_covered_by": [],
    "topics": [
     "Vulnerabilities & patches"
@@ -12550,6 +12653,19 @@
    "also_covered_by": [],
    "topics": [
     "AI"
+   ]
+  },
+  {
+   "id": "8ae15274167e",
+   "title": "Scientists turned fish cells into lasers",
+   "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-29T04:10:38+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
    ]
   },
   {
