@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "generated": "2026-12-29T13:16:05+00:00",
+ "generated": "2026-12-29T13:31:19+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -90,7 +90,7 @@
   {
    "source": "InfoWorld",
    "fetched": 20,
-   "recent": 2,
+   "recent": 1,
    "error": null
   },
   {
@@ -161,14 +161,14 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 58,
-   "recent": 58,
+   "fetched": 60,
+   "recent": 60,
    "error": null
   },
   {
    "source": "Tom's Hardware",
    "fetched": 50,
-   "recent": 33,
+   "recent": 34,
    "error": null
   },
   {
@@ -198,7 +198,7 @@
   {
    "source": "Phoronix",
    "fetched": 32,
-   "recent": 13,
+   "recent": 14,
    "error": null
   },
   {
@@ -318,7 +318,7 @@
   {
    "source": "Brent Ozar",
    "fetched": 4,
-   "recent": 1,
+   "recent": 2,
    "error": null
   },
   {
@@ -762,7 +762,7 @@
   {
    "source": "CNX Software",
    "fetched": 32,
-   "recent": 6,
+   "recent": 7,
    "error": null
   },
   {
@@ -1494,7 +1494,7 @@
   {
    "source": "Neowin",
    "fetched": 40,
-   "recent": 32,
+   "recent": 33,
    "error": null
   },
   {
@@ -1631,9 +1631,9 @@
   },
   {
    "source": "NASA News Releases",
-   "fetched": 10,
-   "recent": 7,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "source": "ScienceDaily Computers & Math",
@@ -2772,7 +2772,7 @@
   {
    "source": "DataBreaches.net",
    "fetched": 10,
-   "recent": 5,
+   "recent": 6,
    "error": null
   },
   {
@@ -2790,7 +2790,7 @@
   {
    "source": "Microsoft Entra blog",
    "fetched": 20,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -3072,6 +3072,148 @@
  ],
  "items": [
   {
+   "id": "704d1496eda5",
+   "title": "Hacker breached Citrix’s cloud using a flaw CISA flagged 36 days earlier",
+   "url": "https://thenextweb.com/news/citrix-endpoint-management-cloud-breach-credentials",
+   "source": "The Next Web",
+   "source_category": "IT industry",
+   "published": "2026-12-29T13:28:05+00:00",
+   "summary": "Citrix has confirmed that an attacker broke into its Endpoint Management cloud service on Christmas Eve and copied customer data. The stolen data can include login credentials, access tokens, and API keys. Companies use the service to manage the phones and computers of their staff.",
+   "also_covered_by": [],
+   "topics": [
+    "Ransomware & breaches",
+    "Cloud & infrastructure",
+    "Endpoint management",
+    "Identity & access",
+    "Policy & regulation"
+   ]
+  },
+  {
+   "id": "4e2704561e60",
+   "title": "US regulator widens Tesla door handle probe to 3.7 million vehicles",
+   "url": "https://thenextweb.com/news/us-regulator-widens-tesla-door-handle-probe-to-3-7-million-vehicles",
+   "source": "The Next Web",
+   "source_category": "IT industry",
+   "published": "2026-12-29T13:23:13+00:00",
+   "summary": "The US road safety regulator has stepped up its investigation into Tesla door handles that can trap people inside, widening it to an estimated 3.7 million vehicles. The move upgrades a preliminary check into a deeper engineering analysis, the stage that can end with a recall demand.",
+   "also_covered_by": [],
+   "topics": [
+    "Policy & regulation"
+   ]
+  },
+  {
+   "id": "ffba931283c0",
+   "title": "China plans to ban Bitcoin mining hardware production, sales, and storage — world's three largest Bitcoin miner suppliers may have to shift more output overseas",
+   "url": "https://www.tomshardware.com/tech-industry/cryptomining/china-plans-to-ban-bitcoin-mining-hardware-production-sales-and-storage-worlds-three-largest-bitcoin-miner-suppliers-may-have-to-shift-more-output-overseas",
+   "source": "Tom's Hardware",
+   "source_category": "Hardware",
+   "published": "2026-12-29T13:21:23+00:00",
+   "summary": "Proposed restrictions in China could force world's largest suppliers to move manufacturing of Bitcoin miners overseas.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "4442eb90231b",
+   "title": "CVE-2026-133670: Windu CMS generates security-sensitive values using a predictable pseudo-random number generator.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133670",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-29T13:18:05.747000+00:00",
+   "summary": "Windu CMS generates security-sensitive values using a predictable pseudo-random number generator. The generation function seeds PHP's rand() generator with the current time in whole seconds, so an unauthenticated remote attacker who knows the approximate time a value was generated can reproduce it by testing a small…",
+   "kind": "cve",
+   "cve": "CVE-2026-133670",
+   "cvss": {
+    "score": 9.2,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-133670",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "dc19725cacbf",
+   "title": "CVE-2026-113588: REDCap enables Authentication Bypass in the super-user privilege check.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-113588",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-29T13:18:05.087000+00:00",
+   "summary": "REDCap enables Authentication Bypass in the super-user privilege check. An undefined SUPER_USER constant is treated as if the user were a super user and application grants full super-user privileges.",
+   "kind": "cve",
+   "cve": "CVE-2026-113588",
+   "cvss": {
+    "score": 9.2,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-113588",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "e82b9045dab7",
+   "title": "Denon X4800H 9.4, S980H 7.2 Dolby, DTS AV receivers are worth picking up",
+   "url": "https://www.neowin.net/deals/denon-x4800h-94-s980h-72-dolby-dts-av-receivers-are-worth-picking-up/?utm_source=rss",
+   "source": "Neowin",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-29T13:16:02+00:00",
+   "summary": "Upgrade your home theater experience with Denon's X4800H 9.4 and S980H 7.2 AV receivers, delivering immersive Dolby and DTS surround sound worth exploring!",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "607f96e0d105",
+   "title": "Hiwonder WonderDuck – A Rockchip RK3566-powered duck-like bipedal robot designed for reinforcement learning",
+   "url": "https://www.cnx-software.com/2026/12/29/hiwonder-wonderduck-a-rockchip-rk3566-powered-duck-like-bipedal-robot-designed-for-reinforcement-learning/",
+   "source": "CNX Software",
+   "source_category": "Embedded",
+   "published": "2026-12-29T13:15:44+00:00",
+   "summary": "Hiwonder WonderDuck is a 15-DOF bipedal robot duck based on a Rockchip RK3566 quad-core Cortex-A55 processor and an AT32 microcontroller, designed for reinforcement learning (RL), computer vision, and robotics education.",
+   "also_covered_by": [],
+   "topics": [
+    "Hardware",
+    "Embedded & IoT"
+   ]
+  },
+  {
+   "id": "6ca28eabe773",
+   "title": "Consulting Lines: “Would you like help reducing your licensing exposure?”",
+   "url": "https://www.brentozar.com/archive/2026/12/consulting-lines-would-you-like-help-reducing-your-licensing-exposure/",
+   "source": "Brent Ozar",
+   "source_category": "Databases",
+   "published": "2026-12-29T13:15:19+00:00",
+   "summary": "As a consultant with a couple decades of experience translating between the business and technical folks, I’ve seen a lot of situations. Some of ’em come up so often that I’ve developed consulting lines for them, things that I say in order to get everybody on the right page, quickly, in a fun way. I […]",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "90f97734aa93",
+   "title": "UK TVs Face a 2038 Program Guide Failure as Broadcasters Dispute Terrestrial Switch-Off Timing",
+   "url": "https://joho-todai.com/en/uk-tv-2038-problem-schedule-risk-terrestrial-dispute/",
+   "source": "Joho no Todai (English)",
+   "source_category": "IT industry",
+   "published": "2026-12-29T13:15:00+00:00",
+   "summary": "BBC tests simulating broadcasts in 2038 left many televisions unable to display electronic program guides, even though pictures still worked. The BBC and transmission network operator Arqiva disagree over when terrestrial broadcasting should end.",
+   "also_covered_by": [],
+   "topics": [
+    "Networking"
+   ]
+  },
+  {
    "id": "8cba1e07f2e0",
    "title": "Building a statically typed shell",
    "url": "https://crowdhailer.me/2026-12-29/statically-typed-shell/",
@@ -3085,6 +3227,60 @@
    ]
   },
   {
+   "id": "e06bd626b483",
+   "title": "NTFS3 Driver Sees Fixes & New Improvements With Linux 7.5",
+   "url": "https://www.phoronix.com/news/Linux-7.5-NTFS3",
+   "source": "Phoronix",
+   "source_category": "Hardware",
+   "published": "2026-12-29T13:13:40+00:00",
+   "summary": "Following the merge request last week for improvements to the modern NTFS kernel driver for Linux 7.5, merged this week are improvements to the existing NTFS3 read/write kernel driver maintained by Paragon Software...",
+   "also_covered_by": [],
+   "topics": [
+    "Linux & open source"
+   ]
+  },
+  {
+   "id": "b4e1cd16d199",
+   "title": "Researchers say OpenAI and Anthropic lowered safety standards, filings show",
+   "url": "https://thenextweb.com/news/openai-anthropic-researchers-safety-declarations",
+   "source": "The Next Web",
+   "source_category": "IT industry",
+   "published": "2026-12-29T13:10:43+00:00",
+   "summary": "Seven current and former researchers at OpenAI, Anthropic, and Meta have told a US court, under oath, that the companies lowered safety standards to get products out of the door.",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "id": "8660e72589a1",
+   "title": "Moore Threads Announces MTT S180 Gaming and AI GPU With 96 GB of VRAM",
+   "url": "https://joho-todai.com/en/moore-threads-mtt-s180-96gb-vram-gpu/",
+   "source": "Joho no Todai (English)",
+   "source_category": "IT industry",
+   "published": "2026-12-29T13:10:00+00:00",
+   "summary": "Chinese GPU maker Moore Threads has announced the MTT S180, a gaming and AI graphics card with 96 GB of VRAM on a single card. Some distributions of the AI model used in its benchmarks total 155 GB in files alone, so how can it fit into 96 GB?",
+   "also_covered_by": [],
+   "topics": [
+    "AI",
+    "Hardware",
+    "Game development"
+   ]
+  },
+  {
+   "id": "e379a973d6d3",
+   "title": "An Alleged ShinyHunters Leader: What the FBI Claimed, What the Dutch Allege, and What the Defense Says",
+   "url": "https://databreaches.net/2026/12/29/an-alleged-shinyhunters-leader-what-the-fbi-claimed-what-the-dutch-allege-and-what-the-defense-says/",
+   "source": "DataBreaches.net",
+   "source_category": "Security",
+   "published": "2026-12-29T13:06:49+00:00",
+   "summary": "Dutch prosecutors have charged Pepijn van der Stap with participation in ShinyHunters and incitement to murder. In an exclusive interview with DataBreaches, his defense lawyer discusses the charges in the preliminary indictment and issues raised in the December 21 pro forma hearing in Rotterdam District Court.",
+   "also_covered_by": [],
+   "topics": [
+    "Ransomware & breaches"
+   ]
+  },
+  {
    "id": "c97020a1e861",
    "title": "Amnon Shashua stands to lose just $15 million in One Zero sale, while later investors take the hit",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5OVZOa2VTTHNaa0c0X0R1YXIycmlxeEpaQ3N4OVVvaVpTekxyejgtNnpSc2J5ckh1Mm5fUUZFN0ltSlE5NDVsdjRkMVRObU5rclhCU2IyV2x1cFFQSEVId3hSRVF0Mjg?oc=5",
@@ -3095,6 +3291,21 @@
    "also_covered_by": [],
    "topics": [
     "General IT"
+   ]
+  },
+  {
+   "id": "8f01b9fbfdd8",
+   "title": "Why AI Data Center Liquid Cooling Has No Single Winner: An HPC Analyst Examines an OCP Paper",
+   "url": "https://joho-todai.com/en/ai-data-center-liquid-cooling-standards-ocp-analysis/",
+   "source": "Joho no Todai (English)",
+   "source_category": "IT industry",
+   "published": "2026-12-29T13:04:00+00:00",
+   "summary": "As more AI chips exceed air cooling's capabilities, the choice is shifting to which liquid cooling method to use. An Open Compute Project paper concludes that no method wins outright, but an HPC analyst qualifies that conclusion and challenges its assessment of coolants.",
+   "also_covered_by": [],
+   "topics": [
+    "Cloud & infrastructure",
+    "AI",
+    "Hardware"
    ]
   },
   {
@@ -3728,7 +3939,16 @@
    "source_category": "IT industry",
    "published": "2026-12-29T12:04:19+00:00",
    "summary": "Graduate job ads on the website of the UK's largest recruitment company have fallen by nearly 80% in four years, and its chief executive blames AI. Yet graduate hiring rose 4% in the latest recruitment cycle at 155 UK employers surveyed by an industry group: what explains the gap?",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "e424ba88be58",
+     "source": "The Next Web",
+     "title": "Reed’s boss says AI is devouring UK jobs as its graduate ads fall to 40,000",
+     "url": "https://thenextweb.com/news/ai-uk-jobs-reed-graduate-ads-fall-40000",
+     "summary": "AI is devouring jobs in “significant swathes” of the UK labour market, the head of recruitment company Reed said on Tuesday. James Reed told the BBC’s Today programme that entry-level work was hit first. His own website shows the change.",
+     "published": "2026-12-29T13:11:44+00:00"
+    }
+   ],
    "topics": [
     "AI"
    ]
@@ -3797,6 +4017,19 @@
    "source_category": "IT industry",
    "published": "2026-12-29T12:00:00+00:00",
    "summary": "Zoox's bet on autonomous vehicles started with a business model as much as an engineering problem: Why sell people a car that sits unused for most of the day when you could build one for ride-hailing...",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "3c3a2a6cb5dc",
+   "title": "Langlands reciprocity for GLₙ over number fields and Grand Riemann Hypothesis",
+   "url": "https://github.com/constantterm/gln",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-29T11:58:22+00:00",
+   "summary": "Comments",
    "also_covered_by": [],
    "topics": [
     "General IT"
@@ -6155,7 +6388,16 @@
    "source_category": "Windows & M365 admin",
    "published": "2026-12-29T04:58:01+00:00",
    "summary": "C-Lab has backed more than 1,000 ventures since 2012, and CES 2027 is where its youngest startups go hunting for partners, buyers, and attention.",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "8dff53b2a2d0",
+     "source": "Joho no Todai (English)",
+     "title": "Samsung to Showcase Knee-Support Wearable Robot and Technology From 15 Startups at CES 2027",
+     "url": "https://joho-todai.com/en/samsung-wearable-robot-knee-support-ces-2027/",
+     "summary": "Samsung Electronics will showcase technology from 15 startups at CES 2027, including ReboStep, a robot from Samsung-backed Rebodis that fits under everyday clothes. It assists knee extension while walking and climbing stairs.",
+     "published": "2026-12-29T13:26:00+00:00"
+    }
+   ],
    "topics": [
     "General IT"
    ]
