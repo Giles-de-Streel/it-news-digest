@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "generated": "2026-12-30T11:16:42+00:00",
+ "generated": "2026-12-30T11:31:57+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -84,7 +84,7 @@
   {
    "source": "The Decoder",
    "fetched": 10,
-   "recent": 8,
+   "recent": 9,
    "error": null
   },
   {
@@ -143,7 +143,7 @@
   },
   {
    "source": "SANS NewsBites",
-   "fetched": 1,
+   "fetched": 3,
    "recent": 0,
    "error": null
   },
@@ -161,8 +161,8 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 74,
-   "recent": 74,
+   "fetched": 76,
+   "recent": 76,
    "error": null
   },
   {
@@ -600,7 +600,7 @@
   {
    "source": "TechRepublic",
    "fetched": 20,
-   "recent": 14,
+   "recent": 13,
    "error": null
   },
   {
@@ -1494,7 +1494,7 @@
   {
    "source": "Neowin",
    "fetched": 40,
-   "recent": 33,
+   "recent": 34,
    "error": null
   },
   {
@@ -2003,9 +2003,9 @@
   },
   {
    "source": "Accessibility news (Google News)",
-   "fetched": 4,
-   "recent": 2,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "source": "Microsoft 365 status",
@@ -2178,7 +2178,7 @@
   {
    "source": "9to5Google",
    "fetched": 81,
-   "recent": 6,
+   "recent": 7,
    "error": null
   },
   {
@@ -2807,9 +2807,9 @@
   },
   {
    "source": "StateScoop",
-   "fetched": 10,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "source": "FedScoop",
@@ -3071,6 +3071,79 @@
   }
  ],
  "items": [
+  {
+   "id": "124e8a9ddc1d",
+   "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+   "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+   "source": "The Decoder",
+   "source_category": "IT industry",
+   "published": "2026-12-30T11:21:33+00:00",
+   "summary": "Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements. The company says it needs that data to guard against targeted jailbreaks, state-sponsored espionage, and data extortion.",
+   "also_covered_by": [],
+   "topics": [
+    "Ransomware & breaches",
+    "AI"
+   ]
+  },
+  {
+   "id": "e9267cf7092b",
+   "title": "South Korea sets rules for when AI agents call government offices",
+   "url": "https://www.neowin.net/news/south-korea-sets-rules-for-when-ai-agents-call-government-offices/?utm_source=rss",
+   "source": "Neowin",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-30T11:20:01+00:00",
+   "summary": "Weekly users of personal AI agents in South Korea rose from 23,000 in October to 1.17 million in December, and the government wants staff protected.",
+   "also_covered_by": [],
+   "topics": [
+    "AI",
+    "Policy & regulation"
+   ]
+  },
+  {
+   "id": "6d6f2b108595",
+   "title": "CVE-2026-162124: A flaw has been found in Universidad de Chile SUCHAI Flight Software up to 3.0.0.rc-2.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162124",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-30T11:18:02.397000+00:00",
+   "summary": "A flaw has been found in Universidad de Chile SUCHAI Flight Software up to 3.0.0.rc-2. Affected is the function tm_merge_file of the file src/system/cmdTM.c. Executing a manipulation of the argument file_name can lead to os command injection. The attack may be launched remotely.",
+   "kind": "cve",
+   "cve": "CVE-2026-162124",
+   "cvss": {
+    "score": 10.0,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-162124",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "6abfb7148c36",
+   "title": "CVE-2026-156502: ZKTeco DL-852Q28B-LP camera is vulnerable to Path Traversal in the file-read function.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156502",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-30T11:18:01.030000+00:00",
+   "summary": "ZKTeco DL-852Q28B-LP camera is vulnerable to Path Traversal in the file-read function. An unauthenticated attacker can use traversal sequences to bypass authentication and read arbitrary files on the server. This issue was fixed in version 5.0.2.1 20261216.",
+   "kind": "cve",
+   "cve": "CVE-2026-156502",
+   "cvss": {
+    "score": 9.2,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-156502",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ]
+  },
   {
    "id": "86c24deff0a5",
    "title": "NVIDIA Develops Open-Source VA-API Driver Built Atop Vulkan Video",
