@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "generated": "2026-12-30T10:16:34+00:00",
+ "generated": "2026-12-30T10:31:08+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -161,8 +161,8 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 94,
-   "recent": 94,
+   "fetched": 74,
+   "recent": 74,
    "error": null
   },
   {
@@ -222,7 +222,7 @@
   {
    "source": "Hacker News",
    "fetched": 30,
-   "recent": 25,
+   "recent": 24,
    "error": null
   },
   {
@@ -240,7 +240,7 @@
   {
    "source": "The New Stack",
    "fetched": 26,
-   "recent": 7,
+   "recent": 6,
    "error": null
   },
   {
@@ -408,7 +408,7 @@
   {
    "source": "ESET WeLiveSecurity",
    "fetched": 100,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -588,7 +588,7 @@
   {
    "source": "MIT Technology Review",
    "fetched": 10,
-   "recent": 2,
+   "recent": 5,
    "error": null
   },
   {
@@ -600,7 +600,7 @@
   {
    "source": "TechRepublic",
    "fetched": 20,
-   "recent": 13,
+   "recent": 14,
    "error": null
   },
   {
@@ -635,9 +635,9 @@
   },
   {
    "source": "VMware Security Advisories (Broadcom)",
-   "fetched": 0,
+   "fetched": 20,
    "recent": 0,
-   "error": "RuntimeError: robots.txt disallows the Broadcom advisory list"
+   "error": null
   },
   {
    "source": "Proxmox Security Advisories",
@@ -1019,8 +1019,8 @@
   },
   {
    "source": "Scrum.org blog",
-   "fetched": 42,
-   "recent": 1,
+   "fetched": 41,
+   "recent": 2,
    "error": null
   },
   {
@@ -1782,7 +1782,7 @@
   {
    "source": "Semafor Technology & Security",
    "fetched": 32,
-   "recent": 3,
+   "recent": 2,
    "error": null
   },
   {
@@ -1883,7 +1883,7 @@
   },
   {
    "source": "Calcalist Tech",
-   "fetched": 96,
+   "fetched": 95,
    "recent": 23,
    "error": null
   },
@@ -2549,9 +2549,9 @@
   },
   {
    "source": "The Consensus",
-   "fetched": 0,
+   "fetched": 20,
    "recent": 0,
-   "error": "HTTPError: HTTP Error 521: <none>"
+   "error": null
   },
   {
    "source": "Ken Shirriff",
@@ -3072,6 +3072,268 @@
  ],
  "items": [
   {
+   "id": "977fcd37b85f",
+   "title": "Daily Scrum with AI Agents: What to Look at When the Work Was Done Overnight",
+   "url": "https://www.scrum.org/resources/blog/daily-scrum-ai-agents-what-look-when-work-was-done-overnight",
+   "source": "Scrum.org blog",
+   "source_category": "Agile & delivery",
+   "published": "2026-12-30T10:26:41+00:00",
+   "summary": "When a team starts working with AI agents, the Daily Scrum changes without anyone having decided it. In the morning the board has new work that was done overnight, and the most natural thing in the world is to start going through it.",
+   "also_covered_by": [],
+   "topics": [
+    "AI",
+    "Agile & delivery"
+   ]
+  },
+  {
+   "id": "becc5c01455e",
+   "title": "CVE-2026-162399: A flaw was found in the redis resource agent in resource-agents, which is used to manage Redis or Valkey…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162399",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-30T10:18:10+00:00",
+   "summary": "A flaw was found in the redis resource agent in resource-agents, which is used to manage Redis or Valkey servers in Pacemaker clusters. The agent processes the managed server's INFO response in an unsafe way, allowing a client of the managed server to execute arbitrary commands as root on the cluster node.",
+   "kind": "cve",
+   "cve": "CVE-2026-162399",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-162399",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Databases"
+   ]
+  },
+  {
+   "id": "4a03d5563747",
+   "title": "CVE-2026-162122: A security vulnerability has been detected in Universidad de Chile SUCHAI Flight Software up to 3.0.0.rc-2.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162122",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-30T10:18:09.480000+00:00",
+   "summary": "A security vulnerability has been detected in Universidad de Chile SUCHAI Flight Software up to 3.0.0.rc-2. This affects the function obc_system of the file src/system/cmdOBC.c of the component OBC Command Handler. Such manipulation leads to os command injection. The attack can be launched remotely.",
+   "kind": "cve",
+   "cve": "CVE-2026-162122",
+   "cvss": {
+    "score": 10.0,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-162122",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "a99173b161e3",
+   "title": "CVE-2026-162121: A weakness has been identified in Mercury MAC1200R 2.0_150228/2.0_161124.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162121",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-30T10:18:09.207000+00:00",
+   "summary": "A weakness has been identified in Mercury MAC1200R 2.0_150228/2.0_161124. The impacted element is an unknown function of the file /bin/ated. This manipulation causes os command injection. The attack can be initiated remotely. The exploit has been made available to the public and could be used for attacks.",
+   "kind": "cve",
+   "cve": "CVE-2026-162121",
+   "cvss": {
+    "score": 10.0,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-162121",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "ac591a001387",
+   "title": "CVE-2026-159748: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159748",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-30T10:18:08.487000+00:00",
+   "summary": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in plainware Locatoraid Store Locator locatoraid allows SQL Injection.This issue affects Locatoraid Store Locator: from n/a through 3.9.77.",
+   "kind": "cve",
+   "cve": "CVE-2026-159748",
+   "cvss": {
+    "score": 9.3,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-159748",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Databases"
+   ]
+  },
+  {
+   "id": "3e9c5ce4cb18",
+   "title": "CVE-2026-159725: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159725",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-30T10:18:08.130000+00:00",
+   "summary": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Groundhogg Groundhogg groundhogg allows SQL Injection.This issue affects Groundhogg: from n/a through 4.14.3.",
+   "kind": "cve",
+   "cve": "CVE-2026-159725",
+   "cvss": {
+    "score": 9.3,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-159725",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Databases"
+   ]
+  },
+  {
+   "id": "e37300cfc744",
+   "title": "CVE-2026-159678: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Podlove…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159678",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-30T10:18:07.910000+00:00",
+   "summary": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Podlove org Podlove Podcast Publisher podlove-podcasting-plugin-for-wordpress allows SQL Injection.This issue affects Podlove Podcast Publisher: from n/a through 4.5.10.",
+   "kind": "cve",
+   "cve": "CVE-2026-159678",
+   "cvss": {
+    "score": 9.3,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-159678",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Databases"
+   ]
+  },
+  {
+   "id": "baf561ef90c7",
+   "title": "CVE-2026-159389: Improper Control of Generation of Code ('Code Injection') vulnerability in ShortPixel ShortPixel Image…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159389",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-30T10:18:07.717000+00:00",
+   "summary": "Improper Control of Generation of Code ('Code Injection') vulnerability in ShortPixel ShortPixel Image Optimizer shortpixel-image-optimiser allows Remote Code Inclusion.This issue affects ShortPixel Image Optimizer: from n/a through 6.6.3.",
+   "kind": "cve",
+   "cve": "CVE-2026-159389",
+   "cvss": {
+    "score": 9.9,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-159389",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "980bcbc46827",
+   "title": "CVE-2026-159305: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159305",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-30T10:18:07.057000+00:00",
+   "summary": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Ultimate Member JobBoardWP – Job Board Listings and Submissions jobboardwp allows Blind SQL Injection.This issue affects JobBoardWP – Job Board Listings and Submissions: from n/a through 1.3.7.",
+   "kind": "cve",
+   "cve": "CVE-2026-159305",
+   "cvss": {
+    "score": 9.3,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-159305",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Databases"
+   ]
+  },
+  {
+   "id": "0919e23cfb8b",
+   "title": "CVE-2026-158972: Incorrect Privilege Assignment vulnerability in WordLift Srl WordLift wordlift allows Privilege…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158972",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-30T10:18:06.847000+00:00",
+   "summary": "Incorrect Privilege Assignment vulnerability in WordLift Srl WordLift wordlift allows Privilege Escalation.This issue affects WordLift: from n/a through 3.54.20.",
+   "kind": "cve",
+   "cve": "CVE-2026-158972",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-158972",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Pen testing & red team"
+   ]
+  },
+  {
+   "id": "42face5d64cc",
+   "title": "CVE-2026-158502: Deserialization of Untrusted Data vulnerability in Pepro Dev.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158502",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-30T10:18:06.663000+00:00",
+   "summary": "Deserialization of Untrusted Data vulnerability in Pepro Dev. Group PeproDev Ultimate Invoice pepro-ultimate-invoice allows Object Injection.This issue affects PeproDev Ultimate Invoice: from n/a through 3.2.56.",
+   "kind": "cve",
+   "cve": "CVE-2026-158502",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-158502",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "bc740ab05670",
+   "title": "CVE-2026-157155: Deserialization of Untrusted Data vulnerability in KaizenCoders Update URLs & Quick and Easy way to search…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157155",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-30T10:18:06.480000+00:00",
+   "summary": "Deserialization of Untrusted Data vulnerability in KaizenCoders Update URLs & Quick and Easy way to search old links and replace them with new links in WordPress update-urls allows Object Injection.This issue affects Update URLs & Quick and Easy way to search old links and replace them with new links in WordPress:…",
+   "kind": "cve",
+   "cve": "CVE-2026-157155",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-157155",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
    "id": "7067328191d0",
    "title": "Math professor Ermelinda DeLaViña received ~200 proofs for her collection of 500+ graph theory conjectures in 2026, up from one or two per year, driven by AI",
    "url": "https://www.techmeme.com/261230/p14#a261230p14",
@@ -3173,6 +3435,45 @@
    "topics": [
     "AI",
     "Embedded & IoT"
+   ]
+  },
+  {
+   "id": "285a22c9ba0f",
+   "title": "Job titles of the future: Neural implant trainer",
+   "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+   "source": "MIT Technology Review",
+   "source_category": "IT industry",
+   "published": "2026-12-30T10:00:00+00:00",
+   "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS).",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "e53aae6aea23",
+   "title": "Here are the climate highs and lows of 2026",
+   "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
+   "source": "MIT Technology Review",
+   "source_category": "IT industry",
+   "published": "2026-12-30T10:00:00+00:00",
+   "summary": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts. But 2026 was a particularly whiplash-inducing year.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "56de7f0d6d6c",
+   "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+   "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
+   "source": "MIT Technology Review",
+   "source_category": "IT industry",
+   "published": "2026-12-30T10:00:00+00:00",
+   "summary": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
    ]
   },
   {
@@ -4109,7 +4410,16 @@
    "source_category": "IT industry",
    "published": "2026-12-30T07:23:15+00:00",
    "summary": "deepin released the official version of deepin 27, bringing back its Fashion Mode taskbar and upgrading its AI Assistant toward a desktop agent.",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "b8e49fa1a2f3",
+     "source": "Linuxiac",
+     "title": "Deepin 27 Released With the Return of Fashion Mode, Treeland Wayland Compositor",
+     "url": "https://linuxiac.com/deepin-27-released-with-the-return-of-fashion-mode/",
+     "summary": "Deepin 27 Linux is out with the return of Fashion Mode, official Treeland Wayland support, offline voice recognition, and expanded AI features.",
+     "published": "2026-12-30T10:19:41+00:00"
+    }
+   ],
    "topics": [
     "AI"
    ]
