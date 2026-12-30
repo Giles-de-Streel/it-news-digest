@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "generated": "2026-12-30T21:47:29+00:00",
+ "generated": "2026-12-30T22:01:48+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -143,7 +143,7 @@
   },
   {
    "source": "SANS NewsBites",
-   "fetched": 1,
+   "fetched": 2,
    "recent": 0,
    "error": null
   },
@@ -588,7 +588,7 @@
   {
    "source": "MIT Technology Review",
    "fetched": 10,
-   "recent": 5,
+   "recent": 3,
    "error": null
   },
   {
@@ -600,7 +600,7 @@
   {
    "source": "TechRepublic",
    "fetched": 20,
-   "recent": 20,
+   "recent": 19,
    "error": null
   },
   {
@@ -637,7 +637,7 @@
    "source": "VMware Security Advisories (Broadcom)",
    "fetched": 0,
    "recent": 0,
-   "error": "RuntimeError: robots.txt disallows the Broadcom advisory list"
+   "error": "TimeoutError: The read operation timed out"
   },
   {
    "source": "Proxmox Security Advisories",
@@ -966,7 +966,7 @@
   {
    "source": "NIST News",
    "fetched": 40,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -1326,7 +1326,7 @@
   {
    "source": "Security Affairs",
    "fetched": 10,
-   "recent": 9,
+   "recent": 8,
    "error": null
   },
   {
@@ -1481,7 +1481,7 @@
   },
   {
    "source": "Guardian Technology",
-   "fetched": 36,
+   "fetched": 32,
    "recent": 14,
    "error": null
   },
@@ -2184,7 +2184,7 @@
   {
    "source": "NPR Technology",
    "fetched": 10,
-   "recent": 2,
+   "recent": 1,
    "error": null
   },
   {
@@ -2832,7 +2832,7 @@
   {
    "source": "eCampus News",
    "fetched": 10,
-   "recent": 2,
+   "recent": 1,
    "error": null
   },
   {
@@ -2903,9 +2903,9 @@
   },
   {
    "source": "openSUSE news",
-   "fetched": 0,
+   "fetched": 10,
    "recent": 0,
-   "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+   "error": null
   },
   {
    "source": "FreeBSD news",
@@ -3072,6 +3072,43 @@
  ],
  "items": [
   {
+   "id": "be0726559dd4",
+   "title": "CVE-2026-126372: Vvveb < = 1.0.8.6: incomplete CVE-2026-41934 fix (vciy-2026-0009)",
+   "url": "https://seclists.org/oss-sec/2026/q4/1406",
+   "source": "oss-security (Openwall)",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-30T21:47:03+00:00",
+   "summary": "Posted by Jonathan Corners on Dec 30 Advisory ID: vciy-2026-0009 Assigned CVE: CVE-2026-126372 ( https://www.google.com/url?q=https://vciy.com/cve/CVE-2026-126372&source=gmail&ust=1798734236813000&sa=E ) Vendor advisory: GHSA-7h6v-ww3f-24pp Canonical URL:…",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ],
+   "cves": [
+    {
+     "id": "CVE-2026-126372",
+     "score": 8.8,
+     "severity": "High",
+     "version": "3.1",
+     "scored_by": "VulnCheck"
+    },
+    {
+     "id": "CVE-2026-41934",
+     "score": 8.8,
+     "severity": "High",
+     "version": "3.1",
+     "scored_by": "VulnCheck"
+    }
+   ],
+   "exploit": {
+    "epss": {
+     "id": "CVE-2026-41934",
+     "score": 0.00725,
+     "percentile": 0.55815,
+     "date": "2026-12-30"
+    }
+   }
+  },
+  {
    "id": "dbbc006c27fd",
    "title": "Pull once, serve every replica: faster vLLM model loading with MatrixHub",
    "url": "https://www.cncf.io/blog/2026/12/30/pull-once-serve-every-replica-faster-vllm-model-loading-with-matrixhub/",
@@ -3084,6 +3121,36 @@
     "AI",
     "Hardware"
    ]
+  },
+  {
+   "id": "1b9ea6c7e3f0",
+   "title": "rustypaste < = 0.18.1: incomplete fix for CVE-2026-90774 and sibling path traversal (fixed in v0.18.2, vciy-2026-0001)",
+   "url": "https://seclists.org/oss-sec/2026/q4/1405",
+   "source": "oss-security (Openwall)",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-30T21:45:09+00:00",
+   "summary": "Posted by Jonathan Corners on Dec 30 Advisory ID: vciy-2026-0001 Canonical URL: https://www.google.com/url?q=https://vciy.com/advisories/vciy-2026-0001&source=gmail&ust=1798734237289000&sa=E Technical analysis:…",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ],
+   "cves": [
+    {
+     "id": "CVE-2026-90774",
+     "score": 8.7,
+     "severity": "High",
+     "version": "4.0",
+     "scored_by": "VulnCheck"
+    }
+   ],
+   "exploit": {
+    "epss": {
+     "id": "CVE-2026-90774",
+     "score": 0.0114,
+     "percentile": 0.68485,
+     "date": "2026-12-30"
+    }
+   }
   },
   {
    "id": "5893ae1259b5",
@@ -3251,6 +3318,19 @@
     "AI",
     "Game development",
     "Cloud status"
+   ]
+  },
+  {
+   "id": "d7c7486b8e84",
+   "title": "Grace: a systems language that proves its own code",
+   "url": "https://grace.egoist.dev/",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-30T21:11:31+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
    ]
   },
   {
@@ -8486,6 +8566,20 @@
      "date": "2026-12-30"
     }
    }
+  },
+  {
+   "id": "a4896682ee90",
+   "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+   "url": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+   "source": "NIST News",
+   "source_category": "Privacy & compliance",
+   "published": "2026-12-30T12:00:00+00:00",
+   "summary": "As noted in our recent Joint Statement, the U.S. government has determined that mathematical discoveries by US frontier SI labs have revealed novel findings that pose a risk to some traditional public key cryptography. Our assessment has not changed",
+   "also_covered_by": [],
+   "topics": [
+    "TLS & PKI",
+    "Policy & regulation"
+   ]
   },
   {
    "id": "f2b3d8e3501d",
