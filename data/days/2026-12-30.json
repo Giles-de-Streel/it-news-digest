@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "generated": "2026-12-30T21:31:16+00:00",
+ "generated": "2026-12-30T21:47:29+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -143,7 +143,7 @@
   },
   {
    "source": "SANS NewsBites",
-   "fetched": 2,
+   "fetched": 1,
    "recent": 0,
    "error": null
   },
@@ -222,7 +222,7 @@
   {
    "source": "Hacker News",
    "fetched": 30,
-   "recent": 22,
+   "recent": 23,
    "error": null
   },
   {
@@ -600,7 +600,7 @@
   {
    "source": "TechRepublic",
    "fetched": 20,
-   "recent": 19,
+   "recent": 20,
    "error": null
   },
   {
@@ -1002,7 +1002,7 @@
   {
    "source": "InvGate blog",
    "fetched": 10,
-   "recent": 6,
+   "recent": 5,
    "error": null
   },
   {
@@ -1164,7 +1164,7 @@
   {
    "source": "It's FOSS",
    "fetched": 15,
-   "recent": 4,
+   "recent": 3,
    "error": null
   },
   {
@@ -1206,7 +1206,7 @@
   {
    "source": "CNCF Blog",
    "fetched": 10,
-   "recent": 1,
+   "recent": 2,
    "error": null
   },
   {
@@ -1344,7 +1344,7 @@
   {
    "source": "CrowdStrike Blog",
    "fetched": 10,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -1470,7 +1470,7 @@
   {
    "source": "GeekWire",
    "fetched": 35,
-   "recent": 8,
+   "recent": 9,
    "error": null
   },
   {
@@ -1884,7 +1884,7 @@
   {
    "source": "Calcalist Tech",
    "fetched": 94,
-   "recent": 23,
+   "recent": 22,
    "error": null
   },
   {
@@ -2603,8 +2603,8 @@
   },
   {
    "source": "oss-security (Openwall)",
-   "fetched": 9,
-   "recent": 9,
+   "fetched": 8,
+   "recent": 8,
    "error": null
   },
   {
@@ -2903,9 +2903,9 @@
   },
   {
    "source": "openSUSE news",
-   "fetched": 10,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
   },
   {
    "source": "FreeBSD news",
@@ -3072,6 +3072,149 @@
  ],
  "items": [
   {
+   "id": "dbbc006c27fd",
+   "title": "Pull once, serve every replica: faster vLLM model loading with MatrixHub",
+   "url": "https://www.cncf.io/blog/2026/12/30/pull-once-serve-every-replica-faster-vllm-model-loading-with-matrixhub/",
+   "source": "CNCF Blog",
+   "source_category": "DevOps & automation",
+   "published": "2026-12-30T21:45:28+00:00",
+   "summary": "When a vLLM cluster scales out, every new GPU node downloads the same model from the public Hugging Face Hub. It is one of the most common startup bottlenecks in self-hosted inference: the weights of a...",
+   "also_covered_by": [],
+   "topics": [
+    "AI",
+    "Hardware"
+   ]
+  },
+  {
+   "id": "5893ae1259b5",
+   "title": "Nightingale < = v9.3.0: unauthenticated OpenSearch proxy routes and dashboard annotations (vciy-2026-0004)",
+   "url": "https://seclists.org/oss-sec/2026/q4/1404",
+   "source": "oss-security (Openwall)",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-30T21:43:11+00:00",
+   "summary": "Posted by Jonathan Corners on Dec 30 Advisory ID: vciy-2026-0004 Canonical URL: https://www.google.com/url?q=https://vciy.com/advisories/vciy-2026-0004&source=gmail&ust=1798734238248000&sa=E Related CVE: CVE-2026-58167 (…",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ],
+   "cves": [
+    {
+     "id": "CVE-2026-58167",
+     "score": 7.1,
+     "severity": "High",
+     "version": "4.0",
+     "scored_by": "VulnCheck"
+    }
+   ],
+   "exploit": {
+    "epss": {
+     "id": "CVE-2026-58167",
+     "score": 0.00238,
+     "percentile": 0.1523,
+     "date": "2026-12-30"
+    }
+   }
+  },
+  {
+   "id": "de079d6c0748",
+   "title": "Modoboa < 2.12.0: incomplete CVE-2026-56780 fix (vciy-2026-0005)",
+   "url": "https://seclists.org/oss-sec/2026/q4/1403",
+   "source": "oss-security (Openwall)",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-30T21:41:16+00:00",
+   "summary": "Posted by Jonathan Corners on Dec 30 Advisory ID: vciy-2026-0005 Canonical URL: https://www.google.com/url?q=https://vciy.com/advisories/vciy-2026-0005&source=gmail&ust=1798734237740000&sa=E Technical analysis:…",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ],
+   "cves": [
+    {
+     "id": "CVE-2026-56780",
+     "score": 7.7,
+     "severity": "High",
+     "version": "4.0",
+     "scored_by": "VulnCheck"
+    }
+   ],
+   "exploit": {
+    "epss": {
+     "id": "CVE-2026-56780",
+     "score": 0.00265,
+     "percentile": 0.18903,
+     "date": "2026-12-30"
+    }
+   }
+  },
+  {
+   "id": "64527b14a4f9",
+   "title": "CVE-2026-141983: CordysCRM < = v1.9.7: incomplete CVE-2026-108692 fix in ModuleFieldController (vciy-2026-0006)",
+   "url": "https://seclists.org/oss-sec/2026/q4/1402",
+   "source": "oss-security (Openwall)",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-30T21:39:16+00:00",
+   "summary": "Posted by Jonathan Corners on Dec 30 Advisory ID: vciy-2026-0006 Assigned CVE: CVE-2026-141983 (covers Finding 2 getSourceRefDetail; Findings 1 and 3 remain unassigned) Canonical URL: https://www.google.com/url?q=https://vciy.com/advisories/vciy-2026-0006&source=gmail&ust=1798734238704000&sa=E Related CVE:…",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ],
+   "cves": [
+    {
+     "id": "CVE-2026-108692",
+     "score": 7.1,
+     "severity": "High",
+     "version": "4.0",
+     "scored_by": "VulnCheck"
+    },
+    {
+     "id": "CVE-2026-141983",
+     "score": 5.3,
+     "severity": "Medium",
+     "version": "4.0",
+     "scored_by": "VulDB"
+    }
+   ],
+   "exploit": {
+    "epss": {
+     "id": "CVE-2026-141983",
+     "score": 0.00483,
+     "percentile": 0.42952,
+     "date": "2026-12-30"
+    }
+   }
+  },
+  {
+   "id": "7e219bbb9a9b",
+   "title": "CVE-2026-160795 SOGo/SOPE web server path traversal allows unauthenticated file read",
+   "url": "https://seclists.org/oss-sec/2026/q4/1401",
+   "source": "oss-security (Openwall)",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-30T21:37:14+00:00",
+   "summary": "Posted by Alexander Bochmann on Dec 30 Hi - not affiliated with either of the projects nor bug discovery, just writing here for some more visibility. SOGo is a webmail / calendar / contacts application that also provides CalDAV and CardDAV sync.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ],
+   "cves": [
+    {
+     "id": "CVE-2026-160795",
+     "score": 8.7,
+     "severity": "High",
+     "version": "4.0",
+     "scored_by": "VulnCheck"
+    }
+   ],
+   "exploit": {
+    "epss": {
+     "id": "CVE-2026-160795",
+     "score": 0.00875,
+     "percentile": 0.60901,
+     "date": "2026-12-30"
+    }
+   }
+  },
+  {
    "id": "2524c89d3044",
    "title": "CVE-2026-68774: A vulnerability has been identified in RUGGEDCOM RMC8388 V5.X (All versions < V5.10.0), RUGGEDCOM RS416Pv2…",
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-68774",
@@ -3091,6 +3234,23 @@
    "also_covered_by": [],
    "topics": [
     "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "943acae20f71",
+   "title": "The year in Microsoft: A $357B plunge, a wild rebound, political clashes and buyouts for thousands",
+   "url": "https://www.geekwire.com/2026/the-year-in-microsoft-a-357b-plunge-a-wild-rebound-political-clashes-and-buyouts-for-thousands/",
+   "source": "GeekWire",
+   "source_category": "IT industry",
+   "published": "2026-12-30T21:12:35+00:00",
+   "summary": "Microsoft lost $357 billion in market value in a single day in January 2026, then gained nearly $450 billion in a day in July. It also loosened its ties to OpenAI, unveiled its own AI models, began cutting about 20% of its Xbox workforce and had two big cloud outages. Read More",
+   "also_covered_by": [],
+   "topics": [
+    "Microsoft & Windows",
+    "Cloud & infrastructure",
+    "AI",
+    "Game development",
+    "Cloud status"
    ]
   },
   {
@@ -10222,6 +10382,19 @@
    ]
   },
   {
+   "id": "a927f9166bbe",
+   "title": "Stop Agentic Offensive Frameworks with the Falcon Platform",
+   "url": "https://www.crowdstrike.com/en-us/blog/stop-agentic-offensive-frameworks-falcon-platform/",
+   "source": "CrowdStrike Blog",
+   "source_category": "Threat research",
+   "published": "2026-12-30T08:00:00+00:00",
+   "summary": "",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
    "id": "488180969009",
    "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
    "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
@@ -12288,6 +12461,19 @@
    "topics": [
     "Vulnerabilities & patches",
     "Linux & open source"
+   ]
+  },
+  {
+   "id": "218170617e29",
+   "title": "Why Copenhagen is the coolest place to knit",
+   "url": "https://www.ft.com/content/6ebd4c64-5dfc-4386-baca-1c495d3d1027",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-29T12:12:20+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
    ]
   },
   {
