@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "generated": "2026-12-30T00:31:42+00:00",
+ "generated": "2026-12-30T00:46:16+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -101,9 +101,9 @@
   },
   {
    "source": "Slashdot",
-   "fetched": 0,
-   "recent": 0,
-   "error": "ParseError: no element found: line 257, column 165"
+   "fetched": 15,
+   "recent": 15,
+   "error": null
   },
   {
    "source": "CircleID",
@@ -168,7 +168,7 @@
   {
    "source": "Tom's Hardware",
    "fetched": 50,
-   "recent": 40,
+   "recent": 39,
    "error": null
   },
   {
@@ -635,9 +635,9 @@
   },
   {
    "source": "VMware Security Advisories (Broadcom)",
-   "fetched": 0,
+   "fetched": 20,
    "recent": 0,
-   "error": "TimeoutError: The read operation timed out"
+   "error": null
   },
   {
    "source": "Proxmox Security Advisories",
@@ -912,7 +912,7 @@
   {
    "source": "Kubernetes Blog",
    "fetched": 50,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -1091,8 +1091,8 @@
   },
   {
    "source": "Microsoft 365 Roadmap",
-   "fetched": 2423,
-   "recent": 13,
+   "fetched": 2426,
+   "recent": 16,
    "error": null
   },
   {
@@ -1104,7 +1104,7 @@
   {
    "source": "Core Infrastructure and Security Blog",
    "fetched": 20,
-   "recent": 1,
+   "recent": 2,
    "error": null
   },
   {
@@ -1164,7 +1164,7 @@
   {
    "source": "It's FOSS",
    "fetched": 15,
-   "recent": 4,
+   "recent": 3,
    "error": null
   },
   {
@@ -1716,7 +1716,7 @@
   {
    "source": "Terence Eden's Blog",
    "fetched": 20,
-   "recent": 2,
+   "recent": 1,
    "error": null
   },
   {
@@ -1788,7 +1788,7 @@
   {
    "source": "Smithsonian Magazine",
    "fetched": 10,
-   "recent": 7,
+   "recent": 6,
    "error": null
   },
   {
@@ -2178,7 +2178,7 @@
   {
    "source": "9to5Google",
    "fetched": 81,
-   "recent": 18,
+   "recent": 17,
    "error": null
   },
   {
@@ -2280,7 +2280,7 @@
   {
    "source": "Virtualization Howto",
    "fetched": 10,
-   "recent": 2,
+   "recent": 1,
    "error": null
   },
   {
@@ -2603,8 +2603,8 @@
   },
   {
    "source": "oss-security (Openwall)",
-   "fetched": 13,
-   "recent": 13,
+   "fetched": 12,
+   "recent": 12,
    "error": null
   },
   {
@@ -2891,9 +2891,9 @@
   },
   {
    "source": "Arch Linux news",
-   "fetched": 0,
+   "fetched": 10,
    "recent": 0,
-   "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
+   "error": null
   },
   {
    "source": "Debian news",
@@ -3072,6 +3072,33 @@
  ],
  "items": [
   {
+   "id": "22a456109425",
+   "title": "OVE-20261229-0001: musl libc: elevation from CAP_NET_ADMIN to code execution in processes using if_nameindex/getifaddrs",
+   "url": "https://seclists.org/oss-sec/2026/q4/1393",
+   "source": "oss-security (Openwall)",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-30T00:40:22+00:00",
+   "summary": "Posted by Rich Felker on Dec 29 OVE-20261229-0001: musl libc: elevation from CAP_NET_ADMIN to code execution in processes using if_nameindex/getifaddrs Overview: The netlink backend using to implement if_nameindex and getifaddrs in musl libc does not validate netlink data structures, assuming they originate from a…",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "e43e819f295b",
+   "title": "CVE-2026-114632: Audio::Scan versions before 1.15 for Perl read out of bounds when scanning a file with a crafted APE tag",
+   "url": "https://seclists.org/oss-sec/2026/q4/1391",
+   "source": "oss-security (Openwall)",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-30T00:36:04+00:00",
+   "summary": "Posted by Timothy Legge on Dec 29 ======================================================================== CVE-2026-114632 CPAN Security Group ======================================================================== CVE ID: CVE-2026-114632 Distribution: Audio-Scan Versions: before 1.15 MetaCPAN:…",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ],
+   "cves": []
+  },
+  {
    "id": "06b764713f43",
    "title": "One Year of Contributing to C3",
    "url": "https://manulinares.github.io/blog/a-year-of-c3/",
@@ -3233,6 +3260,19 @@
    ]
   },
   {
+   "id": "b79a684c7302",
+   "title": "Oooops they did it again",
+   "url": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-30T00:04:58+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
    "id": "8f88db4e1c1e",
    "title": "IBM joins California’s push to train students in quantum computing",
    "url": "https://thenextweb.com/news/ibm-california-quantum-training-students",
@@ -3275,6 +3315,19 @@
    ]
   },
   {
+   "id": "40840db3cf11",
+   "title": "Copilot Studio: Agent triggers for GCCHigh",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=583883",
+   "source": "Microsoft 365 Roadmap",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-30T00:00:14+00:00",
+   "summary": "Triggers let agents respond to events or run on a schedule instead of waiting for someone to start a conversation. They can follow up on a new request, respond to a business update, or handle recurring tasks. This helps teams reduce manual effort, act sooner, and keep work moving.",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
    "id": "a346a444b245",
    "title": "Windows 11’s Start menu still uses JavaScript in places, and Microsoft plans a faster rewrite in WinUI, but Windows 95 made it easier to find your apps",
    "url": "https://www.windowslatest.com/2026/12/30/windows-11s-start-menu-still-uses-javascript-in-places-and-microsoft-plans-a-faster-rewrite-in-winui-but-windows-95-made-it-easier-to-find-your-apps/",
@@ -3299,6 +3352,32 @@
    "also_covered_by": [],
    "topics": [
     "General IT"
+   ]
+  },
+  {
+   "id": "c2e1fc6ae0a9",
+   "title": "Dynamics 365 Contact Center: Unlock deeper insights with additional metrics and reporting capabilities in real time streaming analytics",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582810",
+   "source": "Microsoft 365 Roadmap",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-29T23:57:37+00:00",
+   "summary": "Enhance real-time streaming analytics with additional performance metrics and aggregated business unit insights to help supervisors monitor contact center operations more effectively.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "351e68d6158b",
+   "title": "Microsoft Edge: Simpler downloads with completion pop-ups, direct Save As, and Undo for download history removal",
+   "url": "https://www.microsoft.com/microsoft-365/roadmap?id=582961",
+   "source": "Microsoft 365 Roadmap",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-29T23:57:24+00:00",
+   "summary": "Microsoft Edge is updating the downloads experience on Windows and macOS. When \"Ask where to save each file before downloading\" is turned on, Edge will open the system Save As dialog directly, instead of first asking users whether to ‘Open', 'Save as', or 'Save’.",
+   "also_covered_by": [],
+   "topics": [
+    "Microsoft & Windows"
    ]
   },
   {
@@ -5469,6 +5548,20 @@
    "also_covered_by": [],
    "topics": [
     "General IT"
+   ]
+  },
+  {
+   "id": "e0b3986510e5",
+   "title": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
+   "url": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/",
+   "source": "Kubernetes Blog",
+   "source_category": "DevOps & automation",
+   "published": "2026-12-29T18:30:00+00:00",
+   "summary": "Whenever a large Kubernetes cluster slows down, etcd usually takes the blame. This however has not been the case for many years as Kubernetes stopped requesting multi-gigabyte unpaginated reads from etcd . Closing this gap exposed a very different bottleneck.",
+   "also_covered_by": [],
+   "topics": [
+    "Cloud & infrastructure",
+    "DevOps & SRE"
    ]
   },
   {
