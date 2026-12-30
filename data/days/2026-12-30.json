@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "generated": "2026-12-30T12:31:42+00:00",
+ "generated": "2026-12-30T12:47:02+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -168,7 +168,7 @@
   {
    "source": "Tom's Hardware",
    "fetched": 50,
-   "recent": 23,
+   "recent": 24,
    "error": null
   },
   {
@@ -600,7 +600,7 @@
   {
    "source": "TechRepublic",
    "fetched": 20,
-   "recent": 13,
+   "recent": 14,
    "error": null
   },
   {
@@ -637,7 +637,7 @@
    "source": "VMware Security Advisories (Broadcom)",
    "fetched": 0,
    "recent": 0,
-   "error": "TimeoutError: The read operation timed out"
+   "error": "RuntimeError: robots.txt disallows the Broadcom advisory list"
   },
   {
    "source": "Proxmox Security Advisories",
@@ -929,9 +929,9 @@
   },
   {
    "source": "NGINX Blog",
-   "fetched": 10,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "TimeoutError: The read operation timed out"
   },
   {
    "source": "IIS Support Blog",
@@ -1020,7 +1020,7 @@
   {
    "source": "Scrum.org blog",
    "fetched": 41,
-   "recent": 2,
+   "recent": 3,
    "error": null
   },
   {
@@ -1080,7 +1080,7 @@
   {
    "source": "Petri IT Knowledgebase",
    "fetched": 10,
-   "recent": 1,
+   "recent": 2,
    "error": null
   },
   {
@@ -1631,9 +1631,9 @@
   },
   {
    "source": "NASA News Releases",
-   "fetched": 10,
-   "recent": 6,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "source": "ScienceDaily Computers & Math",
@@ -1716,7 +1716,7 @@
   {
    "source": "Terence Eden's Blog",
    "fetched": 20,
-   "recent": 1,
+   "recent": 2,
    "error": null
   },
   {
@@ -1865,7 +1865,7 @@
   },
   {
    "source": "Sectigo",
-   "fetched": 0,
+   "fetched": 2,
    "recent": 0,
    "error": null
   },
@@ -1883,8 +1883,8 @@
   },
   {
    "source": "Calcalist Tech",
-   "fetched": 95,
-   "recent": 24,
+   "fetched": 96,
+   "recent": 25,
    "error": null
   },
   {
@@ -2178,7 +2178,7 @@
   {
    "source": "9to5Google",
    "fetched": 81,
-   "recent": 7,
+   "recent": 6,
    "error": null
   },
   {
@@ -3072,6 +3072,86 @@
  ],
  "items": [
   {
+   "id": "ce69a988e4a8",
+   "title": "Broadcom's upcoming AI chip packages to consume 3,000W — AI XPUs pack 6,000 mm² of stacked silicon and 12 HBM stacks, Frore's multistage LiquidJet coldplates step in to cool extreme hotspots",
+   "url": "https://www.tomshardware.com/pc-components/liquid-cooling/broadcoms-upcoming-ai-chip-packages-to-consume-3-000w-ai-xpus-pack-6-000-mm2-of-stacked-silicon-and-12-hbm-stacks-frores-multistage-liquidjet-coldplates-step-in-to-cool-extreme-hotspots",
+   "source": "Tom's Hardware",
+   "source_category": "Hardware",
+   "published": "2026-12-30T12:40:00+00:00",
+   "summary": "Frore Systems develops custom LiquidJet coldplate for Broadcom's upcoming 3,000W XPU.",
+   "also_covered_by": [],
+   "topics": [
+    "Cloud & infrastructure",
+    "AI",
+    "Hardware"
+   ]
+  },
+  {
+   "id": "3977fb83164e",
+   "title": "Alibaba unveils Qwen-Image-3.5, an image generation and editing model it says keeps details intact across 100+ edits and natively generates transparent images",
+   "url": "https://www.techmeme.com/261230/p19#a261230p19",
+   "source": "Techmeme",
+   "source_category": "IT industry",
+   "published": "2026-12-30T12:35:01+00:00",
+   "summary": "Qwen : Alibaba unveils Qwen-Image-3.5, an image generation and editing model it says keeps details intact across 100+ edits and natively generates transparent images — · QwenTeam丨Translations:.体中文 — Today, Alibaba ATH is introducing Qwen-Image-3.5, our new model for image generation and editing.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "e14e019f3317",
+   "title": "Why can't you buy eBooks with National Book Tokens?",
+   "url": "https://shkspr.mobi/blog/2026/12/why-cant-you-buy-ebooks-with-national-book-tokens/",
+   "source": "Terence Eden's Blog",
+   "source_category": "Development",
+   "published": "2026-12-30T12:34:56+00:00",
+   "summary": "National Book Tokens are the sort of gift I loved receiving as a kid. All the joy of a new book without any of the fusty æsthetic tastes from older relatives. Today, they're pointless. I looked round loads of book shops to see where I could buy eBooks using Book Tokens, but came up empty handed.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "cf74e4d67fea",
+   "title": "Microsoft Sentinel Adds Ingest-Time Data Normalization in Public Preview",
+   "url": "https://petri.com/microsoft-sentinel-ingest-time-data-normalization/",
+   "source": "Petri IT Knowledgebase",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-30T12:34:50+00:00",
+   "summary": "Microsoft has introduced ingest-time data normalization in Microsoft Sentinel, allowing organizations to standardize security telemetry before storing and querying it. This feature is currently available in public preview through a new Parser Management experience.",
+   "also_covered_by": [],
+   "topics": [
+    "Microsoft & Windows"
+   ]
+  },
+  {
+   "id": "adc5432cc43f",
+   "title": "South Korea will put $3.5B into a private company to build frontier AI",
+   "url": "https://thenextweb.com/news/south-korea-frontier-ai-company-3-5bn-private-stake",
+   "source": "The Next Web",
+   "source_category": "IT industry",
+   "published": "2026-12-30T12:32:37+00:00",
+   "summary": "South Korea will invest 4.645 trillion won (about $3.5bn) of public money in a private company that will build AI models to rival the best in the world. Ministers approved the plan on Wednesday, the science ministry said. It wants to launch the company in July 2027.",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "id": "de950feef2a8",
+   "title": "Kremlin warned Musk that Starlink could be a target, WSJ reports",
+   "url": "https://thenextweb.com/news/kremlin-starlink-warning-elon-musk-satellites-target-wsj",
+   "source": "The Next Web",
+   "source_category": "IT industry",
+   "published": "2026-12-30T12:22:55+00:00",
+   "summary": "Senior Kremlin officials warned Elon Musk that Russia could treat his Starlink satellites as legitimate targets, The Wall Street Journal reported on Tuesday. They told him this in late summer, according to two former Russian officials briefed on the conversations. The Kremlin denies putting any pressure on him.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
    "id": "a961dfe8ff5b",
    "title": "Developer brings legacy BIOS back to UEFI-only PCs with open-source tool — ReBIOS lets modern machines boot Windows 98, XP, and other legacy operating systems",
    "url": "https://www.tomshardware.com/pc-components/motherboards/developer-brings-legacy-bios-back-to-uefi-only-pcs-with-open-source-tool-rebios-lets-modern-machines-boot-windows-98-xp-and-other-legacy-operating-systems",
@@ -3242,6 +3322,19 @@
    "also_covered_by": [],
    "topics": [
     "Cloud status"
+   ]
+  },
+  {
+   "id": "94cb2cf273c7",
+   "title": "When Experience Gets in the Way of Scrum Mastery",
+   "url": "https://www.scrum.org/resources/blog/when-experience-gets-way-scrum-mastery",
+   "source": "Scrum.org blog",
+   "source_category": "Agile & delivery",
+   "published": "2026-12-30T12:11:47+00:00",
+   "summary": "Image Having taught numerous Professional Scrum Master and Professional Scrum Master Advanced classes over the years, I've noticed something rather fascinating. When I speak with experienced Scrum Masters, the conversation often gravitates towards increasingly sophisticated topics.",
+   "also_covered_by": [],
+   "topics": [
+    "Agile & delivery"
    ]
   },
   {
@@ -3599,6 +3692,19 @@
    "source_category": "IT industry",
    "published": "2026-12-30T11:10:13+00:00",
    "summary": "Wall Street Journal : Sources: Russia warned Elon Musk in late summer that SpaceX satellites would be legitimate targets if Ukraine kept using Starlink for strikes behind front lines — The founder of SpaceX, which dominates satellite internet, has faced threats from Russia, defied the Pentagon and left world leaders…",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "d6d77978f2ce",
+   "title": "AlphaDrive Ventures - CTech by Calcalist",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xUFEzZWtWUUs1aHAzVXBwc0pDSUtIZXJWc3dFQVVWb1BjN3llQ0tEa1k1V29yM0ZCRTBCTWNpRG9zeUpobWNDTFpSbE90eDF5Z1lYZXk4MDA4Rk40XzA0RU95VQ?oc=5",
+   "source": "Calcalist Tech",
+   "source_category": "IT industry",
+   "published": "2026-12-30T11:06:08+00:00",
+   "summary": "AlphaDrive Ventures CTech by Calcalist",
    "also_covered_by": [],
    "topics": [
     "General IT"
@@ -5942,6 +6048,20 @@
     "Microsoft & Windows",
     "Hardware",
     "Development"
+   ]
+  },
+  {
+   "id": "26b295a4abdc",
+   "title": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
+   "url": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
+   "source": "Guardian Technology",
+   "source_category": "IT industry",
+   "published": "2026-12-29T18:11:47+00:00",
+   "summary": "Hearing comes as Democrats prepare to regulate artificial intelligence amid mounting concerns over its risks Five of the world’s most prominent technology executives, including Elon Musk , Mark Zuckerberg and Sam Altman , will testify before US lawmakers in February as Democrats prepare an ambitious push to regulate…",
+   "also_covered_by": [],
+   "topics": [
+    "AI",
+    "Policy & regulation"
    ]
   },
   {
