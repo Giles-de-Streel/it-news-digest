@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "generated": "2026-12-30T19:16:11+00:00",
+ "generated": "2026-12-30T19:31:17+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -143,7 +143,7 @@
   },
   {
    "source": "SANS NewsBites",
-   "fetched": 2,
+   "fetched": 1,
    "recent": 0,
    "error": null
   },
@@ -161,8 +161,8 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 103,
-   "recent": 103,
+   "fetched": 115,
+   "recent": 115,
    "error": null
   },
   {
@@ -635,9 +635,9 @@
   },
   {
    "source": "VMware Security Advisories (Broadcom)",
-   "fetched": 20,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "RuntimeError: robots.txt disallows the Broadcom advisory list"
   },
   {
    "source": "Proxmox Security Advisories",
@@ -888,7 +888,7 @@
   {
    "source": "Veeam Blog",
    "fetched": 5,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -1464,7 +1464,7 @@
   {
    "source": "ZDNet",
    "fetched": 25,
-   "recent": 5,
+   "recent": 6,
    "error": null
   },
   {
@@ -1883,8 +1883,8 @@
   },
   {
    "source": "Calcalist Tech",
-   "fetched": 93,
-   "recent": 26,
+   "fetched": 94,
+   "recent": 24,
    "error": null
   },
   {
@@ -2003,7 +2003,7 @@
   },
   {
    "source": "Accessibility news (Google News)",
-   "fetched": 6,
+   "fetched": 5,
    "recent": 4,
    "error": null
   },
@@ -2178,7 +2178,7 @@
   {
    "source": "9to5Google",
    "fetched": 81,
-   "recent": 13,
+   "recent": 14,
    "error": null
   },
   {
@@ -3072,6 +3072,67 @@
  ],
  "items": [
   {
+   "id": "a9c5f40ead07",
+   "title": "Google Antigravity for Android hits 1 million downloads on Play Store",
+   "url": "https://9to5google.com/2026/12/30/google-antigravity-million-downloads/",
+   "source": "9to5Google",
+   "source_category": "IT industry",
+   "published": "2026-12-30T19:29:33+00:00",
+   "summary": "Following last week’s launch , the Google Antigravity app now has over 1 million downloads on the Play Store. more…",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "fc334abbcb00",
+   "title": "CVE-2026-162663: Aralez before 0.96.2 contains an incorrect authorization vulnerability in ForwardAuth::validate() that sets…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162663",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-30T19:18:45.207000+00:00",
+   "summary": "Aralez before 0.96.2 contains an incorrect authorization vulnerability in ForwardAuth::validate() that sets X-Forwarded-Uri to the auth endpoint path instead of the requested path.",
+   "kind": "cve",
+   "cve": "CVE-2026-162663",
+   "cvss": {
+    "score": 9.3,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-162663",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "20956313310f",
+   "title": "SMB disaster recovery testing playbook: Prove your business can recover",
+   "url": "https://www.veeam.com/blog/disaster-recovery-testing-smb.html",
+   "source": "Veeam Blog",
+   "source_category": "Backup & recovery",
+   "published": "2026-12-30T19:16:44+00:00",
+   "summary": "Every recovery plan sounds flawless in a meeting. You'll find out what it’s really worth in the middle of an outage, with email down and customers waiting.",
+   "also_covered_by": [],
+   "topics": [
+    "Backup & recovery"
+   ]
+  },
+  {
+   "id": "0202f7295877",
+   "title": "Claude 5.6 now bans genealogical research",
+   "url": "https://imgur.com/a/3YQon9a",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-30T19:13:52+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
    "id": "29e883a1b22c",
    "title": "Microsoft support activated a genuine Windows 11 Pro copy with a piracy script, a user alleges",
    "url": "https://www.windowslatest.com/2026/12/31/microsoft-support-activated-a-genuine-windows-11-pro-copy-with-a-piracy-script-a-user-alleges/",
@@ -3140,6 +3201,19 @@
    "also_covered_by": [],
    "topics": [
     "General IT"
+   ]
+  },
+  {
+   "id": "37aaece2e79d",
+   "title": "This 100MB Linux distro is incredibly lightweight and fast – even on old PCs",
+   "url": "https://www.zdnet.com/tech/slitaz-lightweight-linux-distro-100mb-usb/",
+   "source": "ZDNet",
+   "source_category": "IT industry",
+   "published": "2026-12-30T19:00:03+00:00",
+   "summary": "SliTaz delivers a fully functional Linux desktop that you can even carry around on a USB drive.",
+   "also_covered_by": [],
+   "topics": [
+    "Linux & open source"
    ]
   },
   {
@@ -10683,6 +10757,341 @@
      "id": "CVE-2026-160433",
      "score": 0.00347,
      "percentile": 0.2956,
+     "date": "2026-12-30"
+    }
+   }
+  },
+  {
+   "id": "fbe974d7dad1",
+   "title": "CVE-2026-160432: Mojo::Message::Request versions before 9.56 for Perl decode the request path twice under CGI and PSGI,…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160432",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-30T01:18:11.277000+00:00",
+   "summary": "Mojo::Message::Request versions before 9.56 for Perl decode the request path twice under CGI and PSGI, allowing access checks of a web server to be bypassed. Mojo::Message::Request represents an HTTP request.",
+   "kind": "cve",
+   "cve": "CVE-2026-160432",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-160432",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ],
+   "exploit": {
+    "epss": {
+     "id": "CVE-2026-160432",
+     "score": 0.00347,
+     "percentile": 0.2956,
+     "date": "2026-12-30"
+    }
+   }
+  },
+  {
+   "id": "78d1644d6ac2",
+   "title": "CVE-2026-160431: Mojo::Message::Request versions before 9.56 for Perl keep the request path percent-encoded, allowing access…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160431",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-30T01:18:11.167000+00:00",
+   "summary": "Mojo::Message::Request versions before 9.56 for Perl keep the request path percent-encoded, allowing access checks on the path to be bypassed. Mojo::Message::Request represents an HTTP request. The path of the request URL is a string as the client sent it, while the router decodes it before matching.",
+   "kind": "cve",
+   "cve": "CVE-2026-160431",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-160431",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Networking"
+   ],
+   "exploit": {
+    "epss": {
+     "id": "CVE-2026-160431",
+     "score": 0.00347,
+     "percentile": 0.2956,
+     "date": "2026-12-30"
+    }
+   }
+  },
+  {
+   "id": "105343c56ecc",
+   "title": "CVE-2026-160427: Mojo::UserAgent::CookieJar versions before 9.56 for Perl store an unlimited number of cookies, allowing CPU…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160427",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-30T01:18:10.733000+00:00",
+   "summary": "Mojo::UserAgent::CookieJar versions before 9.56 for Perl store an unlimited number of cookies, allowing CPU exhaustion. Mojo::UserAgent::CookieJar is the cookie jar of Mojo::UserAgent. add compares each new cookie with every cookie already stored for the domain, and there is no limit on their number.",
+   "kind": "cve",
+   "cve": "CVE-2026-160427",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-160427",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Hardware"
+   ],
+   "exploit": {
+    "epss": {
+     "id": "CVE-2026-160427",
+     "score": 0.00327,
+     "percentile": 0.27081,
+     "date": "2026-12-30"
+    }
+   }
+  },
+  {
+   "id": "f10158b9ca60",
+   "title": "CVE-2026-160338: Mojolicious::Command::Author::generate::dockerfile versions from 8.65 before 9.56 for Perl generate a…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160338",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-30T01:18:10.067000+00:00",
+   "summary": "Mojolicious::Command::Author::generate::dockerfile versions from 8.65 before 9.56 for Perl generate a Dockerfile that runs the application in development mode. Mojolicious::Command::Author::generate::dockerfile is the command that creates a Dockerfile for a Mojolicious application.",
+   "kind": "cve",
+   "cve": "CVE-2026-160338",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-160338",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "DevOps & SRE"
+   ],
+   "exploit": {
+    "epss": {
+     "id": "CVE-2026-160338",
+     "score": 0.00274,
+     "percentile": 0.20362,
+     "date": "2026-12-30"
+    }
+   }
+  },
+  {
+   "id": "e175d927670f",
+   "title": "CVE-2026-160334: Mojo::UserAgent versions before 9.56 for Perl allow memory exhaustion via WebSocket servers that send pings…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160334",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-30T01:18:09.640000+00:00",
+   "summary": "Mojo::UserAgent versions before 9.56 for Perl allow memory exhaustion via WebSocket servers that send pings without reading the replies. Mojo::UserAgent is a non-blocking HTTP and WebSocket user agent. Each ping frame is answered with a pong frame, and the number of pong frames waiting to be written is not limited.",
+   "kind": "cve",
+   "cve": "CVE-2026-160334",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-160334",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ],
+   "exploit": {
+    "epss": {
+     "id": "CVE-2026-160334",
+     "score": 0.00274,
+     "percentile": 0.20354,
+     "date": "2026-12-30"
+    }
+   }
+  },
+  {
+   "id": "7748a83ed3f5",
+   "title": "CVE-2026-160322: Mojo::IOLoop::Server versions before 9.56 for Perl keep connections with an unfinished TLS handshake open…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160322",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-30T01:18:09.317000+00:00",
+   "summary": "Mojo::IOLoop::Server versions before 9.56 for Perl keep connections with an unfinished TLS handshake open without a timeout. Mojo::IOLoop::Server is the non-blocking TCP server used by the Mojolicious HTTP servers. No timer is started when a connection to a TLS listener is accepted.",
+   "kind": "cve",
+   "cve": "CVE-2026-160322",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-160322",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "TLS & PKI"
+   ],
+   "exploit": {
+    "epss": {
+     "id": "CVE-2026-160322",
+     "score": 0.00274,
+     "percentile": 0.20359,
+     "date": "2026-12-30"
+    }
+   }
+  },
+  {
+   "id": "fec43099c96e",
+   "title": "CVE-2026-160305: Mojolicious::Plugin::DefaultHelpers versions from 8.18 before 9.56 for Perl relay truncated chunked responses…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160305",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-30T01:18:09.213000+00:00",
+   "summary": "Mojolicious::Plugin::DefaultHelpers versions from 8.18 before 9.56 for Perl relay truncated chunked responses as complete in the proxy helpers. Mojolicious::Plugin::DefaultHelpers provides the default helpers of Mojolicious, including proxy->get_p, proxy->post_p and proxy->start_p, which forward a request to a backend…",
+   "kind": "cve",
+   "cve": "CVE-2026-160305",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-160305",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ],
+   "exploit": {
+    "epss": {
+     "id": "CVE-2026-160305",
+     "score": 0.00274,
+     "percentile": 0.20358,
+     "date": "2026-12-30"
+    }
+   }
+  },
+  {
+   "id": "85e7ae47b205",
+   "title": "CVE-2026-160302: Mojo::Server versions from 8.72 before 9.56 for Perl accept the X-Forwarded-Proto header from clients that…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160302",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-30T01:18:08.893000+00:00",
+   "summary": "Mojo::Server versions from 8.72 before 9.56 for Perl accept the X-Forwarded-Proto header from clients that are not trusted proxies. Mojo::Server is the base class of the Mojolicious HTTP servers. Setting trusted_proxies turns on reverse_proxy for every connection.",
+   "kind": "cve",
+   "cve": "CVE-2026-160302",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-160302",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ],
+   "exploit": {
+    "epss": {
+     "id": "CVE-2026-160302",
+     "score": 0.00199,
+     "percentile": 0.09606,
+     "date": "2026-12-30"
+    }
+   }
+  },
+  {
+   "id": "d0531432975b",
+   "title": "CVE-2026-160289: Mojo::UserAgent versions from 9.31 before 9.56 for Perl keep TLS certificate verification disabled after the…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160289",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-30T01:18:08.460000+00:00",
+   "summary": "Mojo::UserAgent versions from 9.31 before 9.56 for Perl keep TLS certificate verification disabled after the insecure attribute is turned off. Mojo::UserAgent is a non-blocking HTTP and WebSocket user agent.",
+   "kind": "cve",
+   "cve": "CVE-2026-160289",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-160289",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "TLS & PKI"
+   ],
+   "exploit": {
+    "epss": {
+     "id": "CVE-2026-160289",
+     "score": 0.00198,
+     "percentile": 0.09463,
+     "date": "2026-12-30"
+    }
+   }
+  },
+  {
+   "id": "346af640e0c4",
+   "title": "CVE-2026-160288: Mojo::UserAgent versions before 9.56 for Perl allow memory exhaustion via many 1xx informational responses in…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160288",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-30T01:18:08.347000+00:00",
+   "summary": "Mojo::UserAgent versions before 9.56 for Perl allow memory exhaustion via many 1xx informational responses in one read. Mojo::UserAgent is a non-blocking HTTP and WebSocket user agent. client_read calls itself for each 1xx response left in the data it was given, with no limit on their number.",
+   "kind": "cve",
+   "cve": "CVE-2026-160288",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-160288",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ],
+   "exploit": {
+    "epss": {
+     "id": "CVE-2026-160288",
+     "score": 0.00274,
+     "percentile": 0.20357,
+     "date": "2026-12-30"
+    }
+   }
+  },
+  {
+   "id": "e0d8a21d56d2",
+   "title": "CVE-2026-160283: Mojo::Content versions before 9.56 for Perl allow HTTP request smuggling via repeated or malformed…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160283",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-30T01:18:08.113000+00:00",
+   "summary": "Mojo::Content versions before 9.56 for Perl allow HTTP request smuggling via repeated or malformed Content-Length headers. Mojo::Content is the base class for HTTP message content.",
+   "kind": "cve",
+   "cve": "CVE-2026-160283",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-160283",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ],
+   "exploit": {
+    "epss": {
+     "id": "CVE-2026-160283",
+     "score": 0.00274,
+     "percentile": 0.2036,
      "date": "2026-12-30"
     }
    }
