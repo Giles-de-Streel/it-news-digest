@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "generated": "2026-12-30T20:16:06+00:00",
+ "generated": "2026-12-30T20:31:21+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -161,8 +161,8 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 115,
-   "recent": 115,
+   "fetched": 120,
+   "recent": 120,
    "error": null
   },
   {
@@ -222,7 +222,7 @@
   {
    "source": "Hacker News",
    "fetched": 30,
-   "recent": 22,
+   "recent": 23,
    "error": null
   },
   {
@@ -240,7 +240,7 @@
   {
    "source": "The New Stack",
    "fetched": 26,
-   "recent": 11,
+   "recent": 12,
    "error": null
   },
   {
@@ -618,7 +618,7 @@
   {
    "source": "CSO Online",
    "fetched": 20,
-   "recent": 2,
+   "recent": 3,
    "error": null
   },
   {
@@ -635,9 +635,9 @@
   },
   {
    "source": "VMware Security Advisories (Broadcom)",
-   "fetched": 20,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "RuntimeError: robots.txt disallows the Broadcom advisory list"
   },
   {
    "source": "Proxmox Security Advisories",
@@ -725,8 +725,8 @@
   },
   {
    "source": "Siemens ProductCERT advisories",
-   "fetched": 2571,
-   "recent": 0,
+   "fetched": 2575,
+   "recent": 4,
    "error": null
   },
   {
@@ -1152,7 +1152,7 @@
   {
    "source": "9to5Linux",
    "fetched": 10,
-   "recent": 4,
+   "recent": 5,
    "error": null
   },
   {
@@ -1662,7 +1662,7 @@
   {
    "source": "TechNode",
    "fetched": 1998,
-   "recent": 13,
+   "recent": 12,
    "error": null
   },
   {
@@ -2063,8 +2063,8 @@
   },
   {
    "source": "Zscaler trust",
-   "fetched": 109,
-   "recent": 0,
+   "fetched": 110,
+   "recent": 1,
    "error": null
   },
   {
@@ -2490,7 +2490,7 @@
   {
    "source": "Daniel Stenberg (curl)",
    "fetched": 10,
-   "recent": 2,
+   "recent": 1,
    "error": null
   },
   {
@@ -3072,6 +3072,48 @@
  ],
  "items": [
   {
+   "id": "9f1fc32abb43",
+   "title": "ZDX Dataflow Issue - zdxcloud.net",
+   "url": "https://trust.zscaler.com/zdxcloud.net/posts/33227",
+   "source": "Zscaler trust",
+   "source_category": "Cloud status",
+   "published": "2026-12-30T20:26:05+00:00",
+   "summary": "Zscaler detected and resolved an issue with its zdxcloud.net Cloud. We experienced a temporary service degradation. Some US customers might experience minor latency and slowness on certain platform functionality such as incidents, resulting in some skipped alerts during degradation.",
+   "also_covered_by": [],
+   "topics": [
+    "Cloud & infrastructure",
+    "Development",
+    "Cloud status"
+   ]
+  },
+  {
+   "id": "33df2e6572b2",
+   "title": "LinuxConsole 2026 Is Out with Flatpak Support, Opkg Manager, and MATE 1.29",
+   "url": "https://9to5linux.com/linuxconsole-2026-is-out-with-flatpak-support-opkg-manager-and-mate-1-29",
+   "source": "9to5Linux",
+   "source_category": "Linux admin",
+   "published": "2026-12-30T20:16:27+00:00",
+   "summary": "LinuxConsole 2026 independent distribution is now available for download powered by Linux kernel 6.18 LTS and featuring the latest MATE 1.29 desktop environment by default.",
+   "also_covered_by": [],
+   "topics": [
+    "Linux & open source",
+    "System administration"
+   ]
+  },
+  {
+   "id": "0b0c51291f08",
+   "title": "RSS is the best social media network/platform/protocol, here's why",
+   "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-30T20:12:23+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "Networking"
+   ]
+  },
+  {
    "id": "3b88497dc4d3",
    "title": "Stamp, a new GTK4 e-mail client, sees its first official release",
    "url": "https://www.omgubuntu.co.uk/2026/12/stamp-mail-client-linux-flathub",
@@ -3182,6 +3224,19 @@
    "source_category": "Security",
    "published": "2026-12-30T19:55:00+00:00",
    "summary": "The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order suspending court dates until January 6.",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "c141d6cfdb6e",
+   "title": "Terminal Graphics Kit",
+   "url": "https://www.tgk.dev/",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-30T19:51:05+00:00",
+   "summary": "Comments",
    "also_covered_by": [],
    "topics": [
     "General IT"
@@ -5721,7 +5776,16 @@
    "source_category": "Security",
    "published": "2026-12-30T15:07:26+00:00",
    "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication.",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "ad231614c6d9",
+     "source": "CSO Online",
+     "title": "Ubiquiti patches critical flaws in its UniFi routers, firewalls, and gateways",
+     "url": "https://www.csoonline.com/article/4265761/ubiquiti-patches-critical-flaws-in-its-unifi-routers-firewalls-and-gateways.html",
+     "summary": "Wireless networking vendor Ubiquiti is celebrating the end of the year by releasing patches for ten bugs in its UniFi OS, ranging in severity from 5.4 (Medium) to 9.6 (Critical). The company said in its advisory that the only fix for any of the flaws is an update to a patched version; it did not offer workarounds.",
+     "published": "2026-12-30T20:27:38+00:00"
+    }
+   ],
    "topics": [
     "Vulnerabilities & patches",
     "Networking",
@@ -9568,7 +9632,16 @@
    "source_category": "Security",
    "published": "2026-12-30T08:22:42+00:00",
    "summary": "The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM.",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "5058d9238288",
+     "source": "The New Stack",
+     "title": "ByteDance patched a critical AI agent flaw six months ago. The fix never reached npm.",
+     "url": "https://thenewstack.io/bytedance-ui-tars-npm-vulnerability/",
+     "summary": "Nearly six months after ByteDance merged a security fix on GitHub, the latest versions of two MCP servers bundled with",
+     "published": "2026-12-30T20:16:11+00:00"
+    }
+   ],
    "topics": [
     "Vulnerabilities & patches",
     "AI",
@@ -11456,6 +11529,150 @@
    }
   },
   {
+   "id": "0ef2ee6e8e15",
+   "title": "CVE-2026-160261: Mojo::UserAgent versions before 9.56 for Perl send proxy credentials to the target server when a proxy tunnel…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160261",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-30T01:18:06.220000+00:00",
+   "summary": "Mojo::UserAgent versions before 9.56 for Perl send proxy credentials to the target server when a proxy tunnel is reused. Mojo::UserAgent is a non-blocking HTTP and WebSocket user agent. A Proxy-Authorization header is generated from the credentials in the proxy URL.",
+   "kind": "cve",
+   "cve": "CVE-2026-160261",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-160261",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ],
+   "exploit": {
+    "epss": {
+     "id": "CVE-2026-160261",
+     "score": 0.00274,
+     "percentile": 0.20363,
+     "date": "2026-12-30"
+    }
+   }
+  },
+  {
+   "id": "98fd46104c6f",
+   "title": "CVE-2026-160258: Mojo::UserAgent versions before 9.56 for Perl send proxy credentials to the target of a redirect.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160258",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-30T01:18:06.117000+00:00",
+   "summary": "Mojo::UserAgent versions before 9.56 for Perl send proxy credentials to the target of a redirect. Mojo::UserAgent is a non-blocking HTTP and WebSocket user agent. The Proxy-Authorization header generated from the proxy URL is stored in the headers of the request.",
+   "kind": "cve",
+   "cve": "CVE-2026-160258",
+   "cvss": {
+    "score": 9.3,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-160258",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ],
+   "exploit": {
+    "epss": {
+     "id": "CVE-2026-160258",
+     "score": 0.00274,
+     "percentile": 0.20361,
+     "date": "2026-12-30"
+    }
+   }
+  },
+  {
+   "id": "5cae1a5d786c",
+   "title": "CVE-2026-160256: Mojo::URL versions before 9.56 for Perl render a path that starts with two slashes as a link to another host.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160256",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-30T01:18:05.903000+00:00",
+   "summary": "Mojo::URL versions before 9.56 for Perl render a path that starts with two slashes as a link to another host. Mojo::URL parses and generates URLs. A URL without a host is written out with its path unchanged, so the path //example.com/x becomes a reference to the host example.com.",
+   "kind": "cve",
+   "cve": "CVE-2026-160256",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-160256",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ],
+   "exploit": {
+    "epss": {
+     "id": "CVE-2026-160256",
+     "score": 0.0026,
+     "percentile": 0.18109,
+     "date": "2026-12-30"
+    }
+   }
+  },
+  {
+   "id": "e01f77f74846",
+   "title": "CVE-2026-160253: Mojolicious versions before 9.56 for Perl route paths that only share a prefix with a mounted application to…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160253",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-30T01:18:05.697000+00:00",
+   "summary": "Mojolicious versions before 9.56 for Perl route paths that only share a prefix with a mounted application to that application. Mojolicious is a web framework. A partial route, the kind Mojolicious::Plugin::Mount creates, matches its prefix without requiring a separator after it.",
+   "kind": "cve",
+   "cve": "CVE-2026-160253",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-160253",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ],
+   "exploit": {
+    "epss": {
+     "id": "CVE-2026-160253",
+     "score": 0.00593,
+     "percentile": 0.49732,
+     "date": "2026-12-30"
+    }
+   }
+  },
+  {
+   "id": "67dcabb8479f",
+   "title": "CVE-2026-110272: Mojo::Message::Request versions before 9.51 for Perl remove a SCRIPT_NAME prefix from PATH_INFO under CGI and…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-110272",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-30T00:19:14.227000+00:00",
+   "summary": "Mojo::Message::Request versions before 9.51 for Perl remove a SCRIPT_NAME prefix from PATH_INFO under CGI and PSGI even if the server has already removed it. Mojo::Message::Request represents an HTTP request.",
+   "kind": "cve",
+   "cve": "CVE-2026-110272",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-110272",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
    "id": "74686739578c",
    "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
    "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
@@ -11522,6 +11739,117 @@
     "Vulnerabilities & patches",
     "Linux & open source",
     "Pen testing & red team"
+   ]
+  },
+  {
+   "id": "e3f5c7630b75",
+   "title": "SSA-995096 V1.0: Denial-of-Service Vulnerability in RUGGEDCOM ROS Devices",
+   "url": "https://cert-portal.siemens.com/productcert/html/ssa-995096.html",
+   "source": "Siemens ProductCERT advisories",
+   "source_category": "ICS / OT",
+   "published": "2026-12-30T00:00:00+00:00",
+   "summary": "Ruggedcom OS contains a denial-of-service vulnerability that could allow an unauthenticated remote attacker to deny access to the device management interfaces. Siemens has released new versions for the affected products and recommends to update to the latest versions.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "ICS / OT",
+    "Endpoint management",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "af43e434d982",
+   "title": "SSA-723487 V2.1 (Last Update: 2026-12-30): RADIUS Protocol Susceptible to Forgery Attacks (CVE-2024-3596) - Impact to SCALANCE, RUGGEDCOM and Related Products",
+   "url": "https://cert-portal.siemens.com/productcert/html/ssa-723487.html",
+   "source": "Siemens ProductCERT advisories",
+   "source_category": "ICS / OT",
+   "published": "2026-12-30T00:00:00+00:00",
+   "summary": "This advisory documents the impact of CVE-2024-3596 (also dubbed “Blastradius”), a vulnerability in the RADIUS protocol, to SCALANCE, RUGGEDCOM and related products.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ],
+   "cves": [
+    {
+     "id": "CVE-2024-3596",
+     "score": 9.0,
+     "severity": "Critical",
+     "version": "3.1",
+     "scored_by": "CISA-ADP"
+    }
+   ],
+   "exploit": {
+    "epss": {
+     "id": "CVE-2024-3596",
+     "score": 0.13559,
+     "percentile": 0.96679,
+     "date": "2026-12-30"
+    }
+   }
+  },
+  {
+   "id": "6499d01626a0",
+   "title": "SSA-166980 V1.7 (Last Update: 2026-12-30): PHP2Shell Vulnerabilities in Siemens Products",
+   "url": "https://cert-portal.siemens.com/productcert/html/ssa-166980.html",
+   "source": "Siemens ProductCERT advisories",
+   "source_category": "ICS / OT",
+   "published": "2026-12-30T00:00:00+00:00",
+   "summary": "On October 21, 2026, the PHP project and security researchers disclosed two critical, unauthenticated remote code execution vulnerabilities in the core PHP language runtime known as “php2shell” (tracked as CVE-2026-109618 and CVE-2026-109619).",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "ICS / OT",
+    "Identity & access"
+   ],
+   "cves": [
+    {
+     "id": "CVE-2026-109618",
+     "score": 9.2,
+     "severity": "Critical",
+     "version": "4.0",
+     "scored_by": "php"
+    },
+    {
+     "id": "CVE-2026-109619",
+     "score": 9.2,
+     "severity": "Critical",
+     "version": "4.0",
+     "scored_by": "php"
+    }
+   ],
+   "exploit": {
+    "kev": [
+     {
+      "id": "CVE-2026-109618",
+      "added": "2026-10-26",
+      "ransomware": false
+     },
+     {
+      "id": "CVE-2026-109619",
+      "added": "2026-10-26",
+      "ransomware": false
+     }
+    ],
+    "epss": {
+     "id": "CVE-2026-109618",
+     "score": 0.99999,
+     "percentile": 0.99999,
+     "date": "2026-12-30"
+    }
+   }
+  },
+  {
+   "id": "2dd3605dbf89",
+   "title": "SSA-096728 V1.0: Multiple Vulnerabilities in RUGGEDCOM ROS Devices",
+   "url": "https://cert-portal.siemens.com/productcert/html/ssa-096728.html",
+   "source": "Siemens ProductCERT advisories",
+   "source_category": "ICS / OT",
+   "published": "2026-12-30T00:00:00+00:00",
+   "summary": "Multiple vulnerabilities affect the RUGGEDCOM Operating System (ROS). Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fix versions and recommends countermeasures for products where fixes are not, or not yet available.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "ICS / OT"
    ]
   },
   {
