@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "generated": "2026-12-31T10:31:11+00:00",
+ "generated": "2026-12-31T10:46:26+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -18,7 +18,7 @@
   {
    "source": "SecurityWeek",
    "fetched": 10,
-   "recent": 7,
+   "recent": 8,
    "error": null
   },
   {
@@ -143,9 +143,9 @@
   },
   {
    "source": "SANS NewsBites",
-   "fetched": 3,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "Page fetched but no items found; the site's layout may have changed"
   },
   {
    "source": "MITRE ATT&CK Blog",
@@ -635,9 +635,9 @@
   },
   {
    "source": "VMware Security Advisories (Broadcom)",
-   "fetched": 20,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "RuntimeError: robots.txt disallows the Broadcom advisory list"
   },
   {
    "source": "Proxmox Security Advisories",
@@ -948,7 +948,7 @@
   {
    "source": "APNIC Blog",
    "fetched": 30,
-   "recent": 2,
+   "recent": 1,
    "error": null
   },
   {
@@ -1194,7 +1194,7 @@
   {
    "source": "Ubuntu security notices",
    "fetched": 10,
-   "recent": 5,
+   "recent": 8,
    "error": null
   },
   {
@@ -2004,7 +2004,7 @@
   {
    "source": "Accessibility news (Google News)",
    "fetched": 6,
-   "recent": 4,
+   "recent": 3,
    "error": null
   },
   {
@@ -2850,7 +2850,7 @@
   {
    "source": "Microsoft Teams blog",
    "fetched": 20,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -3452,7 +3452,16 @@
    "source_category": "Security",
    "published": "2026-12-31T08:48:35+00:00",
    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "ba80044b766b",
+     "source": "SecurityWeek",
+     "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+     "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+     "summary": "CVE-2026-149566 is a high-severity authenticated command injection in sendmail workflow that leads to arbitrary command execution.",
+     "published": "2026-12-31T10:30:44+00:00"
+    }
+   ],
    "topics": [
     "Vulnerabilities & patches",
     "Cloud & infrastructure",
@@ -3512,6 +3521,19 @@
    "also_covered_by": [],
    "topics": [
     "General IT"
+   ]
+  },
+  {
+   "id": "96ee4019bae0",
+   "title": "USN-9943-1: libbluray vulnerability",
+   "url": "https://ubuntu.com/security/notices/USN-9943-1",
+   "source": "Ubuntu security notices",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-31T08:21:22+00:00",
+   "summary": "It was discovered that libbluray incorrectly handled certain malformed Blu-ray Disc clip information files. If a user were tricked into opening specially crafted Blu-ray media, an attacker could possibly use this issue to cause an application using libbluray to crash, resulting in a denial of service.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
    ]
   },
   {
@@ -3622,6 +3644,19 @@
    "also_covered_by": [],
    "topics": [
     "General IT"
+   ]
+  },
+  {
+   "id": "3433f5a9881f",
+   "title": "USN-9942-1: SoX vulnerabilities",
+   "url": "https://ubuntu.com/security/notices/USN-9942-1",
+   "source": "Ubuntu security notices",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-31T08:02:24+00:00",
+   "summary": "It was discovered that SoX did not properly manage memory when decoding certain MS ADPCM WAV files. If a user or automated system were tricked into processing a specially crafted WAV file, an attacker could possibly use this issue to cause a denial of service or possibly execute arbitrary code.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
    ]
   },
   {
@@ -3753,6 +3788,19 @@
    "also_covered_by": [],
    "topics": [
     "General IT"
+   ]
+  },
+  {
+   "id": "2b18ca651b94",
+   "title": "USN-9941-1: libtirpc vulnerabilities",
+   "url": "https://ubuntu.com/security/notices/USN-9941-1",
+   "source": "Ubuntu security notices",
+   "source_category": "Vendor advisories",
+   "published": "2026-12-31T07:47:28+00:00",
+   "summary": "It was discovered that libtirpc did not properly limit the number of entries decoded from portmapper responses. A remote attacker controlling a portmapper server could possibly use this issue to cause a denial of service in a client application.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
    ]
   },
   {
