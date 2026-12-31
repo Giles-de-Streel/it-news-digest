@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "generated": "2026-12-31T01:16:39+00:00",
+ "generated": "2026-12-31T01:31:45+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -12,7 +12,7 @@
   {
    "source": "The Hacker News",
    "fetched": 50,
-   "recent": 9,
+   "recent": 10,
    "error": null
   },
   {
@@ -143,7 +143,7 @@
   },
   {
    "source": "SANS NewsBites",
-   "fetched": 3,
+   "fetched": 1,
    "recent": 0,
    "error": null
   },
@@ -161,14 +161,14 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 113,
-   "recent": 113,
+   "fetched": 115,
+   "recent": 115,
    "error": null
   },
   {
    "source": "Tom's Hardware",
    "fetched": 50,
-   "recent": 28,
+   "recent": 27,
    "error": null
   },
   {
@@ -228,7 +228,7 @@
   {
    "source": "Lobsters",
    "fetched": 25,
-   "recent": 22,
+   "recent": 23,
    "error": null
   },
   {
@@ -564,7 +564,7 @@
   {
    "source": "SiliconANGLE",
    "fetched": 30,
-   "recent": 14,
+   "recent": 15,
    "error": null
   },
   {
@@ -635,9 +635,9 @@
   },
   {
    "source": "VMware Security Advisories (Broadcom)",
-   "fetched": 20,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "TimeoutError: The read operation timed out"
   },
   {
    "source": "Proxmox Security Advisories",
@@ -762,7 +762,7 @@
   {
    "source": "CNX Software",
    "fetched": 32,
-   "recent": 5,
+   "recent": 4,
    "error": null
   },
   {
@@ -1494,7 +1494,7 @@
   {
    "source": "Neowin",
    "fetched": 40,
-   "recent": 27,
+   "recent": 26,
    "error": null
   },
   {
@@ -2075,7 +2075,7 @@
   },
   {
    "source": "Zoom status",
-   "fetched": 10,
+   "fetched": 9,
    "recent": 0,
    "error": null
   },
@@ -3071,6 +3071,123 @@
   }
  ],
  "items": [
+  {
+   "id": "9fcadfbba58d",
+   "title": "Computer, Please",
+   "url": "https://computerplease.dev/",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-31T01:19:32+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "b89c49369564",
+   "title": "CVE-2026-162826: BaaRai ARTEX 0.7.2 contains a remote code execution vulnerability because sandboxCheckBrowserInput inspects…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162826",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-31T01:18:22.520000+00:00",
+   "summary": "BaaRai ARTEX 0.7.2 contains a remote code execution vulnerability because sandboxCheckBrowserInput inspects only URL arguments and ignores the filename argument of shared-browser MCP tools.",
+   "kind": "cve",
+   "cve": "CVE-2026-162826",
+   "cvss": {
+    "score": 9.3,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-162826",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "799fbd043d57",
+   "title": "CVE-2026-162819: BaaRai ARTEX 0.7.2 contains a sandbox escape vulnerability that allows remote attackers to execute…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162819",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-31T01:18:21.077000+00:00",
+   "summary": "BaaRai ARTEX 0.7.2 contains a sandbox escape vulnerability that allows remote attackers to execute server-side JavaScript in the panel process by abusing unfiltered shared-browser Playwright MCP tools.",
+   "kind": "cve",
+   "cve": "CVE-2026-162819",
+   "cvss": {
+    "score": 9.3,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-162819",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Development"
+   ]
+  },
+  {
+   "id": "c6324c49ea53",
+   "title": "CVE-2026-162809: BaaRai ARTEX before 0.7.3 contains an improper certificate validation vulnerability that allows…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162809",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-31T01:18:19.023000+00:00",
+   "summary": "BaaRai ARTEX before 0.7.3 contains an improper certificate validation vulnerability that allows man-in-the-middle attackers to impersonate the configured HTTPS global egress proxy because InsecureSkipVerify and SslInsecure are enabled.",
+   "kind": "cve",
+   "cve": "CVE-2026-162809",
+   "cvss": {
+    "score": 9.1,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-162809",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "9c6264e78159",
+   "title": "CVE-2026-162808: BaaRai ARTEX from 0.5.1 before 0.7.3 contains a rate limit bypass vulnerability that allows remote attackers…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162808",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-31T01:18:18.827000+00:00",
+   "summary": "BaaRai ARTEX from 0.5.1 before 0.7.3 contains a rate limit bypass vulnerability that allows remote attackers to brute force the admin password by rotating IPv6 addresses.",
+   "kind": "cve",
+   "cve": "CVE-2026-162808",
+   "cvss": {
+    "score": 9.2,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-162808",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "System administration",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "928245ecb2eb",
+   "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+   "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+   "source": "The Hacker News",
+   "source_category": "Security",
+   "published": "2026-12-31T01:14:13+00:00",
+   "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites.",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
   {
    "id": "7e7385c92212",
    "title": "Basecamp and HEY maker discloses data breach affecting 76,000 accounts",
@@ -8776,6 +8893,14 @@
      "url": "https://www.semafor.com/article/12/30/2026/russia-threatened-starlink-satellites-wsj-reports",
      "summary": "Russia reportedly warned Elon Musk earlier this year that it could begin targeting Starlink satellites because of Ukrainian troops’ use of the technology.",
      "published": "2026-12-30T22:21:05+00:00"
+    },
+    {
+     "id": "063bd87c7225",
+     "source": "SiliconANGLE",
+     "title": "Russia reportedly threatened to target Starlink satellites over drone strikes",
+     "url": "https://siliconangle.com/2026/12/30/russia-reportedly-threatened-to-target-starlink-satellites-over-drone-strikes/",
+     "summary": "Senior Kremlin officials privately warned Space Exploration Technologies Corp. Chief Executive Elon Musk that they could target his Starlink satellites if he continued allowing Ukraine to use the service to support drone strikes against Russian troops, the Wall Street Journal reported this week.",
+     "published": "2026-12-31T01:17:44+00:00"
     }
    ],
    "topics": [
@@ -9667,7 +9792,8 @@
    "also_covered_by": [],
    "topics": [
     "General IT"
-   ]
+   ],
+   "follow_up_of": "fec1cf653d31"
   },
   {
    "id": "97bbbc20da61",
