@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "generated": "2026-12-31T12:16:42+00:00",
+ "generated": "2026-12-31T12:31:17+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -12,7 +12,7 @@
   {
    "source": "The Hacker News",
    "fetched": 50,
-   "recent": 12,
+   "recent": 13,
    "error": null
   },
   {
@@ -60,7 +60,7 @@
   {
    "source": "The Register",
    "fetched": 50,
-   "recent": 11,
+   "recent": 12,
    "error": null
   },
   {
@@ -143,9 +143,9 @@
   },
   {
    "source": "SANS NewsBites",
-   "fetched": 2,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "Page fetched but no items found; the site's layout may have changed"
   },
   {
    "source": "MITRE ATT&CK Blog",
@@ -161,14 +161,14 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 115,
-   "recent": 115,
+   "fetched": 110,
+   "recent": 110,
    "error": null
   },
   {
    "source": "Tom's Hardware",
    "fetched": 50,
-   "recent": 18,
+   "recent": 19,
    "error": null
   },
   {
@@ -222,7 +222,7 @@
   {
    "source": "Hacker News",
    "fetched": 30,
-   "recent": 21,
+   "recent": 20,
    "error": null
   },
   {
@@ -637,7 +637,7 @@
    "source": "VMware Security Advisories (Broadcom)",
    "fetched": 0,
    "recent": 0,
-   "error": "TimeoutError: The read operation timed out"
+   "error": "RuntimeError: robots.txt disallows the Broadcom advisory list"
   },
   {
    "source": "Proxmox Security Advisories",
@@ -1494,7 +1494,7 @@
   {
    "source": "Neowin",
    "fetched": 40,
-   "recent": 26,
+   "recent": 27,
    "error": null
   },
   {
@@ -1883,9 +1883,9 @@
   },
   {
    "source": "Calcalist Tech",
-   "fetched": 93,
-   "recent": 22,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "source": "Game Developer",
@@ -2003,7 +2003,7 @@
   },
   {
    "source": "Accessibility news (Google News)",
-   "fetched": 5,
+   "fetched": 6,
    "recent": 3,
    "error": null
   },
@@ -2850,7 +2850,7 @@
   {
    "source": "Microsoft Teams blog",
    "fetched": 20,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -3072,6 +3072,63 @@
  ],
  "items": [
   {
+   "id": "fa7e1674efc6",
+   "title": "Ruby 4.1.0 addresses the RAMpocalypse",
+   "url": "https://www.theregister.com/devops/2026/12/31/ruby-410-addresses-the-rampocalypse/5318658",
+   "source": "The Register",
+   "source_category": "IT industry",
+   "published": "2026-12-31T12:30:00+00:00",
+   "summary": "The latest release cuts memory usage by 16% on railsbench, adds per-Ractor garbage collection, readies ZJIT for production, and expands post-quantum crypto support",
+   "also_covered_by": [],
+   "topics": [
+    "TLS & PKI"
+   ]
+  },
+  {
+   "id": "a54dcd0b5463",
+   "title": "Car buyers are increasingly turning to AI agents from companies like CarEdge to negotiate with car dealers, whose usual sales tactics don't work on the bots",
+   "url": "https://www.techmeme.com/261231/p9#a261231p9",
+   "source": "Techmeme",
+   "source_category": "IT industry",
+   "published": "2026-12-31T12:25:01+00:00",
+   "summary": "Christopher Otts / Wall Street Journal : Car buyers are increasingly turning to AI agents from companies like CarEdge to negotiate with car dealers, whose usual sales tactics don't work on the bots — Auto dealers find themselves pitted against AI bots that can't be worn down by the usual tactics — Marcus Kelley was a…",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "id": "a8f42b1b7868",
+   "title": "Someone got Windows NT running on the PlayStation 2, check it out here",
+   "url": "https://www.neowin.net/news/someone-got-windows-nt-running-on-the-playstation-2-check-it-out-here/?utm_source=rss",
+   "source": "Neowin",
+   "source_category": "Windows & M365 admin",
+   "published": "2026-12-31T12:24:02+00:00",
+   "summary": "Someone just made the PlayStation 2 and Windows NT do something Sony and Microsoft (respectively) never intended, and the results are every bit as bizarre as you'd imagine.",
+   "also_covered_by": [],
+   "topics": [
+    "Microsoft & Windows",
+    "Game development"
+   ]
+  },
+  {
+   "id": "1b3455797003",
+   "title": "Software engineer cracks Nintendo Switch 2 dock check with GPT-6.3 Astra and Gemini Neon — 1,907-byte patch turns Baseus USB-C hub into a 4K 60Hz HDR dock",
+   "url": "https://www.tomshardware.com/video-games/nintendo/software-engineer-cracks-nintendo-switch-2-dock-check-with-gpt-6-3-astra-and-gemini-neon-1-907-byte-patch-turns-baseus-usb-c-hub-into-a-4k-60hz-hdr-dock",
+   "source": "Tom's Hardware",
+   "source_category": "Hardware",
+   "published": "2026-12-31T12:20:00+00:00",
+   "summary": "A software engineer used AI tools to patch a Baseus USB-C hub’s firmware so it works as a Nintendo Switch 2 dock with 4K HDR.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "AI",
+    "Hardware",
+    "Embedded & IoT",
+    "Game development"
+   ]
+  },
+  {
    "id": "fcff9ac6a299",
    "title": "Two notes on notation (1992)",
    "url": "https://arxiv.org/abs/math/9205211",
@@ -3108,6 +3165,32 @@
    "also_covered_by": [],
    "topics": [
     "Microsoft & Windows"
+   ]
+  },
+  {
+   "id": "5cfc569d352c",
+   "title": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
+   "url": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
+   "source": "Guardian Technology",
+   "source_category": "IT industry",
+   "published": "2026-12-31T12:00:50+00:00",
+   "summary": "The former CEO of Patagonia clothing and her late husband, Doug, spent millions creating 16 national parks in the South American region. But the age of AI and the rise of the far-right is changing the landscape The snow-white peaks of the Andes look close enough to touch, but the little bush plane heads straight for…",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "id": "4443a102516a",
+   "title": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
+   "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+   "source": "Guardian Technology",
+   "source_category": "IT industry",
+   "published": "2026-12-31T12:00:49+00:00",
+   "summary": "In its hasty endeavor to lift Gemini out of the underdog position, the tech giant steamrollered users’ consent At the close of 2024, Google executives were worried the company’s AI assistant, Gemini, wasn’t growing fast enough.",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
    ]
   },
   {
@@ -3192,6 +3275,22 @@
    "also_covered_by": [],
    "topics": [
     "Linux & open source"
+   ]
+  },
+  {
+   "id": "c925fe82a2ab",
+   "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+   "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+   "source": "The Hacker News",
+   "source_category": "Security",
+   "published": "2026-12-31T11:54:01+00:00",
+   "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows.",
+   "also_covered_by": [],
+   "topics": [
+    "Ransomware & breaches",
+    "Threats & malware",
+    "Development",
+    "DevOps & SRE"
    ]
   },
   {
