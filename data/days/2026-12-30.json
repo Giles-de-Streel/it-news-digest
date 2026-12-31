@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "generated": "2026-12-31T04:16:17+00:00",
+ "generated": "2026-12-31T04:31:13+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -54,7 +54,7 @@
   {
    "source": "Tenable Blog",
    "fetched": 10,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -161,8 +161,8 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 117,
-   "recent": 117,
+   "fetched": 118,
+   "recent": 118,
    "error": null
   },
   {
@@ -174,7 +174,7 @@
   {
    "source": "ServeTheHome",
    "fetched": 6,
-   "recent": 1,
+   "recent": 2,
    "error": null
   },
   {
@@ -240,7 +240,7 @@
   {
    "source": "The New Stack",
    "fetched": 26,
-   "recent": 11,
+   "recent": 10,
    "error": null
   },
   {
@@ -635,9 +635,9 @@
   },
   {
    "source": "VMware Security Advisories (Broadcom)",
-   "fetched": 20,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "RuntimeError: robots.txt disallows the Broadcom advisory list"
   },
   {
    "source": "Proxmox Security Advisories",
@@ -960,7 +960,7 @@
   {
    "source": "HIPAA Journal",
    "fetched": 10,
-   "recent": 4,
+   "recent": 3,
    "error": null
   },
   {
@@ -1002,7 +1002,7 @@
   {
    "source": "InvGate blog",
    "fetched": 10,
-   "recent": 2,
+   "recent": 1,
    "error": null
   },
   {
@@ -1074,7 +1074,7 @@
   {
    "source": "4sysops",
    "fetched": 20,
-   "recent": 19,
+   "recent": 20,
    "error": null
   },
   {
@@ -1494,7 +1494,7 @@
   {
    "source": "Neowin",
    "fetched": 40,
-   "recent": 27,
+   "recent": 26,
    "error": null
   },
   {
@@ -1620,7 +1620,7 @@
   {
    "source": "CNBC Technology",
    "fetched": 30,
-   "recent": 13,
+   "recent": 12,
    "error": null
   },
   {
@@ -1698,7 +1698,7 @@
   {
    "source": "9to5Mac",
    "fetched": 100,
-   "recent": 23,
+   "recent": 22,
    "error": null
   },
   {
@@ -1890,7 +1890,7 @@
   {
    "source": "Game Developer",
    "fetched": 50,
-   "recent": 2,
+   "recent": 1,
    "error": null
   },
   {
@@ -2003,7 +2003,7 @@
   },
   {
    "source": "Accessibility news (Google News)",
-   "fetched": 6,
+   "fetched": 5,
    "recent": 4,
    "error": null
   },
@@ -2178,7 +2178,7 @@
   {
    "source": "9to5Google",
    "fetched": 82,
-   "recent": 14,
+   "recent": 13,
    "error": null
   },
   {
@@ -2969,8 +2969,8 @@
   },
   {
    "source": "Node.js releases",
-   "fetched": 774,
-   "recent": 0,
+   "fetched": 775,
+   "recent": 1,
    "error": null
   },
   {
@@ -3072,6 +3072,101 @@
  ],
  "items": [
   {
+   "id": "5aff8836d200",
+   "title": "CVE-2026-52351: ILIAS before 9.20, 10 before 10.8 and 11 before 11.1 allows SQL injection in the MyStaff lists.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52351",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-31T04:18:04.780000+00:00",
+   "summary": "ILIAS before 9.20, 10 before 10.8 and 11 before 11.1 allows SQL injection in the MyStaff lists. ilTable2GUI::determineOffsetAndOrder() takes the sort field from an attacker-controlled table navigation request parameter, for example myst_lu_table_nav, and the in_array($order, $this->sortable_fields) allowlist is only…",
+   "kind": "cve",
+   "cve": "CVE-2026-52351",
+   "cvss": {
+    "score": 9.3,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-52351",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Databases"
+   ]
+  },
+  {
+   "id": "349246c38b02",
+   "title": "CVE-2026-162911: MikoPBX 2021.1.54 before 2026.12.32 contains a dialplan injection vulnerability that allows unauthenticated…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162911",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-31T04:18:04.053000+00:00",
+   "summary": "MikoPBX 2021.1.54 before 2026.12.32 contains a dialplan injection vulnerability that allows unauthenticated attackers to inject Asterisk applications by embedding unfiltered SIP call data in ExecIf() and $[...] expressions.",
+   "kind": "cve",
+   "cve": "CVE-2026-162911",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-162911",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "d26f71e70b4f",
+   "title": "CVE-2026-162910: MikoPBX 2026.1.223 before 2026.12.32 contains a stored cross-site scripting vulnerability that allows…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162910",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-31T04:18:03.860000+00:00",
+   "summary": "MikoPBX 2026.1.223 before 2026.12.32 contains a stored cross-site scripting vulnerability that allows attackers with SIP extension credentials to inject scripts via the device User-Agent header.",
+   "kind": "cve",
+   "cve": "CVE-2026-162910",
+   "cvss": {
+    "score": 9.4,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-162910",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "cffb436556ca",
+   "title": "Cable Matters USB-C to 10 Gigabit Ethernet Adapter Review",
+   "url": "https://www.servethehome.com/cable-matters-usb-c-to-10-gigabit-ethernet-adapter-review/",
+   "source": "ServeTheHome",
+   "source_category": "Hardware",
+   "published": "2026-12-31T04:16:44+00:00",
+   "summary": "Today we are checking out Cable Matters' 10Gb Ethernet to USB adapter, a compact USB Type-C to 10GBASE-T adapter based on the Realtek RTL8159 chipset",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "528cf0b44086",
+   "title": "Australian grocer Woolworths says it lost ~AU$1B in sales after two December cyberattacks, including AU$860M in Australian food and NZ$90M in New Zealand food",
+   "url": "https://www.techmeme.com/261230/p38#a261230p38",
+   "source": "Techmeme",
+   "source_category": "IT industry",
+   "published": "2026-12-31T04:15:01+00:00",
+   "summary": "Achol Arok / The Guardian : Australian grocer Woolworths says it lost ~AU$1B in sales after two December cyberattacks, including AU$860M in Australian food and NZ$90M in New Zealand food — Embattled retailer David Jones pauses gift card and reward points redemption after ‘suspected fraudulent activity’ on New Year's…",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
    "id": "38e240267ba2",
    "title": "A profile of CFTC Chairman Michael Selig, who has focused on asserting the agency's authority over prediction markets and on challenging US state regulations",
    "url": "https://www.techmeme.com/261230/p37#a261230p37",
@@ -3123,6 +3218,21 @@
    "also_covered_by": [],
    "topics": [
     "General IT"
+   ]
+  },
+  {
+   "id": "d6c4006c5cf9",
+   "title": "glib*hit, ConfusedTCP, BunkerBuster and RootRelic: Frequently asked questions about four Linux vulnerabilities",
+   "url": "https://www.tenable.com/blog/glibhit-confusedtcp-bunkerbuster-and-rootrelic-frequently-asked-questions-about-four-linux",
+   "source": "Tenable Blog",
+   "source_category": "Security",
+   "published": "2026-12-31T03:20:34+00:00",
+   "summary": "Four separate Linux flaws were disclosed in December 2026. Two kernel flaws can be reached over the network, and the flaws in glibc and rsyslog need local access. Exploit code is public for the glibc flaw, known as glib*hit, and a public repository claims to trigger the ConfusedTCP memory corruption.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Linux & open source",
+    "Networking"
    ]
   },
   {
@@ -4061,7 +4171,16 @@
    "source_category": "IT industry",
    "published": "2026-12-30T23:30:45+00:00",
    "summary": "Five U.S. government agencies today named the cryptographic algorithms they consider most at risk from mathematical discoveries made by American frontier artificial intelligence labs.",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "2a8771aebf47",
+     "source": "4sysops",
+     "title": "U.S. agencies finally name the cryptographic algorithms at risk",
+     "url": "https://4sysops.com/archives/u-s-agencies-finally-name-the-cryptographic-algorithms-at-risk/",
+     "summary": "Five U.S. agencies on Dec. 30 named the public-key algorithms threatened by mathematical discoveries from American frontier AI labs, identifying specific targets for the first time after a Dec. 2 warning left administrators guessing.",
+     "published": "2026-12-31T04:30:29+00:00"
+    }
+   ],
    "topics": [
     "AI",
     "TLS & PKI",
@@ -8444,6 +8563,19 @@
    "topics": [
     "AI",
     "Policy & regulation"
+   ]
+  },
+  {
+   "id": "1205a1aa9126",
+   "title": "Node.js 27.0.0-alpha.0.6.0 (Alpha)",
+   "url": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.6.0",
+   "source": "Node.js releases",
+   "source_category": "Development",
+   "published": "2026-12-30T14:00:15+00:00",
+   "summary": "",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
    ]
   },
   {
