@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "generated": "2026-12-31T05:16:13+00:00",
+ "generated": "2026-12-31T05:31:42+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -143,9 +143,9 @@
   },
   {
    "source": "SANS NewsBites",
-   "fetched": 1,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "Page fetched but no items found; the site's layout may have changed"
   },
   {
    "source": "MITRE ATT&CK Blog",
@@ -161,8 +161,8 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 118,
-   "recent": 118,
+   "fetched": 116,
+   "recent": 116,
    "error": null
   },
   {
@@ -240,7 +240,7 @@
   {
    "source": "The New Stack",
    "fetched": 26,
-   "recent": 10,
+   "recent": 8,
    "error": null
   },
   {
@@ -637,7 +637,7 @@
    "source": "VMware Security Advisories (Broadcom)",
    "fetched": 0,
    "recent": 0,
-   "error": "RuntimeError: robots.txt disallows the Broadcom advisory list"
+   "error": "TimeoutError: The read operation timed out"
   },
   {
    "source": "Proxmox Security Advisories",
@@ -1194,7 +1194,7 @@
   {
    "source": "Ubuntu security notices",
    "fetched": 10,
-   "recent": 6,
+   "recent": 5,
    "error": null
   },
   {
@@ -1464,7 +1464,7 @@
   {
    "source": "ZDNet",
    "fetched": 25,
-   "recent": 7,
+   "recent": 6,
    "error": null
   },
   {
@@ -1494,7 +1494,7 @@
   {
    "source": "Neowin",
    "fetched": 40,
-   "recent": 26,
+   "recent": 25,
    "error": null
   },
   {
@@ -1512,7 +1512,7 @@
   {
    "source": "EFF Deeplinks",
    "fetched": 50,
-   "recent": 3,
+   "recent": 1,
    "error": null
   },
   {
@@ -1650,7 +1650,7 @@
   {
    "source": "heise online (English)",
    "fetched": 150,
-   "recent": 33,
+   "recent": 26,
    "error": null
   },
   {
@@ -2003,7 +2003,7 @@
   },
   {
    "source": "Accessibility news (Google News)",
-   "fetched": 5,
+   "fetched": 6,
    "recent": 4,
    "error": null
   },
@@ -2814,7 +2814,7 @@
   {
    "source": "FedScoop",
    "fetched": 10,
-   "recent": 3,
+   "recent": 2,
    "error": null
   },
   {
@@ -3071,6 +3071,65 @@
   }
  ],
  "items": [
+  {
+   "id": "2c53927420f4",
+   "title": "CVE-2026-162920: Kroki Server before 0.37.1 has an unauthenticated remote command execution vulnerability in the default TikZ…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162920",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-31T05:19:38.447000+00:00",
+   "summary": "Kroki Server before 0.37.1 has an unauthenticated remote command execution vulnerability in the default TikZ rendering endpoint. Kroki removes PostScript specials only from the top-level DVI file before invoking dvisvgm.",
+   "kind": "cve",
+   "cve": "CVE-2026-162920",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-162920",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "01f92c9ef7e9",
+   "title": "CVE-2026-162918: OpenSID before 2607.0.1 exposes the PlaywrightController test-support endpoints (/playwright/artisan,…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162918",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2026-12-31T05:19:38.017000+00:00",
+   "summary": "OpenSID before 2607.0.1 exposes the PlaywrightController test-support endpoints (/playwright/artisan, /playwright/query, /playwright/select and /playwright/user) without any authentication or authorization check.",
+   "kind": "cve",
+   "cve": "CVE-2026-162918",
+   "cvss": {
+    "score": 9.2,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-162918",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "07f34b85bdd7",
+   "title": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
+   "url": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
+   "source": "Guardian Technology",
+   "source_category": "IT industry",
+   "published": "2026-12-31T05:00:44+00:00",
+   "summary": "Garfield plays OpenAI head Sam Altman in Artificial, Simon Rich’s extraordinary story of the tech titan’s rise to power. They talk about vampirism, recipes and the ‘glacial’ speed of awareness about the AI apocalypse The reasons people write films are generally quite self-serving. Money. Fame.",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
   {
    "id": "812ca4ae6efe",
    "title": "Visual Studio Code 1.152 (Insiders)",
