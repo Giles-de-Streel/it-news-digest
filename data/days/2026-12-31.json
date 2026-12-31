@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "generated": "2026-12-31T17:16:04+00:00",
+ "generated": "2026-12-31T17:31:19+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -12,7 +12,7 @@
   {
    "source": "The Hacker News",
    "fetched": 50,
-   "recent": 13,
+   "recent": 12,
    "error": null
   },
   {
@@ -36,7 +36,7 @@
   {
    "source": "Help Net Security",
    "fetched": 10,
-   "recent": 6,
+   "recent": 5,
    "error": null
   },
   {
@@ -143,9 +143,9 @@
   },
   {
    "source": "SANS NewsBites",
-   "fetched": 1,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "Page fetched but no items found; the site's layout may have changed"
   },
   {
    "source": "MITRE ATT&CK Blog",
@@ -600,7 +600,7 @@
   {
    "source": "TechRepublic",
    "fetched": 20,
-   "recent": 15,
+   "recent": 10,
    "error": null
   },
   {
@@ -635,9 +635,9 @@
   },
   {
    "source": "VMware Security Advisories (Broadcom)",
-   "fetched": 20,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "RuntimeError: robots.txt disallows the Broadcom advisory list"
   },
   {
    "source": "Proxmox Security Advisories",
@@ -893,9 +893,9 @@
   },
   {
    "source": "Commvault",
-   "fetched": 10,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "source": "Red Hat Ansible blog",
@@ -996,7 +996,7 @@
   {
    "source": "ITSM.tools",
    "fetched": 15,
-   "recent": 1,
+   "recent": 2,
    "error": null
   },
   {
@@ -1032,7 +1032,7 @@
   {
    "source": "Johanna Rothman",
    "fetched": 10,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -1494,7 +1494,7 @@
   {
    "source": "Neowin",
    "fetched": 40,
-   "recent": 25,
+   "recent": 24,
    "error": null
   },
   {
@@ -1620,7 +1620,7 @@
   {
    "source": "CNBC Technology",
    "fetched": 30,
-   "recent": 10,
+   "recent": 11,
    "error": null
   },
   {
@@ -1883,9 +1883,9 @@
   },
   {
    "source": "Calcalist Tech",
-   "fetched": 95,
-   "recent": 25,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "source": "Game Developer",
@@ -2003,7 +2003,7 @@
   },
   {
    "source": "Accessibility news (Google News)",
-   "fetched": 5,
+   "fetched": 6,
    "recent": 3,
    "error": null
   },
@@ -3071,6 +3071,32 @@
   }
  ],
  "items": [
+  {
+   "id": "6eaa9138dd66",
+   "title": "Why I Don’t Worry About Writing Typos and Why I Recommend You Don’t Either",
+   "url": "https://www.jrothman.com/mpd/2026/12/why-i-dont-worry-about-writing-typos-and-why-i-recommend-you-dont-either/",
+   "source": "Johanna Rothman",
+   "source_category": "Agile & delivery",
+   "published": "2026-12-31T17:22:10+00:00",
+   "summary": "I made a mistake in the title of my most recent Substack post. I used this title: Another Cancer Gift: A Haiku To the End of Caffeine As I Know It. That’s because I was sure I would write a haiku as the poem in that post. But as I wrote, I realized I needed […]",
+   "also_covered_by": [],
+   "topics": [
+    "Agile & delivery"
+   ]
+  },
+  {
+   "id": "ebb080806012",
+   "title": "Seven Service Management Myths and How to Bust Them",
+   "url": "https://itsm.tools/seven-service-management-myths-and-how-to-bust-them/",
+   "source": "ITSM.tools",
+   "source_category": "ITSM",
+   "published": "2026-12-31T17:22:05+00:00",
+   "summary": "Plenty of frameworks and tools, yet organizations still struggle to deliver good service. Sophie Hussey argues the problem is what we believe: that control equals good service, that a new tool will fix things, that a green dashboard means happy customers.",
+   "also_covered_by": [],
+   "topics": [
+    "ITSM"
+   ]
+  },
   {
    "id": "2bbfb19ec0c2",
    "title": "iOS 27.4 features and later: Here’s what Apple has announced is coming",
@@ -5572,7 +5598,16 @@
    "source_category": "Development",
    "published": "2026-12-31T12:00:00+00:00",
    "summary": "TestMu AI has introduced TestMu Embody, a hosted agent sandbox that gives AI coding and testing agents access to real iOS and Android devices, emulators, simulators, macOS and Linux desktops. By Craig Risi",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "a3bec5a284f5",
+     "source": "CNBC Technology",
+     "title": "What to know before giving personal AI agents access to your data or money",
+     "url": "https://www.cnbc.com/2026/12/31/personal-ai-agents-privacy-financial-risks.html",
+     "summary": "Personal AI agents are making consumers' and workers' lives easier — even as AI experts raise red flags over privacy, errors and accountability.",
+     "published": "2026-12-31T17:00:01+00:00"
+    }
+   ],
    "topics": [
     "Linux & open source",
     "AI",
@@ -8123,6 +8158,19 @@
    "source": "Hacker News",
    "source_category": "Development",
    "published": "2026-12-30T14:51:36+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "4ff6189c7664",
+   "title": "Show HN: Raxis – I rebuilt PyTorch's core to understand how it works",
+   "url": "https://github.com/pgmesa/raxis",
+   "source": "Hacker News",
+   "source_category": "Development",
+   "published": "2026-12-30T14:05:21+00:00",
    "summary": "Comments",
    "also_covered_by": [],
    "topics": [
