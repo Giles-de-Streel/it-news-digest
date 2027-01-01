@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "generated": "2027-01-01T18:01:15+00:00",
+ "generated": "2027-01-01T18:16:21+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -36,7 +36,7 @@
   {
    "source": "Help Net Security",
    "fetched": 10,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -143,7 +143,7 @@
   },
   {
    "source": "SANS NewsBites",
-   "fetched": 1,
+   "fetched": 2,
    "recent": 0,
    "error": null
   },
@@ -168,7 +168,7 @@
   {
    "source": "Tom's Hardware",
    "fetched": 50,
-   "recent": 34,
+   "recent": 35,
    "error": null
   },
   {
@@ -222,7 +222,7 @@
   {
    "source": "Hacker News",
    "fetched": 30,
-   "recent": 27,
+   "recent": 26,
    "error": null
   },
   {
@@ -635,9 +635,9 @@
   },
   {
    "source": "VMware Security Advisories (Broadcom)",
-   "fetched": 20,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "RuntimeError: robots.txt disallows the Broadcom advisory list"
   },
   {
    "source": "Proxmox Security Advisories",
@@ -1230,7 +1230,7 @@
   {
    "source": "Container Journal",
    "fetched": 10,
-   "recent": 4,
+   "recent": 5,
    "error": null
   },
   {
@@ -2838,7 +2838,7 @@
   {
    "source": "Windows Latest",
    "fetched": 10,
-   "recent": 5,
+   "recent": 6,
    "error": null
   },
   {
@@ -3071,6 +3071,61 @@
   }
  ],
  "items": [
+  {
+   "id": "84d306edf642",
+   "title": "Windows 11 27H2 adds a new system requirement for quantum-resistant security, but it’s optional for now and planned as default on new PCs in 2028",
+   "url": "https://www.windowslatest.com/2027/01/01/windows-11-27h2-adds-a-new-system-requirement-for-quantum-resistant-security-but-its-optional-for-now-and-planned-as-default-on-new-pcs-in-2028/",
+   "source": "Windows Latest",
+   "source_category": "Windows & M365 admin",
+   "published": "2027-01-01T18:11:36+00:00",
+   "summary": "Windows 11 won’t get a strict new hardware requirement for post-quantum cryptography (PQC) in 2027, but there’s a good chance Microsoft will turn it on by default for Secure Boot on PCs in 2028.",
+   "also_covered_by": [],
+   "topics": [
+    "Microsoft & Windows",
+    "TLS & PKI"
+   ]
+  },
+  {
+   "id": "78b05d725922",
+   "title": "China releases full AI law draft, enables retaliation against foreign restrictions — proposed rules allow Beijing and State departments to tighten LLM guardrails, regulate offshore providers",
+   "url": "https://www.tomshardware.com/tech-industry/policy/china-releases-full-ai-law-draft-enables-retaliation-against-foreign-restrictions-proposed-rules-allow-beijing-and-state-departments-to-tighten-llm-guardrails-regulate-offshore-providers",
+   "source": "Tom's Hardware",
+   "source_category": "Hardware",
+   "published": "2027-01-01T18:02:37+00:00",
+   "summary": "The draft AI law covers 81 articles and is meant to be China's overarching legal framework on the technology.",
+   "also_covered_by": [],
+   "topics": [
+    "AI",
+    "Policy & regulation"
+   ]
+  },
+  {
+   "id": "9dc7ccbde3f2",
+   "title": "[Usagi Electric] Explains How SCISAT-1 Does Spectroscopy in Space",
+   "url": "https://hackaday.com/2027/01/01/usagi-electric-explains-how-scisat-1-does-spectroscopy-in-space/",
+   "source": "Hackaday",
+   "source_category": "Embedded",
+   "published": "2027-01-01T18:00:36+00:00",
+   "summary": "[Dave] over at Usagi Electric has been bitten hard by the physics bug. Specifically, spectroscopy. Even more specifically, FTIR, or Fourier transform infrared spectroscopy. He takes us from first principles …read more",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "03b59cd7c0a6",
+   "title": "Best of 2026: Netflix Found a Faster Way to Load Containers",
+   "url": "https://cloudnativenow.com/features/best-of-2026-netflix-found-a-faster-way-to-load-containers/",
+   "source": "Container Journal",
+   "source_category": "DevOps & automation",
+   "published": "2027-01-01T18:00:00+00:00",
+   "summary": "Editor’s note: Originally published March 17, 2026, this was one of Cloud Native Now’s most-read stories of the year. The initial appeal with containers was hardware-agnosticism. What runs on your machine runs on production, as long as both ran on x86 CPUs. This interoperability is a big factor in scalability",
+   "also_covered_by": [],
+   "topics": [
+    "Cloud & infrastructure",
+    "Hardware"
+   ]
+  },
   {
    "id": "1c531788febb",
    "title": "She helped build national parks in Patagonia, now AI is eyeing it too",
@@ -3457,7 +3512,16 @@
    "source_category": "IT industry",
    "published": "2027-01-01T16:45:31+00:00",
    "summary": "Financial Times : Incoming House Speaker Hakeem Jeffries calls for a pause on advanced AI model development “until we can center the safety of the American people and humanity” — Incoming US House speaker tells FT that the priority should be the ‘safety of the American people and humanity’",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "56f4b5dce5a8",
+     "source": "The Next Web",
+     "title": "Next US House speaker Jeffries wants a pause on advanced AI, FT reports",
+     "url": "https://thenextweb.com/news/jeffries-ai-pause-house-speaker-ft",
+     "summary": "Hakeem Jeffries, who is set to become speaker of the US House of Representatives on Sunday, wants AI companies to pause work on their most advanced models. He made the call in an interview that the Financial Times published on Friday.",
+     "published": "2027-01-01T18:07:01+00:00"
+    }
+   ],
    "topics": [
     "AI"
    ]
@@ -3914,6 +3978,14 @@
      "url": "https://9to5google.com/2027/01/01/plaud-says-data-breach-compromised-user-recordings-and-ai-transcripts/",
      "summary": "Users with Plaud AI’s recording hardware and a data subscription received a notice from the company stating a “cybersecurity incident” took place. The breach affected user-recorded files and transcripts stored in the app. more…",
      "published": "2027-01-01T16:18:19+00:00"
+    },
+    {
+     "id": "1e2948d56712",
+     "source": "Techmeme",
+     "title": "AI notetaking startup Plaud says an unauthorized actor accessed some customers' recordings, transcriptions, and AI summaries in a breach discovered on Dec. 15",
+     "url": "https://www.techmeme.com/270101/p11#a270101p11",
+     "summary": "Cheyenne MacDonald / Engadget : AI notetaking startup Plaud says an unauthorized actor accessed some customers' recordings, transcriptions, and AI summaries in a breach discovered on Dec. 15 — The AI notetaking company said it is notifying affected customers by email. — Keep up with Engadget:",
+     "published": "2027-01-01T18:01:42+00:00"
     }
    ],
    "topics": [
