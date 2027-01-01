@@ -1,18 +1,18 @@
 {
  "date": "2026-12-31",
- "generated": "2027-01-01T03:16:05+00:00",
+ "generated": "2027-01-01T03:31:42+00:00",
  "window_hours": 36,
  "sources": [
   {
    "source": "BleepingComputer",
    "fetched": 15,
-   "recent": 8,
+   "recent": 7,
    "error": null
   },
   {
    "source": "The Hacker News",
    "fetched": 50,
-   "recent": 10,
+   "recent": 9,
    "error": null
   },
   {
@@ -60,7 +60,7 @@
   {
    "source": "The Register",
    "fetched": 50,
-   "recent": 12,
+   "recent": 11,
    "error": null
   },
   {
@@ -143,7 +143,7 @@
   },
   {
    "source": "SANS NewsBites",
-   "fetched": 4,
+   "fetched": 1,
    "recent": 0,
    "error": null
   },
@@ -161,8 +161,8 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 71,
-   "recent": 71,
+   "fetched": 73,
+   "recent": 73,
    "error": null
   },
   {
@@ -240,7 +240,7 @@
   {
    "source": "The New Stack",
    "fetched": 26,
-   "recent": 8,
+   "recent": 7,
    "error": null
   },
   {
@@ -635,9 +635,9 @@
   },
   {
    "source": "VMware Security Advisories (Broadcom)",
-   "fetched": 20,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "TimeoutError: The read operation timed out"
   },
   {
    "source": "Proxmox Security Advisories",
@@ -1464,7 +1464,7 @@
   {
    "source": "ZDNet",
    "fetched": 25,
-   "recent": 5,
+   "recent": 4,
    "error": null
   },
   {
@@ -1632,7 +1632,7 @@
   {
    "source": "NASA News Releases",
    "fetched": 10,
-   "recent": 8,
+   "recent": 9,
    "error": null
   },
   {
@@ -1656,7 +1656,7 @@
   {
    "source": "Le Monde in English (Pixels)",
    "fetched": 20,
-   "recent": 4,
+   "recent": 3,
    "error": null
   },
   {
@@ -1698,7 +1698,7 @@
   {
    "source": "9to5Mac",
    "fetched": 100,
-   "recent": 26,
+   "recent": 25,
    "error": null
   },
   {
@@ -2178,7 +2178,7 @@
   {
    "source": "9to5Google",
    "fetched": 83,
-   "recent": 9,
+   "recent": 8,
    "error": null
   },
   {
@@ -2364,7 +2364,7 @@
   {
    "source": "Charlie Arehart (ColdFusion)",
    "fetched": 15,
-   "recent": 0,
+   "recent": 1,
    "error": null
   },
   {
@@ -2850,7 +2850,7 @@
   {
    "source": "Microsoft Teams blog",
    "fetched": 20,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -3072,6 +3072,88 @@
  ],
  "items": [
   {
+   "id": "6dc26d385c87",
+   "title": "CVE-2026-163768: WGDashboard 4.3.0 before 4.3.5 contains an improper restriction of excessive authentication attempts…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163768",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2027-01-01T03:17:42.807000+00:00",
+   "summary": "WGDashboard 4.3.0 before 4.3.5 contains an improper restriction of excessive authentication attempts vulnerability that allows unauthenticated attackers to take over client accounts by brute-forcing six-digit reset tokens.",
+   "kind": "cve",
+   "cve": "CVE-2026-163768",
+   "cvss": {
+    "score": 9.3,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-163768",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "a77bdc0ea72a",
+   "title": "CVE-2026-163741: OpenGRC before 1.1.0 contains a missing authentication vulnerability in the vendor portal survey access page…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163741",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2027-01-01T03:17:37.440000+00:00",
+   "summary": "OpenGRC before 1.1.0 contains a missing authentication vulnerability in the vendor portal survey access page that allows unauthenticated attackers to overwrite vendor user passwords via the setPassword() action.",
+   "kind": "cve",
+   "cve": "CVE-2026-163741",
+   "cvss": {
+    "score": 9.3,
+    "severity": "Critical",
+    "version": "4.0",
+    "scored_by": "CNA"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-163741",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "df726c4e653f",
+   "title": "CVE-2026-163740: Dolibarr ERP CRM 8.0.0 through 24.0.4 contains an authentication bypass vulnerability in…",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163740",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2027-01-01T03:17:37.237000+00:00",
+   "summary": "Dolibarr ERP CRM 8.0.0 through 24.0.4 contains an authentication bypass vulnerability in check_user_password_ldap() that allows unauthenticated attackers to log in by submitting an empty password.",
+   "kind": "cve",
+   "cve": "CVE-2026-163740",
+   "cvss": {
+    "score": 9.8,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-163740",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Identity & access"
+   ]
+  },
+  {
+   "id": "813063241e0d",
+   "title": "<InvalidTag Series Part 7: Disabling or Limiting Script Protection, Risky Business",
+   "url": "https://www.carehart.org/blog/2026/12/31/invalidtag_series_part_7_disabling_or_limiting_script_protection",
+   "source": "Charlie Arehart (ColdFusion)",
+   "source_category": "Java & web servers",
+   "published": "2027-01-01T03:17:00+00:00",
+   "summary": "In this part 7 of the series, we finally begin to offer the details on the first of the few available mitigations for this problem. This one will delve into the \"simple\" option to just ENTIRELY disable this \"script protection\" feature, which CF has h... [More]",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
    "id": "11fc84ca73de",
    "title": "Bingo 2027",
    "url": "https://fi-le.net/bingo/",
@@ -3082,6 +3164,19 @@
    "also_covered_by": [],
    "topics": [
     "General IT"
+   ]
+  },
+  {
+   "id": "7e364ede8f6b",
+   "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+   "url": "https://www.nasa.gov/news-release/nasa/",
+   "source": "NASA News Releases",
+   "source_category": "Science & space",
+   "published": "2027-01-01T03:02:03+00:00",
+   "summary": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027.",
+   "also_covered_by": [],
+   "topics": [
+    "Policy & regulation"
    ]
   },
   {
