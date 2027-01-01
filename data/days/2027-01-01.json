@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "generated": "2027-01-01T21:16:38+00:00",
+ "generated": "2027-01-01T21:31:57+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -143,7 +143,7 @@
   },
   {
    "source": "SANS NewsBites",
-   "fetched": 2,
+   "fetched": 1,
    "recent": 0,
    "error": null
   },
@@ -161,8 +161,8 @@
   },
   {
    "source": "NVD new CVEs",
-   "fetched": 34,
-   "recent": 34,
+   "fetched": 35,
+   "recent": 35,
    "error": null
   },
   {
@@ -341,9 +341,9 @@
   },
   {
    "source": "Mike Dietrich (Oracle upgrades)",
-   "fetched": 25,
-   "recent": 1,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "NotAFeed: Got a web page instead of the feed; likely a temporary error or bot-check page"
   },
   {
    "source": "Oracle-Base",
@@ -600,7 +600,7 @@
   {
    "source": "TechRepublic",
    "fetched": 20,
-   "recent": 5,
+   "recent": 7,
    "error": null
   },
   {
@@ -756,7 +756,7 @@
   {
    "source": "EE Times",
    "fetched": 10,
-   "recent": 5,
+   "recent": 4,
    "error": null
   },
   {
@@ -1326,7 +1326,7 @@
   {
    "source": "Security Affairs",
    "fetched": 10,
-   "recent": 8,
+   "recent": 9,
    "error": null
   },
   {
@@ -1493,9 +1493,9 @@
   },
   {
    "source": "Neowin",
-   "fetched": 40,
-   "recent": 21,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "source": "NIST Cybersecurity Insights",
@@ -1662,7 +1662,7 @@
   {
    "source": "TechNode",
    "fetched": 1998,
-   "recent": 3,
+   "recent": 1,
    "error": null
   },
   {
@@ -1883,7 +1883,7 @@
   },
   {
    "source": "Calcalist Tech",
-   "fetched": 96,
+   "fetched": 97,
    "recent": 18,
    "error": null
   },
@@ -2633,9 +2633,9 @@
   },
   {
    "source": "Daniel Lemire",
-   "fetched": 40,
-   "recent": 1,
-   "error": null
+   "fetched": 0,
+   "recent": 0,
+   "error": "NotAFeed: Got a web page instead of the feed; likely a temporary error or bot-check page"
   },
   {
    "source": "Armin Ronacher",
@@ -3071,6 +3071,42 @@
   }
  ],
  "items": [
+  {
+   "id": "343560971769",
+   "title": "CVE-2026-163799: A security vulnerability has been detected in D-Link DAP-1360 6.08b01/6.15E.UB01.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163799",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2027-01-01T21:18:03.117000+00:00",
+   "summary": "A security vulnerability has been detected in D-Link DAP-1360 6.08b01/6.15E.UB01. The affected element is the function UPGCGI_WebShell of the file /cgi-bin/webupg. The manipulation of the argument cmd leads to os command injection. It is possible to initiate the attack remotely.",
+   "kind": "cve",
+   "cve": "CVE-2026-163799",
+   "cvss": {
+    "score": 9.9,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-163799",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "09c75f9737f7",
+   "title": "Zoho Confirms Employee Credentials Stolen in Social Engineering Attack",
+   "url": "https://securityaffairs.com/207037/data-breach/zoho-confirms-employee-credentials-stolen-in-social-engineering-attack.html",
+   "source": "Security Affairs",
+   "source_category": "Security",
+   "published": "2027-01-01T21:11:46+00:00",
+   "summary": "Zoho says two employees were tricked into sharing credentials, exposing customer contact and business records but not application data or passwords. Zoho has confirmed an incident that should concern every company: two employees in customer-facing roles were tricked into giving an attacker their login details.",
+   "also_covered_by": [],
+   "topics": [
+    "Ransomware & breaches",
+    "Identity & access"
+   ]
+  },
   {
    "id": "d74350c41911",
    "title": "Hackers are testing an unfinished iPhone attack on real website visitors",
