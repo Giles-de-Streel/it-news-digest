@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "generated": "2027-01-01T06:46:08+00:00",
+ "generated": "2027-01-01T07:01:40+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -143,9 +143,9 @@
   },
   {
    "source": "SANS NewsBites",
-   "fetched": 1,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "Page fetched but no items found; the site's layout may have changed"
   },
   {
    "source": "MITRE ATT&CK Blog",
@@ -168,7 +168,7 @@
   {
    "source": "Tom's Hardware",
    "fetched": 50,
-   "recent": 19,
+   "recent": 18,
    "error": null
   },
   {
@@ -198,7 +198,7 @@
   {
    "source": "Phoronix",
    "fetched": 32,
-   "recent": 13,
+   "recent": 12,
    "error": null
   },
   {
@@ -222,7 +222,7 @@
   {
    "source": "Hacker News",
    "fetched": 30,
-   "recent": 26,
+   "recent": 27,
    "error": null
   },
   {
@@ -635,9 +635,9 @@
   },
   {
    "source": "VMware Security Advisories (Broadcom)",
-   "fetched": 20,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "TimeoutError: The read operation timed out"
   },
   {
    "source": "Proxmox Security Advisories",
@@ -1074,7 +1074,7 @@
   {
    "source": "4sysops",
    "fetched": 20,
-   "recent": 12,
+   "recent": 18,
    "error": null
   },
   {
@@ -1326,7 +1326,7 @@
   {
    "source": "Security Affairs",
    "fetched": 10,
-   "recent": 5,
+   "recent": 4,
    "error": null
   },
   {
@@ -1374,7 +1374,7 @@
   {
    "source": "Arctic Wolf",
    "fetched": 10,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -1464,7 +1464,7 @@
   {
    "source": "ZDNet",
    "fetched": 25,
-   "recent": 3,
+   "recent": 2,
    "error": null
   },
   {
@@ -1650,7 +1650,7 @@
   {
    "source": "heise online (English)",
    "fetched": 150,
-   "recent": 5,
+   "recent": 4,
    "error": null
   },
   {
@@ -2388,7 +2388,7 @@
   {
    "source": "Windows Server News",
    "fetched": 20,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -2808,7 +2808,7 @@
   {
    "source": "StateScoop",
    "fetched": 10,
-   "recent": 3,
+   "recent": 2,
    "error": null
   },
   {
@@ -3072,6 +3072,120 @@
  ],
  "items": [
   {
+   "id": "711cf8c477b9",
+   "title": "Claude Desktop curbs Sift tracking after chat-title exposure",
+   "url": "https://4sysops.com/archives/claude-desktop-curbs-sift-tracking-after-chat-title-exposure/",
+   "source": "4sysops",
+   "source_category": "Windows & M365 admin",
+   "published": "2027-01-01T06:58:00+00:00",
+   "summary": "Anthropic appears to have quietly curtailed Claude Desktop’s Sift integration in December 2026 or earlier, stopping chat titles and 41 other query parameters from being shared after researchers exposed the telemetry.",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "id": "7bfd2fc00ecc",
+   "title": "SpaceXSI opens Grok 5 beta with engineering claims and half-price API access",
+   "url": "https://4sysops.com/archives/spacexsi-opens-grok-5-beta-with-engineering-claims-and-half-price-api-access/",
+   "source": "4sysops",
+   "source_category": "Windows & M365 admin",
+   "published": "2027-01-01T06:57:59+00:00",
+   "summary": "SpaceXSI has opened a beta of Grok 5, its cloud-hosted AI model for coding, engineering and knowledge work, with developer access through an API. SpaceXSI claims top scores on its own Tesla and SpaceX engineering tests, while independent testing shows a sharp gain but leaves Anthropic and OpenAI ahead overall.",
+   "also_covered_by": [],
+   "topics": [
+    "Cloud & infrastructure",
+    "AI",
+    "Development"
+   ]
+  },
+  {
+   "id": "e3ff4bc991c9",
+   "title": "Windows Server 2028 preview puts hardened security and local AI in focus for 2027",
+   "url": "https://4sysops.com/archives/windows-server-2028-preview-puts-hardened-security-and-local-ai-in-focus-for-2027/",
+   "source": "4sysops",
+   "source_category": "Windows & M365 admin",
+   "published": "2027-01-01T06:57:58+00:00",
+   "summary": "Microsoft wants administrators to start testing Windows Server 2028 in earnest in 2027, with more preview builds and documentation planned before general availability.",
+   "also_covered_by": [],
+   "topics": [
+    "Microsoft & Windows",
+    "AI",
+    "System administration"
+   ]
+  },
+  {
+   "id": "aaa2fc26ad5c",
+   "title": "ChatGPT Desktop bug uploaded code despite privacy opt-outs",
+   "url": "https://4sysops.com/archives/chatgpt-desktop-bug-uploaded-code-despite-privacy-opt-outs/",
+   "source": "4sysops",
+   "source_category": "Windows & M365 admin",
+   "published": "2027-01-01T06:57:57+00:00",
+   "summary": "OpenAI has patched a ChatGPT Desktop bug that sent developers’ uncommitted code and other local files to its servers despite both privacy opt-outs being enabled. The desktop AI assistant introduced the faulty behavior in June, and OpenAI has deleted the uploaded data.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "AI",
+    "Development"
+   ]
+  },
+  {
+   "id": "77ec9325e90c",
+   "title": "Microsoft brings cheaper vulnerability scanning to MDASH with MAI Cyber 2 Flash",
+   "url": "https://4sysops.com/archives/microsoft-brings-cheaper-vulnerability-scanning-to-mdash-with-mai-cyber-2-flash/",
+   "source": "4sysops",
+   "source_category": "Windows & M365 admin",
+   "published": "2027-01-01T06:57:55+00:00",
+   "summary": "Microsoft is automatically upgrading eligible MDASH preview customers to MAI Cyber 2 Flash, giving its cloud-based AI vulnerability-discovery service a cheaper way to scan complex codebases.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Microsoft & Windows",
+    "Cloud & infrastructure",
+    "AI"
+   ]
+  },
+  {
+   "id": "fef83de27f25",
+   "title": "Supporting UTF-16/32 in ClickHouse",
+   "url": "https://hp77-creator.github.io/blogs/clickhouse-utf-bom-support",
+   "source": "Lobsters",
+   "source_category": "Development",
+   "published": "2027-01-01T06:57:35+00:00",
+   "summary": "Comments",
+   "also_covered_by": [],
+   "topics": [
+    "General IT"
+   ]
+  },
+  {
+   "id": "06d4fd762067",
+   "title": "Trump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea, for at least 15 years",
+   "url": "https://www.techmeme.com/270101/p3#a270101p3",
+   "source": "Techmeme",
+   "source_category": "IT industry",
+   "published": "2027-01-01T06:55:04+00:00",
+   "summary": "Collin Binkley / Associated Press : Trump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea, for at least 15 years — President Donald Trump has signed a bill that will ban Chinese vehicles from the United States for at least 15 years …",
+   "also_covered_by": [],
+   "topics": [
+    "AI"
+   ]
+  },
+  {
+   "id": "31eb280fa331",
+   "title": "New AMD Ryzen chipset driver for Windows 11 out before expected Zen 6 CES 2027 launch",
+   "url": "https://www.neowin.net/news/new-amd-ryzen-chipset-driver-for-windows-11-out-before-expected-zen-6-ces-2027-launch/?utm_source=rss",
+   "source": "Neowin",
+   "source_category": "Windows & M365 admin",
+   "published": "2027-01-01T06:54:01+00:00",
+   "summary": "AMD today has dropped a fresh Windows 11/10 Ryzen chipset driver ahead of the highly anticipated Zen 6 reveal at the upcoming CES 2027 event.",
+   "also_covered_by": [],
+   "topics": [
+    "Microsoft & Windows",
+    "Hardware"
+   ]
+  },
+  {
    "id": "0d6eaba127e0",
    "title": "\"AI made building a company much cheaper, and it made winning about as hard as it always was.\" - CTech by Calcalist",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEMW1ITjR2Y0M3dmEzT1I0TmFULWxaVWI5MjMzZTMwTGxLX3lZWXdqd0ktMEhaQ1dnYzgySzNNY1g1dU1kYmQ5VnJMNkg4anJtT3JRWVhnYldveTRKTmZSdWlBaENHM0U?oc=5",
@@ -3197,7 +3311,16 @@
    "source_category": "Security",
    "published": "2027-01-01T05:47:13+00:00",
    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform.",
-   "also_covered_by": [],
+   "also_covered_by": [
+    {
+     "id": "b68d6386ea9f",
+     "source": "4sysops",
+     "title": "CISA orders HaloPSA patch by January 3 after active attacks",
+     "url": "https://4sysops.com/archives/cisa-orders-halopsa-patch-by-january-3-after-active-attacks/",
+     "summary": "CISA has ordered covered federal civilian agencies to fix an actively exploited HaloPSA vulnerability by January 3, 2027, days after Halo confirmed Halo2Shell attacks and released emergency patches .",
+     "published": "2027-01-01T06:57:56+00:00"
+    }
+   ],
    "topics": [
     "Vulnerabilities & patches",
     "Threats & malware",
