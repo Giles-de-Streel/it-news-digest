@@ -1,6 +1,6 @@
 {
  "date": "2027-01-02",
- "generated": "2027-01-02T07:16:27+00:00",
+ "generated": "2027-01-02T07:31:04+00:00",
  "window_hours": 36,
  "sources": [
   {
@@ -143,9 +143,9 @@
   },
   {
    "source": "SANS NewsBites",
-   "fetched": 3,
+   "fetched": 0,
    "recent": 0,
-   "error": null
+   "error": "Page fetched but no items found; the site's layout may have changed"
   },
   {
    "source": "MITRE ATT&CK Blog",
@@ -600,7 +600,7 @@
   {
    "source": "TechRepublic",
    "fetched": 20,
-   "recent": 2,
+   "recent": 3,
    "error": null
   },
   {
@@ -1194,7 +1194,7 @@
   {
    "source": "Ubuntu security notices",
    "fetched": 10,
-   "recent": 2,
+   "recent": 0,
    "error": null
   },
   {
@@ -1494,7 +1494,7 @@
   {
    "source": "Neowin",
    "fetched": 40,
-   "recent": 18,
+   "recent": 19,
    "error": null
   },
   {
@@ -1631,9 +1631,9 @@
   },
   {
    "source": "NASA News Releases",
-   "fetched": 0,
-   "recent": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "fetched": 10,
+   "recent": 4,
+   "error": null
   },
   {
    "source": "ScienceDaily Computers & Math",
@@ -1698,7 +1698,7 @@
   {
    "source": "9to5Mac",
    "fetched": 100,
-   "recent": 15,
+   "recent": 14,
    "error": null
   },
   {
@@ -1883,7 +1883,7 @@
   },
   {
    "source": "Calcalist Tech",
-   "fetched": 92,
+   "fetched": 94,
    "recent": 13,
    "error": null
   },
@@ -2634,7 +2634,7 @@
   {
    "source": "Daniel Lemire",
    "fetched": 40,
-   "recent": 1,
+   "recent": 0,
    "error": null
   },
   {
@@ -3071,6 +3071,57 @@
   }
  ],
  "items": [
+  {
+   "id": "4e1940dd3b44",
+   "title": "Veracode security breached, IT admin claims",
+   "url": "https://www.neowin.net/news/veracode-security-breached-it-admin-claims/?utm_source=rss",
+   "source": "Neowin",
+   "source_category": "Windows & M365 admin",
+   "published": "2027-01-02T07:22:01+00:00",
+   "summary": "Veracode faces a potential security breach as an IT admin raises alarming claims about compromised systems and vulnerabilities.",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches",
+    "Ransomware & breaches",
+    "System administration"
+   ]
+  },
+  {
+   "id": "1f9acc536002",
+   "title": "CVE-2026-163815: A security vulnerability has been detected in TRENDnet TEW-752DRU 1.03B01.",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163815",
+   "source": "NVD new CVEs",
+   "source_category": "Vulnerabilities",
+   "published": "2027-01-02T07:18:02.693000+00:00",
+   "summary": "A security vulnerability has been detected in TRENDnet TEW-752DRU 1.03B01. This affects an unknown part of the component WAN Handler. The manipulation leads to os command injection. The attack is possible to be carried out remotely. The exploit has been disclosed publicly and may be used.",
+   "kind": "cve",
+   "cve": "CVE-2026-163815",
+   "cvss": {
+    "score": 9.9,
+    "severity": "Critical",
+    "version": "3.1",
+    "scored_by": "NVD"
+   },
+   "cve_org_url": "https://www.cve.org/CVERecord?id=CVE-2026-163815",
+   "also_covered_by": [],
+   "topics": [
+    "Vulnerabilities & patches"
+   ]
+  },
+  {
+   "id": "25ff511c958c",
+   "title": "Secureboot bypass using shim >=15.7",
+   "url": "https://seclists.org/oss-sec/2027/q1/10",
+   "source": "oss-security (Openwall)",
+   "source_category": "Vulnerabilities",
+   "published": "2027-01-02T07:15:13+00:00",
+   "summary": "Posted by Radek Pilar on Jan 01 Happy new year everyone! shim since version 15.7 can be used to bypass UEFI Secure Boot, assuming attacker has root/Administrator access on system not booted using shim. The issue is quite trivial: 0.",
+   "also_covered_by": [],
+   "topics": [
+    "Hardware",
+    "System administration"
+   ]
+  },
   {
    "id": "b95cd62d6876",
    "title": "\"If every deployment is a rebuild, it's a services business with a software valuation.\" - CTech by Calcalist",
